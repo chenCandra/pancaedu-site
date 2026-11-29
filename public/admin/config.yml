@@ -721,6 +721,7 @@ collections:
         name: body
         widget: markdown
         required: false
+        hint: "Teks pengantar di atas galeri foto, mis. cerita singkat soal kelas ini."
 
   - name: "operator-sekolah"
     label: "Meja Operator (Dapodik/ARKAS/dll)"
@@ -768,4 +769,44 @@ collections:
           - { label: "Deskripsi Singkat", name: deskripsi, widget: text }
       - { label: "Draft (belum tayang)", name: draft, widget: boolean, default: false }
       - { label: "Isi Tulisan", name: body, widget: markdown }
-        hint: "Teks pengantar di atas galeri foto, mis. cerita singkat soal kelas ini."
+
+  - name: "proyek"
+    label: "Proyek PBL (Ruang Belajar)"
+    label_singular: "Proyek PBL"
+    folder: "src/content/proyek"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: judul
+    fields:
+      - label: "Kelas"
+        name: kelas
+        widget: select
+        options: ["X", "XI", "XII", "TKA"]
+      - { label: "Mata Pelajaran", name: mapel, widget: string, hint: 'mis. "Fisika" -- tulis sama persis dengan mapel di sesi Ruang Belajar.' }
+      - label: "Nama Bab"
+        name: bab
+        widget: string
+        hint: "WAJIB SAMA PERSIS dengan field Bab di sesi-sesi Ruang Belajar yang mau dihubungkan ke proyek ini -- semua sesi dalam Bab itu akan otomatis menunjuk ke proyek yang sama."
+      - { label: "Judul Proyek", name: judul, widget: string }
+      - { label: "Deskripsi Singkat (brief)", name: deskripsi, widget: text }
+      - label: "Konteks / Hook Dunia Nyata (opsional)"
+        name: konteks
+        widget: text
+        required: false
+      - label: "Bahan & Alat"
+        name: bahan
+        widget: list
+        required: false
+        hint: "Dari sekolah ATAU lingkungan sekitar rumah, bukan harus alat lab khusus."
+      - label: "Langkah Besar"
+        name: langkah
+        widget: list
+        required: false
+        hint: "Langkah besar/garis besar saja -- proyek PBL sengaja open-ended, bukan instruksi super rinci."
+      - { label: "Kriteria Penilaian (Rubrik Sederhana)", name: kriteriaPenilaian, widget: list, required: false }
+      - label: "Estimasi Waktu"
+        name: estimasiWaktu
+        widget: string
+        required: false
+        hint: 'mis. "1-2 minggu" -- proyek biasanya lintas beberapa sesi, beda dari durasi 90 menit per sesi.'
+      - { label: "Draft (belum tayang)", name: draft, widget: boolean, default: false }

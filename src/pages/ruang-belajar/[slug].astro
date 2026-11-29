@@ -28,6 +28,15 @@ const isTka = kelas === 'TKA';
 // "materi" yang sudah ada (prinsip: jangan duplikasi materi). Video BEDA
 // ceritanya -- lihat catatan youtubeId di content.config.ts.
 const materi = materiSlug ? await getEntry('blog', materiSlug) : undefined;
+
+// Proyek PBL -- per-Bab (lihat catatan di content.config.ts), dicocokkan
+// lewat kelas+mapel+bab yang SAMA PERSIS. Kosong kalau sesi ini belum
+// dikelompokkan ke Bab manapun (`bab` kosong), atau belum ada proyek yang
+// ditulis untuk Bab ini -- langkah "Proyek" otomatis tampil "belum
+// tersedia", sama seperti langkah lain yang opsional.
+const proyek = bab
+  ? (await getCollection('proyekPbl', (p) => !p.data.draft && p.data.kelas === kelas && p.data.mapel === mapel && p.data.bab === bab))[0]
+  : undefined;
 const deskripsiTampil = deskripsi || materi?.data.description;
 // Materi non-Fisika (mis. "Bahasa Inggris") punya rute & tema sendiri di
 // /bahasa-inggris/materi/[slug] (lihat filter mapel di src/pages/materi/*.astro
@@ -203,6 +212,18 @@ const langkah = [
     externalTarget: true,
     forceChromeAndroid: true,
     keterangan: refleksiUrlTampil ? 'Refleksi singkat lewat Google Form.' : 'Belum ada refleksi untuk pembelajaran ini.',
+  },
+  {
+    nomor: '07',
+    label: 'Proyek',
+    ikon: '🛠️',
+    tersedia: Boolean(proyek),
+    cta: 'Lihat Proyek',
+    href: proyek ? `/ruang-belajar/proyek/${proyek.id}` : undefined,
+    externalTarget: false,
+    keterangan: proyek
+      ? `Proyek PBL satu Bab: ${proyek.data.judul}`
+      : 'Belum ada proyek PBL untuk Bab ini.',
   },
 ];
 ---

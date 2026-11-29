@@ -1,0 +1,129 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { kelasLabel } from '../../../lib/ruangBelajar';
+
+export async function getStaticPaths() {
+  const semua = await getCollection('proyekPbl', ({ data }) => !data.draft);
+  return semua.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPenilaian, estimasiWaktu } = entry.data;
+---
+
+<BaseLayout title={`${judul} — Proyek PBL`} description={deskripsi}>
+  <article class="container pd-proyek">
+    <p class="eyebrow">🛠️ Proyek PBL — {mapel} {kelasLabel(kelas)} · Bab {bab}</p>
+    <h1>{judul}</h1>
+    {estimasiWaktu && <p class="pd-proyek-estimasi">⏱️ Estimasi waktu: {estimasiWaktu}</p>}
+    <p class="pd-proyek-deskripsi">{deskripsi}</p>
+
+    {konteks && (
+      <div class="pd-proyek-blok">
+        <h2>Kenapa Proyek Ini?</h2>
+        <p>{konteks}</p>
+      </div>
+    )}
+
+    {bahan.length > 0 && (
+      <div class="pd-proyek-blok">
+        <h2>Bahan &amp; Alat</h2>
+        <ul>
+          {bahan.map((b) => <li>{b}</li>)}
+        </ul>
+      </div>
+    )}
+
+    {langkah.length > 0 && (
+      <div class="pd-proyek-blok">
+        <h2>Langkah Besar</h2>
+        <ol>
+          {langkah.map((l) => <li>{l}</li>)}
+        </ol>
+      </div>
+    )}
+
+    {kriteriaPenilaian.length > 0 && (
+      <div class="pd-proyek-blok pd-proyek-rubrik">
+        <h2>Kriteria Penilaian</h2>
+        <ul>
+          {kriteriaPenilaian.map((k) => <li>{k}</li>)}
+        </ul>
+      </div>
+    )}
+
+    <p class="pd-proyek-catatan">
+      Proyek ini bersifat terbuka (open-ended) -- hasil akhir setiap kelompok/siswa boleh berbeda,
+      selama memenuhi kriteria penilaian di atas. Diskusikan dengan gurumu soal cara pengumpulan
+      dan tenggat waktunya.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .pd-proyek {
+    padding-block: 3rem 4rem;
+    max-width: var(--measure);
+  }
+
+  .pd-proyek h1 {
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .pd-proyek-estimasi {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+
+  .pd-proyek-deskripsi {
+    font-size: 1.0625rem;
+    color: var(--ink-soft);
+  }
+
+  .pd-proyek-blok {
+    margin-top: 2rem;
+  }
+
+  .pd-proyek-blok h2 {
+    font-size: 1.1875rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .pd-proyek-blok ul,
+  .pd-proyek-blok ol {
+    margin: 0;
+    padding-left: 1.25rem;
+    color: var(--ink-soft);
+  }
+
+  .pd-proyek-blok li {
+    margin-bottom: 0.5rem;
+  }
+
+  .pd-proyek-rubrik ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .pd-proyek-rubrik li {
+    padding: 0.6rem 1rem;
+    background: var(--surface);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    margin-bottom: 0.5rem;
+  }
+
+  .pd-proyek-catatan {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--glass-border);
+    font-size: 0.875rem;
+    color: var(--ink-faint);
+  }
+</style>

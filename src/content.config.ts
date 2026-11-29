@@ -350,6 +350,39 @@ const ruangBelajar = defineCollection({
   }),
 });
 
+// Proyek PBL (Project-Based Learning) -- langkah ke-7 di halaman sesi Ruang
+// Belajar (lihat src/pages/ruang-belajar/[slug].astro), MENYUSUL 6 langkah
+// lama (Materi/Video/Eksperimen/Latihan/Tugas/Refleksi). SENGAJA per-BAB
+// (bukan per-sesi seperti 6 langkah lain) -- satu proyek PBL biasanya
+// butuh gabungan beberapa konsep sekaligus, jadi lebih masuk akal sebagai
+// penutup satu Bab daripada dipecah-pecah tiap sesi 90 menit. Dicocokkan ke
+// sesi lewat kombinasi kelas+mapel+bab (field `bab` HARUS sama persis
+// dengan string `bab` di koleksi `ruangBelajar`) -- SEMUA sesi dalam satu
+// Bab otomatis menunjuk ke proyek yang sama, guru cukup menulis satu kali
+// per Bab, bukan satu per sesi. Kosong/tidak ada entri yang cocok -> langkah
+// "Proyek" tampil "belum tersedia" di halaman sesi (pola sama seperti
+// langkah lain yang opsional). Dirender di halaman tersendiri
+// (/ruang-belajar/proyek/[slug]) karena isinya lebih panjang dari field
+// singkat lain (brief, bahan, langkah besar, kriteria penilaian).
+const proyekPbl = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/proyek' }),
+  schema: z.object({
+    kelas: z.enum(['X', 'XI', 'XII', 'TKA']),
+    mapel: z.string(),
+    // HARUS SAMA PERSIS dengan field `bab` di sesi ruangBelajar yang mau
+    // dihubungkan ke proyek ini.
+    bab: z.string(),
+    judul: z.string(),
+    deskripsi: z.string(), // brief singkat -- apa yang dikerjakan & kenapa relevan
+    konteks: z.string().optional(), // hook dunia nyata/kontekstual (opsional)
+    bahan: z.array(z.string()).default([]), // alat/bahan dari sekolah atau lingkungan rumah
+    langkah: z.array(z.string()).default([]), // langkah besar (bukan instruksi super rinci -- PBL sengaja open-ended)
+    kriteriaPenilaian: z.array(z.string()).default([]), // rubrik sederhana
+    estimasiWaktu: z.string().optional(), // mis. "1-2 minggu" -- beda dari `durasi` sesi (menit) karena proyek biasanya lintas-sesi
+    draft: z.boolean().default(false),
+  }),
+});
+
 // Singleton (pola sama seperti `homepage` di atas). CATATAN PENTING:
 // Ruang Belajar sendiri sekarang PERMANEN (menu & halamannya selalu ada,
 // tidak lagi digerbangi field ini) -- `aktif` di sini SEKARANG cuma
@@ -689,4 +722,5 @@ export const collections = {
   penugasanPengaturan,
   promptKategori,
   operatorSekolah,
+  proyekPbl,
 };
