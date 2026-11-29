@@ -721,4 +721,51 @@ collections:
         name: body
         widget: markdown
         required: false
+
+  - name: "operator-sekolah"
+    label: "Meja Operator (Dapodik/ARKAS/dll)"
+    label_singular: "Tulisan Meja Operator"
+    folder: "src/content/operator-sekolah"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    fields:
+      - { label: "Judul", name: title, widget: string }
+      - { label: "Deskripsi Singkat", name: description, widget: text }
+      - label: "Aplikasi/Topik"
+        name: aplikasi
+        widget: string
+        hint: 'Bebas teks, mis. "Dapodik", "ARKAS", "eRapor", "e-Sarpras", "TKA & Kebijakan". Tulis sama persis kalau mau nyambung dengan tulisan lain bertopik sama (dipakai sebagai filter di /meja-operator).'
+      - { label: "Tags", name: tags, widget: list, required: false }
+      - label: "Tanggal Terbit"
+        name: pubDate
+        widget: datetime
+        date_format: "YYYY-MM-DD"
+        time_format: false
+      - label: "Terakhir Diverifikasi"
+        name: updatedDate
+        widget: datetime
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        required: false
+        hint: "Penting diisi ulang tiap kali dicek lagi masih akurat -- aplikasi pemerintah (Dapodik/ARKAS/eRapor) sering berubah tiap semester/tahun ajaran."
+      - label: "Sumber Resmi (opsional)"
+        name: sumberResmi
+        widget: string
+        required: false
+        hint: "Link ke regulasi/panduan resmi Kemendikdasmen yang relevan, kalau ada."
+      - label: "Rekomendasi Tools (opsional)"
+        name: rekomendasiTools
+        widget: list
+        required: false
+        summary: "{{fields.nama}}"
+        fields:
+          - { label: "Nama Tool", name: nama, widget: string }
+          - label: "Link"
+            name: url
+            widget: string
+            hint: "Boleh link afiliasi -- akan ditandai transparan sebagai tautan rekomendasi di halaman."
+          - { label: "Deskripsi Singkat", name: deskripsi, widget: text }
+      - { label: "Draft (belum tayang)", name: draft, widget: boolean, default: false }
+      - { label: "Isi Tulisan", name: body, widget: markdown }
         hint: "Teks pengantar di atas galeri foto, mis. cerita singkat soal kelas ini."

@@ -1,0 +1,75 @@
+---
+// Kartu grid untuk listing /meja-operator -- tema Neo-Brutalism, lihat
+// src/styles/operator-sekolah.css (dipakai lewat OperatorLayout.astro,
+// jadi komponen ini TIDAK perlu import CSS sendiri).
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  entry: CollectionEntry<'operatorSekolah'>;
+}
+
+const { entry } = Astro.props;
+const { title, description, aplikasi, updatedDate, pubDate } = entry.data;
+
+const formattedDate = (updatedDate ?? pubDate).toLocaleDateString('id-ID', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+
+// Warna badge bergilir sederhana berdasar nama aplikasi -- bukan daftar
+// tetap (field `aplikasi` sengaja bebas teks, lihat content.config.ts),
+// supaya tetap ada variasi warna walau topik baru terus bertambah.
+const warnaBadge = ['', 'op-badge--pink', 'op-badge--cyan', 'op-badge--hijau'];
+const index = Array.from(aplikasi).reduce((acc, ch) => acc + ch.charCodeAt(0), 0) % warnaBadge.length;
+---
+
+<a href={`/meja-operator/${entry.id}`} class="op-kartu op-op-card">
+  <span class:list={['op-badge', warnaBadge[index]]}>{aplikasi}</span>
+  <h3 class="op-op-card-title">{title}</h3>
+  <p class="op-op-card-desc">{description}</p>
+  <div class="op-op-card-footer">
+    <span>{updatedDate ? 'Diverifikasi' : 'Ditulis'} {formattedDate}</span>
+    <span class="op-op-card-cta">Baca &rarr;</span>
+  </div>
+</a>
+
+<style>
+  .op-op-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+  }
+
+  .op-op-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--op-shadow-besar);
+  }
+
+  .op-op-card-title {
+    font-size: 1.1rem;
+    margin-top: 0.3rem;
+  }
+
+  .op-op-card-desc {
+    margin: 0;
+    color: var(--op-ink-soft);
+    font-size: 0.9375rem;
+    flex-grow: 1;
+  }
+
+  .op-op-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding-top: 0.6rem;
+    border-top: 2px solid var(--op-ink);
+    text-transform: uppercase;
+  }
+</style>

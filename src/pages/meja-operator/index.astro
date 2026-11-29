@@ -1,0 +1,125 @@
+---
+import { getCollection } from 'astro:content';
+import OperatorLayout from '../../layouts/OperatorLayout.astro';
+import OperatorCard from '../../components/operator/OperatorCard.astro';
+
+const semua = (await getCollection('operatorSekolah', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const daftarAplikasi = [...new Set(semua.map((e) => e.data.aplikasi))].sort((a, b) => a.localeCompare(b, 'id'));
+---
+
+<OperatorLayout
+  title="Meja Operator"
+  description="Tutorial, tips, dan trik seputar Dapodik, ARKAS, eRapor, e-Sarpras, dan kebijakan Kemendikdasmen terkait -- ditulis oleh guru yang juga operator ARKAS dan eks Satgas Data Dapodik Provinsi Jambi."
+>
+  <section class="op-kontainer op-hero">
+    <p class="op-badge">🗂️ Khusus Operator Sekolah</p>
+    <h1>Meja Operator</h1>
+    <p class="op-hero-lede">
+      Tutorial, tips, dan trik seputar <strong>Dapodik</strong>, <strong>ARKAS</strong>,
+      <strong>eRapor</strong>, <strong>e-Sarpras</strong>, dan kebijakan Kemendikdasmen
+      terkait lainnya (termasuk TKA) -- ditulis langsung dari pengalaman nyata sebagai
+      operator ARKAS dan eks Satgas Data Dapodik Provinsi Jambi, bukan teori di atas kertas.
+    </p>
+  </section>
+
+  {daftarAplikasi.length > 0 && (
+    <section class="op-kontainer op-filter" data-op-filter>
+      <span class="op-filter-label">Topik:</span>
+      <div class="op-filter-row" role="group" aria-label="Filter aplikasi">
+        <button type="button" class="op-badge op-filter-btn" data-aplikasi="" aria-pressed="true">Semua</button>
+        {daftarAplikasi.map((a) => (
+          <button type="button" class="op-badge op-filter-btn" data-aplikasi={a} aria-pressed="false">{a}</button>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="op-kontainer op-grid" data-op-grid>
+    {semua.length > 0 ? (
+      semua.map((entry) => <div data-aplikasi={entry.data.aplikasi}><OperatorCard entry={entry} /></div>)
+    ) : (
+      <p class="op-kosong">Belum ada tulisan -- segera menyusul!</p>
+    )}
+  </section>
+</OperatorLayout>
+
+<script>
+  const filterSection = document.querySelector<HTMLElement>('[data-op-filter]');
+  const grid = document.querySelector<HTMLElement>('[data-op-grid]');
+
+  if (filterSection && grid) {
+    const items = Array.from(grid.querySelectorAll<HTMLElement>('[data-aplikasi]'));
+    filterSection.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.op-filter-btn');
+      if (!btn) return;
+      const aplikasi = btn.dataset.aplikasi ?? '';
+      filterSection.querySelectorAll<HTMLButtonElement>('.op-filter-btn').forEach((b) => {
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+      items.forEach((item) => {
+        item.hidden = Boolean(aplikasi) && item.dataset.aplikasi !== aplikasi;
+      });
+    });
+  }
+</script>
+
+<style>
+  .op-hero {
+    padding-block: 2.5rem 1.5rem;
+  }
+
+  .op-hero h1 {
+    font-size: clamp(2.25rem, 7vw, 3.25rem);
+    margin: 0.75rem 0 1rem;
+  }
+
+  .op-hero-lede {
+    font-size: 1.0625rem;
+    max-width: 42rem;
+  }
+
+  .op-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding-block: 0.5rem 1.5rem;
+  }
+
+  .op-filter-label {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.8125rem;
+  }
+
+  .op-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .op-filter-btn {
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .op-filter-btn[aria-pressed='true'] {
+    background: var(--op-ink);
+    color: var(--op-bg);
+  }
+
+  .op-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 1.5rem;
+    padding-block: 0.5rem 3rem;
+  }
+
+  .op-kosong {
+    grid-column: 1 / -1;
+    font-weight: 700;
+  }
+</style>

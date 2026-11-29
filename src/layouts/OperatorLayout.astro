@@ -1,0 +1,51 @@
+---
+// Layout KHUSUS "Meja Operator" (/meja-operator/*) -- SENGAJA tidak pakai
+// BaseLayout.astro: beda tema visual total (Neo-Brutalism, lihat
+// src/styles/operator-sekolah.css) dan beda audiens (operator sekolah,
+// bukan murid), jadi header/footer situs utama (Header.astro/Footer.astro,
+// nav murid-sentris) juga tidak relevan di sini -- dipakai versi mini
+// sendiri di bawah. Reuse SEO.astro (murni meta tag, tidak bergantung CSS
+// apa pun) supaya SEO/Open Graph tetap konsisten dengan laman lain.
+import SEO from '../components/SEO.astro';
+import '../styles/operator-sekolah.css';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+}
+
+const { title, description, image } = Astro.props;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <SEO title={title} description={description} image={image} />
+  </head>
+  <body>
+    <header class="op-header">
+      <div class="op-kontainer op-header-inner">
+        <a href="/meja-operator" class="op-brand">
+          🗂️ Meja Operator
+          <span class="op-brand-tag">Beta</span>
+        </a>
+        <a href="/" class="op-kembali">← Kembali ke PancaEdu</a>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="op-footer">
+      <p>
+        Meja Operator oleh <a href="/candra-pabakti">Candra Pabakti</a> -- bagian dari
+        <a href="/">pancaedu.web.id</a>.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+---
+// Callout rekomendasi tool (mis. link afiliasi TataKarya VALID) di tengah/
+// akhir tutorial Meja Operator -- transparan soal afiliasi (sama
+// prinsipnya dengan kartu di /candra-pabakti), tema Neo-Brutalism.
+interface Props {
+  nama: string;
+  url: string;
+  deskripsi: string;
+}
+
+const { nama, url, deskripsi } = Astro.props;
+---
+
+<div class="op-rekomendasi op-kartu">
+  <span class="op-badge op-badge--hijau">💡 Rekomendasi</span>
+  <h3 class="op-rekomendasi-nama">{nama}</h3>
+  <p class="op-rekomendasi-desc">{deskripsi}</p>
+  <a class="op-tombol op-tombol--cyan" href={url} target="_blank" rel="noopener noreferrer">
+    Lihat {nama} &rarr;
+  </a>
+  <p class="op-rekomendasi-disclosure">
+    Tautan rekomendasi -- penulis bisa mendapat komisi dari tautan ini.
+  </p>
+</div>
+
+<style>
+  .op-rekomendasi {
+    margin-block: 2rem;
+  }
+
+  .op-rekomendasi-nama {
+    font-size: 1.125rem;
+    margin: 0.5rem 0 0.5rem;
+  }
+
+  .op-rekomendasi-desc {
+    color: var(--op-ink-soft);
+    margin: 0 0 1rem;
+  }
+
+  .op-rekomendasi-disclosure {
+    font-size: 0.75rem;
+    color: var(--op-ink-soft);
+    margin: 0.75rem 0 0;
+  }
+</style>

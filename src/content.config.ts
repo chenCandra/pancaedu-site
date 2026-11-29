@@ -631,6 +631,51 @@ const promptKategori = defineCollection({
   }),
 });
 
+// "Meja Operator" -- section terpisah dari Ruang Belajar/Materi, DITUJUKAN
+// UNTUK OPERATOR SEKOLAH (Dapodik/ARKAS/eRapor/e-Sarpras/kebijakan terkait),
+// BUKAN murid. SENGAJA koleksi & skema sendiri (bukan menumpang di `blog`
+// seperti category:artikel/materi) -- `blog`'s `category` adalah enum biner
+// ('artikel'|'materi') dan PostCard.astro ditulis penuh percabangan 2-arah
+// berdasarkan itu (basePath, badge, warna cover) -- nambah kategori ke-3 di
+// situ berarti menulis ulang percabangan itu jadi 3 arah untuk section yang
+// toh butuh TEMA VISUAL BEDA TOTAL (Neo-Brutalism, lihat OperatorLayout.astro)
+// juga. Lebih aman & lebih sesuai pola proyek ini (tiap fitur besar punya
+// skema sendiri, lihat ruangBelajar/penugasan/profilPabakti) untuk berdiri
+// sendiri sepenuhnya.
+const operatorSekolah = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/operator-sekolah' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(), // teaser singkat buat kartu di /meja-operator
+    // Bebas teks (bukan enum ketat) -- daftar aplikasi/topik operator akan
+    // terus nambah (Dapodik, ARKAS, eRapor, e-Sarpras, kebijakan TKA, dll),
+    // enum ketat berarti edit skema tiap kali ada topik baru. Pola sama
+    // seperti field `mapel` di atas.
+    aplikasi: z.string(),
+    tags: z.array(z.string()).default([]),
+    pubDate: z.coerce.date(),
+    // "Terakhir diverifikasi" -- penting di sini karena aplikasi pemerintah
+    // (Dapodik/ARKAS/eRapor) sering berubah tiap semester/tahun ajaran,
+    // beda dari artikel umum yang isinya cenderung awet.
+    updatedDate: z.preprocess((v) => (v === '' ? undefined : v), z.coerce.date().optional()),
+    // Link ke regulasi/sumber resmi (opsional) -- penguat kredibilitas untuk
+    // konten yang menyinggung kebijakan kementerian.
+    sumberResmi: optionalUrl(),
+    // Rekomendasi tools terkait (mis. link afiliasi TataKarya VALID) yang
+    // muncul natural di tengah/akhir tutorial -- lihat RekomendasiTool.astro.
+    rekomendasiTools: z
+      .array(
+        z.object({
+          nama: z.string(),
+          url: z.string().url(),
+          deskripsi: z.string(),
+        })
+      )
+      .default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
 export const collections = {
   blog,
   kelas,
@@ -643,4 +688,5 @@ export const collections = {
   penugasan,
   penugasanPengaturan,
   promptKategori,
+  operatorSekolah,
 };

@@ -1,0 +1,82 @@
+---
+import { getCollection, render } from 'astro:content';
+import OperatorLayout from '../../layouts/OperatorLayout.astro';
+import RekomendasiTool from '../../components/operator/RekomendasiTool.astro';
+
+export async function getStaticPaths() {
+  const semua = await getCollection('operatorSekolah', ({ data }) => !data.draft);
+  return semua.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { title, description, aplikasi, pubDate, updatedDate, sumberResmi, rekomendasiTools } = entry.data;
+const { Content } = await render(entry);
+
+const formattedPub = pubDate.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+const formattedUpdate = updatedDate?.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<OperatorLayout title={`${title} — Meja Operator`} description={description}>
+  <article class="op-kontainer op-artikel">
+    <a href="/meja-operator" class="op-kembali-kecil">&larr; Semua Tulisan</a>
+    <span class="op-badge">{aplikasi}</span>
+    <h1 class="op-judul-artikel">{title}</h1>
+    <p class="op-meta-tanggal">
+      Ditulis {formattedPub}
+      {formattedUpdate && <> &middot; <strong>Diverifikasi terakhir {formattedUpdate}</strong></>}
+    </p>
+
+    <div class="op-prose">
+      <Content />
+    </div>
+
+    {rekomendasiTools.length > 0 && (
+      <div class="op-rekomendasi-list">
+        {rekomendasiTools.map((t) => <RekomendasiTool nama={t.nama} url={t.url} deskripsi={t.deskripsi} />)}
+      </div>
+    )}
+
+    {sumberResmi && (
+      <p class="op-sumber">
+        📎 Sumber resmi: <a href={sumberResmi} target="_blank" rel="noopener noreferrer">{sumberResmi}</a>
+      </p>
+    )}
+  </article>
+</OperatorLayout>
+
+<style>
+  .op-artikel {
+    padding-block: 2rem 4rem;
+  }
+
+  .op-kembali-kecil {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
+  }
+
+  .op-judul-artikel {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    margin: 0.75rem 0 0.5rem;
+    max-width: 42rem;
+  }
+
+  .op-meta-tanggal {
+    font-size: 0.875rem;
+    color: var(--op-ink-soft);
+    margin-bottom: 1.75rem;
+  }
+
+  .op-sumber {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--op-ink);
+    font-size: 0.875rem;
+    word-break: break-all;
+  }
+</style>

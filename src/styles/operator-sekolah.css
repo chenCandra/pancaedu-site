@@ -1,0 +1,286 @@
+/* Meja Operator (/meja-operator/*) -- stylesheet MANDIRI, SENGAJA tidak
+   nge-import global.css. Section ini ditujukan untuk operator sekolah
+   (Dapodik/ARKAS/eRapor/e-Sarpras), audiens & nuansa yang beda dari
+   Ruang Belajar/Materi (siswa) -- makanya temanya juga beda total:
+   Neo-Brutalism (border tebal, bayangan offset keras tanpa blur, warna
+   flat kontras tinggi) alih-alih gradasi lembut/glassmorphism situs
+   utama. Filosofi sama seperti public/tools/assets/style.css: file CSS
+   polos tanpa build, mandiri, supaya folder section ini gampang
+   ditempel ulang/dipindah kalau perlu. */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --op-font-judul: 'Archivo Black', 'Arial Black', sans-serif;
+  --op-font-teks: 'Work Sans', system-ui, -apple-system, sans-serif;
+
+  --op-bg: #fdf6e8;
+  --op-ink: #0a0a0a;
+  --op-ink-soft: #3a3a3a;
+  --op-surface: #ffffff;
+
+  --op-kuning: #ffd600;
+  --op-pink: #ff4fa3;
+  --op-cyan: #00c2d1;
+  --op-hijau: #baff3d;
+
+  --op-border: 3px solid var(--op-ink);
+  --op-border-tebal: 4px solid var(--op-ink);
+  --op-radius: 10px;
+
+  /* Bayangan offset KERAS tanpa blur -- ciri khas neo-brutalism, beda
+     total dari --shadow-sm/--shadow-md situs utama yang blur lembut. */
+  --op-shadow: 5px 5px 0 var(--op-ink);
+  --op-shadow-kecil: 3px 3px 0 var(--op-ink);
+  --op-shadow-besar: 8px 8px 0 var(--op-ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--op-bg);
+  color: var(--op-ink);
+  font-family: var(--op-font-teks);
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.op-font-judul {
+  font-family: var(--op-font-judul);
+  font-weight: 400; /* Archivo Black cuma punya 1 bobot (sudah tebal) */
+  line-height: 1.15;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: inherit;
+}
+
+.op-kontainer {
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* --- Header & footer mini (BUKAN Header.astro/Footer.astro situs utama) --- */
+.op-header {
+  border-bottom: var(--op-border-tebal);
+  background: var(--op-surface);
+  padding-block: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.op-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.op-kembali {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border: var(--op-border);
+  border-radius: var(--op-radius);
+  background: var(--op-surface);
+  box-shadow: var(--op-shadow-kecil);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.op-kembali:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--op-ink);
+}
+
+.op-brand {
+  font-family: var(--op-font-judul);
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.op-brand-tag {
+  display: inline-block;
+  background: var(--op-kuning);
+  border: 2px solid var(--op-ink);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-family: var(--op-font-teks);
+  font-weight: 800;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.op-footer {
+  border-top: var(--op-border-tebal);
+  background: var(--op-surface);
+  margin-top: 3rem;
+  padding-block: 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--op-ink-soft);
+}
+
+.op-footer a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* --- Komponen umum --- */
+.op-kartu {
+  background: var(--op-surface);
+  border: var(--op-border-tebal);
+  border-radius: var(--op-radius);
+  box-shadow: var(--op-shadow);
+  padding: 1.5rem;
+}
+
+.op-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--op-font-teks);
+  font-weight: 800;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid var(--op-ink);
+  border-radius: 999px;
+  background: var(--op-kuning);
+}
+
+.op-badge.op-badge--pink {
+  background: var(--op-pink);
+  color: #fff;
+}
+
+.op-badge.op-badge--cyan {
+  background: var(--op-cyan);
+}
+
+.op-badge.op-badge--hijau {
+  background: var(--op-hijau);
+}
+
+.op-tombol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--op-font-judul);
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--op-ink);
+  padding: 0.85rem 1.5rem;
+  border: var(--op-border-tebal);
+  border-radius: var(--op-radius);
+  background: var(--op-kuning);
+  box-shadow: var(--op-shadow);
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.op-tombol:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--op-ink);
+}
+
+.op-tombol:active {
+  transform: translate(5px, 5px);
+  box-shadow: 0 0 0 var(--op-ink);
+}
+
+.op-tombol--cyan {
+  background: var(--op-cyan);
+}
+
+.op-tombol--pink {
+  background: var(--op-pink);
+  color: #fff;
+}
+
+/* --- Isi tutorial (markdown body) --- */
+.op-prose {
+  max-width: 42rem;
+  line-height: 1.7;
+  font-size: 1.0625rem;
+}
+
+.op-prose h2 {
+  font-size: 1.375rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.op-prose h3 {
+  font-size: 1.125rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.op-prose p {
+  margin: 0 0 1rem;
+}
+
+.op-prose ul,
+.op-prose ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.op-prose li {
+  margin-bottom: 0.4rem;
+}
+
+.op-prose a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.op-prose code {
+  background: var(--op-kuning);
+  border: 2px solid var(--op-ink);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.875em;
+}
+
+.op-prose blockquote {
+  border-left: var(--op-border-tebal);
+  margin: 1.25rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  color: var(--op-ink-soft);
+}
+
+@media (max-width: 30rem) {
+  .op-kontainer {
+    padding-inline: 1rem;
+  }
+}
