@@ -1,14 +1,19 @@
 ---
-// Ruang Belajar itu fitur PERMANEN (semi-LMS), tapi SENGAJA TIDAK dapat
-// item teks sendiri di nav -- nav teks sudah penuh (6 item), nambah 1
-// lagi bikin kesan kepanjangan. Aksesnya lewat tombol CTA di kanan header
-// (lihat site-nav-cta di bawah), yang jauh lebih menonjol daripada teks
-// nav biasa lagipula -- cocok buat flagship section situs.
+// Ruang Belajar & Meja Operator itu fitur PERMANEN, tapi SENGAJA TIDAK
+// dapat item teks sendiri di nav -- aksesnya lewat tombol CTA di kanan
+// header (lihat site-nav-cta di bawah), yang jauh lebih menonjol daripada
+// teks nav biasa lagipula -- cocok buat flagship section situs.
 // Tentang & Kontak SENGAJA tidak di sini -- sudah ada di footer (lihat
 // Footer.astro), nav header cukup yang paling sering dibuka.
+// "Materi Pelajaran" DIHAPUS 2026-11-29 -- semua materi Fisika sekarang
+// terhubung lewat Ruang Belajar (tidak ada lagi materi Fisika yang
+// "yatim"/tidak terhubung ke sesi manapun, lihat
+// [[ruang-belajar-x-fisika-curriculum-sequence]]), jadi menu terpisah ke
+// /materi dianggap redundan. Halaman /materi sendiri TIDAK dihapus --
+// tetap bisa diakses lewat Cari, bagian "Materi Terbaru" di beranda, atau
+// link "Pelajari Materi" dari tiap sesi Ruang Belajar.
 const nav = [
   { href: '/artikel', label: 'Artikel' },
-  { href: '/materi', label: 'Materi Pelajaran' },
   { href: '/lab-maya', label: 'Lab Maya' },
   { href: '/game', label: 'Game Edukasi' },
   { href: '/tools', label: 'Perkakas' },
@@ -28,27 +33,19 @@ const nav = [
           dropdown mobile (pola sama seperti Cari/Tersimpan di bawah),
           supaya siswa HP tetap punya jalan ke Ruang Belajar. */}
       <a href="/ruang-belajar" class="site-nav-icon-mobile">🎓 Ruang Belajar</a>
+      {/* Tombol CTA "Meja Operator" juga disembunyikan di mobile (sama
+          seperti Ruang Belajar) -- link ini gantinya di dropdown mobile. */}
+      <a href="/meja-operator" class="site-nav-icon-mobile">🗂️ Meja Operator</a>
       {nav.map((item) => (
         <a href={item.href}>{item.label}</a>
       ))}
       <a href="/cari" class="site-nav-icon-mobile">Cari</a>
       <a href="/tersimpan" class="site-nav-icon-mobile">Tersimpan</a>
-      {/* Link kecil ke Meja Operator (Dapodik/ARKAS/dll) -- SENGAJA tidak
-          masuk array `nav` di atas (menu teks utama situs ini untuk murid),
-          ditaruh di klaster ikon seperti Cari/Tersimpan karena audiensnya
-          beda (operator sekolah) dan supaya tidak menambah "panjang" nav
-          teks utama. Lihat juga link dari Footer.astro & /candra-pabakti. */}
-      <a href="/meja-operator" class="site-nav-icon-mobile">🗂️ Meja Operator</a>
       <button type="button" class="site-nav-icon-mobile js-theme-toggle" aria-label="Ganti mode terang/gelap">
         🌙 Mode Gelap
       </button>
     </nav>
     <div class="site-nav-icons">
-      <a href="/meja-operator" class="site-nav-icon" aria-label="Meja Operator (Dapodik/ARKAS/eRapor/e-Sarpras)" title="Meja Operator">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"></path>
-        </svg>
-      </a>
       <a href="/cari" class="site-nav-icon" aria-label="Cari artikel & materi">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="11" r="8"></circle>
@@ -70,7 +67,10 @@ const nav = [
         </svg>
       </button>
     </div>
-    <a href="/ruang-belajar" class="btn btn-primary site-nav-cta" data-magnetic>Ruang Belajar</a>
+    <div class="site-nav-cta-group">
+      <a href="/ruang-belajar" class="btn btn-primary site-nav-cta" data-magnetic>Ruang Belajar</a>
+      <a href="/meja-operator" class="btn site-nav-cta site-nav-cta--operator" data-magnetic>🗂️ Meja Operator</a>
+    </div>
     <button
       type="button"
       class="site-nav-toggle"
@@ -180,10 +180,31 @@ const nav = [
     width: 100%;
   }
 
+  .site-nav-cta-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
   .site-nav-cta {
     padding: 0.6rem 1.25rem;
     font-size: 0.8125rem;
     flex-shrink: 0;
+  }
+
+  /* Tombol Meja Operator -- sengaja warna beda (kuning) dari tombol Ruang
+     Belajar (--accent/--accent-2, biru-ungu), biar langsung kebedaan
+     sebagai jalur ke audiens lain (operator sekolah, bukan murid). Teks
+     gelap (bukan putih seperti .btn-primary) karena latar kuning terang
+     kontrasnya lebih baik dengan teks gelap. */
+  .site-nav-cta--operator {
+    background: #f5c518;
+    color: #26243b;
+  }
+
+  .site-nav-cta--operator:hover {
+    background: #ffd84d;
   }
 
   /* Ikon Cari & Tersimpan — utilitas, sengaja dipisah dari nav teks utama
