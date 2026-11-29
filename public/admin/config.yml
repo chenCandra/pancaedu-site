@@ -788,11 +788,20 @@ collections:
         widget: string
         hint: "WAJIB SAMA PERSIS dengan field Bab di sesi-sesi Ruang Belajar yang mau dihubungkan ke proyek ini -- semua sesi dalam Bab itu akan otomatis menunjuk ke proyek yang sama."
       - { label: "Judul Proyek", name: judul, widget: string }
-      - { label: "Deskripsi Singkat (brief)", name: deskripsi, widget: text }
-      - label: "Konteks / Hook Dunia Nyata (opsional)"
-        name: konteks
+      - { label: "Deskripsi Singkat (brief, untuk kartu)", name: deskripsi, widget: text }
+      - label: "Masalah / Fenomena Nyata"
+        name: masalah
         widget: text
+        hint: "Jantung dari proyek ini -- masalah/fenomena NYATA dari sekolah atau rumah yang jadi pemicu (bukan sekadar hook kontekstual). Contoh: air minum hangat dari rumah jadi dingin di sekolah, listrik padam bergilir, air keruh/kotor, dll."
+      - label: "Pertanyaan Pemandu Diskusi (opsional)"
+        name: pertanyaanDiskusi
+        widget: list
         required: false
+        hint: "Pertanyaan buat mendorong murid menganalisis masalah & mendiskusikan kemungkinan solusi DULU, sebelum mulai merancang."
+      - label: "Tantangan Rancang"
+        name: tantangan
+        widget: text
+        hint: 'Pernyataan tantangan yang jelas & konkret, mis. "Rancang dan buatlah ... yang bisa ...". Target akhirnya harus MERANCANG/MEMBANGUN sesuatu, bukan cuma mengamati/mengukur fenomena.'
       - label: "Bahan & Alat"
         name: bahan
         widget: list

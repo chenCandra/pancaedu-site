@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPenilaian, estimasiWaktu } = entry.data;
+const { kelas, mapel, bab, judul, deskripsi, masalah, pertanyaanDiskusi, tantangan, bahan, langkah, kriteriaPenilaian, estimasiWaktu } = entry.data;
 ---
 
 <BaseLayout title={`${judul} — Proyek PBL`} description={deskripsi}>
@@ -23,12 +23,24 @@ const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPe
     {estimasiWaktu && <p class="pd-proyek-estimasi">⏱️ Estimasi waktu: {estimasiWaktu}</p>}
     <p class="pd-proyek-deskripsi">{deskripsi}</p>
 
-    {konteks && (
+    <div class="pd-proyek-blok pd-proyek-masalah">
+      <h2>🔎 Masalahnya Apa?</h2>
+      <p>{masalah}</p>
+    </div>
+
+    {pertanyaanDiskusi.length > 0 && (
       <div class="pd-proyek-blok">
-        <h2>Kenapa Proyek Ini?</h2>
-        <p>{konteks}</p>
+        <h2>💬 Diskusikan Dulu</h2>
+        <ul>
+          {pertanyaanDiskusi.map((p) => <li>{p}</li>)}
+        </ul>
       </div>
     )}
+
+    <div class="pd-proyek-blok pd-proyek-tantangan">
+      <h2>🎯 Tantangan Rancang</h2>
+      <p>{tantangan}</p>
+    </div>
 
     {bahan.length > 0 && (
       <div class="pd-proyek-blok">
@@ -112,6 +124,24 @@ const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPe
 
   .pd-proyek-blok li {
     margin-bottom: 0.5rem;
+  }
+
+  .pd-proyek-masalah,
+  .pd-proyek-tantangan {
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    border: 1px solid var(--glass-border);
+  }
+
+  .pd-proyek-masalah p,
+  .pd-proyek-tantangan p {
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .pd-proyek-tantangan {
+    border-left: 4px solid var(--accent-2);
   }
 
   .pd-proyek-rubrik ul {

@@ -2,25 +2,33 @@
 kelas: X
 mapel: Fisika
 bab: "Gerak Dua Dimensi"
-judul: "Roda Berputar: Menyelidiki Gerak Melingkar di Sekitar Kita"
-deskripsi: "Mengukur dan menganalisis gerak melingkar pada benda berputar yang ada di sekolah atau rumah (roda sepeda, kipas angin, dll), lalu menghubungkannya dengan konsep periode, frekuensi, kecepatan sudut, dan hubungan roda-roda yang sudah dipelajari."
-konteks: "Roda sepeda, kipas angin, jam dinding, sampai komidi putar di taman bermain -- semuanya bergerak melingkar. Banyak dari benda ini juga punya dua roda yang berputar bersamaan (misalnya roda depan-belakang sepeda yang dihubungkan rantai) -- pas untuk menguji pemahaman soal hubungan roda-roda secara langsung, bukan cuma di atas kertas."
+judul: "Ubah Putaran: Merancang Sistem Roda-Roda Sederhana"
+deskripsi: "Mengidentifikasi kebutuhan mengubah kecepatan putaran pada alat sederhana sehari-hari, lalu merancang dan membangun sendiri sistem roda-roda yang menerapkan konsep Gerak Melingkar dan hubungan roda-roda."
+masalah: "Banyak alat sederhana di sekitar kita -- sepeda, mainan gasing, kincir air mini, sampai alat pengaduk tangan -- butuh mengubah kecepatan putaran: dari putaran tangan/engkolan yang lambat, jadi putaran bagian lain yang jauh lebih cepat (atau sebaliknya, dari putaran cepat jadi lebih pelan dan bertenaga). Tanpa memahami hubungan roda-roda, alat semacam ini sulit dirancang supaya benar-benar bekerja sesuai kebutuhan -- bisa jadi hasilnya malah terlalu lambat, terlalu cepat, atau putarannya tidak stabil."
+pertanyaanDiskusi:
+  - "Kenapa dua roda yang dihubungkan dengan tali/karet gelang (bukan roda yang bersinggungan langsung) punya kecepatan LINEAR yang sama di titik sambungannya, tapi bisa punya kecepatan SUDUT yang berbeda?"
+  - "Supaya roda kedua berputar lebih CEPAT daripada roda pertama, apakah jari-jari roda kedua harus dibuat lebih besar atau lebih kecil? Kenapa?"
+  - "Alat apa saja di sekitarmu yang menurutmu memakai prinsip sistem roda-roda seperti ini?"
+tantangan: "Rancang dan buatlah sebuah sistem roda-roda sederhana (minimal 2 roda yang saling terhubung) yang bisa membuat satu roda berputar jauh LEBIH CEPAT daripada roda lain yang kamu putar dengan tangan. Buktikan keberhasilan rancanganmu dengan mengukur periode dan kecepatan sudut di kedua roda, lalu bandingkan dengan target yang kamu rancang di awal."
 bahan:
-  - "Satu benda berputar yang mudah diamati (sepeda, kipas angin, skuter, atau benda sejenis)"
+  - "Beberapa roda berukuran beda (tutup botol berbagai ukuran, CD/DVD bekas, atau potongan kardus bundar)"
+  - "Poros sederhana (sedotan, tusuk sate, atau lidi)"
+  - "Penghubung antar roda (karet gelang, benang, atau tali kecil)"
+  - "Lem atau selotip untuk merakit"
   - "Stopwatch (boleh pakai aplikasi di HP)"
-  - "Penggaris atau meteran"
-  - "Alat tulis untuk mencatat data"
+  - "Penggaris untuk mengukur jari-jari roda"
 langkah:
-  - "Pilih satu benda berputar di sekitarmu (sekolah atau rumah) yang aman dan mudah diamati."
-  - "Ukur jari-jari lintasan putarannya, lalu hitung berapa kali benda itu berputar penuh dalam waktu tertentu (gunakan stopwatch) untuk mendapatkan periode dan frekuensinya."
-  - "Hitung kecepatan sudut dan kecepatan linear dari data yang kamu kumpulkan."
-  - "Kalau benda yang kamu amati punya dua bagian berputar yang saling terhubung (mis. roda depan-belakang sepeda, atau dua roda gigi), ukur juga jari-jari masing-masing dan analisis hubungan roda-roda di antara keduanya."
-  - "Susun laporan singkat (tulisan atau poster) berisi data yang kamu ukur, perhitungan, dan kesimpulan -- lalu presentasikan secara singkat di kelas."
+  - "Amati & diskusikan: cari satu alat di sekitarmu yang memakai dua roda berputar saling terhubung (sepeda, mainan, dll), lalu diskusikan dengan kelompokmu kenapa ukuran roda-rodanya dibuat berbeda."
+  - "Rancang di atas kertas dulu: tentukan target perbandingan kecepatan yang ingin dicapai, lalu hitung perbandingan jari-jari roda yang kamu butuhkan untuk mencapai target itu, SEBELUM mulai membangun."
+  - "Bangun: wujudkan rancanganmu memakai bahan-bahan sederhana yang tersedia."
+  - "Uji & ukur: putar roda pertama dengan tangan, ukur periode/kecepatan sudut di KEDUA roda pakai stopwatch, lalu bandingkan hasil ukur dengan target rancangan awalmu."
+  - "Evaluasi & presentasikan: kalau hasil ukur belum sesuai target, diskusikan apa yang perlu diperbaiki dari rancanganmu. Presentasikan rancangan, hasil pengukuran, dan evaluasimu secara singkat di kelas."
 kriteriaPenilaian:
-  - "Ketepatan pengukuran dan pencatatan data (waktu, jari-jari, jumlah putaran)."
-  - "Ketepatan penerapan rumus (periode, frekuensi, kecepatan sudut, kecepatan linear, hubungan roda-roda)."
-  - "Kejelasan laporan/poster dan presentasi hasil."
+  - "Rancangan (sketsa + perhitungan target) dibuat SEBELUM membangun, menunjukkan pemahaman hubungan roda-roda (jari-jari vs kecepatan sudut)."
+  - "Alat yang dibangun benar-benar berfungsi dan bisa diukur."
+  - "Ketepatan pengukuran & perhitungan periode/kecepatan sudut di kedua roda."
+  - "Kualitas evaluasi -- membandingkan hasil ukur dengan target awal dan menjelaskan selisihnya kalau ada."
   - "Kerja sama kelompok (kalau dikerjakan berkelompok)."
-estimasiWaktu: "1 minggu (observasi + pengolahan data + presentasi singkat)"
+estimasiWaktu: "1 minggu (diskusi + rancang + bangun + uji + presentasi)"
 draft: false
 ---

@@ -363,7 +363,17 @@ const ruangBelajar = defineCollection({
 // "Proyek" tampil "belum tersedia" di halaman sesi (pola sama seperti
 // langkah lain yang opsional). Dirender di halaman tersendiri
 // (/ruang-belajar/proyek/[slug]) karena isinya lebih panjang dari field
-// singkat lain (brief, bahan, langkah besar, kriteria penilaian).
+// singkat lain.
+//
+// PENTING (diluruskan user 2026-11-29, revisi dari skema awal): proyek di
+// sini BUKAN eksperimen pengukuran biasa ("ukur benda, hitung, selesai").
+// Alurnya harus genuine PBL -- murid MENGANALISIS masalah/fenomena nyata
+// di lingkungan sekitar, MENDISKUSIKAN kemungkinan solusinya, baru
+// MERANCANG & MEMBANGUN solusi/purwarupa itu sendiri. Contoh dari user:
+// air minum yang hangat di rumah jadi dingin di sekolah (soal isolasi
+// kalor), air kotor (rancang filter air sederhana), listrik padam
+// (rancang sel surya mini) -- pola "masalah nyata -> diskusi -> rancang
+// solusi", bukan "amati benda -> ukur -> hitung" seperti draf awal.
 const proyekPbl = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/proyek' }),
   schema: z.object({
@@ -374,9 +384,23 @@ const proyekPbl = defineCollection({
     bab: z.string(),
     judul: z.string(),
     deskripsi: z.string(), // brief singkat -- apa yang dikerjakan & kenapa relevan
-    konteks: z.string().optional(), // hook dunia nyata/kontekstual (opsional)
+    // Masalah/fenomena NYATA dari lingkungan sekitar (rumah/sekolah) yang
+    // jadi pemicu proyek -- WAJIB, ini jantung dari pendekatan PBL di sini,
+    // bukan sekadar hook kontekstual opsional seperti field `konteks` lama.
+    masalah: z.string(),
+    // Pertanyaan pemandu diskusi SEBELUM murid mulai merancang -- mendorong
+    // murid menganalisis masalah & kemungkinan solusi dulu, bukan langsung
+    // lompat ke langkah teknis.
+    pertanyaanDiskusi: z.array(z.string()).default([]),
+    // Pernyataan tantangan rancang yang jelas & konkret, mis. "Rancang dan
+    // buatlah ... yang bisa ...". Ini target akhir proyeknya (rancang/
+    // bangun sesuatu), BUKAN cuma "amati dan ukur fenomena ini".
+    tantangan: z.string(),
     bahan: z.array(z.string()).default([]), // alat/bahan dari sekolah atau lingkungan rumah
-    langkah: z.array(z.string()).default([]), // langkah besar (bukan instruksi super rinci -- PBL sengaja open-ended)
+    // Langkah besar mengikuti proses rancang (identifikasi/diskusi -> riset
+    // singkat -> rancang di atas kertas -> bangun -> uji & ukur -> evaluasi/
+    // presentasikan) -- bukan instruksi super rinci, PBL sengaja open-ended.
+    langkah: z.array(z.string()).default([]),
     kriteriaPenilaian: z.array(z.string()).default([]), // rubrik sederhana
     estimasiWaktu: z.string().optional(), // mis. "1-2 minggu" -- beda dari `durasi` sesi (menit) karena proyek biasanya lintas-sesi
     draft: z.boolean().default(false),
