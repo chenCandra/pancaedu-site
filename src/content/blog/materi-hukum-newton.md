@@ -113,7 +113,12 @@ kuis:
     pilihan: ["Kekekalan energi", "Kekekalan momentum", "Hukum Archimedes", "Asas Bernoulli"]
     jawaban: 1
     penjelasan: "Skenario dua anak yang saling mendorong adalah contoh klasik kekekalan momentum -- konsep yang lahir langsung dari Hukum III Newton."
-draft: false
+# Di-retire 2026-11-29: Hukum Newton TIDAK termasuk cakupan kurikulum
+# Fisika Kelas X/Fase E (sudah diverifikasi sebelumnya), dan sudah
+# digantikan sesi Kelas XI "Hukum Newton: Analisis Gaya dan Penerapan
+# Dasar" (materiSlug hukum-newton-dan-penerapannya) yang lebih lengkap.
+# Materi ini tidak lagi terhubung ke sesi Ruang Belajar mana pun.
+draft: true
 ---
 
 <style>

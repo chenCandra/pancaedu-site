@@ -4,7 +4,7 @@ kelas: X
 mapel: Fisika
 bab: "Gerak Dua Dimensi"
 judul: "Gerak Parabola"
-deskripsi: Belajar gerak dua dimensi yang merupakan gabungan GLB (horizontal) dan GLBB (vertikal) -- rumus posisi, kecepatan, tinggi maksimum, waktu di udara, dan jangkauan. Sesi penutup Bab Gerak Dua Dimensi.
+deskripsi: Belajar gerak dua dimensi yang merupakan gabungan GLB (horizontal) dan GLBB (vertikal) -- rumus posisi, kecepatan, tinggi maksimum, waktu di udara, dan jangkauan.
 durasi: 90
 tujuanPembelajaran:
   - Peserta didik mampu menjelaskan gerak parabola sebagai gabungan GLB dan GLBB.
