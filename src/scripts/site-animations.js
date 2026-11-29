@@ -196,45 +196,6 @@ function initTilt() {
   });
 }
 
-/* ---------- Cursor halus (desktop saja, situs-penuh) ---------- */
-function initSmoothCursor() {
-  if (prefersReducedMotion || window.matchMedia('(pointer: coarse)').matches) return;
-  // Halaman dengan interaksi drag presisi (mis. Lab Maya) mematikan cursor
-  // ini lewat <body data-disable-cursor="true"> — cursor kustom yang telat
-  // mengikuti mouse (by design, buat kesan halus) terasa lag saat drag.
-  if (document.body.dataset.disableCursor === 'true') return;
-
-  const cursor = document.createElement('div');
-  cursor.className = 'site-cursor';
-  document.body.appendChild(cursor);
-
-  // duration 0.5 kerasa lag beneran diikutin cursor asli — turun jadi 0.12,
-  // masih ada kesan "halus dikit" tapi udah nempel erat ke posisi mouse.
-  const moveX = gsap.quickTo(cursor, 'x', { duration: 0.12, ease: 'power3.out' });
-  const moveY = gsap.quickTo(cursor, 'y', { duration: 0.12, ease: 'power3.out' });
-
-  // Baru ditampilkan begitu ada mousemove ASLI yang pertama — perangkat
-  // sentuh murni tidak pernah mengirim event ini, jadi dot ini otomatis
-  // tidak akan pernah kelihatan di HP walau deteksi pointer:coarse meleset.
-  window.addEventListener(
-    'mousemove',
-    () => {
-      cursor.classList.add('site-cursor--visible');
-    },
-    { once: true }
-  );
-
-  window.addEventListener('mousemove', (e) => {
-    moveX(e.clientX);
-    moveY(e.clientY);
-  });
-
-  document.querySelectorAll('a, button').forEach((el) => {
-    el.addEventListener('mouseenter', () => cursor.classList.add('site-cursor--active'));
-    el.addEventListener('mouseleave', () => cursor.classList.remove('site-cursor--active'));
-  });
-}
-
 // Tiap fitur dijalankan lewat pembungkus try/catch sendiri-sendiri — kalau
 // satu gagal (error jaringan, API browser yang tidak didukung, dst), fitur
 // lain tetap jalan. Sebelumnya semua dipanggil langsung berurutan: satu
@@ -257,7 +218,6 @@ function init() {
   safeRun(initMagneticButtons);
   safeRun(initRipple);
   safeRun(initTilt);
-  safeRun(initSmoothCursor);
 }
 
 if (document.readyState === 'loading') {
