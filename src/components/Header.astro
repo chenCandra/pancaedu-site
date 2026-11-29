@@ -33,11 +33,22 @@ const nav = [
       ))}
       <a href="/cari" class="site-nav-icon-mobile">Cari</a>
       <a href="/tersimpan" class="site-nav-icon-mobile">Tersimpan</a>
+      {/* Link kecil ke Meja Operator (Dapodik/ARKAS/dll) -- SENGAJA tidak
+          masuk array `nav` di atas (menu teks utama situs ini untuk murid),
+          ditaruh di klaster ikon seperti Cari/Tersimpan karena audiensnya
+          beda (operator sekolah) dan supaya tidak menambah "panjang" nav
+          teks utama. Lihat juga link dari Footer.astro & /candra-pabakti. */}
+      <a href="/meja-operator" class="site-nav-icon-mobile">🗂️ Meja Operator</a>
       <button type="button" class="site-nav-icon-mobile js-theme-toggle" aria-label="Ganti mode terang/gelap">
         🌙 Mode Gelap
       </button>
     </nav>
     <div class="site-nav-icons">
+      <a href="/meja-operator" class="site-nav-icon" aria-label="Meja Operator (Dapodik/ARKAS/eRapor/e-Sarpras)" title="Meja Operator">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"></path>
+        </svg>
+      </a>
       <a href="/cari" class="site-nav-icon" aria-label="Cari artikel & materi">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="11" r="8"></circle>
