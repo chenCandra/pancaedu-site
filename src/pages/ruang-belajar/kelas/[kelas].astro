@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import RuangBelajarCard from '../../../components/RuangBelajarCard.astro';
+import ProyekCard from '../../../components/ProyekCard.astro';
 import { kelasToSlug, kelasLabel, type Kelas } from '../../../lib/ruangBelajar';
 
 // Halaman ini KHUSUS Fisika -- dijangkau hanya lewat /ruang-belajar/fisika
@@ -28,6 +29,13 @@ export async function getStaticPaths() {
 const { kelas } = Astro.props as { kelas: Kelas };
 
 const semua = await getCollection('ruangBelajar', ({ data }) => !data.draft && data.mapel === 'Fisika');
+// Proyek PBL per-Bab (lihat content.config.ts) -- diambil sekali di sini,
+// dicocokkan ke tiap babGroup lewat kelas+mapel+bab yang SAMA PERSIS,
+// supaya guru/murid bisa langsung lihat proyek satu Bab dari laman
+// listing ini TANPA harus buka salah satu sesi/materi dulu (beda dari
+// langkah "Proyek" di [slug].astro yang baru kelihatan setelah masuk ke
+// satu sesi).
+const semuaProyek = await getCollection('proyekPbl', ({ data }) => !data.draft && data.mapel === 'Fisika');
 
 // Dikelompokkan per Bab, urut tanggal ASCENDING (progres belajar dari sesi
 // pertama ke terakhir). Nomor Bab dihitung dari urutan MUNCUL PERTAMA KALI,
@@ -37,13 +45,17 @@ const mapelGroups = ['Fisika'].map((mapel) => {
     .filter((p) => p.data.kelas === kelas)
     .sort((a, b) => a.data.tanggal.valueOf() - b.data.tanggal.valueOf());
 
-  const babGroups: { nama: string; entries: typeof entries }[] = [];
+  const babGroups: { nama: string; entries: typeof entries; proyek: (typeof semuaProyek)[number] | undefined }[] = [];
   const tanpaBab: typeof entries = [];
   for (const entry of entries) {
     const nama = entry.data.bab;
     if (!nama) { tanpaBab.push(entry); continue; }
     let grup = babGroups.find((g) => g.nama === nama);
-    if (!grup) { grup = { nama, entries: [] }; babGroups.push(grup); }
+    if (!grup) {
+      const proyek = semuaProyek.find((p) => p.data.kelas === kelas && p.data.bab === nama);
+      grup = { nama, entries: [], proyek };
+      babGroups.push(grup);
+    }
     grup.entries.push(entry);
   }
 
@@ -76,6 +88,7 @@ const mapelGroups = ['Fisika'].map((mapel) => {
               </h3>
               <div class="pd-grid">
                 {babGroup.entries.map((entry) => <RuangBelajarCard entry={entry} />)}
+                {babGroup.proyek && <ProyekCard entry={babGroup.proyek} />}
               </div>
             </div>
           ))}

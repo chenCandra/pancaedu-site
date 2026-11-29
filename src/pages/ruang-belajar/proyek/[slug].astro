@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { kelasLabel } from '../../../lib/ruangBelajar';
+import { kelasLabel, kelasToSlug } from '../../../lib/ruangBelajar';
 
 export async function getStaticPaths() {
   const semua = await getCollection('proyekPbl', ({ data }) => !data.draft);
@@ -17,6 +17,7 @@ const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPe
 
 <BaseLayout title={`${judul} — Proyek PBL`} description={deskripsi}>
   <article class="container pd-proyek">
+    <a href={`/ruang-belajar/kelas/${kelasToSlug(kelas)}`} class="small-back">&larr; {kelasLabel(kelas)}</a>
     <p class="eyebrow">🛠️ Proyek PBL — {mapel} {kelasLabel(kelas)} · Bab {bab}</p>
     <h1>{judul}</h1>
     {estimasiWaktu && <p class="pd-proyek-estimasi">⏱️ Estimasi waktu: {estimasiWaktu}</p>}
@@ -68,6 +69,13 @@ const { kelas, mapel, bab, judul, deskripsi, konteks, bahan, langkah, kriteriaPe
   .pd-proyek {
     padding-block: 3rem 4rem;
     max-width: var(--measure);
+  }
+
+  .small-back {
+    display: inline-block;
+    font-size: 0.875rem;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
   }
 
   .pd-proyek h1 {
