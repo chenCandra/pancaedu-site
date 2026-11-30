@@ -1,0 +1,78 @@
+---
+// Laman "pilih proyek" -- muncul saat satu Bab punya LEBIH DARI SATU proyek
+// PBL pilihan (lihat babProyekId di lib/ruangBelajar.ts dan langkah "Proyek"
+// di ../../[slug].astro). Dikelompokkan lewat kombinasi kelas+bab, bukan
+// dibuat satu per proyek, supaya guru/murid bisa membandingkan semua pilihan
+// sebelum memutuskan.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import ProyekCard from '../../../../components/ProyekCard.astro';
+import { kelasLabel, kelasToSlug, babProyekId, type Kelas } from '../../../../lib/ruangBelajar';
+
+export async function getStaticPaths() {
+  const semua = await getCollection('proyekPbl', ({ data }) => !data.draft);
+  const groups = new Map<string, { kelas: Kelas; bab: string; entries: typeof semua }>();
+  for (const entry of semua) {
+    const id = babProyekId(entry.data.kelas, entry.data.bab);
+    let grup = groups.get(id);
+    if (!grup) {
+      grup = { kelas: entry.data.kelas, bab: entry.data.bab, entries: [] };
+      groups.set(id, grup);
+    }
+    grup.entries.push(entry);
+  }
+  return Array.from(groups.entries()).map(([id, grup]) => ({
+    params: { id },
+    props: grup,
+  }));
+}
+
+const { kelas, bab, entries } = Astro.props as { kelas: Kelas; bab: string; entries: Awaited<ReturnType<typeof getCollection<'proyekPbl'>>> };
+---
+
+<BaseLayout
+  title={`Pilih Proyek — Bab ${bab}`}
+  description={`${entries.length} pilihan proyek PBL untuk Bab ${bab}, ${kelasLabel(kelas)}.`}
+>
+  <article class="container pd-pilih">
+    <a href={`/ruang-belajar/kelas/${kelasToSlug(kelas)}`} class="small-back">&larr; {kelasLabel(kelas)}</a>
+    <p class="eyebrow">🛠️ Proyek PBL — {kelasLabel(kelas)} · Bab {bab}</p>
+    <h1>Pilih Proyeknya</h1>
+    <p class="pd-pilih-lede">
+      Ada {entries.length} pilihan proyek untuk Bab ini. Diskusikan dengan kelompok/gurumu, lalu pilih salah satu yang paling cocok dengan minat dan bahan yang tersedia.
+    </p>
+    <div class="pd-grid">
+      {entries.map((entry) => <ProyekCard entry={entry} />)}
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .pd-pilih {
+    padding-block: 3rem 4rem;
+    max-width: var(--measure);
+  }
+
+  .small-back {
+    display: inline-block;
+    font-size: 0.875rem;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
+  }
+
+  .pd-pilih h1 {
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .pd-pilih-lede {
+    color: var(--ink-soft);
+    font-size: 1.0625rem;
+    margin-bottom: 2rem;
+  }
+
+  .pd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1.25rem;
+  }
+</style>

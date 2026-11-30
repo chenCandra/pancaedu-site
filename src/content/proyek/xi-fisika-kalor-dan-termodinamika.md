@@ -15,18 +15,19 @@ bahan:
   - "Wadah dasar (botol/gelas plastik atau kaleng bekas)"
   - "Termometer (boleh termometer masak/digital)"
   - "Stopwatch atau jam"
+  - "Aplikasi spreadsheet (Google Sheets/Excel) di HP/laptop untuk membuat grafik suhu vs waktu"
   - "Air panas/hangat untuk pengujian (hati-hati, minta bantuan orang dewasa saat menyiapkan air panas)"
 langkah:
   - "Diskusikan cara kerja perpindahan panas (konduksi, konveksi, radiasi) dan bagaimana tiap bahan isolator bisa memperlambatnya."
   - "Rancang susunan lapisan wadah penyimpan suhumu -- bahan apa di bagian dalam, tengah, dan luar, dan kenapa."
   - "Bangun wadah sesuai rancanganmu, serta siapkan satu wadah biasa (tanpa isolasi tambahan) sebagai pembanding."
   - "Isi kedua wadah dengan air bersuhu sama di waktu yang sama, lalu ukur dan catat suhunya setiap interval waktu tertentu (mis. tiap 10 menit) selama minimal 1 jam."
-  - "Bandingkan grafik penurunan suhu kedua wadah, simpulkan seberapa efektif rancanganmu, lalu presentasikan hasilnya."
+  - "Buat grafik penurunan suhu kedua wadah memakai aplikasi spreadsheet, hitung laju penurunan suhu (°C/menit) masing-masing wadah dari grafik itu, bandingkan angkanya, simpulkan seberapa efektif rancanganmu, lalu presentasikan hasilnya."
 kriteriaPenilaian:
   - "Wadah buatan benar-benar dibandingkan langsung dengan wadah biasa (ada kontrol pembanding)."
   - "Pengukuran suhu dilakukan berkala dan konsisten intervalnya."
   - "Analisis menjelaskan HASIL dikaitkan dengan jenis perpindahan panas yang dihambat oleh rancanganmu."
-  - "Data disajikan dalam bentuk tabel/grafik yang jelas."
+  - "Data disajikan dalam bentuk tabel/grafik yang jelas (dibuat dengan aplikasi spreadsheet), lengkap dengan laju penurunan suhu (°C/menit) tiap wadah yang dihitung dan dibandingkan."
   - "Kerja sama kelompok."
 estimasiWaktu: "1 minggu (rancang + bangun + uji minimal 1 jam pengamatan + presentasi)"
 draft: false

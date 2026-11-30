@@ -26,3 +26,19 @@ export function kelasFromSlug(slug: string): Kelas | undefined {
 export function kelasLabel(kelas: Kelas): string {
   return LABEL_BY_KELAS[kelas];
 }
+
+// Slug id untuk halaman "pilih proyek" per-Bab (lihat
+// src/pages/ruang-belajar/proyek/bab/[id].astro) -- dipakai saat satu Bab
+// punya LEBIH DARI SATU proyek PBL pilihan, supaya langkah "Proyek" di
+// halaman sesi bisa mengarah ke laman daftar pilihan, bukan satu proyek
+// tetap. Gabungan kelas+bab (bukan bab saja) karena nama Bab bisa teorinya
+// sama di kelas berbeda.
+export function babProyekId(kelas: Kelas, bab: string): string {
+  const babSlug = bab
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return `${kelasToSlug(kelas)}-${babSlug}`;
+}

@@ -45,15 +45,18 @@ const mapelGroups = ['Fisika'].map((mapel) => {
     .filter((p) => p.data.kelas === kelas)
     .sort((a, b) => a.data.tanggal.valueOf() - b.data.tanggal.valueOf());
 
-  const babGroups: { nama: string; entries: typeof entries; proyek: (typeof semuaProyek)[number] | undefined }[] = [];
+  // `proyekList` BOLEH lebih dari satu entri -- satu Bab bisa punya beberapa
+  // pilihan proyek PBL (mis. guru/murid pilih salah satu sesuai minat),
+  // semuanya ditampilkan sebagai kartu terpisah di sini.
+  const babGroups: { nama: string; entries: typeof entries; proyekList: typeof semuaProyek }[] = [];
   const tanpaBab: typeof entries = [];
   for (const entry of entries) {
     const nama = entry.data.bab;
     if (!nama) { tanpaBab.push(entry); continue; }
     let grup = babGroups.find((g) => g.nama === nama);
     if (!grup) {
-      const proyek = semuaProyek.find((p) => p.data.kelas === kelas && p.data.bab === nama);
-      grup = { nama, entries: [], proyek };
+      const proyekList = semuaProyek.filter((p) => p.data.kelas === kelas && p.data.bab === nama);
+      grup = { nama, entries: [], proyekList };
       babGroups.push(grup);
     }
     grup.entries.push(entry);
@@ -88,7 +91,7 @@ const mapelGroups = ['Fisika'].map((mapel) => {
               </h3>
               <div class="pd-grid">
                 {babGroup.entries.map((entry) => <RuangBelajarCard entry={entry} />)}
-                {babGroup.proyek && <ProyekCard entry={babGroup.proyek} />}
+                {babGroup.proyekList.map((proyek) => <ProyekCard entry={proyek} />)}
               </div>
             </div>
           ))}

@@ -3,7 +3,7 @@ import { getCollection, getEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TkaDrillSession from '../../components/TkaDrillSession.astro';
 import { extractYoutubeId } from '../../lib/youtube';
-import { kelasToSlug, kelasLabel } from '../../lib/ruangBelajar';
+import { kelasToSlug, kelasLabel, babProyekId } from '../../lib/ruangBelajar';
 
 export async function getStaticPaths() {
   const entries = await getCollection('ruangBelajar', ({ data }) => !data.draft);
@@ -34,9 +34,17 @@ const materi = materiSlug ? await getEntry('blog', materiSlug) : undefined;
 // dikelompokkan ke Bab manapun (`bab` kosong), atau belum ada proyek yang
 // ditulis untuk Bab ini -- langkah "Proyek" otomatis tampil "belum
 // tersedia", sama seperti langkah lain yang opsional.
-const proyek = bab
-  ? (await getCollection('proyekPbl', (p) => !p.data.draft && p.data.kelas === kelas && p.data.mapel === mapel && p.data.bab === bab))[0]
-  : undefined;
+// `proyekList` BOLEH lebih dari satu pilihan untuk Bab yang sama (mis. guru/
+// murid memilih salah satu proyek sesuai minat) -- kalau lebih dari satu,
+// langkah "Proyek" mengarah ke laman daftar pilihan (lihat
+// /ruang-belajar/proyek/bab/[id].astro) bukan satu proyek tetap.
+const proyekList = bab
+  ? await getCollection('proyekPbl', (p) => !p.data.draft && p.data.kelas === kelas && p.data.mapel === mapel && p.data.bab === bab)
+  : [];
+const proyek = proyekList[0];
+const proyekHref = proyekList.length > 1
+  ? `/ruang-belajar/proyek/bab/${babProyekId(kelas, bab ?? '')}`
+  : proyek ? `/ruang-belajar/proyek/${proyek.id}` : undefined;
 const deskripsiTampil = deskripsi || materi?.data.description;
 // Materi non-Fisika (mis. "Bahasa Inggris") punya rute & tema sendiri di
 // /bahasa-inggris/materi/[slug] (lihat filter mapel di src/pages/materi/*.astro
@@ -217,13 +225,15 @@ const langkah = [
     nomor: '07',
     label: 'Proyek',
     ikon: '🛠️',
-    tersedia: Boolean(proyek),
-    cta: 'Lihat Proyek',
-    href: proyek ? `/ruang-belajar/proyek/${proyek.id}` : undefined,
+    tersedia: proyekList.length > 0,
+    cta: proyekList.length > 1 ? 'Pilih Proyek' : 'Lihat Proyek',
+    href: proyekHref,
     externalTarget: false,
-    keterangan: proyek
-      ? `Proyek PBL satu Bab: ${proyek.data.judul}`
-      : 'Belum ada proyek PBL untuk Bab ini.',
+    keterangan: proyekList.length > 1
+      ? `${proyekList.length} pilihan proyek PBL untuk Bab ini -- pilih salah satu.`
+      : proyek
+        ? `Proyek PBL satu Bab: ${proyek.data.judul}`
+        : 'Belum ada proyek PBL untuk Bab ini.',
   },
 ];
 ---
