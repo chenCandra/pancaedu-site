@@ -1,9 +1,9 @@
 ---
 // Kartu Proyek PBL -- ditampilkan di grid Bab pada halaman per-Kelas
 // (lihat src/pages/ruang-belajar/kelas/[kelas].astro), SEJAJAR kartu sesi
-// (RuangBelajarCard.astro) tapi visualnya dibedakan (badge ungu "Proyek
-// PBL") -- supaya guru/murid yang mau langsung lihat proyek satu Bab
-// tidak harus buka salah satu sesi/materi dulu.
+// (RuangBelajarCard.astro) tapi visualnya dibedakan (badge pink/rose
+// "Proyek PBL") -- supaya guru/murid yang mau langsung lihat proyek satu
+// Bab tidak harus buka salah satu sesi/materi dulu.
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -16,7 +16,7 @@ const { judul, deskripsi, estimasiWaktu } = entry.data;
 
 <a href={`/ruang-belajar/proyek/${entry.id}`} class="pd-card pd-card--proyek">
   <div class="pd-card-tag">
-    <span class="badge badge-purple">🛠️ PROYEK PBL</span>
+    <span class="badge badge-rose">🛠️ PROYEK PBL</span>
   </div>
   <h3 class="pd-card-title">{judul}</h3>
   <p class="pd-card-desc">{deskripsi}</p>
@@ -53,13 +53,13 @@ const { judul, deskripsi, estimasiWaktu } = entry.data;
   }
 
   .pd-card--proyek {
-    background: var(--accent-2-soft);
+    background: var(--rose-soft);
     border-style: dashed;
     border-color: var(--border-strong);
   }
 
   .pd-card--proyek:hover {
-    border-color: var(--accent-2);
+    border-color: var(--rose);
   }
 
   .pd-card-title {
@@ -93,6 +93,6 @@ const { judul, deskripsi, estimasiWaktu } = entry.data;
   .pd-card-cta {
     font-size: 0.875rem;
     font-weight: 600;
-    color: var(--accent-2);
+    color: var(--rose);
   }
 </style>
