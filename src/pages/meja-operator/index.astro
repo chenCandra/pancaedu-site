@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import OperatorLayout from '../../layouts/OperatorLayout.astro';
 import OperatorCard from '../../components/operator/OperatorCard.astro';
+import RekomendasiTool from '../../components/operator/RekomendasiTool.astro';
 
 const semua = (await getCollection('operatorSekolah', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -23,6 +24,49 @@ const daftarAplikasi = [...new Set(semua.map((e) => e.data.aplikasi))].sort((a, 
       terkait lainnya (termasuk TKA) -- ditulis langsung dari pengalaman nyata sebagai
       operator ARKAS dan eks Satgas Data Dapodik Provinsi Jambi, bukan teori di atas kertas.
     </p>
+  </section>
+
+  {/*
+    Kartu rekomendasi produk TataKarya -- ditambahkan 2026-12-07 atas
+    permintaan user, pola komentar sama seperti di /candra-pabakti.
+
+    Link afiliasi RESMI (2026-11-29, dari email tatakarya.id/lynk.id):
+    kode afiliasi penulis = 3373644078. Tiap produk pakai varian
+    termurah/paling ringan komitmen sebagai pintu masuk (Dasar untuk
+    VALID, Tahunan untuk Pilihku) -- sekolah bisa upgrade dari halaman
+    produk itu sendiri. Nakhoda BELUM punya link afiliasi, jadi belum
+    ditampilkan di sini.
+      - VALID Dasar:          lynk.id/a/3373644078/v9kjk03o9lvk  (dipakai)
+      - VALID PRO:            lynk.id/a/3373644078/lwljlz60kkvl
+      - SambungIn:            lynk.id/a/3373644078/159y3dw7d959 (dipakai)
+      - Pilihku Tahunan:      lynk.id/a/3373644078/vdpygnyop5v3 (dipakai)
+      - Pilihku Lifetime:     lynk.id/a/3373644078/n8qo4lmzxrq4
+      - Toko semua produk:    lynk.id/a/3373644078 (redirect ke lynk.id/tatakaryaid)
+  */}
+  <section class="op-kontainer op-rekomendasi-produk">
+    <p class="op-badge op-badge--hijau">🧰 Rekomendasi</p>
+    <h2 class="op-rekomendasi-judul">Tool TataKarya untuk Operator Sekolah</h2>
+    <p class="op-rekomendasi-lede">
+      Tiga tool TataKarya yang saya pakai &amp; rekomendasikan sendiri -- saya affiliate TataKarya,
+      jadi bisa dapat komisi kalau sekolah Anda berlangganan lewat tautan di bawah.
+    </p>
+    <div class="op-rekomendasi-grid">
+      <RekomendasiTool
+        nama="VALID"
+        url="https://lynk.id/a/3373644078/v9kjk03o9lvk"
+        deskripsi="Verifikasi data Dapodik langsung oleh siswa lewat HP -- operator tidak perlu cek satu-satu manual. Mulai dari paket Dasar, bisa upgrade ke Pro."
+      />
+      <RekomendasiTool
+        nama="SambungIn"
+        url="https://lynk.id/a/3373644078/159y3dw7d959"
+        deskripsi="Online-kan server lokal sekolah (misal Dapodik/eRapor lokal) pakai domain sendiri, tanpa perlu IP publik atau setting router rumit."
+      />
+      <RekomendasiTool
+        nama="Pilihku"
+        url="https://lynk.id/a/3373644078/vdpygnyop5v3"
+        deskripsi="Aplikasi pemilihan ketua OSIS online, dari pendaftaran kandidat sampai rekap suara otomatis. Mulai dari paket Tahunan, bisa upgrade ke Lifetime."
+      />
+    </div>
   </section>
 
   {daftarAplikasi.length > 0 && (
@@ -79,6 +123,31 @@ const daftarAplikasi = [...new Set(semua.map((e) => e.data.aplikasi))].sort((a, 
   .op-hero-lede {
     font-size: 1.0625rem;
     max-width: 42rem;
+  }
+
+  .op-rekomendasi-produk {
+    padding-block: 0.5rem 1rem;
+  }
+
+  .op-rekomendasi-judul {
+    font-size: clamp(1.375rem, 4vw, 1.75rem);
+    margin: 0.75rem 0 0.5rem;
+  }
+
+  .op-rekomendasi-lede {
+    max-width: 42rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .op-rekomendasi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1rem;
+  }
+
+  .op-rekomendasi-grid :global(.op-rekomendasi) {
+    margin-block: 0;
+    height: 100%;
   }
 
   .op-filter {
