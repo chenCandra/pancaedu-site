@@ -335,3 +335,25 @@ footer.footer-beranda { text-align: center; padding-block: 2.5rem 3rem; color: v
   .kontainer { padding-inline: 0.9rem; }
   .hasil-ringkas { gap: 1rem; }
 }
+
+/* ---------- Mode Try Out SKD ---------- */
+.tabel-skd { width: 100%; border-collapse: collapse; margin: 1rem 0 0.5rem; font-size: 0.875rem; text-align: left; }
+.tabel-skd th, .tabel-skd td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--garis); }
+.tabel-skd th { color: var(--tinta-faint); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.tabel-skd td:not(:first-child), .tabel-skd th:not(:first-child) { text-align: center; }
+.catatan-skd { font-size: 0.8125rem; color: var(--tinta-lembut); margin-bottom: 1rem; text-align: left; }
+.nav-subtes { flex-basis: 100%; font-size: 0.75rem; font-weight: 800; color: var(--tinta-faint); letter-spacing: 0.05em; margin-top: 0.35rem; }
+.skd-status { display: inline-block; margin-top: 0.6rem; padding: 0.4rem 0.9rem; border-radius: 999px; font-weight: 800; font-size: 0.875rem; }
+.skd-status.lolos { background: var(--benar-lembut); color: var(--benar); }
+.skd-status.gagal { background: var(--salah-lembut); color: var(--salah); }
+.skd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-top: 1rem; }
+.skd-subtes { border: 2px solid var(--garis); border-radius: var(--radius-sedang); padding: 0.7rem 0.5rem; text-align: center; }
+.skd-subtes.lolos { border-color: var(--benar); background: var(--benar-lembut); }
+.skd-subtes.gagal { border-color: var(--salah); background: var(--salah-lembut); }
+.skd-subtes-nama { font-weight: 800; font-size: 0.875rem; }
+.skd-subtes-skor { font-size: 1.6rem; font-weight: 800; line-height: 1.2; }
+.skd-subtes-skor small { font-size: 0.75rem; color: var(--tinta-faint); }
+.skd-subtes-ambang { font-size: 0.75rem; color: var(--tinta-lembut); }
+.skor-opsi { display: inline-block; margin-left: 0.35rem; padding: 0 0.45rem; border-radius: 999px; background: var(--kertas-alt); font-size: 0.75rem; font-weight: 700; }
+.baris-filter { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.baris-filter .tombol { font-size: 0.8125rem; padding: 0.5rem 1rem; }

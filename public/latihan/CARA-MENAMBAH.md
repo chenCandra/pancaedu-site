@@ -72,3 +72,16 @@ Tidak perlu konfigurasi tambahan apa pun -- kategori di beranda otomatis
 mengikuti field `kategori` yang kamu isi. Kategori baru akan otomatis
 punya judul bagiannya sendiri di beranda, selama ada minimal satu file
 latihan dengan kategori itu.
+
+## Try Out SKD (mode `skd`)
+
+Latihan dengan `mode: "skd"` di `DATA_LATIHAN` dinilai seperti SKD
+sekolah kedinasan (contoh lengkap: `skd-01.html`):
+
+- Setiap soal punya `subtes`: `"TWK"`, `"TIU"`, atau `"TKP"`. Soal hanya
+  diacak di dalam subtesnya (urutan TWK → TIU → TKP tetap).
+- TWK & TIU memakai `jawaban` seperti biasa (benar 5 poin, salah/kosong 0).
+- TKP tidak memakai `jawaban`, tetapi `skor: { A: 5, B: 3, C: 1, D: 4, E: 2 }`
+  (nilai 1–5 per opsi, kosong 0).
+- `ambangBatas: { TWK: 65, TIU: 80, TKP: 156 }` menentukan status lulus.
+  Cek ulang angka ini setiap tahun saat pengumuman resmi terbit.

@@ -16,6 +16,15 @@
 //     trik: "...",
 //     jebakan: "..."
 //   }
+//
+// MODE TRY OUT SKD (dataLatihan.mode === "skd"), lihat skd-01.html:
+//   - tiap soal punya `subtes`: "TWK" | "TIU" | "TKP"
+//   - TWK/TIU: pakai `jawaban` seperti biasa, benar = 5 poin, salah/kosong = 0
+//   - TKP: TIDAK pakai `jawaban`, tapi `skor: { A: 5, B: 3, C: 1, D: 4, E: 2 }`
+//     (setiap opsi bernilai 1-5, kosong = 0)
+//   - dataLatihan.ambangBatas = { TWK: 65, TIU: 80, TKP: 156 } -- lulus jika
+//     ketiga nilai subtes >= ambang batasnya
+//   - soal tetap dikelompokkan TWK -> TIU -> TKP (diacak di dalam subtes saja)
 
 (function () {
   'use strict';
@@ -101,7 +110,15 @@
   // BAGIAN KUIS
   // ====================================================================
 
+  var URUTAN_SUBTES = ['TWK', 'TIU', 'TKP'];
+  var NAMA_SUBTES = {
+    TWK: 'Tes Wawasan Kebangsaan',
+    TIU: 'Tes Intelegensia Umum',
+    TKP: 'Tes Karakteristik Pribadi',
+  };
+
   function mulaiKuis(dataLatihan) {
+    var modeSkd = dataLatihan.mode === 'skd';
     var elApp = document.getElementById('app');
     if (!elApp) {
       console.error('Latihan Kenzie: elemen #app tidak ditemukan di laman ini.');
@@ -137,12 +154,13 @@
         '<span>⏱️ ' + (dataLatihan.waktuMenit || 30) + ' menit</span>' +
         '<span>🔤 Pilihan ganda A–E</span>' +
         '</div>' +
+        (modeSkd ? infoSkdHtml() : '') +
         '<div class="bidang-nama">' +
         '<label for="input-nama-mulai">Nama kamu</label>' +
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + namaAwal + '" maxlength="60">' +
         '</div>' +
         '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Latihan</button>' +
-        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.</p>' +
+        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.') + '</p>' +
         '</div>' +
         '</div>';
 
@@ -158,26 +176,63 @@
       });
     }
 
+    function infoSkdHtml() {
+      var ab = dataLatihan.ambangBatas || {};
+      var baris = URUTAN_SUBTES.map(function (st) {
+        var n = dataLatihan.soal.filter(function (s) { return s.subtes === st; }).length;
+        return '<tr><td><strong>' + st + '</strong> <span style="color:var(--tinta-faint)">' + NAMA_SUBTES[st] + '</span></td><td>' + n + '</td><td>' + (n * 5) + '</td><td>' + (ab[st] !== undefined ? ab[st] : '-') + '</td></tr>';
+      }).join('');
+      return (
+        '<table class="tabel-skd"><thead><tr><th>Subtes</th><th>Soal</th><th>Maks</th><th>Ambang</th></tr></thead><tbody>' + baris + '</tbody></table>' +
+        '<p class="catatan-skd">TWK &amp; TIU: benar 5 poin, salah/kosong 0. TKP: setiap pilihan bernilai 1&ndash;5, kosong 0. Lulus jika <em>ketiga</em> subtes mencapai ambang batas.</p>'
+      );
+    }
+
+    function skorSoal(soal, huruf) {
+      if (!huruf) return 0;
+      if (soal.skor) return soal.skor[huruf] || 0;
+      if (modeSkd) return huruf === soal.jawaban ? 5 : 0;
+      return huruf === soal.jawaban ? 1 : 0;
+    }
+
     function mulaiPengerjaan() {
-      state.soalAcak = kocokArray(dataLatihan.soal).map(function (s) {
+      var urutanSoal;
+      if (modeSkd) {
+        // Acak di dalam tiap subtes saja, urutan subtes tetap TWK -> TIU -> TKP
+        urutanSoal = [];
+        URUTAN_SUBTES.forEach(function (st) {
+          urutanSoal = urutanSoal.concat(kocokArray(dataLatihan.soal.filter(function (s) { return s.subtes === st; })));
+        });
+      } else {
+        urutanSoal = kocokArray(dataLatihan.soal);
+      }
+      state.soalAcak = urutanSoal.map(function (s) {
         var hurufAsli = ['A', 'B', 'C', 'D', 'E'].filter(function (h) {
           return s.opsi[h] !== undefined && s.opsi[h] !== null && s.opsi[h] !== '';
         });
         var pasangan = hurufAsli.map(function (h) {
-          return { teks: s.opsi[h], benar: h === s.jawaban };
+          return { teks: s.opsi[h], benar: h === s.jawaban, skor: s.skor ? (s.skor[h] || 0) : null };
         });
-        var pasanganAcak = kocokArray(pasangan);
+        // Opsi yang ditandai `opsiTetap: true` (mis. soal "semua benar") tidak diacak
+        var pasanganAcak = s.opsiTetap ? pasangan : kocokArray(pasangan);
         var opsiBaru = {};
+        var skorBaru = s.skor ? {} : null;
         var hurufJawabanBaru = null;
         pasanganAcak.forEach(function (item, i) {
           var hurufBaru = ['A', 'B', 'C', 'D', 'E'][i];
           opsiBaru[hurufBaru] = item.teks;
           if (item.benar) hurufJawabanBaru = hurufBaru;
+          if (skorBaru) skorBaru[hurufBaru] = item.skor;
         });
         var klon = {};
         for (var k in s) if (Object.prototype.hasOwnProperty.call(s, k)) klon[k] = s[k];
         klon.opsi = opsiBaru;
         klon.jawaban = hurufJawabanBaru;
+        if (skorBaru) {
+          klon.skor = skorBaru;
+          // huruf dengan skor tertinggi dipakai sebagai "jawaban terbaik" di pembahasan
+          klon.jawaban = Object.keys(skorBaru).reduce(function (a, b) { return skorBaru[a] >= skorBaru[b] ? a : b; });
+        }
         return klon;
       });
 
@@ -230,6 +285,9 @@
         if (state.jawabanUser[n] !== undefined) cls.push('terjawab');
         if (state.raguUser[n]) cls.push('ragu');
         if (n === i) cls.push('aktif');
+        if (modeSkd && (n === 0 || state.soalAcak[n].subtes !== state.soalAcak[n - 1].subtes)) {
+          navHtml += '<span class="nav-subtes">' + escapeHtml(state.soalAcak[n].subtes) + '</span>';
+        }
         navHtml += '<button type="button" data-goto="' + n + '" class="' + cls.join(' ') + '">' + (n + 1) + '</button>';
       }
 
@@ -255,7 +313,7 @@
         '<div class="kontainer">' +
         '<div class="nav-nomor">' + navHtml + '</div>' +
         '<div class="kartu">' +
-        '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + '</span>' +
+        '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
         '<div class="soal-teks">' + escapeHtml(soal.teks) + '</div>' +
         '<div class="opsi-list">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
@@ -371,6 +429,43 @@
         nilai: nilai, benar: benar, total: total, topikRingkas: topikRingkas, topikUlang: topikUlang, habisWaktu: !!habisWaktu,
       };
 
+      if (modeSkd) {
+        var ab = dataLatihan.ambangBatas || {};
+        var perSubtes = {};
+        URUTAN_SUBTES.forEach(function (st) { perSubtes[st] = { skor: 0, maks: 0, terjawab: 0, jumlah: 0 }; });
+        // TKP dinilai per topik dari skornya, bukan benar/salah
+        var perTopikSkd = {};
+        state.soalAcak.forEach(function (soal, i) {
+          var d = perSubtes[soal.subtes];
+          if (!d) return;
+          var sk = skorSoal(soal, state.jawabanUser[i]);
+          d.skor += sk; d.maks += 5; d.jumlah++;
+          if (state.jawabanUser[i] !== undefined) d.terjawab++;
+          var t = soal.subtes + ' · ' + (soal.topik || 'Umum');
+          if (!perTopikSkd[t]) perTopikSkd[t] = { skor: 0, maks: 0 };
+          perTopikSkd[t].skor += sk; perTopikSkd[t].maks += 5;
+        });
+        var totalSkd = 0, maksSkd = 0, lulus = true;
+        var subtesRingkas = URUTAN_SUBTES.map(function (st) {
+          var d = perSubtes[st];
+          totalSkd += d.skor; maksSkd += d.maks;
+          var lolos = ab[st] === undefined || d.skor >= ab[st];
+          if (!lolos) lulus = false;
+          return { subtes: st, skor: d.skor, maks: d.maks, ambang: ab[st], lolos: lolos, terjawab: d.terjawab, jumlah: d.jumlah };
+        });
+        topikRingkas = Object.keys(perTopikSkd).map(function (t) {
+          var d = perTopikSkd[t];
+          return { topik: t, benar: d.skor, total: d.maks, persen: Math.round((d.skor / d.maks) * 100) };
+        });
+        topikRingkas.sort(function (a, b) { return a.persen - b.persen; });
+        topikUlang = topikRingkas.filter(function (t) { return t.persen < AMBANG_PERLU_ULANG; });
+        nilai = totalSkd;
+        state.hasil = {
+          skd: true, nilai: totalSkd, maks: maksSkd, lulus: lulus, subtesRingkas: subtesRingkas,
+          benar: benar, total: total, topikRingkas: topikRingkas, topikUlang: topikUlang, habisWaktu: !!habisWaktu,
+        };
+      }
+
       tambahRiwayat({
         id: dataLatihan.id,
         judul: dataLatihan.judul,
@@ -381,6 +476,10 @@
         benar: benar,
         total: total,
         topikUlang: topikUlang.map(function (t) { return t.topik; }),
+        skd: modeSkd || undefined,
+        maks: modeSkd ? state.hasil.maks : undefined,
+        lulus: modeSkd ? state.hasil.lulus : undefined,
+        rincian: modeSkd ? state.hasil.subtesRingkas.map(function (x) { return x.subtes + ' ' + x.skor; }).join(' · ') : undefined,
       });
 
       renderHasil();
@@ -390,6 +489,30 @@
       if (persen >= 80) return 'baik';
       if (persen >= AMBANG_PERLU_ULANG) return 'sedang';
       return 'kurang';
+    }
+
+    function hasilSkdHtml(h) {
+      var kartu = h.subtesRingkas.map(function (x) {
+        return (
+          '<div class="skd-subtes ' + (x.lolos ? 'lolos' : 'gagal') + '">' +
+          '<div class="skd-subtes-nama">' + x.subtes + '</div>' +
+          '<div class="skd-subtes-skor">' + x.skor + '<small>/' + x.maks + '</small></div>' +
+          '<div class="skd-subtes-ambang">' + (x.lolos ? '✓' : '✗') + ' ambang ' + (x.ambang !== undefined ? x.ambang : '-') + '</div>' +
+          '<div class="skd-subtes-ambang">Dijawab ' + x.terjawab + '/' + x.jumlah + '</div>' +
+          '</div>'
+        );
+      }).join('');
+      var kurang = h.subtesRingkas.filter(function (x) { return !x.lolos; }).map(function (x) {
+        return x.subtes + ' kurang ' + (x.ambang - x.skor) + ' poin';
+      });
+      return (
+        '<div class="hasil-nilai-wrap">' +
+        '<div class="hasil-nilai-angka">' + h.nilai + '<small style="font-size:0.4em;color:var(--tinta-faint)">/' + h.maks + '</small></div>' +
+        '<div class="skd-status ' + (h.lulus ? 'lolos' : 'gagal') + '">' + (h.lulus ? '🎉 MEMENUHI AMBANG BATAS' : '❌ BELUM MEMENUHI AMBANG BATAS') + '</div>' +
+        (kurang.length ? '<p style="color:var(--tinta-lembut);font-size:0.875rem;margin-top:0.5rem">' + escapeHtml(kurang.join(', ')) + '</p>' : '') +
+        '</div>' +
+        '<div class="skd-grid">' + kartu + '</div>'
+      );
     }
 
     function renderHasil() {
@@ -409,7 +532,8 @@
       if (h.topikUlang.length > 0) {
         ulangHtml =
           '<div class="kotak-ulang"><strong>📌 Topik yang perlu diulang:</strong><br>' +
-          h.topikUlang.map(function (t) { return escapeHtml(t.topik) + ' (' + t.persen + '%)'; }).join(', ') +
+          h.topikUlang.slice(0, h.skd ? 6 : undefined).map(function (t) { return escapeHtml(t.topik) + ' (' + t.persen + '%)'; }).join(', ') +
+          (h.skd && h.topikUlang.length > 6 ? ', dan ' + (h.topikUlang.length - 6) + ' topik lainnya (lihat daftar di atas)' : '') +
           '</div>';
       } else {
         ulangHtml = '<div class="kotak-ulang" style="background:var(--benar-lembut)"><strong style="color:var(--benar)">🎉 Mantap, semua topik sudah dikuasai dengan baik!</strong></div>';
@@ -419,7 +543,8 @@
         '<div class="kontainer">' +
         '<div class="kartu">' +
         (h.habisWaktu ? '<p style="text-align:center;color:var(--salah);font-weight:700">⏰ Waktu habis -- jawaban otomatis dikumpulkan.</p>' : '') +
-        '<div class="hasil-nilai-wrap">' +
+        (h.skd ? hasilSkdHtml(h) : '') +
+        '<div class="hasil-nilai-wrap"' + (h.skd ? ' hidden' : '') + '>' +
         '<div class="hasil-nilai-angka">' + h.nilai + '</div>' +
         '<div class="hasil-nilai-label">Nilai kamu di &ldquo;' + escapeHtml(dataLatihan.judul) + '&rdquo;</div>' +
         '<div class="hasil-ringkas">' +
@@ -428,7 +553,7 @@
         '<div class="hasil-ringkas-item"><div class="angka">' + h.total + '</div><div class="label">Total Soal</div></div>' +
         '</div>' +
         '</div>' +
-        '<h3 style="margin-top:1.5rem;margin-bottom:0.25rem;font-size:1rem">Penguasaan per Topik</h3>' +
+        '<h3 style="margin-top:1.5rem;margin-bottom:0.25rem;font-size:1rem">' + (h.skd ? 'Penguasaan per Topik (persen dari skor maksimal)' : 'Penguasaan per Topik') + '</h3>' +
         '<div class="topik-list">' + topikHtml + '</div>' +
         ulangHtml +
         '<div class="baris-aksi-hasil">' +
@@ -442,7 +567,7 @@
         '</div>' +
         '</div>';
 
-      document.getElementById('btn-lihat-pembahasan').addEventListener('click', renderPembahasan);
+      document.getElementById('btn-lihat-pembahasan').addEventListener('click', function () { renderPembahasan('semua'); });
       document.getElementById('btn-kirim-wa').addEventListener('click', kirimWhatsApp);
       document.getElementById('btn-ulangi').addEventListener('click', mulaiPengerjaan);
     }
@@ -453,7 +578,15 @@
       var teks = 'Hasil Latihan Kenzie\n';
       teks += 'Nama: ' + nama + '\n';
       teks += 'Latihan: ' + dataLatihan.judul + ' (' + dataLatihan.kategori + ')\n';
-      teks += 'Nilai: ' + h.nilai + '/100 (benar ' + h.benar + ' dari ' + h.total + ')\n\n';
+      if (h.skd) {
+        teks += 'Skor SKD: ' + h.nilai + '/' + h.maks + ' -- ' + (h.lulus ? 'MEMENUHI ambang batas' : 'BELUM memenuhi ambang batas') + '\n';
+        h.subtesRingkas.forEach(function (x) {
+          teks += '- ' + x.subtes + ': ' + x.skor + '/' + x.maks + ' (ambang ' + x.ambang + ') ' + (x.lolos ? 'lolos' : 'belum') + '\n';
+        });
+        teks += '\n';
+      } else {
+        teks += 'Nilai: ' + h.nilai + '/100 (benar ' + h.benar + ' dari ' + h.total + ')\n\n';
+      }
       teks += 'Penguasaan per topik:\n';
       h.topikRingkas.forEach(function (t) {
         teks += '- ' + t.topik + ': ' + t.persen + '%\n';
@@ -466,16 +599,24 @@
     }
 
     // ---------- Layar Pembahasan ----------
-    function renderPembahasan() {
+    function renderPembahasan(filter) {
+      filter = filter || 'semua';
       var itemHtml = state.soalAcak.map(function (soal, i) {
         var hurufUser = state.jawabanUser[i];
         var benar = hurufUser === soal.jawaban;
+        if (filter === 'salah' && benar) return '';
         var opsiHtml = ['A', 'B', 'C', 'D', 'E'].filter(function (h) { return soal.opsi[h] !== undefined; }).map(function (h) {
           var cls = '';
           if (h === soal.jawaban) cls = 'jawaban-benar';
           else if (h === hurufUser) cls = 'jawaban-salah-dipilih';
-          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + escapeHtml(soal.opsi[h]) + (h === soal.jawaban ? ' ✓' : (h === hurufUser ? ' ✗' : '')) + '</div>';
+          var tanda = h === soal.jawaban ? ' ✓' : (h === hurufUser ? ' ✗' : '');
+          if (soal.skor) {
+            tanda = ' <span class="skor-opsi">' + soal.skor[h] + ' poin</span>' + (h === hurufUser ? ' ← pilihanmu' : '');
+          }
+          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + escapeHtml(soal.opsi[h]) + tanda + '</div>';
         }).join('');
+        var status = benar ? 'Benar' : (hurufUser ? 'Salah' : 'Tidak Dijawab');
+        if (soal.skor) status = hurufUser ? ('Skor ' + soal.skor[hurufUser] + '/5') : 'Tidak Dijawab (0)';
 
         var blokTambahan = '';
         if (soal.pembahasan) blokTambahan += '<div class="pembahasan-blok"><strong>💡 Pembahasan</strong><p>' + escapeHtml(soal.pembahasan) + '</p></div>';
@@ -484,7 +625,7 @@
 
         return (
           '<div class="pembahasan-item ' + (benar ? 'benar' : 'salah') + '">' +
-          '<span class="pembahasan-status">' + (benar ? 'Benar' : (hurufUser ? 'Salah' : 'Tidak Dijawab')) + '</span>' +
+          '<span class="pembahasan-status">' + status + (modeSkd && soal.subtes ? ' · ' + escapeHtml(soal.subtes) : '') + '</span>' +
           '<div class="pembahasan-soal">' + (i + 1) + '. ' + escapeHtml(soal.teks) + '</div>' +
           opsiHtml +
           blokTambahan +
@@ -495,7 +636,11 @@
       elApp.innerHTML =
         '<div class="kontainer">' +
         '<h2 style="margin-block:1.25rem 1rem">Pembahasan -- ' + escapeHtml(dataLatihan.judul) + '</h2>' +
-        itemHtml +
+        '<div class="baris-filter">' +
+        '<button type="button" class="tombol' + (filter === 'semua' ? '' : ' tombol-luar') + '" data-filter="semua">Semua soal</button>' +
+        '<button type="button" class="tombol' + (filter === 'salah' ? '' : ' tombol-luar') + '" data-filter="salah">' + (modeSkd ? 'Hanya yang belum maksimal' : 'Hanya yang salah') + '</button>' +
+        '</div>' +
+        (itemHtml || '<p class="pesan-kosong">Tidak ada soal yang salah. Mantap!</p>') +
         '<div class="baris-aksi-hasil">' +
         '<button type="button" class="tombol-luar tombol" id="btn-kembali-hasil">← Kembali ke Hasil</button>' +
         '<a class="tombol tombol-hijau" href="/latihan/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
@@ -503,6 +648,9 @@
         '</div>';
 
       document.getElementById('btn-kembali-hasil').addEventListener('click', renderHasil);
+      elApp.querySelectorAll('[data-filter]').forEach(function (el) {
+        el.addEventListener('click', function () { renderPembahasan(el.getAttribute('data-filter')); });
+      });
       window.scrollTo(0, 0);
     }
   }
@@ -543,7 +691,7 @@
       var riwayat = riwayatTersimpan();
       var nilaiTerakhirPerId = {};
       riwayat.forEach(function (r) {
-        if (nilaiTerakhirPerId[r.id] === undefined) nilaiTerakhirPerId[r.id] = r.nilai;
+        if (nilaiTerakhirPerId[r.id] === undefined) nilaiTerakhirPerId[r.id] = r.skd ? (r.nilai + '/' + r.maks + (r.lulus ? ' ✓' : '')) : r.nilai;
       });
 
       var perKategori = {};
@@ -590,12 +738,12 @@
       if (elHapusRiwayat) elHapusRiwayat.hidden = false;
 
       elRiwayat.innerHTML = riwayat.slice(0, 20).map(function (r) {
-        var kelas = r.nilai >= 80 ? 'tinggi' : (r.nilai >= 60 ? 'sedang' : 'rendah');
+        var kelas = r.skd ? (r.lulus ? 'tinggi' : 'rendah') : (r.nilai >= 80 ? 'tinggi' : (r.nilai >= 60 ? 'sedang' : 'rendah'));
         return (
           '<div class="riwayat-item">' +
           '<div class="riwayat-item-info">' +
           '<div class="riwayat-item-judul">' + escapeHtml(r.judul) + '</div>' +
-          '<div class="riwayat-item-tanggal">' + escapeHtml(r.nama || '') + ' &middot; ' + formatTanggal(r.tanggal) + '</div>' +
+          '<div class="riwayat-item-tanggal">' + escapeHtml(r.nama || '') + ' &middot; ' + formatTanggal(r.tanggal) + (r.rincian ? ' &middot; ' + escapeHtml(r.rincian) : '') + '</div>' +
           '</div>' +
           '<span class="riwayat-item-nilai ' + kelas + '">' + r.nilai + '</span>' +
           '</div>'

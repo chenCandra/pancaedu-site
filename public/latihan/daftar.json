@@ -53,5 +53,16 @@
     "jumlahSoal": 20,
     "waktuMenit": 30,
     "path": "/latihan/paskibra-01.html"
+  },
+  {
+    "id": "skd-01",
+    "judul": "Try Out SKD Kedinasan — Paket 1",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit, dinilai dengan ambang batas sekolah kedinasan 2025.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "path": "/latihan/skd-01.html"
   }
 ]
