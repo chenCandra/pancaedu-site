@@ -65,6 +65,8 @@ dari `npm run build` di `package.json`).
 | `warna` | Tidak | Salah satu: `merah`, `kuning`, `oranye`, `biru`, `hijau`, `ungu`, `pink`, `teal` (default `biru`) |
 | `jumlahSoal` | Ya | Jumlah soal (dipakai di kartu beranda) -- harus cocok dengan panjang array `soal` di `DATA_LATIHAN` |
 | `waktuMenit` | Ya | Lama waktu pengerjaan dalam menit |
+| `untuk` | Tidak | Sasaran peserta, tampil di kartu, mis. "Calon anggota Paskibraka" |
+| `sorotan` | Tidak | Daftar 2–4 kata kunci isi latihan, tampil sebagai chip di kartu, mis. `["TWK 30 soal", "TIU 35 soal"]` |
 | `tampil` | Tidak | Isi `false` agar latihan TIDAK muncul di beranda (file tetap bisa dibuka lewat URL-nya). Beranda khusus materi seleksi & tes, jadi latihan materi sekolah disembunyikan dengan ini. |
 
 ## Kalau ingin menambah mata pelajaran/kategori baru

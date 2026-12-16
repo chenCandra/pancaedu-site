@@ -8,6 +8,12 @@
     "warna": "merah",
     "jumlahSoal": 20,
     "waktuMenit": 30,
+    "untuk": "Calon anggota Paskibraka",
+    "sorotan": [
+      "Pancasila & UUD 1945",
+      "Sejarah proklamasi",
+      "Lambang negara"
+    ],
     "path": "/latihan/paskibra-00.html"
   },
   {
@@ -19,6 +25,12 @@
     "warna": "merah",
     "jumlahSoal": 20,
     "waktuMenit": 30,
+    "untuk": "Calon anggota Paskibraka",
+    "sorotan": [
+      "Lembaga negara",
+      "Perpres Paskibraka",
+      "PBB"
+    ],
     "path": "/latihan/paskibra-01.html"
   },
   {
@@ -30,6 +42,13 @@
     "warna": "merah",
     "jumlahSoal": 110,
     "waktuMenit": 100,
+    "untuk": "Calon peserta sekolah kedinasan",
+    "sorotan": [
+      "TWK 30 soal",
+      "TIU 35 soal",
+      "TKP 45 soal",
+      "Nilai + ambang batas"
+    ],
     "path": "/latihan/skd-01.html"
   }
 ]

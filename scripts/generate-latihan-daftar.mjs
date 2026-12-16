@@ -97,6 +97,8 @@ for (const nama of semuaFile) {
     warna: meta.warna ?? 'biru',
     jumlahSoal: meta.jumlahSoal ?? 0,
     waktuMenit: meta.waktuMenit ?? 0,
+    ...(meta.untuk ? { untuk: meta.untuk } : {}),
+    ...(Array.isArray(meta.sorotan) ? { sorotan: meta.sorotan } : {}),
     path: `/latihan/${slug}.html`,
   });
 }

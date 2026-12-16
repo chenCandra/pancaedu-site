@@ -13,24 +13,36 @@
   <div class="bentuk-dekor" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
 
   <main class="kontainer">
-    <header class="beranda-header">
-      <p class="eyebrow">🎯 Latihan Kenzie</p>
+    <header class="hero">
+      <p class="hero-eyebrow">🎯 Latihan Kenzie</p>
       <h1>Latihan Seleksi &amp; Tes</h1>
-      <p>Simulasi seleksi Paskibra, sekolah kedinasan, dan tes lainnya. Isi namamu, pilih latihan, lalu kerjakan langsung di HP. Hasil dan pembahasan langsung keluar.</p>
+      <p class="hero-lead">Simulasi soal seleksi Paskibra, sekolah kedinasan, dan tes lainnya. Gratis, tanpa login, langsung di HP. Nilai dan pembahasan keluar begitu kamu selesai.</p>
+      <div class="hero-stat" id="hero-stat" aria-live="polite">
+        <span><strong id="stat-latihan">–</strong> latihan</span>
+        <span><strong id="stat-soal">–</strong> soal</span>
+        <span><strong>100%</strong> ada pembahasan</span>
+      </div>
+      <a class="tombol hero-cta" href="#pilih-latihan">Pilih latihan ↓</a>
     </header>
+
+    <ol class="langkah" aria-label="Cara memakai">
+      <li><span class="langkah-no">1</span><strong>Isi nama</strong><small>Supaya nilaimu tercatat di riwayat</small></li>
+      <li><span class="langkah-no">2</span><strong>Pilih latihan</strong><small>Sesuai seleksi yang kamu ikuti</small></li>
+      <li><span class="langkah-no">3</span><strong>Kerjakan</strong><small>Ada batas waktu seperti tes asli</small></li>
+      <li><span class="langkah-no">4</span><strong>Lihat hasil</strong><small>Nilai, topik lemah &amp; pembahasan</small></li>
+    </ol>
 
     <section class="panel-nama kartu">
       <label for="input-nama-beranda">👤 Nama kamu</label>
       <input type="text" id="input-nama-beranda" placeholder="Tulis namamu di sini" maxlength="60" autocomplete="name">
+      <p class="panel-nama-catatan">Nama &amp; nilai hanya tersimpan di perangkat ini.</p>
     </section>
 
-    <h2 class="judul-kategori">🎯 Pilih Latihan</h2>
+    <h2 class="judul-kategori" id="pilih-latihan">🎯 Pilih Latihan</h2>
     <div id="grid-latihan" aria-live="polite">
       <p class="pesan-kosong">Memuat daftar latihan...</p>
     </div>
 
-    <!-- Daftar "segera hadir": tulis tangan di sini. Hapus kartunya begitu
-         latihan untuk jenis tes itu sudah ditambahkan ke folder ini. -->
     <h2 class="judul-kategori">🛠️ Segera Hadir</h2>
     <div class="grid-latihan grid-segera">
       <div class="kartu-latihan"><div class="kartu-latihan-kepala"><span class="kartu-latihan-ikon" aria-hidden="true">🧠</span><span class="kartu-latihan-kategori">Psikotes</span></div><h3>Tes IQ &amp; Psikotes</h3><p>Deret, analogi, logika, dan tes kecermatan seperti di seleksi kedinasan, TNI, dan Polri.</p><span class="label-segera">Segera hadir</span></div>

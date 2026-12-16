@@ -698,19 +698,33 @@
         var skorHtml = nilaiTerakhirPerId[item.id] !== undefined
           ? '<span class="kartu-latihan-skor">Nilai terakhir: ' + escapeHtml(nilaiTerakhirPerId[item.id]) + '</span>'
           : '';
+        var sorotanHtml = Array.isArray(item.sorotan) && item.sorotan.length
+          ? '<div class="kartu-latihan-sorotan">' + item.sorotan.map(function (x) { return '<span>' + escapeHtml(x) + '</span>'; }).join('') + '</div>'
+          : '';
         return (
           '<a class="kartu-latihan warna-' + escapeHtml(item.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" href="' + item.path + '" data-kategori="' + escapeHtml(item.kategori) + '">' +
           '<div class="kartu-latihan-kepala">' +
           '<span class="kartu-latihan-ikon" aria-hidden="true">' + escapeHtml(item.ikon || '📝') + '</span>' +
           '<span class="kartu-latihan-kategori">' + escapeHtml(item.kategori) + '</span>' +
           '</div>' +
+          (unggulan ? '<span class="pita-unggulan">⭐ Simulasi lengkap</span>' : '') +
           '<h3>' + escapeHtml(item.judul) + '</h3>' +
+          (item.untuk ? '<span class="kartu-latihan-untuk">👥 ' + escapeHtml(item.untuk) + '</span>' : '') +
           '<p>' + escapeHtml(item.deskripsi || '') + '</p>' +
+          sorotanHtml +
+          '<div class="kartu-latihan-kaki">' +
           '<div class="kartu-latihan-meta"><span>📝 ' + item.jumlahSoal + ' soal</span><span>⏱️ ' + item.waktuMenit + ' menit</span></div>' +
+          '<span class="kartu-latihan-cta">Mulai →</span>' +
+          '</div>' +
           skorHtml +
           '</a>'
         );
       }
+
+      var elStatLatihan = document.getElementById('stat-latihan');
+      var elStatSoal = document.getElementById('stat-soal');
+      if (elStatLatihan) elStatLatihan.textContent = daftar.length;
+      if (elStatSoal) elStatSoal.textContent = daftar.reduce(function (n, x) { return n + (Number(x.jumlahSoal) || 0); }, 0);
 
       // Semua latihan dalam SATU grid (Try Out paling depan sebagai kartu
       // unggulan) + tombol filter per kategori seleksi/tes.
