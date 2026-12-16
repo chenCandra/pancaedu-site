@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Latihan Kenzie</title>
-<meta name="description" content="Latihan soal pilihan ganda untuk Kenzie -- Try Out SKD, Paskibra, Matematika, Bahasa Indonesia, dan Bahasa Inggris. Langsung dikerjakan di HP, tanpa login.">
+<title>Latihan Seleksi &amp; Tes — Latihan Kenzie</title>
+<meta name="description" content="Latihan seleksi dan tes untuk Kenzie -- Try Out SKD sekolah kedinasan, seleksi Paskibra, dan tes lainnya. Langsung dikerjakan di HP, tanpa login.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/latihan/gaya.css">
@@ -15,8 +15,8 @@
   <main class="kontainer">
     <header class="beranda-header">
       <p class="eyebrow">🎯 Latihan Kenzie</p>
-      <h1>Siap-siap Ujian, Paskibra &amp; Sekolah Kedinasan!</h1>
-      <p>Isi namamu, pilih latihan di bawah, lalu kerjakan langsung di HP. Hasilnya langsung kelihatan, lengkap dengan pembahasan.</p>
+      <h1>Latihan Seleksi &amp; Tes</h1>
+      <p>Simulasi seleksi Paskibra, sekolah kedinasan, dan tes lainnya. Isi namamu, pilih latihan, lalu kerjakan langsung di HP. Hasil dan pembahasan langsung keluar.</p>
     </header>
 
     <section class="panel-nama kartu">
@@ -24,8 +24,18 @@
       <input type="text" id="input-nama-beranda" placeholder="Tulis namamu di sini" maxlength="60" autocomplete="name">
     </section>
 
+    <h2 class="judul-kategori">🎯 Pilih Latihan</h2>
     <div id="grid-latihan" aria-live="polite">
       <p class="pesan-kosong">Memuat daftar latihan...</p>
+    </div>
+
+    <!-- Daftar "segera hadir": tulis tangan di sini. Hapus kartunya begitu
+         latihan untuk jenis tes itu sudah ditambahkan ke folder ini. -->
+    <h2 class="judul-kategori">🛠️ Segera Hadir</h2>
+    <div class="grid-latihan grid-segera">
+      <div class="kartu-latihan"><div class="kartu-latihan-kepala"><span class="kartu-latihan-ikon" aria-hidden="true">🧠</span><span class="kartu-latihan-kategori">Psikotes</span></div><h3>Tes IQ &amp; Psikotes</h3><p>Deret, analogi, logika, dan tes kecermatan seperti di seleksi kedinasan, TNI, dan Polri.</p><span class="label-segera">Segera hadir</span></div>
+      <div class="kartu-latihan"><div class="kartu-latihan-kepala"><span class="kartu-latihan-ikon" aria-hidden="true">🗣️</span><span class="kartu-latihan-kategori">Bahasa Inggris</span></div><h3>Simulasi TOEFL</h3><p>Structure, reading, dan vocabulary bergaya TOEFL ITP.</p><span class="label-segera">Segera hadir</span></div>
+      <div class="kartu-latihan"><div class="kartu-latihan-kepala"><span class="kartu-latihan-ikon" aria-hidden="true">📊</span><span class="kartu-latihan-kategori">TKA</span></div><h3>Simulasi TKA</h3><p>Simulasi Tes Kemampuan Akademik untuk jenjang SMA.</p><span class="label-segera">Segera hadir</span></div>
     </div>
 
     <h2 class="judul-kategori">📊 Riwayat Nilai</h2>

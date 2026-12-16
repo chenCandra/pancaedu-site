@@ -712,29 +712,21 @@
         );
       }
 
-      // Try Out (kategori diawali "Try Out") tampil paling atas sebagai kartu
-      // unggulan; latihan lain digabung dalam SATU grid + tombol filter
-      // kategori, supaya tidak ada baris berisi satu kartu saja.
-      var tryOut = daftar.filter(function (x) { return /^try out/i.test(x.kategori); });
-      var biasa = daftar.filter(function (x) { return !/^try out/i.test(x.kategori); });
-      var kategoriBiasa = [];
-      biasa.forEach(function (x) { if (kategoriBiasa.indexOf(x.kategori) === -1) kategoriBiasa.push(x.kategori); });
+      // Semua latihan dalam SATU grid (Try Out paling depan sebagai kartu
+      // unggulan) + tombol filter per kategori seleksi/tes.
+      var adalahTryOut = function (x) { return /^try out/i.test(x.kategori); };
+      var urut = daftar.filter(adalahTryOut).concat(daftar.filter(function (x) { return !adalahTryOut(x); }));
+      var kategoriList = [];
+      urut.forEach(function (x) { if (kategoriList.indexOf(x.kategori) === -1) kategoriList.push(x.kategori); });
 
       var html = '';
-      if (tryOut.length) {
-        html += '<h2 class="judul-kategori">🎖️ Try Out</h2><div class="grid-latihan grid-unggulan">' +
-          tryOut.map(function (x) { return kartuHtml(x, true); }).join('') + '</div>';
+      if (kategoriList.length > 1) {
+        html += '<div class="filter-kategori" role="group" aria-label="Saring jenis seleksi">' +
+          '<button type="button" class="aktif" data-saring="">Semua</button>' +
+          kategoriList.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
+          '</div>';
       }
-      if (biasa.length) {
-        html += '<h2 class="judul-kategori">📚 Latihan per Mata Pelajaran</h2>';
-        if (kategoriBiasa.length > 1) {
-          html += '<div class="filter-kategori" role="group" aria-label="Saring kategori">' +
-            '<button type="button" class="aktif" data-saring="">Semua</button>' +
-            kategoriBiasa.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
-            '</div>';
-        }
-        html += '<div class="grid-latihan" id="grid-biasa">' + biasa.map(function (x) { return kartuHtml(x, false); }).join('') + '</div>';
-      }
+      html += '<div class="grid-latihan" id="grid-biasa">' + urut.map(function (x) { return kartuHtml(x, adalahTryOut(x)); }).join('') + '</div>';
       elGrid.innerHTML = html;
       elGrid.querySelectorAll('[data-saring]').forEach(function (tombol) {
         tombol.addEventListener('click', function () {

@@ -83,6 +83,11 @@ for (const nama of semuaFile) {
     idTerpakai.add(meta.id);
   }
 
+  // "tampil": false -> file tetap bisa dibuka lewat URL-nya, tapi tidak
+  // dimunculkan di beranda /latihan/ (mis. latihan materi sekolah yang
+  // bukan fokus laman seleksi & tes).
+  if (meta.tampil === false) continue;
+
   daftar.push({
     id: slug,
     judul: meta.judul ?? slug,
@@ -104,4 +109,4 @@ if (gagal > 0) {
 }
 
 fs.writeFileSync(daftarJsonPath, JSON.stringify(daftar, null, 2) + '\n', 'utf8');
-console.log(`✓ daftar.json ditulis -- ${daftar.length} latihan terdaftar dari ${semuaFile.length} file HTML.`);
+console.log(`✓ daftar.json ditulis -- ${daftar.length} latihan tampil di beranda dari ${semuaFile.length} file HTML.`);

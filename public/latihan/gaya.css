@@ -162,7 +162,13 @@ button { font-family: inherit; }
   font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
   color: var(--tinta-faint); text-align: right;
 }
-.grid-unggulan { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.kartu-unggulan { grid-column: 1 / -1; }
+.grid-segera .kartu-latihan { cursor: default; opacity: 0.75; border-top-color: var(--garis); box-shadow: none; }
+.grid-segera .kartu-latihan:hover { transform: none; }
+.label-segera {
+  align-self: flex-start; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-tombol); background: var(--kertas-alt); color: var(--tinta-lembut);
+}
 .kartu-unggulan { background: linear-gradient(135deg, #fff 55%, var(--merah-lembut, #fde4e4)); }
 .filter-kategori { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
 .filter-kategori button {
@@ -375,3 +381,4 @@ footer.footer-beranda { text-align: center; padding-block: 2.5rem 3rem; color: v
 .skor-opsi { display: inline-block; margin-left: 0.35rem; padding: 0 0.45rem; border-radius: 999px; background: var(--kertas-alt); font-size: 0.75rem; font-weight: 700; }
 .baris-filter { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .baris-filter .tombol { font-size: 0.8125rem; padding: 0.5rem 1rem; }
+@media (min-width: 40rem) { .grid-segera { grid-template-columns: repeat(3, 1fr); } }
