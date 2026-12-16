@@ -152,7 +152,25 @@ button { font-family: inherit; }
 .kartu-latihan.warna-teal { border-top-color: var(--teal); }
 .kartu-latihan.warna-pink { border-top-color: var(--pink); }
 
-.kartu-latihan-ikon { font-size: 1.75rem; }
+.kartu-latihan[hidden] { display: none; }
+.kartu-latihan-kepala { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.kartu-latihan-ikon {
+  display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; flex-shrink: 0;
+  border-radius: 14px; background: var(--kertas-alt); font-size: 1.5rem; line-height: 1;
+}
+.kartu-latihan-kategori {
+  font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--tinta-faint); text-align: right;
+}
+.grid-unggulan { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.kartu-unggulan { background: linear-gradient(135deg, #fff 55%, var(--merah-lembut, #fde4e4)); }
+.filter-kategori { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.filter-kategori button {
+  font: inherit; font-size: 0.8125rem; font-weight: 700; cursor: pointer;
+  padding: 0.4rem 0.9rem; border-radius: 999px; border: 2px solid var(--garis);
+  background: #fff; color: var(--tinta-lembut);
+}
+.filter-kategori button.aktif { background: var(--biru); border-color: var(--biru); color: #fff; }
 .kartu-latihan h3 { font-size: 1.0625rem; }
 .kartu-latihan p { margin: 0; color: var(--tinta-lembut); font-size: 0.875rem; flex-grow: 1; }
 .kartu-latihan-meta { display: flex; gap: 0.75rem; font-size: 0.8125rem; color: var(--tinta-faint); font-weight: 600; }
