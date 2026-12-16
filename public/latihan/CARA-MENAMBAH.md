@@ -59,12 +59,13 @@ dari `npm run build` di `package.json`).
 |---|---|---|
 | `id` | Ya | Harus sama persis dengan nama file (tanpa `.html`) |
 | `judul` | Ya | Judul yang tampil di kartu beranda & judul laman |
-| `kategori` | Ya | Dipakai buat mengelompokkan kartu di beranda, mis. "Paskibra", "Matematika" |
+| `kategori` | Ya | Dipakai buat mengelompokkan kartu di beranda, mis. "Try Out SKD Kedinasan", "Seleksi Paskibra", "Tes IQ", "TOEFL" |
 | `deskripsi` | Tidak | Satu kalimat singkat, tampil di kartu beranda |
 | `ikon` | Tidak | Satu emoji, tampil di kartu beranda (default `📝`) |
 | `warna` | Tidak | Salah satu: `merah`, `kuning`, `oranye`, `biru`, `hijau`, `ungu`, `pink`, `teal` (default `biru`) |
 | `jumlahSoal` | Ya | Jumlah soal (dipakai di kartu beranda) -- harus cocok dengan panjang array `soal` di `DATA_LATIHAN` |
 | `waktuMenit` | Ya | Lama waktu pengerjaan dalam menit |
+| `tampil` | Tidak | Isi `false` agar latihan TIDAK muncul di beranda (file tetap bisa dibuka lewat URL-nya). Beranda khusus materi seleksi & tes, jadi latihan materi sekolah disembunyikan dengan ini. |
 
 ## Kalau ingin menambah mata pelajaran/kategori baru
 
