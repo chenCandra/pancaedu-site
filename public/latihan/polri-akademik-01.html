@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Tes Akademik Polri — Paket 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "polri-akademik-01",
+  "label": "Paket 1",
+  "judul": "Simulasi Tes Akademik Polri — Paket 1",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "ikon": "👮",
+  "warna": "biru",
+  "waktuMenit": 90,
+  "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+  "sorotan": [
+    "Pengetahuan Umum",
+    "Wawasan Kebangsaan",
+    "Penalaran Numerik",
+    "Bahasa Inggris"
+  ],
+  "jumlahSoal": 100
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Cakupan materi dari pengumuman dan pemberitaan seleksi Polri; soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "polri-akademik-01",
+  "judul": "Simulasi Tes Akademik Polri — Paket 1",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "waktuMenit": 90,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "keteranganMulai": [
+    "Materi mengikuti cakupan tes akademik Polri: pengetahuan umum (termasuk seputar Polri), wawasan kebangsaan, penalaran numerik, dan bahasa Inggris.",
+    "Soal 1–25 Pengetahuan Umum, 26–50 Wawasan Kebangsaan, 51–75 Penalaran Numerik, 76–100 Bahasa Inggris. Nilai tiap materi tampil di hasil.",
+    "Polri tidak mempublikasikan jumlah soal dan waktu resmi per materi, dan rinciannya bisa berbeda antar-panitia daerah. Komposisi 4 × 25 soal dalam 90 menit di sini adalah simulasi latihan.",
+    "Pada seleksi Akpol 2026, bobot TPA dan bahasa Inggris masing-masing 30% dari nilai akhir. Bahasa Inggris jangan dianggap remeh."
+  ],
+  "soal": [
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Hari Bhayangkara, yang diperingati sebagai hari lahir Kepolisian Negara Republik Indonesia, jatuh pada tanggal ...",
+      "opsi": {
+        "A": "1 Juli",
+        "B": "5 Oktober",
+        "C": "17 Agustus",
+        "D": "1 Oktober",
+        "E": "10 November"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hari Bhayangkara diperingati setiap 1 Juli. 5 Oktober adalah Hari TNI, 1 Oktober Hari Kesaktian Pancasila, dan 10 November Hari Pahlawan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Semboyan Polri \"Rastra Sewakottama\" memiliki arti ...",
+      "opsi": {
+        "A": "Abdi utama bagi nusa dan bangsa",
+        "B": "Pelindung dan pengayom masyarakat",
+        "C": "Setia sampai mati",
+        "D": "Bersatu kita teguh",
+        "E": "Pantang mundur sebelum menang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rastra Sewakottama (bahasa Sanskerta) berarti abdi utama bagi nusa dan bangsa. Ungkapan ini tertera pada lambang Polri."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Undang-undang yang mengatur tentang Kepolisian Negara Republik Indonesia adalah ...",
+      "opsi": {
+        "A": "UU Nomor 2 Tahun 2002",
+        "B": "UU Nomor 34 Tahun 2004",
+        "C": "UU Nomor 22 Tahun 2009",
+        "D": "UU Nomor 5 Tahun 2014",
+        "E": "UU Nomor 3 Tahun 2002"
+      },
+      "jawaban": "A",
+      "pembahasan": "UU No. 2 Tahun 2002 tentang Kepolisian Negara RI. UU 34/2004 tentang TNI, UU 22/2009 tentang Lalu Lintas dan Angkutan Jalan, UU 5/2014 tentang ASN, dan UU 3/2002 tentang Pertahanan Negara."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Menurut UU Nomor 2 Tahun 2002, Kapolri diangkat dan diberhentikan oleh ...",
+      "opsi": {
+        "A": "Presiden dengan persetujuan DPR",
+        "B": "Menteri Dalam Negeri",
+        "C": "Panglima TNI",
+        "D": "DPR tanpa persetujuan Presiden",
+        "E": "Menteri Koordinator Polhukam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 11 ayat (1) UU 2/2002: Kapolri diangkat dan diberhentikan oleh Presiden dengan persetujuan DPR. Polri berada di bawah Presiden (Pasal 8)."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Kapolri pertama yang juga dikenal sebagai Bapak Kepolisian Republik Indonesia adalah ...",
+      "opsi": {
+        "A": "R.S. Soekanto Tjokrodiatmodjo",
+        "B": "Hoegeng Iman Santoso",
+        "C": "Soetjipto Danoekoesoemo",
+        "D": "Awaloedin Djamin",
+        "E": "Sutanto"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jenderal Polisi R.S. Soekanto Tjokrodiatmodjo adalah Kapolri pertama (1945–1959) dan dijuluki Bapak Kepolisian RI. Hoegeng dikenal sebagai teladan kejujuran."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Nomor telepon layanan darurat kepolisian di Indonesia adalah ...",
+      "opsi": {
+        "A": "110",
+        "B": "113",
+        "C": "118",
+        "D": "115",
+        "E": "119"
+      },
+      "jawaban": "A",
+      "pembahasan": "110 adalah nomor darurat polisi. 113 pemadam kebakaran, 118 dan 119 layanan ambulans/kesehatan, 115 Basarnas (SAR)."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Surat Izin Mengemudi (SIM) di Indonesia diterbitkan oleh ...",
+      "opsi": {
+        "A": "Kepolisian Negara Republik Indonesia",
+        "B": "Kementerian Perhubungan",
+        "C": "Dinas Perhubungan daerah",
+        "D": "Kementerian Dalam Negeri",
+        "E": "Badan Pendapatan Daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Berdasarkan UU 22/2009 tentang LLAJ, SIM diterbitkan oleh Polri. Kemenhub dan Dishub mengurus sarana dan prasarana angkutan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Ibu kota Provinsi Kalimantan Utara adalah ...",
+      "opsi": {
+        "A": "Tanjung Selor",
+        "B": "Tarakan",
+        "C": "Samarinda",
+        "D": "Nunukan",
+        "E": "Balikpapan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ibu kota Kalimantan Utara adalah Tanjung Selor di Kabupaten Bulungan. Tarakan adalah kota terbesarnya, sedangkan Samarinda ibu kota Kalimantan Timur."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Danau terbesar di Indonesia adalah ...",
+      "opsi": {
+        "A": "Danau Toba",
+        "B": "Danau Singkarak",
+        "C": "Danau Poso",
+        "D": "Danau Sentani",
+        "E": "Danau Towuti"
+      },
+      "jawaban": "A",
+      "pembahasan": "Danau Toba di Sumatra Utara adalah danau terbesar di Indonesia sekaligus danau vulkanik terbesar di dunia."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Selat yang memisahkan Pulau Sumatra dan Pulau Jawa adalah ...",
+      "opsi": {
+        "A": "Selat Sunda",
+        "B": "Selat Malaka",
+        "C": "Selat Bali",
+        "D": "Selat Makassar",
+        "E": "Selat Karimata"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selat Sunda memisahkan Sumatra (Lampung) dan Jawa (Banten). Selat Bali memisahkan Jawa dan Bali."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Puncak tertinggi di Indonesia terletak di Pegunungan Jayawijaya, Papua, yaitu ...",
+      "opsi": {
+        "A": "Puncak Jaya (Carstensz Pyramid)",
+        "B": "Gunung Kerinci",
+        "C": "Gunung Semeru",
+        "D": "Gunung Rinjani",
+        "E": "Puncak Trikora"
+      },
+      "jawaban": "A",
+      "pembahasan": "Puncak Jaya atau Carstensz Pyramid (± 4.884 m) adalah titik tertinggi Indonesia. Kerinci adalah gunung api tertinggi."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Konferensi Asia Afrika pertama diselenggarakan pada tahun 1955 di kota ...",
+      "opsi": {
+        "A": "Bandung",
+        "B": "Jakarta",
+        "C": "Bogor",
+        "D": "Yogyakarta",
+        "E": "Surabaya"
+      },
+      "jawaban": "A",
+      "pembahasan": "KAA 1955 digelar di Gedung Merdeka, Bandung, dan menghasilkan Dasasila Bandung."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "ASEAN didirikan pada 8 Agustus 1967 melalui Deklarasi ...",
+      "opsi": {
+        "A": "Bangkok",
+        "B": "Jakarta",
+        "C": "Manila",
+        "D": "Kuala Lumpur",
+        "E": "Singapura"
+      },
+      "jawaban": "A",
+      "pembahasan": "ASEAN didirikan lewat Deklarasi Bangkok oleh lima negara: Indonesia, Malaysia, Filipina, Singapura, dan Thailand."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Lembaga negara yang berwenang menguji undang-undang terhadap UUD 1945 adalah ...",
+      "opsi": {
+        "A": "Mahkamah Konstitusi",
+        "B": "Mahkamah Agung",
+        "C": "Komisi Yudisial",
+        "D": "DPR",
+        "E": "MPR"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 24C UUD 1945: MK berwenang menguji UU terhadap UUD. MA menguji peraturan di bawah UU terhadap UU."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Lagu kebangsaan \"Indonesia Raya\" diciptakan oleh ...",
+      "opsi": {
+        "A": "W.R. Supratman",
+        "B": "Ismail Marzuki",
+        "C": "C. Simanjuntak",
+        "D": "H. Mutahar",
+        "E": "Ibu Sud"
+      },
+      "jawaban": "A",
+      "pembahasan": "Wage Rudolf Supratman menciptakan Indonesia Raya, yang pertama kali diperdengarkan pada Kongres Pemuda II, 28 Oktober 1928."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Planet terbesar dalam tata surya adalah ...",
+      "opsi": {
+        "A": "Jupiter",
+        "B": "Saturnus",
+        "C": "Bumi",
+        "D": "Neptunus",
+        "E": "Uranus"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jupiter adalah planet terbesar, dengan diameter sekitar 11 kali diameter Bumi."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Satuan internasional (SI) untuk gaya adalah ...",
+      "opsi": {
+        "A": "newton",
+        "B": "joule",
+        "C": "watt",
+        "D": "pascal",
+        "E": "kilogram"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gaya diukur dalam newton (N). Joule untuk energi, watt untuk daya, pascal untuk tekanan, dan kilogram untuk massa."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Lambang unsur kimia untuk emas adalah ...",
+      "opsi": {
+        "A": "Au",
+        "B": "Ag",
+        "C": "Fe",
+        "D": "Cu",
+        "E": "Em"
+      },
+      "jawaban": "A",
+      "pembahasan": "Au berasal dari bahasa Latin aurum. Ag = perak, Fe = besi, Cu = tembaga."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Komponen darah yang berperan dalam proses pembekuan darah adalah ...",
+      "opsi": {
+        "A": "Trombosit (keping darah)",
+        "B": "Eritrosit (sel darah merah)",
+        "C": "Leukosit (sel darah putih)",
+        "D": "Plasma darah",
+        "E": "Hemoglobin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Trombosit membantu pembekuan darah saat terjadi luka. Eritrosit mengangkut oksigen, dan leukosit melawan infeksi."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Vitamin yang dapat dibentuk di kulit dengan bantuan sinar matahari adalah vitamin ...",
+      "opsi": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "K",
+        "E": "B12"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kulit membentuk vitamin D saat terkena sinar ultraviolet B dari matahari."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Sejak tahun 2023, negara dengan jumlah penduduk terbanyak di dunia menurut perkiraan PBB adalah ...",
+      "opsi": {
+        "A": "India",
+        "B": "Tiongkok",
+        "C": "Amerika Serikat",
+        "D": "Indonesia",
+        "E": "Pakistan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Menurut perkiraan PBB, India melampaui Tiongkok sebagai negara berpenduduk terbanyak pada 2023. Indonesia berada di peringkat keempat."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Naskah Proklamasi Kemerdekaan Indonesia dibacakan pada 17 Agustus 1945 di ...",
+      "opsi": {
+        "A": "Jalan Pegangsaan Timur 56, Jakarta",
+        "B": "Rengasdengklok",
+        "C": "Lapangan Ikada",
+        "D": "Gedung Joang 45",
+        "E": "Rumah Laksamana Maeda"
+      },
+      "jawaban": "A",
+      "pembahasan": "Proklamasi dibacakan di kediaman Soekarno, Jalan Pegangsaan Timur 56. Naskahnya dirumuskan di rumah Laksamana Maeda."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Mata uang resmi negara Jepang adalah ...",
+      "opsi": {
+        "A": "yen",
+        "B": "yuan",
+        "C": "won",
+        "D": "ringgit",
+        "E": "baht"
+      },
+      "jawaban": "A",
+      "pembahasan": "Yen = Jepang, yuan = Tiongkok, won = Korea, ringgit = Malaysia, baht = Thailand."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Perangkat yang dipakai polisi lalu lintas untuk mengukur kecepatan kendaraan dari jarak jauh bekerja dengan memanfaatkan ...",
+      "opsi": {
+        "A": "pantulan gelombang radio atau laser (efek Doppler)",
+        "B": "getaran aspal jalan",
+        "C": "suara mesin kendaraan",
+        "D": "perubahan suhu udara",
+        "E": "medan magnet bumi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Speed gun memancarkan gelombang radio (radar) atau laser. Perubahan frekuensi gelombang pantul (efek Doppler) atau waktu tempuh pulsa laser dipakai untuk menghitung kecepatan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Tribrata, pedoman hidup anggota Polri, berisi tiga janji. Salah satunya adalah ...",
+      "opsi": {
+        "A": "Menjunjung tinggi kebenaran, keadilan, dan kemanusiaan dalam menegakkan hukum",
+        "B": "Menjaga kedaulatan wilayah udara Indonesia",
+        "C": "Mengutamakan kepentingan pribadi di atas tugas",
+        "D": "Menjadi anggota partai politik yang setia",
+        "E": "Membela atasan dalam keadaan apa pun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Isi Tribrata: berbakti kepada nusa dan bangsa dengan penuh ketakwaan; menjunjung tinggi kebenaran, keadilan, dan kemanusiaan dalam menegakkan hukum; serta senantiasa melindungi, mengayomi, dan melayani masyarakat."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Rumusan Pancasila yang sah dan resmi tercantum dalam ...",
+      "opsi": {
+        "A": "Pembukaan UUD 1945 alinea keempat",
+        "B": "Piagam Jakarta",
+        "C": "Pidato Soekarno 1 Juni 1945",
+        "D": "Batang Tubuh UUD 1945 Pasal 1",
+        "E": "Ketetapan MPR"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rumusan Pancasila yang sah adalah yang tercantum dalam alinea keempat Pembukaan UUD 1945, disahkan PPKI pada 18 Agustus 1945."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Lambang sila ketiga Pancasila adalah ...",
+      "opsi": {
+        "A": "Pohon beringin",
+        "B": "Kepala banteng",
+        "C": "Rantai emas",
+        "D": "Padi dan kapas",
+        "E": "Bintang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila 1 bintang, sila 2 rantai, sila 3 pohon beringin, sila 4 kepala banteng, sila 5 padi dan kapas."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Semboyan \"Bhinneka Tunggal Ika\" diambil dari kitab ...",
+      "opsi": {
+        "A": "Sutasoma karya Mpu Tantular",
+        "B": "Negarakertagama karya Mpu Prapanca",
+        "C": "Arjunawiwaha karya Mpu Kanwa",
+        "D": "Pararaton",
+        "E": "Bharatayudha karya Mpu Sedah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bhinneka Tunggal Ika berasal dari kakawin Sutasoma karya Mpu Tantular pada masa Majapahit."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Pernyataan \"Negara Indonesia adalah negara hukum\" terdapat dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "1 ayat (3)",
+        "B": "1 ayat (1)",
+        "C": "1 ayat (2)",
+        "D": "27 ayat (1)",
+        "E": "28D ayat (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum. Ayat (1) tentang negara kesatuan berbentuk republik, ayat (2) tentang kedaulatan rakyat."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Menurut Pasal 30 ayat (4) UUD 1945, Kepolisian Negara Republik Indonesia adalah alat negara yang ...",
+      "opsi": {
+        "A": "menjaga keamanan dan ketertiban masyarakat serta melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum",
+        "B": "mempertahankan, melindungi, dan memelihara keutuhan serta kedaulatan negara",
+        "C": "melaksanakan kekuasaan kehakiman",
+        "D": "mengelola keuangan negara",
+        "E": "menyelenggarakan pemilihan umum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 30 ayat (4) menyebut tugas Polri. Opsi kedua adalah tugas TNI menurut Pasal 30 ayat (3)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (Sishankamrata). Ketentuan ini terdapat dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "30 ayat (2)",
+        "B": "27 ayat (3)",
+        "C": "30 ayat (1)",
+        "D": "31 ayat (1)",
+        "E": "33 ayat (3)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 30 ayat (2) mengatur Sishankamrata oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Hak dan kewajiban setiap warga negara untuk ikut serta dalam upaya pembelaan negara diatur dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "27 ayat (3)",
+        "B": "28 ayat (1)",
+        "C": "29 ayat (2)",
+        "D": "31 ayat (2)",
+        "E": "34 ayat (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 27 ayat (3): setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "UUD 1945 telah diamandemen sebanyak ... kali, yaitu pada tahun 1999–2002.",
+      "opsi": {
+        "A": "empat",
+        "B": "tiga",
+        "C": "dua",
+        "D": "lima",
+        "E": "satu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Amandemen dilakukan empat kali: 1999, 2000, 2001, dan 2002."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Deklarasi Djuanda 13 Desember 1957 penting bagi wawasan nusantara karena menegaskan bahwa ...",
+      "opsi": {
+        "A": "laut di antara pulau-pulau Indonesia merupakan bagian wilayah NKRI",
+        "B": "Indonesia keluar dari Perserikatan Bangsa-Bangsa",
+        "C": "Papua menjadi bagian Indonesia",
+        "D": "Indonesia menganut politik luar negeri bebas aktif",
+        "E": "batas laut teritorial adalah 3 mil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deklarasi Djuanda menyatakan laut di sekitar dan di antara pulau-pulau Indonesia adalah wilayah NKRI, menggantikan aturan kolonial 3 mil. Konsep negara kepulauan ini kemudian diakui UNCLOS 1982."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Jumlah bulu pada setiap sayap burung Garuda Pancasila adalah 17. Angka itu melambangkan ...",
+      "opsi": {
+        "A": "tanggal Proklamasi Kemerdekaan",
+        "B": "bulan Proklamasi",
+        "C": "tahun Proklamasi",
+        "D": "jumlah provinsi awal",
+        "E": "jumlah sila"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bulu sayap 17 (tanggal), ekor 8 (bulan), pangkal ekor 19 dan leher 45 (tahun 1945)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Bahasa negara ialah Bahasa Indonesia. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "36",
+        "B": "35",
+        "C": "36A",
+        "D": "36B",
+        "E": "32"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 35 tentang bendera, Pasal 36 tentang bahasa negara, Pasal 36A lambang negara, Pasal 36B lagu kebangsaan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Ketentuan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "37 ayat (5)",
+        "B": "1 ayat (1)",
+        "C": "18 ayat (1)",
+        "D": "37 ayat (1)",
+        "E": "25A"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 37 ayat (5): khusus mengenai bentuk NKRI tidak dapat dilakukan perubahan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Tokoh yang pertama kali mengusulkan nama \"Pancasila\" dalam sidang BPUPKI pada 1 Juni 1945 adalah ...",
+      "opsi": {
+        "A": "Ir. Soekarno",
+        "B": "Mohammad Yamin",
+        "C": "Mr. Soepomo",
+        "D": "Mohammad Hatta",
+        "E": "K.H. Wahid Hasyim"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dalam pidato 1 Juni 1945, Soekarno mengusulkan nama Pancasila. Tanggal ini diperingati sebagai Hari Lahir Pancasila."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Isi Sumpah Pemuda 28 Oktober 1928 adalah mengaku ...",
+      "opsi": {
+        "A": "satu tanah air, satu bangsa, dan menjunjung bahasa persatuan, bahasa Indonesia",
+        "B": "satu agama, satu suku, dan satu bahasa",
+        "C": "satu pemerintahan, satu tentara, dan satu bendera",
+        "D": "satu pulau, satu adat, dan satu budaya",
+        "E": "satu partai, satu pemimpin, dan satu tujuan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ikrar Sumpah Pemuda: bertumpah darah yang satu, tanah Indonesia; berbangsa yang satu, bangsa Indonesia; menjunjung bahasa persatuan, bahasa Indonesia."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Pembagian daerah Indonesia atas provinsi, kabupaten, dan kota yang mengatur dan mengurus sendiri urusan pemerintahannya (otonomi daerah) diatur dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "18",
+        "B": "22",
+        "C": "23",
+        "D": "17",
+        "E": "20"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 18, 18A, dan 18B UUD 1945 mengatur pemerintahan daerah dan otonomi."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Berikut ini yang termasuk ancaman nonmiliter terhadap ketahanan nasional adalah ...",
+      "opsi": {
+        "A": "penyalahgunaan narkoba dan penyebaran hoaks",
+        "B": "agresi militer negara lain",
+        "C": "pelanggaran wilayah udara oleh pesawat tempur asing",
+        "D": "blokade laut oleh armada asing",
+        "E": "serangan bersenjata terhadap pangkalan militer"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ancaman nonmiliter tidak memakai kekuatan senjata, misalnya narkoba, hoaks, terorisme siber, dan krisis ekonomi. Opsi lainnya adalah ancaman militer."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Sikap yang paling mencerminkan sila kedua Pancasila dalam tugas pelayanan masyarakat adalah ...",
+      "opsi": {
+        "A": "memperlakukan setiap warga secara adil tanpa membedakan latar belakang",
+        "B": "mendahulukan warga yang dikenal",
+        "C": "memaksakan kehendak demi kecepatan",
+        "D": "menghormati hanya warga yang seagama",
+        "E": "menolak melayani warga yang tidak sopan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila kedua (kemanusiaan yang adil dan beradab) menuntut perlakuan yang adil dan bermartabat kepada semua orang."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Wawasan nusantara adalah ...",
+      "opsi": {
+        "A": "cara pandang dan sikap bangsa Indonesia mengenai diri dan lingkungannya yang serba beragam dengan mengutamakan persatuan dan kesatuan",
+        "B": "politik luar negeri Indonesia yang bebas aktif",
+        "C": "kekuatan militer Indonesia di wilayah laut",
+        "D": "sistem pemerintahan daerah di Indonesia",
+        "E": "konsep ekonomi kerakyatan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Wawasan nusantara adalah cara pandang bangsa Indonesia tentang diri dan lingkungannya berdasarkan Pancasila dan UUD 1945, dengan mengutamakan persatuan dan kesatuan wilayah serta bangsa."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Panitia Persiapan Kemerdekaan Indonesia (PPKI) mengesahkan UUD 1945 serta memilih presiden dan wakil presiden pada tanggal ...",
+      "opsi": {
+        "A": "18 Agustus 1945",
+        "B": "17 Agustus 1945",
+        "C": "1 Juni 1945",
+        "D": "22 Juni 1945",
+        "E": "19 Agustus 1945"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sidang PPKI 18 Agustus 1945 mengesahkan UUD 1945 dan memilih Soekarno–Hatta. 22 Juni 1945 adalah tanggal Piagam Jakarta."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Setiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "27 ayat (2)",
+        "B": "27 ayat (1)",
+        "C": "28A",
+        "D": "31 ayat (1)",
+        "E": "34 ayat (2)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 27 ayat (2). Pasal 27 ayat (1) tentang persamaan kedudukan dalam hukum dan pemerintahan, dan Pasal 28A tentang hak hidup."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Bendera Negara Indonesia ialah Sang Merah Putih. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "35",
+        "B": "36",
+        "C": "36A",
+        "D": "36B",
+        "E": "37"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 35: Bendera Negara Indonesia ialah Sang Merah Putih."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Contoh penerapan sila pertama Pancasila dalam kehidupan bermasyarakat adalah ...",
+      "opsi": {
+        "A": "menghormati teman yang sedang menjalankan ibadah sesuai agamanya",
+        "B": "memilih ketua kelas melalui musyawarah",
+        "C": "membantu korban bencana alam",
+        "D": "menggunakan produk dalam negeri",
+        "E": "membayar pajak tepat waktu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila pertama berkaitan dengan kehidupan beragama dan toleransi. Musyawarah terkait sila 4, membantu korban terkait sila 2, produk dalam negeri terkait sila 3."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Pernyataan \"Negara Indonesia ialah negara kesatuan yang berbentuk republik\" tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "1 ayat (1)",
+        "B": "1 ayat (2)",
+        "C": "1 ayat (3)",
+        "D": "2 ayat (1)",
+        "E": "4 ayat (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 1 ayat (1) UUD 1945."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Seorang anggota Polri ditawari uang oleh pelanggar lalu lintas agar tidak ditilang. Nilai yang paling dilanggar jika ia menerimanya adalah ...",
+      "opsi": {
+        "A": "integritas dan penegakan hukum yang adil",
+        "B": "persatuan dan kesatuan bangsa",
+        "C": "kebebasan beragama",
+        "D": "musyawarah untuk mufakat",
+        "E": "cinta produk dalam negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Menerima suap melanggar integritas dan prinsip negara hukum yang berlaku sama bagi semua warga, termasuk janji Tribrata untuk menjunjung kebenaran dan keadilan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Politik luar negeri Indonesia yang tidak memihak blok mana pun tetapi aktif ikut menjaga perdamaian dunia disebut politik luar negeri ...",
+      "opsi": {
+        "A": "bebas aktif",
+        "B": "nonblok pasif",
+        "C": "netral tertutup",
+        "D": "isolasionis",
+        "E": "ekspansif"
+      },
+      "jawaban": "A",
+      "pembahasan": "Politik luar negeri bebas aktif: bebas menentukan sikap tanpa memihak blok kekuatan mana pun, dan aktif ikut melaksanakan ketertiban dunia sesuai alinea keempat Pembukaan UUD 1945."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 3, 7, 15, 31, ... adalah",
+      "opsi": {
+        "A": "63",
+        "B": "62",
+        "C": "47",
+        "D": "64",
+        "E": "61"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polanya ×2 + 1: 3 → 7 → 15 → 31 → 63."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 2, 6, 12, 20, 30, ... adalah",
+      "opsi": {
+        "A": "42",
+        "B": "40",
+        "C": "36",
+        "D": "44",
+        "E": "38"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya 4, 6, 8, 10, lalu 12. Jadi 30 + 12 = 42 (pola n × (n + 1))."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 5, 10, 8, 16, 14, ... adalah",
+      "opsi": {
+        "A": "28",
+        "B": "12",
+        "C": "24",
+        "D": "30",
+        "E": "26"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola bergantian ×2 lalu −2: 5 ×2 = 10, −2 = 8, ×2 = 16, −2 = 14, ×2 = 28."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 81, 27, 9, 3, ... adalah",
+      "opsi": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "1/3",
+        "E": "6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku dibagi 3: 3 : 3 = 1."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 2, 3, 5, 8, 12, ... adalah",
+      "opsi": {
+        "A": "17",
+        "B": "16",
+        "C": "18",
+        "D": "15",
+        "E": "20"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya bertambah satu: +1, +2, +3, +4, lalu +5. Jadi 12 + 5 = 17."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 1, 4, 9, 16, 25, ... adalah",
+      "opsi": {
+        "A": "36",
+        "B": "30",
+        "C": "35",
+        "D": "49",
+        "E": "34"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deret bilangan kuadrat: 1², 2², 3², 4², 5², lalu 6² = 36."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "25% dari 480 adalah ...",
+      "opsi": {
+        "A": "120",
+        "B": "100",
+        "C": "125",
+        "D": "96",
+        "E": "140"
+      },
+      "jawaban": "A",
+      "pembahasan": "25% = 1/4, dan 480 : 4 = 120."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Hasil dari 0,75 × 1,6 adalah ...",
+      "opsi": {
+        "A": "1,2",
+        "B": "1,02",
+        "C": "0,12",
+        "D": "12",
+        "E": "1,25"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,75 × 1,6 = (3/4) × 1,6 = 1,2."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Hasil dari 3/4 + 2/3 adalah ...",
+      "opsi": {
+        "A": "1 5/12",
+        "B": "5/7",
+        "C": "1 1/12",
+        "D": "1 1/2",
+        "E": "5/12"
+      },
+      "jawaban": "A",
+      "pembahasan": "Samakan penyebut 12: 9/12 + 8/12 = 17/12 = 1 5/12."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Sebuah seragam seharga Rp200.000 mendapat diskon 15%. Harga yang harus dibayar adalah ...",
+      "opsi": {
+        "A": "Rp170.000",
+        "B": "Rp185.000",
+        "C": "Rp30.000",
+        "D": "Rp175.000",
+        "E": "Rp150.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Diskon 15% × 200.000 = 30.000. Harga bayar = 200.000 − 30.000 = Rp170.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Mobil patroli melaju dengan kecepatan rata-rata 60 km/jam selama 2,5 jam. Jarak yang ditempuh adalah ...",
+      "opsi": {
+        "A": "150 km",
+        "B": "120 km",
+        "C": "125 km",
+        "D": "160 km",
+        "E": "180 km"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jarak = kecepatan × waktu = 60 × 2,5 = 150 km."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Rata-rata 5 nilai ujian adalah 80. Jika ditambah satu nilai 92, rata-rata keenam nilai menjadi ...",
+      "opsi": {
+        "A": "82",
+        "B": "86",
+        "C": "81",
+        "D": "84",
+        "E": "83"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlah 5 nilai = 5 × 80 = 400. Jumlah 6 nilai = 400 + 92 = 492. Rata-rata = 492 : 6 = 82."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Perbandingan jumlah personel pria dan wanita dalam suatu satuan adalah 5 : 3. Jika jumlah seluruh personel 64 orang, jumlah personel pria adalah ...",
+      "opsi": {
+        "A": "40 orang",
+        "B": "24 orang",
+        "C": "38 orang",
+        "D": "45 orang",
+        "E": "32 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pria = 5/(5 + 3) × 64 = 5/8 × 64 = 40 orang."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Pekerjaan membangun pos jaga dapat diselesaikan 6 orang dalam 10 hari. Jika dikerjakan 4 orang, pekerjaan itu selesai dalam ...",
+      "opsi": {
+        "A": "15 hari",
+        "B": "12 hari",
+        "C": "8 hari",
+        "D": "14 hari",
+        "E": "20 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perbandingan berbalik nilai: 6 × 10 = 60 hari-orang. 60 : 4 = 15 hari."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Jika x + 2y = 10 dan x − y = 1, nilai x × y adalah ...",
+      "opsi": {
+        "A": "12",
+        "B": "10",
+        "C": "9",
+        "D": "15",
+        "E": "8"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kurangkan kedua persamaan: 3y = 9, sehingga y = 3. Maka x = 1 + 3 = 4, dan x × y = 12."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Nilai dari 2⁵ + 3³ adalah ...",
+      "opsi": {
+        "A": "59",
+        "B": "35",
+        "C": "41",
+        "D": "57",
+        "E": "65"
+      },
+      "jawaban": "A",
+      "pembahasan": "2⁵ = 32 dan 3³ = 27, jadi 32 + 27 = 59."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Nilai dari √144 + √81 adalah ...",
+      "opsi": {
+        "A": "21",
+        "B": "15",
+        "C": "225",
+        "D": "23",
+        "E": "19"
+      },
+      "jawaban": "A",
+      "pembahasan": "√144 = 12 dan √81 = 9, jadi 12 + 9 = 21."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Sebuah lapangan apel berbentuk persegi panjang berukuran 12 m × 8 m akan dipagari di sekelilingnya. Panjang pagar yang dibutuhkan adalah ...",
+      "opsi": {
+        "A": "40 m",
+        "B": "96 m",
+        "C": "20 m",
+        "D": "48 m",
+        "E": "32 m"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keliling = 2 × (12 + 8) = 40 m. 96 adalah luasnya (m²), bukan keliling."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Patroli dimulai pukul 08.45 dan berlangsung selama 2 jam 35 menit. Patroli berakhir pukul ...",
+      "opsi": {
+        "A": "11.20",
+        "B": "11.10",
+        "C": "10.20",
+        "D": "11.80",
+        "E": "11.25"
+      },
+      "jawaban": "A",
+      "pembahasan": "08.45 + 2 jam = 10.45; + 35 menit = 11.20."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Uang Rp5.000.000 ditabung dengan bunga tunggal 6% per tahun. Besar bunga setelah 8 bulan adalah ...",
+      "opsi": {
+        "A": "Rp200.000",
+        "B": "Rp300.000",
+        "C": "Rp240.000",
+        "D": "Rp250.000",
+        "E": "Rp180.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bunga = 5.000.000 × 6% × 8/12 = 300.000 × 2/3 = Rp200.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Sebuah tim terdiri atas 40 personel. Sebanyak 35% di antaranya perempuan. Banyak personel laki-laki adalah ...",
+      "opsi": {
+        "A": "26 orang",
+        "B": "14 orang",
+        "C": "24 orang",
+        "D": "25 orang",
+        "E": "28 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Laki-laki = 65% × 40 = 26 orang (perempuan 14 orang)."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Harga 3 buah pena Rp12.000. Harga 7 buah pena yang sama adalah ...",
+      "opsi": {
+        "A": "Rp28.000",
+        "B": "Rp24.000",
+        "C": "Rp30.000",
+        "D": "Rp21.000",
+        "E": "Rp32.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Harga 1 pena = 12.000 : 3 = 4.000. Harga 7 pena = 7 × 4.000 = Rp28.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah ...",
+      "opsi": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "1/6",
+        "E": "5/6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bilangan prima pada dadu: 2, 3, 5 (3 kemungkinan dari 6). Peluangnya 3/6 = 1/2. Angka 1 bukan bilangan prima."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Mobil A berangkat pukul 07.00 dengan kecepatan 60 km/jam. Mobil B berangkat dari tempat yang sama pukul 08.00 dengan kecepatan 80 km/jam melalui jalan yang sama. Mobil B menyusul mobil A pada pukul ...",
+      "opsi": {
+        "A": "11.00",
+        "B": "10.00",
+        "C": "12.00",
+        "D": "10.30",
+        "E": "11.30"
+      },
+      "jawaban": "A",
+      "pembahasan": "Saat B berangkat, A sudah 60 km di depan. Selisih kecepatan 20 km/jam, sehingga B menyusul dalam 60 : 20 = 3 jam, yaitu pukul 08.00 + 3 jam = 11.00."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Jika x/4 = 9/12, nilai x adalah ...",
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "6",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kali silang: 12x = 36, sehingga x = 3."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The officer ___ to the station every morning at 7 a.m.",
+      "opsi": {
+        "A": "goes",
+        "B": "go",
+        "C": "going",
+        "D": "gone",
+        "E": "have gone"
+      },
+      "jawaban": "A",
+      "pembahasan": "Simple present untuk kebiasaan; subjek tunggal (the officer) memakai verb + s/es: goes."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "They ___ football when it started to rain.",
+      "opsi": {
+        "A": "were playing",
+        "B": "played",
+        "C": "are playing",
+        "D": "have played",
+        "E": "plays"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past continuous (were playing) dipakai untuk kegiatan yang sedang berlangsung ketika kejadian lain (started to rain) terjadi."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "If I ___ you, I would apologize to her.",
+      "opsi": {
+        "A": "were",
+        "B": "am",
+        "C": "was being",
+        "D": "have been",
+        "E": "will be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Conditional tipe 2 (pengandaian masa kini): If + past subjunctive. Bentuk baku untuk semua subjek adalah \"were\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The suspect ___ by the police yesterday.",
+      "opsi": {
+        "A": "was arrested",
+        "B": "arrested",
+        "C": "is arrested",
+        "D": "has arrested",
+        "E": "was arresting"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat pasif masa lampau: was/were + V3. Tersangka dikenai tindakan, jadi \"was arrested\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "I have lived in this city ___ 2020.",
+      "opsi": {
+        "A": "since",
+        "B": "for",
+        "C": "during",
+        "D": "from",
+        "E": "ago"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Since\" dipakai dengan titik waktu (2020); \"for\" dengan rentang waktu (for six years)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Neither the driver nor the passengers ___ injured in the accident.",
+      "opsi": {
+        "A": "were",
+        "B": "was",
+        "C": "is",
+        "D": "has been",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pada neither … nor, kata kerja mengikuti subjek yang paling dekat (the passengers, jamak), sehingga memakai \"were\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "She is the officer ___ helped me find my lost wallet.",
+      "opsi": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose",
+        "E": "where"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Who\" adalah kata ganti relatif untuk orang yang berfungsi sebagai subjek."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "We are looking forward to ___ you at the ceremony.",
+      "opsi": {
+        "A": "meeting",
+        "B": "meet",
+        "C": "met",
+        "D": "be meeting",
+        "E": "have met"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Look forward to\" diikuti gerund (V-ing), karena \"to\" di sini preposisi, bukan bagian infinitive."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The report must ___ before Friday.",
+      "opsi": {
+        "A": "be finished",
+        "B": "finish",
+        "C": "finished",
+        "D": "be finishing",
+        "E": "finishing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasif dengan modal: modal + be + V3, yaitu \"must be finished\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "My brother is taller ___ me.",
+      "opsi": {
+        "A": "than",
+        "B": "then",
+        "C": "as",
+        "D": "that",
+        "E": "from"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perbandingan tingkat lebih (comparative) memakai \"than\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "By the time we arrived at the terminal, the bus ___.",
+      "opsi": {
+        "A": "had left",
+        "B": "has left",
+        "C": "left",
+        "D": "leaves",
+        "E": "was leaving"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past perfect (had left) dipakai untuk kejadian yang selesai sebelum kejadian lampau lain (we arrived)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Excuse me, could you tell me where ___?",
+      "opsi": {
+        "A": "the police station is",
+        "B": "is the police station",
+        "C": "the police station does",
+        "D": "does the police station",
+        "E": "is it the police station"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pertanyaan tidak langsung (indirect question) memakai susunan kalimat berita: where + subjek + kata kerja, yaitu \"where the police station is\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The word \"accurate\" has the closest meaning to ...",
+      "opsi": {
+        "A": "correct",
+        "B": "quick",
+        "C": "careless",
+        "D": "expensive",
+        "E": "difficult"
+      },
+      "jawaban": "A",
+      "pembahasan": "Accurate = tepat atau akurat, sinonimnya correct (precise)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The opposite of \"permit\" is ...",
+      "opsi": {
+        "A": "forbid",
+        "B": "allow",
+        "C": "let",
+        "D": "accept",
+        "E": "agree"
+      },
+      "jawaban": "A",
+      "pembahasan": "Permit = mengizinkan; antonimnya forbid (melarang). Allow dan let adalah sinonimnya."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "\"The witness told the police what he had seen.\" The word \"witness\" means ...",
+      "opsi": {
+        "A": "saksi",
+        "B": "tersangka",
+        "C": "korban",
+        "D": "hakim",
+        "E": "pengacara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Witness = saksi. Tersangka = suspect, korban = victim, hakim = judge, pengacara = lawyer."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The police collected fingerprints and other ___ from the crime scene.",
+      "opsi": {
+        "A": "evidence",
+        "B": "evident",
+        "C": "evidently",
+        "D": "evidential",
+        "E": "evidences of"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah \"other\" dibutuhkan kata benda: evidence (barang bukti). Evidence adalah kata benda tak terhitung, sehingga tidak diberi -s."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The thief ___ from the scene before the police arrived.",
+      "opsi": {
+        "A": "escaped",
+        "B": "escape",
+        "C": "escaping",
+        "D": "has escaped",
+        "E": "escapes"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kejadian lampau berurutan (before the police arrived), sehingga dipakai simple past: escaped."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "\"Officers patrol the area every night.\" The word \"patrol\" means ...",
+      "opsi": {
+        "A": "berkeliling untuk mengawasi",
+        "B": "menutup jalan",
+        "C": "menangkap",
+        "D": "melaporkan",
+        "E": "menyelidiki"
+      },
+      "jawaban": "A",
+      "pembahasan": "Patrol = berpatroli, yaitu berkeliling untuk mengawasi keamanan."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the main idea of the text?",
+      "opsi": {
+        "A": "A program that helps the police and residents work together",
+        "B": "How to report broken street lights",
+        "C": "Why residents do not trust the police",
+        "D": "A new mobile phone for police officers",
+        "E": "The rise of crime in the town"
+      },
+      "jawaban": "A",
+      "pembahasan": "Seluruh teks membahas program \"Neighbourhood Partners\" yang mendekatkan polisi dan warga.",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "How often does the neighbourhood officer hold a meeting with residents?",
+      "opsi": {
+        "A": "Every two months",
+        "B": "Three times a week",
+        "C": "Once a month",
+        "D": "Every week",
+        "E": "Once a year"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"…holds a meeting with residents every two months.\" Tiga kali seminggu adalah jadwal berkeliling, dan sebulan sekali adalah kunjungan ke sekolah.",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Why were some residents unsure about the program at first?",
+      "opsi": {
+        "A": "They thought officers would only give fines.",
+        "B": "They did not know any officers.",
+        "C": "The program was too expensive.",
+        "D": "The meetings were too long.",
+        "E": "They preferred a mobile application."
+      },
+      "jawaban": "A",
+      "pembahasan": "\"They thought the officers would only be there to give fines.\"",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Why did residents start reporting problems more often?",
+      "opsi": {
+        "A": "They knew the officer personally.",
+        "B": "They were paid for every report.",
+        "C": "The police gave them fines.",
+        "D": "The street lights were new.",
+        "E": "The school asked them to."
+      },
+      "jawaban": "A",
+      "pembahasan": "\"…because they knew the officer personally.\" Hubungan pribadi membuat warga lebih percaya.",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"suspicious\" in paragraph 2 is closest in meaning to ...",
+      "opsi": {
+        "A": "causing doubt or concern",
+        "B": "very friendly",
+        "C": "well organised",
+        "D": "completely safe",
+        "E": "extremely loud"
+      },
+      "jawaban": "A",
+      "pembahasan": "Suspicious activity = kegiatan mencurigakan, yaitu menimbulkan keraguan atau kekhawatiran.",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Which statement is TRUE according to the text?",
+      "opsi": {
+        "A": "Minor thefts decreased by 18 percent in the first year.",
+        "B": "All crimes in the town disappeared.",
+        "C": "The mobile application is already being used.",
+        "D": "Each officer is responsible for three neighbourhoods.",
+        "E": "Residents meet the officer every week."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 3: pencurian kecil turun 18% pada tahun pertama. Aplikasi baru direncanakan (plans to add), belum dipakai.",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "What will the department most likely do next?",
+      "opsi": {
+        "A": "Make it easier for residents to contact their officer",
+        "B": "Stop the program",
+        "C": "Reduce the number of officers",
+        "D": "Close the local school",
+        "E": "Give more fines to residents"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily.\"",
+      "stimulus": "Read the text to answer the questions.\n\nCommunity Policing in Our Town\n\nLast year, the police department in our town started a program called \"Neighbourhood Partners.\" Each neighbourhood now has one officer who is responsible for building good relationships with the residents. The officer walks around the area at least three times a week, visits the local school once a month, and holds a meeting with residents every two months.\n\nAt first, some residents were not sure about the program. They thought the officers would only be there to give fines. However, after a few months, attitudes began to change. Residents started reporting problems such as broken street lights and suspicious activity more often, because they knew the officer personally.\n\nAccording to the department's report, the number of minor thefts in the town fell by 18 percent in the first year. The department plans to add a mobile phone application so that residents can contact their neighbourhood officer more easily."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
