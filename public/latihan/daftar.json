@@ -95,6 +95,25 @@
     "path": "/latihan/paskibra-01.html"
   },
   {
+    "id": "unhan-tpa-01",
+    "judul": "Simulasi Tes Masuk Unhan — Paket 1",
+    "kategori": "Seleksi Unhan",
+    "deskripsi": "80 soal dalam 90 menit: TPA model OTO Bappenas (verbal, numerik, penalaran) dan bahasa Inggris, sistem CAT.",
+    "ikon": "🛡️",
+    "warna": "hijau",
+    "jumlahSoal": 80,
+    "waktuMenit": 90,
+    "untuk": "Calon mahasiswa S1 Universitas Pertahanan",
+    "label": "TPA & Bahasa Inggris · Paket 1",
+    "sorotan": [
+      "TPA Verbal",
+      "TPA Numerik",
+      "Logika & analitis",
+      "Bahasa Inggris"
+    ],
+    "path": "/latihan/unhan-tpa-01.html"
+  },
+  {
     "id": "polri-akademik-01",
     "judul": "Simulasi Tes Akademik Polri — Paket 1",
     "kategori": "Simulasi Akademik Polri",
