@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Indonesia — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-indonesia-01",
+  "label": "Bahasa Indonesia · Part 1",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bacaan (informasi & sastra), berisi PG, PG kompleks, dan benar-salah.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Teks informasi",
+    "Cerpen",
+    "Fakta & opini",
+    "Simpulan"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format & cakupan: kerangka TKA SMA (Pusmendik). Teks dan soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-indonesia-01",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bacaan (informasi & sastra), berisi PG, PG kompleks, dan benar-salah.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Indonesia: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 1 — Sabuk Hijau Pesisir\n\n(1) Di banyak desa pesisir, garis pantai terus mundur dari tahun ke tahun. Rumah yang dulu berjarak puluhan meter dari laut kini harus dilindungi tumpukan karung pasir. Gejala ini disebut abrasi, yaitu pengikisan daratan oleh gelombang dan arus laut.\n\n(2) Salah satu benteng alami terhadap abrasi adalah hutan mangrove. Akar mangrove yang mencuat dari lumpur, seperti akar tunjang pada bakau, membentuk jaring rapat. Jaring akar itu meredam tenaga gelombang sebelum mencapai daratan. Selain itu, akar mangrove menahan lumpur yang terbawa air sehingga endapan bertambah sedikit demi sedikit. Dengan demikian, mangrove bukan hanya menahan daratan, melainkan juga dapat menambahnya.\n\n(3) Manfaat mangrove tidak berhenti di situ. Kawasan mangrove menjadi tempat ikan, udang, dan kepiting memijah serta membesarkan anaknya. Nelayan di sekitar hutan mangrove yang sehat umumnya lebih mudah mendapatkan tangkapan. Mangrove juga menyimpan karbon dalam jumlah besar di batang, akar, dan lumpurnya, sehingga ikut menahan laju pemanasan global.\n\n(4) Sayangnya, mangrove sering ditebang untuk tambak, permukiman, atau kayu bakar. Penanaman kembali pun tidak selalu berhasil. Bibit yang ditanam di lokasi yang salah, misalnya di zona yang selalu tergenang air terlalu dalam, akan mati dalam beberapa bulan. Karena itu, rehabilitasi mangrove perlu didahului pengamatan pasang surut dan pemilihan jenis yang cocok.\n\n(5) Pengalaman sejumlah desa menunjukkan bahwa rehabilitasi paling berhasil jika warga dilibatkan sejak awal. Warga yang merasakan manfaat ekonominya, misalnya dari wisata atau olahan buah mangrove, cenderung ikut menjaga tanaman. Sebaliknya, penanaman yang hanya menjadi acara seremonial sering berakhir dengan bibit yang mati tanpa perawatan.",
+      "teks": "Ide pokok paragraf (2) adalah ...",
+      "opsi": {
+        "A": "Mangrove melindungi pantai dengan meredam gelombang dan menahan endapan.",
+        "B": "Akar tunjang hanya dimiliki oleh pohon bakau.",
+        "C": "Lumpur pantai terbawa oleh arus laut ke tengah laut.",
+        "D": "Abrasi menyebabkan rumah warga harus dilindungi karung pasir.",
+        "E": "Mangrove adalah tempat ikan dan udang memijah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat utama paragraf (2) ada di awal: mangrove adalah benteng alami terhadap abrasi. Kalimat-kalimat berikutnya menjelaskan caranya, yaitu meredam gelombang dan menahan lumpur.",
+      "jebakan": "Opsi D adalah isi paragraf (1), dan opsi E adalah isi paragraf (3)."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 1 — Sabuk Hijau Pesisir\n\n(1) Di banyak desa pesisir, garis pantai terus mundur dari tahun ke tahun. Rumah yang dulu berjarak puluhan meter dari laut kini harus dilindungi tumpukan karung pasir. Gejala ini disebut abrasi, yaitu pengikisan daratan oleh gelombang dan arus laut.\n\n(2) Salah satu benteng alami terhadap abrasi adalah hutan mangrove. Akar mangrove yang mencuat dari lumpur, seperti akar tunjang pada bakau, membentuk jaring rapat. Jaring akar itu meredam tenaga gelombang sebelum mencapai daratan. Selain itu, akar mangrove menahan lumpur yang terbawa air sehingga endapan bertambah sedikit demi sedikit. Dengan demikian, mangrove bukan hanya menahan daratan, melainkan juga dapat menambahnya.\n\n(3) Manfaat mangrove tidak berhenti di situ. Kawasan mangrove menjadi tempat ikan, udang, dan kepiting memijah serta membesarkan anaknya. Nelayan di sekitar hutan mangrove yang sehat umumnya lebih mudah mendapatkan tangkapan. Mangrove juga menyimpan karbon dalam jumlah besar di batang, akar, dan lumpurnya, sehingga ikut menahan laju pemanasan global.\n\n(4) Sayangnya, mangrove sering ditebang untuk tambak, permukiman, atau kayu bakar. Penanaman kembali pun tidak selalu berhasil. Bibit yang ditanam di lokasi yang salah, misalnya di zona yang selalu tergenang air terlalu dalam, akan mati dalam beberapa bulan. Karena itu, rehabilitasi mangrove perlu didahului pengamatan pasang surut dan pemilihan jenis yang cocok.\n\n(5) Pengalaman sejumlah desa menunjukkan bahwa rehabilitasi paling berhasil jika warga dilibatkan sejak awal. Warga yang merasakan manfaat ekonominya, misalnya dari wisata atau olahan buah mangrove, cenderung ikut menjaga tanaman. Sebaliknya, penanaman yang hanya menjadi acara seremonial sering berakhir dengan bibit yang mati tanpa perawatan.",
+      "tipe": "majemuk",
+      "teks": "Berdasarkan teks, manfaat hutan mangrove yang sehat ditunjukkan oleh pernyataan ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "Daratan pantai dapat bertambah karena lumpur tertahan.",
+        "B": "Hasil tangkapan nelayan di sekitarnya cenderung lebih mudah diperoleh.",
+        "C": "Gelombang laut menjadi lebih tinggi ketika sampai di daratan.",
+        "D": "Karbon tersimpan di batang, akar, dan lumpur.",
+        "E": "Kebutuhan kayu bakar warga dapat dipenuhi tanpa batas."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "A ada di paragraf (2), B dan D ada di paragraf (3). C berlawanan dengan isi teks, karena mangrove justru meredam gelombang. E tidak disebut sebagai manfaat; penebangan untuk kayu bakar malah disebut sebagai ancaman di paragraf (4)."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 1 — Sabuk Hijau Pesisir\n\n(1) Di banyak desa pesisir, garis pantai terus mundur dari tahun ke tahun. Rumah yang dulu berjarak puluhan meter dari laut kini harus dilindungi tumpukan karung pasir. Gejala ini disebut abrasi, yaitu pengikisan daratan oleh gelombang dan arus laut.\n\n(2) Salah satu benteng alami terhadap abrasi adalah hutan mangrove. Akar mangrove yang mencuat dari lumpur, seperti akar tunjang pada bakau, membentuk jaring rapat. Jaring akar itu meredam tenaga gelombang sebelum mencapai daratan. Selain itu, akar mangrove menahan lumpur yang terbawa air sehingga endapan bertambah sedikit demi sedikit. Dengan demikian, mangrove bukan hanya menahan daratan, melainkan juga dapat menambahnya.\n\n(3) Manfaat mangrove tidak berhenti di situ. Kawasan mangrove menjadi tempat ikan, udang, dan kepiting memijah serta membesarkan anaknya. Nelayan di sekitar hutan mangrove yang sehat umumnya lebih mudah mendapatkan tangkapan. Mangrove juga menyimpan karbon dalam jumlah besar di batang, akar, dan lumpurnya, sehingga ikut menahan laju pemanasan global.\n\n(4) Sayangnya, mangrove sering ditebang untuk tambak, permukiman, atau kayu bakar. Penanaman kembali pun tidak selalu berhasil. Bibit yang ditanam di lokasi yang salah, misalnya di zona yang selalu tergenang air terlalu dalam, akan mati dalam beberapa bulan. Karena itu, rehabilitasi mangrove perlu didahului pengamatan pasang surut dan pemilihan jenis yang cocok.\n\n(5) Pengalaman sejumlah desa menunjukkan bahwa rehabilitasi paling berhasil jika warga dilibatkan sejak awal. Warga yang merasakan manfaat ekonominya, misalnya dari wisata atau olahan buah mangrove, cenderung ikut menjaga tanaman. Sebaliknya, penanaman yang hanya menjadi acara seremonial sering berakhir dengan bibit yang mati tanpa perawatan.",
+      "teks": "Penanaman mangrove yang hanya bersifat seremonial cenderung gagal karena ...",
+      "opsi": {
+        "A": "warga tidak merasakan manfaat sehingga tidak ada yang merawat bibit",
+        "B": "bibit yang dipakai selalu berasal dari jenis yang salah",
+        "C": "lokasinya selalu berada di zona yang tergenang terlalu dalam",
+        "D": "pemerintah tidak menyediakan dana untuk membeli bibit",
+        "E": "acara penanaman dilakukan pada saat air laut pasang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (5) mempertentangkan dua keadaan. Warga yang merasakan manfaat ikut menjaga tanaman, sedangkan penanaman seremonial berakhir dengan bibit yang mati tanpa perawatan. Jadi, penyebabnya adalah tidak adanya keterlibatan dan perawatan dari warga.",
+      "jebakan": "Opsi B dan C memakai kata 'selalu', padahal teks tidak menyatakan hal itu untuk acara seremonial."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 1 — Sabuk Hijau Pesisir\n\n(1) Di banyak desa pesisir, garis pantai terus mundur dari tahun ke tahun. Rumah yang dulu berjarak puluhan meter dari laut kini harus dilindungi tumpukan karung pasir. Gejala ini disebut abrasi, yaitu pengikisan daratan oleh gelombang dan arus laut.\n\n(2) Salah satu benteng alami terhadap abrasi adalah hutan mangrove. Akar mangrove yang mencuat dari lumpur, seperti akar tunjang pada bakau, membentuk jaring rapat. Jaring akar itu meredam tenaga gelombang sebelum mencapai daratan. Selain itu, akar mangrove menahan lumpur yang terbawa air sehingga endapan bertambah sedikit demi sedikit. Dengan demikian, mangrove bukan hanya menahan daratan, melainkan juga dapat menambahnya.\n\n(3) Manfaat mangrove tidak berhenti di situ. Kawasan mangrove menjadi tempat ikan, udang, dan kepiting memijah serta membesarkan anaknya. Nelayan di sekitar hutan mangrove yang sehat umumnya lebih mudah mendapatkan tangkapan. Mangrove juga menyimpan karbon dalam jumlah besar di batang, akar, dan lumpurnya, sehingga ikut menahan laju pemanasan global.\n\n(4) Sayangnya, mangrove sering ditebang untuk tambak, permukiman, atau kayu bakar. Penanaman kembali pun tidak selalu berhasil. Bibit yang ditanam di lokasi yang salah, misalnya di zona yang selalu tergenang air terlalu dalam, akan mati dalam beberapa bulan. Karena itu, rehabilitasi mangrove perlu didahului pengamatan pasang surut dan pemilihan jenis yang cocok.\n\n(5) Pengalaman sejumlah desa menunjukkan bahwa rehabilitasi paling berhasil jika warga dilibatkan sejak awal. Warga yang merasakan manfaat ekonominya, misalnya dari wisata atau olahan buah mangrove, cenderung ikut menjaga tanaman. Sebaliknya, penanaman yang hanya menjadi acara seremonial sering berakhir dengan bibit yang mati tanpa perawatan.",
+      "teks": "Makna kata rehabilitasi pada paragraf (4) adalah ...",
+      "opsi": {
+        "A": "pemulihan ke keadaan semula",
+        "B": "pemindahan ke tempat yang baru",
+        "C": "penebangan secara bertahap",
+        "D": "pengamatan dalam jangka panjang",
+        "E": "perlindungan dengan undang-undang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rehabilitasi berarti pemulihan kepada kedudukan atau keadaan yang dahulu. Dalam teks, maksudnya adalah memulihkan hutan mangrove yang rusak dengan menanam kembali."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 1 — Sabuk Hijau Pesisir\n\n(1) Di banyak desa pesisir, garis pantai terus mundur dari tahun ke tahun. Rumah yang dulu berjarak puluhan meter dari laut kini harus dilindungi tumpukan karung pasir. Gejala ini disebut abrasi, yaitu pengikisan daratan oleh gelombang dan arus laut.\n\n(2) Salah satu benteng alami terhadap abrasi adalah hutan mangrove. Akar mangrove yang mencuat dari lumpur, seperti akar tunjang pada bakau, membentuk jaring rapat. Jaring akar itu meredam tenaga gelombang sebelum mencapai daratan. Selain itu, akar mangrove menahan lumpur yang terbawa air sehingga endapan bertambah sedikit demi sedikit. Dengan demikian, mangrove bukan hanya menahan daratan, melainkan juga dapat menambahnya.\n\n(3) Manfaat mangrove tidak berhenti di situ. Kawasan mangrove menjadi tempat ikan, udang, dan kepiting memijah serta membesarkan anaknya. Nelayan di sekitar hutan mangrove yang sehat umumnya lebih mudah mendapatkan tangkapan. Mangrove juga menyimpan karbon dalam jumlah besar di batang, akar, dan lumpurnya, sehingga ikut menahan laju pemanasan global.\n\n(4) Sayangnya, mangrove sering ditebang untuk tambak, permukiman, atau kayu bakar. Penanaman kembali pun tidak selalu berhasil. Bibit yang ditanam di lokasi yang salah, misalnya di zona yang selalu tergenang air terlalu dalam, akan mati dalam beberapa bulan. Karena itu, rehabilitasi mangrove perlu didahului pengamatan pasang surut dan pemilihan jenis yang cocok.\n\n(5) Pengalaman sejumlah desa menunjukkan bahwa rehabilitasi paling berhasil jika warga dilibatkan sejak awal. Warga yang merasakan manfaat ekonominya, misalnya dari wisata atau olahan buah mangrove, cenderung ikut menjaga tanaman. Sebaliknya, penanaman yang hanya menjadi acara seremonial sering berakhir dengan bibit yang mati tanpa perawatan.",
+      "tipe": "benar-salah",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "teks": "Tentukan apakah setiap simpulan berikut sesuai atau tidak sesuai dengan isi teks.",
+      "pernyataan": [
+        {
+          "teks": "Menanam mangrove di mana saja pasti dapat menghentikan abrasi.",
+          "benar": false
+        },
+        {
+          "teks": "Keberhasilan rehabilitasi dipengaruhi kecocokan lokasi dan jenis mangrove.",
+          "benar": true
+        },
+        {
+          "teks": "Keterlibatan warga berkaitan dengan manfaat ekonomi yang mereka rasakan.",
+          "benar": true
+        },
+        {
+          "teks": "Penulis menganggap tambak lebih penting daripada hutan mangrove.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Pernyataan 1 tidak sesuai, karena paragraf (4) menyebut bibit di lokasi yang salah akan mati. Pernyataan 2 sesuai dengan paragraf (4). Pernyataan 3 sesuai dengan paragraf (5). Pernyataan 4 tidak sesuai, karena penulis menyebut pembukaan tambak sebagai penyebab hilangnya mangrove."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Jam Tangan Kakek (cerpen)\n\nJam tangan itu sudah berhenti berdetak sejak Kakek meninggal. Jarumnya menunjuk pukul empat lewat sepuluh, seperti membeku pada sore ketika Kakek terakhir kali menyiram pohon jambu di halaman.\n\n\"Bawa saja ke tukang jam, Bim,\" kata Ibu suatu pagi. \"Sayang kalau cuma disimpan di laci.\"\n\nBima menggeleng. Ia takut tukang jam akan mengganti bagian-bagian dalamnya, lalu jam itu tidak lagi menjadi jam Kakek. Setiap malam ia mengeluarkan jam itu, menempelkannya ke telinga, dan berharap mendengar detak yang tidak pernah datang.\n\nHari Sabtu, Bima akhirnya pergi ke pasar. Kios tukang jam itu sempit, penuh jam dinding yang berdetak tidak serempak. Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\n\n\"Ini cuma kotor dan kurang minyak,\" katanya. \"Tidak ada yang perlu diganti. Jam yang bagus memang begini. Kalau dirawat, ia bisa hidup lebih lama daripada pemiliknya.\"\n\nKalimat itu membuat dada Bima sesak. Ia menunggu sambil memandangi tangan lelaki itu bekerja: pelan, sabar, tidak tergesa-gesa, persis seperti tangan Kakek saat mengikat tali layang-layang.\n\nSetengah jam kemudian, jam itu berdetak lagi. Bima tidak langsung memakainya. Ia menyetel jarumnya ke waktu yang benar, pukul sepuluh lewat dua puluh, lalu tersenyum kecil. Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\n\nDalam perjalanan pulang, Bima mampir ke halaman belakang dan mengambil gayung. Pohon jambu itu sudah lama tidak disiram.",
+      "teks": "Bima menolak membawa jam ke tukang jam pada awalnya karena ...",
+      "opsi": {
+        "A": "khawatir jam itu kehilangan kenangan tentang Kakek jika bagiannya diganti",
+        "B": "tidak punya uang untuk membayar tukang jam",
+        "C": "ingin memperbaiki jam itu sendiri",
+        "D": "Ibu melarangnya pergi ke pasar",
+        "E": "jam itu sudah tidak mungkin diperbaiki"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menyatakan Bima takut tukang jam mengganti bagian-bagian dalamnya, 'lalu jam itu tidak lagi menjadi jam Kakek'. Jadi, ia takut kehilangan nilai kenangan."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Jam Tangan Kakek (cerpen)\n\nJam tangan itu sudah berhenti berdetak sejak Kakek meninggal. Jarumnya menunjuk pukul empat lewat sepuluh, seperti membeku pada sore ketika Kakek terakhir kali menyiram pohon jambu di halaman.\n\n\"Bawa saja ke tukang jam, Bim,\" kata Ibu suatu pagi. \"Sayang kalau cuma disimpan di laci.\"\n\nBima menggeleng. Ia takut tukang jam akan mengganti bagian-bagian dalamnya, lalu jam itu tidak lagi menjadi jam Kakek. Setiap malam ia mengeluarkan jam itu, menempelkannya ke telinga, dan berharap mendengar detak yang tidak pernah datang.\n\nHari Sabtu, Bima akhirnya pergi ke pasar. Kios tukang jam itu sempit, penuh jam dinding yang berdetak tidak serempak. Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\n\n\"Ini cuma kotor dan kurang minyak,\" katanya. \"Tidak ada yang perlu diganti. Jam yang bagus memang begini. Kalau dirawat, ia bisa hidup lebih lama daripada pemiliknya.\"\n\nKalimat itu membuat dada Bima sesak. Ia menunggu sambil memandangi tangan lelaki itu bekerja: pelan, sabar, tidak tergesa-gesa, persis seperti tangan Kakek saat mengikat tali layang-layang.\n\nSetengah jam kemudian, jam itu berdetak lagi. Bima tidak langsung memakainya. Ia menyetel jarumnya ke waktu yang benar, pukul sepuluh lewat dua puluh, lalu tersenyum kecil. Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\n\nDalam perjalanan pulang, Bima mampir ke halaman belakang dan mengambil gayung. Pohon jambu itu sudah lama tidak disiram.",
+      "teks": "Kalimat \"Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\" menggambarkan ...",
+      "opsi": {
+        "A": "Bima mulai menerima kepergian Kakek dan melanjutkan hidup",
+        "B": "Bima lupa akan kenangan bersama Kakek",
+        "C": "jam itu ternyata rusak lagi",
+        "D": "Bima marah kepada tukang jam",
+        "E": "Bima lebih suka jam baru daripada jam lama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jam yang berhenti pada sore terakhir Kakek melambangkan duka yang membeku. Saat Bima menyetelnya ke waktu sekarang, ia simbolis berpindah dari masa lalu ke masa kini, yaitu menerima kehilangan tanpa melupakan Kakek.",
+      "jebakan": "Opsi B keliru, karena Bima justru tetap menghargai kenangan itu, terbukti dari tindakannya menyiram pohon jambu Kakek."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Jam Tangan Kakek (cerpen)\n\nJam tangan itu sudah berhenti berdetak sejak Kakek meninggal. Jarumnya menunjuk pukul empat lewat sepuluh, seperti membeku pada sore ketika Kakek terakhir kali menyiram pohon jambu di halaman.\n\n\"Bawa saja ke tukang jam, Bim,\" kata Ibu suatu pagi. \"Sayang kalau cuma disimpan di laci.\"\n\nBima menggeleng. Ia takut tukang jam akan mengganti bagian-bagian dalamnya, lalu jam itu tidak lagi menjadi jam Kakek. Setiap malam ia mengeluarkan jam itu, menempelkannya ke telinga, dan berharap mendengar detak yang tidak pernah datang.\n\nHari Sabtu, Bima akhirnya pergi ke pasar. Kios tukang jam itu sempit, penuh jam dinding yang berdetak tidak serempak. Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\n\n\"Ini cuma kotor dan kurang minyak,\" katanya. \"Tidak ada yang perlu diganti. Jam yang bagus memang begini. Kalau dirawat, ia bisa hidup lebih lama daripada pemiliknya.\"\n\nKalimat itu membuat dada Bima sesak. Ia menunggu sambil memandangi tangan lelaki itu bekerja: pelan, sabar, tidak tergesa-gesa, persis seperti tangan Kakek saat mengikat tali layang-layang.\n\nSetengah jam kemudian, jam itu berdetak lagi. Bima tidak langsung memakainya. Ia menyetel jarumnya ke waktu yang benar, pukul sepuluh lewat dua puluh, lalu tersenyum kecil. Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\n\nDalam perjalanan pulang, Bima mampir ke halaman belakang dan mengambil gayung. Pohon jambu itu sudah lama tidak disiram.",
+      "teks": "Majas yang terdapat dalam kalimat \"Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\" adalah ...",
+      "opsi": {
+        "A": "perumpamaan (simile)",
+        "B": "personifikasi",
+        "C": "hiperbola",
+        "D": "metonimia",
+        "E": "litotes"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat itu membandingkan dua hal secara langsung dengan kata pembanding 'seolah'. Ciri ini adalah majas perumpamaan atau simile."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Teks 2 — Jam Tangan Kakek (cerpen)\n\nJam tangan itu sudah berhenti berdetak sejak Kakek meninggal. Jarumnya menunjuk pukul empat lewat sepuluh, seperti membeku pada sore ketika Kakek terakhir kali menyiram pohon jambu di halaman.\n\n\"Bawa saja ke tukang jam, Bim,\" kata Ibu suatu pagi. \"Sayang kalau cuma disimpan di laci.\"\n\nBima menggeleng. Ia takut tukang jam akan mengganti bagian-bagian dalamnya, lalu jam itu tidak lagi menjadi jam Kakek. Setiap malam ia mengeluarkan jam itu, menempelkannya ke telinga, dan berharap mendengar detak yang tidak pernah datang.\n\nHari Sabtu, Bima akhirnya pergi ke pasar. Kios tukang jam itu sempit, penuh jam dinding yang berdetak tidak serempak. Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\n\n\"Ini cuma kotor dan kurang minyak,\" katanya. \"Tidak ada yang perlu diganti. Jam yang bagus memang begini. Kalau dirawat, ia bisa hidup lebih lama daripada pemiliknya.\"\n\nKalimat itu membuat dada Bima sesak. Ia menunggu sambil memandangi tangan lelaki itu bekerja: pelan, sabar, tidak tergesa-gesa, persis seperti tangan Kakek saat mengikat tali layang-layang.\n\nSetengah jam kemudian, jam itu berdetak lagi. Bima tidak langsung memakainya. Ia menyetel jarumnya ke waktu yang benar, pukul sepuluh lewat dua puluh, lalu tersenyum kecil. Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\n\nDalam perjalanan pulang, Bima mampir ke halaman belakang dan mengambil gayung. Pohon jambu itu sudah lama tidak disiram.",
+      "teks": "Tindakan Bima mengambil gayung untuk menyiram pohon jambu pada akhir cerita paling tepat ditafsirkan sebagai ...",
+      "opsi": {
+        "A": "keinginan meneruskan kebiasaan dan kasih sayang Kakek",
+        "B": "perintah Ibu yang belum dikerjakan",
+        "C": "tanda Bima ingin menjual buah jambu",
+        "D": "kebiasaan Bima setiap pulang dari pasar",
+        "E": "penyesalan karena terlambat memperbaiki jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Di awal cerita disebutkan Kakek terakhir kali terlihat menyiram pohon jambu. Ketika Bima menyiram pohon itu, ia meneruskan kebiasaan Kakek. Ini menandakan kenangan tentang Kakek kini hidup lewat tindakan, bukan hanya disimpan."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Jam Tangan Kakek (cerpen)\n\nJam tangan itu sudah berhenti berdetak sejak Kakek meninggal. Jarumnya menunjuk pukul empat lewat sepuluh, seperti membeku pada sore ketika Kakek terakhir kali menyiram pohon jambu di halaman.\n\n\"Bawa saja ke tukang jam, Bim,\" kata Ibu suatu pagi. \"Sayang kalau cuma disimpan di laci.\"\n\nBima menggeleng. Ia takut tukang jam akan mengganti bagian-bagian dalamnya, lalu jam itu tidak lagi menjadi jam Kakek. Setiap malam ia mengeluarkan jam itu, menempelkannya ke telinga, dan berharap mendengar detak yang tidak pernah datang.\n\nHari Sabtu, Bima akhirnya pergi ke pasar. Kios tukang jam itu sempit, penuh jam dinding yang berdetak tidak serempak. Lelaki tua di baliknya membuka tutup jam dengan hati-hati, seolah membuka surat lama.\n\n\"Ini cuma kotor dan kurang minyak,\" katanya. \"Tidak ada yang perlu diganti. Jam yang bagus memang begini. Kalau dirawat, ia bisa hidup lebih lama daripada pemiliknya.\"\n\nKalimat itu membuat dada Bima sesak. Ia menunggu sambil memandangi tangan lelaki itu bekerja: pelan, sabar, tidak tergesa-gesa, persis seperti tangan Kakek saat mengikat tali layang-layang.\n\nSetengah jam kemudian, jam itu berdetak lagi. Bima tidak langsung memakainya. Ia menyetel jarumnya ke waktu yang benar, pukul sepuluh lewat dua puluh, lalu tersenyum kecil. Jam itu sekarang tidak lagi menunjuk sore yang lalu. Ia menunjuk hari ini.\n\nDalam perjalanan pulang, Bima mampir ke halaman belakang dan mengambil gayung. Pohon jambu itu sudah lama tidak disiram.",
+      "tipe": "majemuk",
+      "teks": "Pernyataan yang sesuai dengan watak tokoh dalam cerpen tersebut adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "Tukang jam digambarkan sabar dan teliti.",
+        "B": "Bima digambarkan sangat menyayangi kakeknya.",
+        "C": "Ibu digambarkan tidak peduli pada barang peninggalan Kakek.",
+        "D": "Tukang jam digambarkan tergesa-gesa agar cepat dibayar.",
+        "E": "Kakek digambarkan sebagai sosok yang telaten."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "E"
+      ],
+      "pembahasan": "A: tangan tukang jam bekerja 'pelan, sabar, tidak tergesa-gesa'. B: Bima mendengarkan jam setiap malam karena rindu. E: tangan Kakek digambarkan sama sabarnya saat mengikat tali layang-layang. C keliru, karena Ibu justru menyarankan jam dirawat agar tidak sia-sia. D bertentangan dengan teks."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 3 — Remaja dan Jam Tidur\n\nSebuah OSIS SMA melakukan survei terhadap 200 siswa kelas X–XII tentang kebiasaan tidur pada malam sekolah. Hasilnya sebagai berikut.\n\nLama tidur rata-rata per malam:\n• kurang dari 6 jam: 46 siswa (23%)\n• 6 sampai kurang dari 7 jam: 84 siswa (42%)\n• 7 sampai kurang dari 8 jam: 52 siswa (26%)\n• 8 jam atau lebih: 18 siswa (9%)\n\nKegiatan terakhir sebelum tidur:\n• menggunakan ponsel: 142 siswa (71%)\n• belajar atau mengerjakan tugas: 34 siswa (17%)\n• membaca buku: 12 siswa (6%)\n• lainnya: 12 siswa (6%)\n\nSiswa yang mengaku sering mengantuk di kelas pada jam pertama: 118 siswa (59%).\n\nPara ahli kesehatan umumnya menganjurkan remaja usia 14–17 tahun tidur sekitar 8–10 jam per malam. Cahaya layar dan aktivitas yang merangsang pikiran menjelang tidur dapat membuat seseorang lebih lama terlelap. Berdasarkan survei tersebut, OSIS mengusulkan gerakan \"Layar Mati Pukul 22.00\" kepada pihak sekolah.",
+      "teks": "Berapa siswa yang tidur kurang dari 7 jam per malam?",
+      "opsi": {
+        "A": "130 siswa",
+        "B": "84 siswa",
+        "C": "46 siswa",
+        "D": "118 siswa",
+        "E": "70 siswa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kurang dari 7 jam berarti kelompok 'kurang dari 6 jam' ditambah '6 sampai kurang dari 7 jam': 46 + 84 = 130 siswa (65%)."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 3 — Remaja dan Jam Tidur\n\nSebuah OSIS SMA melakukan survei terhadap 200 siswa kelas X–XII tentang kebiasaan tidur pada malam sekolah. Hasilnya sebagai berikut.\n\nLama tidur rata-rata per malam:\n• kurang dari 6 jam: 46 siswa (23%)\n• 6 sampai kurang dari 7 jam: 84 siswa (42%)\n• 7 sampai kurang dari 8 jam: 52 siswa (26%)\n• 8 jam atau lebih: 18 siswa (9%)\n\nKegiatan terakhir sebelum tidur:\n• menggunakan ponsel: 142 siswa (71%)\n• belajar atau mengerjakan tugas: 34 siswa (17%)\n• membaca buku: 12 siswa (6%)\n• lainnya: 12 siswa (6%)\n\nSiswa yang mengaku sering mengantuk di kelas pada jam pertama: 118 siswa (59%).\n\nPara ahli kesehatan umumnya menganjurkan remaja usia 14–17 tahun tidur sekitar 8–10 jam per malam. Cahaya layar dan aktivitas yang merangsang pikiran menjelang tidur dapat membuat seseorang lebih lama terlelap. Berdasarkan survei tersebut, OSIS mengusulkan gerakan \"Layar Mati Pukul 22.00\" kepada pihak sekolah.",
+      "teks": "Jika anjuran ahli dijadikan acuan, persentase siswa yang tidurnya sudah memenuhi anjuran paling banyak adalah ...",
+      "opsi": {
+        "A": "9%",
+        "B": "26%",
+        "C": "35%",
+        "D": "42%",
+        "E": "65%"
+      },
+      "jawaban": "A",
+      "pembahasan": "Anjuran untuk usia 14–17 tahun sekitar 8–10 jam. Hanya kelompok '8 jam atau lebih' yang mungkin memenuhinya, yaitu 18 siswa atau 9%.",
+      "jebakan": "35% (26% + 9%) keliru, karena kelompok 7–8 jam masih di bawah anjuran."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 3 — Remaja dan Jam Tidur\n\nSebuah OSIS SMA melakukan survei terhadap 200 siswa kelas X–XII tentang kebiasaan tidur pada malam sekolah. Hasilnya sebagai berikut.\n\nLama tidur rata-rata per malam:\n• kurang dari 6 jam: 46 siswa (23%)\n• 6 sampai kurang dari 7 jam: 84 siswa (42%)\n• 7 sampai kurang dari 8 jam: 52 siswa (26%)\n• 8 jam atau lebih: 18 siswa (9%)\n\nKegiatan terakhir sebelum tidur:\n• menggunakan ponsel: 142 siswa (71%)\n• belajar atau mengerjakan tugas: 34 siswa (17%)\n• membaca buku: 12 siswa (6%)\n• lainnya: 12 siswa (6%)\n\nSiswa yang mengaku sering mengantuk di kelas pada jam pertama: 118 siswa (59%).\n\nPara ahli kesehatan umumnya menganjurkan remaja usia 14–17 tahun tidur sekitar 8–10 jam per malam. Cahaya layar dan aktivitas yang merangsang pikiran menjelang tidur dapat membuat seseorang lebih lama terlelap. Berdasarkan survei tersebut, OSIS mengusulkan gerakan \"Layar Mati Pukul 22.00\" kepada pihak sekolah.",
+      "tipe": "benar-salah",
+      "label": [
+        "Didukung data",
+        "Tidak didukung"
+      ],
+      "teks": "Tentukan apakah setiap pernyataan berikut didukung atau tidak didukung oleh data survei.",
+      "pernyataan": [
+        {
+          "teks": "Sebagian besar responden menggunakan ponsel sebagai kegiatan terakhir sebelum tidur.",
+          "benar": true
+        },
+        {
+          "teks": "Semua siswa yang mengantuk di kelas adalah siswa yang bermain ponsel sebelum tidur.",
+          "benar": false
+        },
+        {
+          "teks": "Lebih dari separuh responden mengaku sering mengantuk pada jam pertama.",
+          "benar": true
+        },
+        {
+          "teks": "Siswa kelas XII tidur lebih sedikit daripada siswa kelas X.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Pernyataan 1 didukung (71%). Pernyataan 3 didukung (59%). Pernyataan 2 tidak didukung, karena survei tidak menghubungkan dua data itu per siswa; data terpisah tidak bisa membuktikan 'semua'. Pernyataan 4 tidak didukung, karena data tidak dipisah per kelas."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 3 — Remaja dan Jam Tidur\n\nSebuah OSIS SMA melakukan survei terhadap 200 siswa kelas X–XII tentang kebiasaan tidur pada malam sekolah. Hasilnya sebagai berikut.\n\nLama tidur rata-rata per malam:\n• kurang dari 6 jam: 46 siswa (23%)\n• 6 sampai kurang dari 7 jam: 84 siswa (42%)\n• 7 sampai kurang dari 8 jam: 52 siswa (26%)\n• 8 jam atau lebih: 18 siswa (9%)\n\nKegiatan terakhir sebelum tidur:\n• menggunakan ponsel: 142 siswa (71%)\n• belajar atau mengerjakan tugas: 34 siswa (17%)\n• membaca buku: 12 siswa (6%)\n• lainnya: 12 siswa (6%)\n\nSiswa yang mengaku sering mengantuk di kelas pada jam pertama: 118 siswa (59%).\n\nPara ahli kesehatan umumnya menganjurkan remaja usia 14–17 tahun tidur sekitar 8–10 jam per malam. Cahaya layar dan aktivitas yang merangsang pikiran menjelang tidur dapat membuat seseorang lebih lama terlelap. Berdasarkan survei tersebut, OSIS mengusulkan gerakan \"Layar Mati Pukul 22.00\" kepada pihak sekolah.",
+      "teks": "Usulan gerakan \"Layar Mati Pukul 22.00\" paling kuat didasarkan pada ...",
+      "opsi": {
+        "A": "banyaknya siswa yang memakai ponsel menjelang tidur dan kurang tidur",
+        "B": "sedikitnya siswa yang membaca buku sebelum tidur",
+        "C": "banyaknya siswa yang belajar sampai larut malam",
+        "D": "anjuran ahli bahwa remaja harus tidur pukul 22.00",
+        "E": "keinginan OSIS agar siswa lebih banyak belajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Usulan itu menghubungkan dua temuan: 71% siswa memakai ponsel sebelum tidur, dan sebagian besar kurang tidur. Ditambah keterangan bahwa cahaya layar bisa membuat orang lebih lama terlelap.",
+      "jebakan": "Opsi D keliru, karena teks tidak menyebut jam tidur tertentu, hanya lamanya (8–10 jam)."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 3 — Remaja dan Jam Tidur\n\nSebuah OSIS SMA melakukan survei terhadap 200 siswa kelas X–XII tentang kebiasaan tidur pada malam sekolah. Hasilnya sebagai berikut.\n\nLama tidur rata-rata per malam:\n• kurang dari 6 jam: 46 siswa (23%)\n• 6 sampai kurang dari 7 jam: 84 siswa (42%)\n• 7 sampai kurang dari 8 jam: 52 siswa (26%)\n• 8 jam atau lebih: 18 siswa (9%)\n\nKegiatan terakhir sebelum tidur:\n• menggunakan ponsel: 142 siswa (71%)\n• belajar atau mengerjakan tugas: 34 siswa (17%)\n• membaca buku: 12 siswa (6%)\n• lainnya: 12 siswa (6%)\n\nSiswa yang mengaku sering mengantuk di kelas pada jam pertama: 118 siswa (59%).\n\nPara ahli kesehatan umumnya menganjurkan remaja usia 14–17 tahun tidur sekitar 8–10 jam per malam. Cahaya layar dan aktivitas yang merangsang pikiran menjelang tidur dapat membuat seseorang lebih lama terlelap. Berdasarkan survei tersebut, OSIS mengusulkan gerakan \"Layar Mati Pukul 22.00\" kepada pihak sekolah.",
+      "teks": "Kelemahan survei tersebut jika digunakan untuk menyimpulkan kebiasaan tidur seluruh remaja Indonesia adalah ...",
+      "opsi": {
+        "A": "responden hanya berasal dari satu sekolah sehingga belum mewakili remaja secara luas",
+        "B": "jumlah persentase semua kelompok tidak sama dengan 100%",
+        "C": "survei tidak menyebut anjuran tidur dari ahli",
+        "D": "data kegiatan sebelum tidur lebih banyak daripada data lama tidur",
+        "E": "survei dilakukan oleh siswa sehingga pasti tidak benar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Survei melibatkan 200 siswa dari satu SMA. Sampel ini tidak bisa mewakili seluruh remaja Indonesia yang berbeda wilayah, jenjang, dan latar belakang.",
+      "jebakan": "B keliru: 23 + 42 + 26 + 9 = 100%. E terlalu menggeneralisasi; survei siswa tetap bisa bernilai jika metodenya baik."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 4 — Haruskah Ponsel Dilarang di Kelas?\n\n(1) Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker selama jam pelajaran. Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua.\n\n(2) Pendukung larangan berpendapat bahwa ponsel adalah sumber gangguan terbesar di kelas. Notifikasi media sosial dan gim membuat perhatian siswa terpecah. Di sekolah yang telah menerapkan aturan itu, guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup. Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.\n\n(3) Di sisi lain, penentang larangan mengingatkan bahwa ponsel juga alat belajar. Siswa dapat mencari kamus daring, menonton video percobaan, atau mengerjakan kuis interaktif. Orang tua pun khawatir tidak dapat menghubungi anaknya dalam keadaan darurat.\n\n(4) Kedua pandangan itu sebenarnya tidak harus dipertentangkan. Masalah utamanya bukan pada benda itu, melainkan pada cara memakainya. Sekolah dapat menetapkan aturan yang jelas: ponsel disimpan selama pelajaran, tetapi boleh digunakan ketika guru memintanya untuk kegiatan belajar. Untuk keadaan darurat, orang tua dapat menghubungi sekolah melalui nomor resmi.\n\n(5) Aturan apa pun hanya akan berjalan jika dibuat bersama. Siswa yang dilibatkan dalam menyusun aturan cenderung lebih menaatinya daripada siswa yang hanya diberi perintah. Oleh karena itu, sebelum memutuskan, sekolah sebaiknya membuka ruang dialog dengan semua pihak.",
+      "teks": "Kalimat yang merupakan opini penulis dalam paragraf (2) adalah ...",
+      "opsi": {
+        "A": "Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.",
+        "B": "Notifikasi media sosial dan gim membuat perhatian siswa terpecah.",
+        "C": "Guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup.",
+        "D": "Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker.",
+        "E": "Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua."
+      },
+      "jawaban": "A",
+      "pembahasan": "Opini ditandai ungkapan 'menurut saya' dan penilaian subjektif 'jauh lebih berharga'. Opsi C adalah laporan pengamatan guru. Opsi D dan E berasal dari paragraf (1)."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 4 — Haruskah Ponsel Dilarang di Kelas?\n\n(1) Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker selama jam pelajaran. Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua.\n\n(2) Pendukung larangan berpendapat bahwa ponsel adalah sumber gangguan terbesar di kelas. Notifikasi media sosial dan gim membuat perhatian siswa terpecah. Di sekolah yang telah menerapkan aturan itu, guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup. Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.\n\n(3) Di sisi lain, penentang larangan mengingatkan bahwa ponsel juga alat belajar. Siswa dapat mencari kamus daring, menonton video percobaan, atau mengerjakan kuis interaktif. Orang tua pun khawatir tidak dapat menghubungi anaknya dalam keadaan darurat.\n\n(4) Kedua pandangan itu sebenarnya tidak harus dipertentangkan. Masalah utamanya bukan pada benda itu, melainkan pada cara memakainya. Sekolah dapat menetapkan aturan yang jelas: ponsel disimpan selama pelajaran, tetapi boleh digunakan ketika guru memintanya untuk kegiatan belajar. Untuk keadaan darurat, orang tua dapat menghubungi sekolah melalui nomor resmi.\n\n(5) Aturan apa pun hanya akan berjalan jika dibuat bersama. Siswa yang dilibatkan dalam menyusun aturan cenderung lebih menaatinya daripada siswa yang hanya diberi perintah. Oleh karena itu, sebelum memutuskan, sekolah sebaiknya membuka ruang dialog dengan semua pihak.",
+      "teks": "Gagasan utama paragraf (4) adalah ...",
+      "opsi": {
+        "A": "Masalahnya terletak pada cara memakai ponsel sehingga perlu aturan yang jelas.",
+        "B": "Ponsel harus dilarang sepenuhnya di sekolah.",
+        "C": "Orang tua harus menghubungi sekolah setiap hari.",
+        "D": "Guru wajib meminta siswa memakai ponsel di setiap pelajaran.",
+        "E": "Kedua pandangan tidak mungkin disatukan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (4) menyatakan masalah utamanya bukan pada benda, melainkan cara memakainya, lalu mengusulkan aturan yang jelas sebagai jalan tengah."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 4 — Haruskah Ponsel Dilarang di Kelas?\n\n(1) Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker selama jam pelajaran. Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua.\n\n(2) Pendukung larangan berpendapat bahwa ponsel adalah sumber gangguan terbesar di kelas. Notifikasi media sosial dan gim membuat perhatian siswa terpecah. Di sekolah yang telah menerapkan aturan itu, guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup. Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.\n\n(3) Di sisi lain, penentang larangan mengingatkan bahwa ponsel juga alat belajar. Siswa dapat mencari kamus daring, menonton video percobaan, atau mengerjakan kuis interaktif. Orang tua pun khawatir tidak dapat menghubungi anaknya dalam keadaan darurat.\n\n(4) Kedua pandangan itu sebenarnya tidak harus dipertentangkan. Masalah utamanya bukan pada benda itu, melainkan pada cara memakainya. Sekolah dapat menetapkan aturan yang jelas: ponsel disimpan selama pelajaran, tetapi boleh digunakan ketika guru memintanya untuk kegiatan belajar. Untuk keadaan darurat, orang tua dapat menghubungi sekolah melalui nomor resmi.\n\n(5) Aturan apa pun hanya akan berjalan jika dibuat bersama. Siswa yang dilibatkan dalam menyusun aturan cenderung lebih menaatinya daripada siswa yang hanya diberi perintah. Oleh karena itu, sebelum memutuskan, sekolah sebaiknya membuka ruang dialog dengan semua pihak.",
+      "teks": "Pola pengembangan teks tersebut secara keseluruhan adalah ...",
+      "opsi": {
+        "A": "menyajikan dua pandangan yang berbeda, lalu menawarkan jalan tengah",
+        "B": "menceritakan peristiwa secara urut waktu",
+        "C": "menjelaskan langkah-langkah membuat aturan sekolah",
+        "D": "menggambarkan suasana kelas secara rinci",
+        "E": "membandingkan dua sekolah yang berbeda"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (2) berisi pendapat pendukung larangan, paragraf (3) berisi pendapat penentang, dan paragraf (4)–(5) menawarkan jalan tengah serta saran. Ini pola teks diskusi."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 4 — Haruskah Ponsel Dilarang di Kelas?\n\n(1) Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker selama jam pelajaran. Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua.\n\n(2) Pendukung larangan berpendapat bahwa ponsel adalah sumber gangguan terbesar di kelas. Notifikasi media sosial dan gim membuat perhatian siswa terpecah. Di sekolah yang telah menerapkan aturan itu, guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup. Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.\n\n(3) Di sisi lain, penentang larangan mengingatkan bahwa ponsel juga alat belajar. Siswa dapat mencari kamus daring, menonton video percobaan, atau mengerjakan kuis interaktif. Orang tua pun khawatir tidak dapat menghubungi anaknya dalam keadaan darurat.\n\n(4) Kedua pandangan itu sebenarnya tidak harus dipertentangkan. Masalah utamanya bukan pada benda itu, melainkan pada cara memakainya. Sekolah dapat menetapkan aturan yang jelas: ponsel disimpan selama pelajaran, tetapi boleh digunakan ketika guru memintanya untuk kegiatan belajar. Untuk keadaan darurat, orang tua dapat menghubungi sekolah melalui nomor resmi.\n\n(5) Aturan apa pun hanya akan berjalan jika dibuat bersama. Siswa yang dilibatkan dalam menyusun aturan cenderung lebih menaatinya daripada siswa yang hanya diberi perintah. Oleh karena itu, sebelum memutuskan, sekolah sebaiknya membuka ruang dialog dengan semua pihak.",
+      "tipe": "majemuk",
+      "teks": "Argumen yang memperkuat usulan penulis pada paragraf (5) adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "Siswa yang ikut merumuskan aturan merasa memiliki aturan itu.",
+        "B": "Aturan yang dibuat sepihak sering dilanggar diam-diam.",
+        "C": "Ponsel terbaru memiliki kamera yang semakin canggih.",
+        "D": "Dialog membuat kekhawatiran orang tua dapat ditampung sejak awal.",
+        "E": "Sebagian siswa lebih suka belajar dari buku cetak."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Paragraf (5) mengusulkan aturan dibuat bersama lewat dialog. A, B, dan D memperkuat usulan itu. C dan E tidak berkaitan dengan cara menyusun aturan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 4 — Haruskah Ponsel Dilarang di Kelas?\n\n(1) Beberapa sekolah mulai menerapkan aturan menitipkan ponsel di loker selama jam pelajaran. Kebijakan ini memicu perdebatan di kalangan siswa, guru, dan orang tua.\n\n(2) Pendukung larangan berpendapat bahwa ponsel adalah sumber gangguan terbesar di kelas. Notifikasi media sosial dan gim membuat perhatian siswa terpecah. Di sekolah yang telah menerapkan aturan itu, guru melaporkan suasana kelas lebih tenang dan diskusi lebih hidup. Menurut saya, ketenangan seperti itu jauh lebih berharga daripada kemudahan apa pun yang ditawarkan ponsel.\n\n(3) Di sisi lain, penentang larangan mengingatkan bahwa ponsel juga alat belajar. Siswa dapat mencari kamus daring, menonton video percobaan, atau mengerjakan kuis interaktif. Orang tua pun khawatir tidak dapat menghubungi anaknya dalam keadaan darurat.\n\n(4) Kedua pandangan itu sebenarnya tidak harus dipertentangkan. Masalah utamanya bukan pada benda itu, melainkan pada cara memakainya. Sekolah dapat menetapkan aturan yang jelas: ponsel disimpan selama pelajaran, tetapi boleh digunakan ketika guru memintanya untuk kegiatan belajar. Untuk keadaan darurat, orang tua dapat menghubungi sekolah melalui nomor resmi.\n\n(5) Aturan apa pun hanya akan berjalan jika dibuat bersama. Siswa yang dilibatkan dalam menyusun aturan cenderung lebih menaatinya daripada siswa yang hanya diberi perintah. Oleh karena itu, sebelum memutuskan, sekolah sebaiknya membuka ruang dialog dengan semua pihak.",
+      "teks": "Kata dipertentangkan pada paragraf (4) dapat diganti dengan kata ...",
+      "opsi": {
+        "A": "diperlawankan",
+        "B": "disamakan",
+        "C": "dipertimbangkan",
+        "D": "diperdebatkan secara terbuka",
+        "E": "dihubungkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dipertentangkan berarti dijadikan berlawanan atau berhadap-hadapan. Kata yang paling dekat maknanya adalah diperlawankan. 'Disamakan' justru antonimnya."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 5 — Kota yang Kehilangan Bayangan (cerpen)\n\nPada suatu pagi, warga Kota Sentosa bangun dan mendapati bayangan mereka hilang. Matahari bersinar seperti biasa, tetapi di bawah tiang listrik, pohon, dan manusia, tanah tetap terang benderang.\n\nMula-mula warga senang. Pedagang es berkata dagangannya laku karena orang-orang merasa lebih bersih tanpa \"noda hitam\" yang mengikuti mereka. Wali kota berpidato bahwa Sentosa kini menjadi kota paling terang di dunia.\n\nNamun, seminggu kemudian, keanehan mulai muncul. Anak-anak tidak bisa lagi bermain tebak bayangan. Tukang jam matahari di alun-alun kehilangan pekerjaan. Orang-orang juga sulit menakar waktu, karena tidak ada lagi bayangan yang memanjang ketika sore tiba. Banyak yang terlambat pulang dan tersesat di jalan yang biasa mereka lalui.\n\nHanya Nenek Sumi, penjual tikar di ujung pasar, yang tampak tenang. Setiap sore ia duduk di bawah pohon ketapang dan menggelar tikar, seolah masih ada keteduhan di sana.\n\n\"Nek, untuk apa menggelar tikar? Pohonnya sudah tidak punya bayangan,\" tanya seorang anak.\n\n\"Bayangan itu bukan milik pohon, Nak,\" jawab Nenek Sumi. \"Ia milik kita yang mau berteduh. Kalau kita lupa butuh teduh, ia pergi.\"\n\nAnak itu tidak mengerti, tetapi esok harinya ia membawa teman-temannya duduk di tikar Nenek Sumi. Mereka bercerita, tertawa, dan berbagi bekal. Ketika matahari condong ke barat, seorang anak berteriak. Di bawah kaki mereka, sehelai bayangan tipis perlahan muncul kembali.",
+      "teks": "Akibat hilangnya bayangan yang disebutkan dalam cerita adalah ...",
+      "opsi": {
+        "A": "warga sulit menakar waktu dan banyak yang tersesat",
+        "B": "matahari tidak lagi bersinar di Kota Sentosa",
+        "C": "Nenek Sumi berhenti berjualan tikar",
+        "D": "wali kota mengundurkan diri",
+        "E": "pedagang es kehilangan pembeli"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf ketiga menyebut orang sulit menakar waktu karena bayangan tidak memanjang pada sore hari, sehingga banyak yang terlambat pulang dan tersesat.",
+      "jebakan": "Opsi E berlawanan dengan teks, karena dagangan es justru laku."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Teks 5 — Kota yang Kehilangan Bayangan (cerpen)\n\nPada suatu pagi, warga Kota Sentosa bangun dan mendapati bayangan mereka hilang. Matahari bersinar seperti biasa, tetapi di bawah tiang listrik, pohon, dan manusia, tanah tetap terang benderang.\n\nMula-mula warga senang. Pedagang es berkata dagangannya laku karena orang-orang merasa lebih bersih tanpa \"noda hitam\" yang mengikuti mereka. Wali kota berpidato bahwa Sentosa kini menjadi kota paling terang di dunia.\n\nNamun, seminggu kemudian, keanehan mulai muncul. Anak-anak tidak bisa lagi bermain tebak bayangan. Tukang jam matahari di alun-alun kehilangan pekerjaan. Orang-orang juga sulit menakar waktu, karena tidak ada lagi bayangan yang memanjang ketika sore tiba. Banyak yang terlambat pulang dan tersesat di jalan yang biasa mereka lalui.\n\nHanya Nenek Sumi, penjual tikar di ujung pasar, yang tampak tenang. Setiap sore ia duduk di bawah pohon ketapang dan menggelar tikar, seolah masih ada keteduhan di sana.\n\n\"Nek, untuk apa menggelar tikar? Pohonnya sudah tidak punya bayangan,\" tanya seorang anak.\n\n\"Bayangan itu bukan milik pohon, Nak,\" jawab Nenek Sumi. \"Ia milik kita yang mau berteduh. Kalau kita lupa butuh teduh, ia pergi.\"\n\nAnak itu tidak mengerti, tetapi esok harinya ia membawa teman-temannya duduk di tikar Nenek Sumi. Mereka bercerita, tertawa, dan berbagi bekal. Ketika matahari condong ke barat, seorang anak berteriak. Di bawah kaki mereka, sehelai bayangan tipis perlahan muncul kembali.",
+      "teks": "Amanat yang paling sesuai dengan cerpen tersebut adalah ...",
+      "opsi": {
+        "A": "Kebersamaan dan kepedulian membuat kita kembali menemukan hal berharga yang sempat hilang.",
+        "B": "Kita harus selalu menuruti perkataan wali kota.",
+        "C": "Berjualan tikar lebih menguntungkan daripada berjualan es.",
+        "D": "Kota yang terang lebih baik daripada kota yang teduh.",
+        "E": "Anak-anak tidak perlu bermain di luar rumah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Bayangan muncul kembali ketika anak-anak duduk bersama, bercerita, dan berbagi bekal. Kata Nenek Sumi, bayangan pergi ketika orang lupa bahwa mereka butuh teduh. 'Teduh' di sini bermakna kebersamaan dan saling menaungi."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 5 — Kota yang Kehilangan Bayangan (cerpen)\n\nPada suatu pagi, warga Kota Sentosa bangun dan mendapati bayangan mereka hilang. Matahari bersinar seperti biasa, tetapi di bawah tiang listrik, pohon, dan manusia, tanah tetap terang benderang.\n\nMula-mula warga senang. Pedagang es berkata dagangannya laku karena orang-orang merasa lebih bersih tanpa \"noda hitam\" yang mengikuti mereka. Wali kota berpidato bahwa Sentosa kini menjadi kota paling terang di dunia.\n\nNamun, seminggu kemudian, keanehan mulai muncul. Anak-anak tidak bisa lagi bermain tebak bayangan. Tukang jam matahari di alun-alun kehilangan pekerjaan. Orang-orang juga sulit menakar waktu, karena tidak ada lagi bayangan yang memanjang ketika sore tiba. Banyak yang terlambat pulang dan tersesat di jalan yang biasa mereka lalui.\n\nHanya Nenek Sumi, penjual tikar di ujung pasar, yang tampak tenang. Setiap sore ia duduk di bawah pohon ketapang dan menggelar tikar, seolah masih ada keteduhan di sana.\n\n\"Nek, untuk apa menggelar tikar? Pohonnya sudah tidak punya bayangan,\" tanya seorang anak.\n\n\"Bayangan itu bukan milik pohon, Nak,\" jawab Nenek Sumi. \"Ia milik kita yang mau berteduh. Kalau kita lupa butuh teduh, ia pergi.\"\n\nAnak itu tidak mengerti, tetapi esok harinya ia membawa teman-temannya duduk di tikar Nenek Sumi. Mereka bercerita, tertawa, dan berbagi bekal. Ketika matahari condong ke barat, seorang anak berteriak. Di bawah kaki mereka, sehelai bayangan tipis perlahan muncul kembali.",
+      "teks": "Cerpen tersebut tergolong cerita absurd atau fantasi karena ...",
+      "opsi": {
+        "A": "peristiwa utamanya tidak mungkin terjadi di dunia nyata",
+        "B": "tokohnya terdiri atas anak-anak",
+        "C": "latarnya di sebuah kota",
+        "D": "menggunakan dialog antartokoh",
+        "E": "ceritanya berakhir bahagia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bayangan semua benda hilang padahal matahari tetap bersinar. Ini mustahil secara nyata dan menjadi ciri cerita absurd atau fantasi. Opsi lain dapat juga dimiliki cerita realis."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 5 — Kota yang Kehilangan Bayangan (cerpen)\n\nPada suatu pagi, warga Kota Sentosa bangun dan mendapati bayangan mereka hilang. Matahari bersinar seperti biasa, tetapi di bawah tiang listrik, pohon, dan manusia, tanah tetap terang benderang.\n\nMula-mula warga senang. Pedagang es berkata dagangannya laku karena orang-orang merasa lebih bersih tanpa \"noda hitam\" yang mengikuti mereka. Wali kota berpidato bahwa Sentosa kini menjadi kota paling terang di dunia.\n\nNamun, seminggu kemudian, keanehan mulai muncul. Anak-anak tidak bisa lagi bermain tebak bayangan. Tukang jam matahari di alun-alun kehilangan pekerjaan. Orang-orang juga sulit menakar waktu, karena tidak ada lagi bayangan yang memanjang ketika sore tiba. Banyak yang terlambat pulang dan tersesat di jalan yang biasa mereka lalui.\n\nHanya Nenek Sumi, penjual tikar di ujung pasar, yang tampak tenang. Setiap sore ia duduk di bawah pohon ketapang dan menggelar tikar, seolah masih ada keteduhan di sana.\n\n\"Nek, untuk apa menggelar tikar? Pohonnya sudah tidak punya bayangan,\" tanya seorang anak.\n\n\"Bayangan itu bukan milik pohon, Nak,\" jawab Nenek Sumi. \"Ia milik kita yang mau berteduh. Kalau kita lupa butuh teduh, ia pergi.\"\n\nAnak itu tidak mengerti, tetapi esok harinya ia membawa teman-temannya duduk di tikar Nenek Sumi. Mereka bercerita, tertawa, dan berbagi bekal. Ketika matahari condong ke barat, seorang anak berteriak. Di bawah kaki mereka, sehelai bayangan tipis perlahan muncul kembali.",
+      "teks": "Sikap Nenek Sumi yang tetap menggelar tikar di bawah pohon menunjukkan bahwa ia ...",
+      "opsi": {
+        "A": "yakin pada nilai berteduh bersama meskipun orang lain menganggapnya sia-sia",
+        "B": "tidak tahu bahwa bayangan telah hilang",
+        "C": "ingin menyaingi pedagang es",
+        "D": "sedang menunggu wali kota datang",
+        "E": "lupa membawa pulang dagangannya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Nenek Sumi kepada anak itu menunjukkan ia sadar bayangan hilang. Ia tetap menggelar tikar karena percaya pada makna berteduh bersama."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 5 — Kota yang Kehilangan Bayangan (cerpen)\n\nPada suatu pagi, warga Kota Sentosa bangun dan mendapati bayangan mereka hilang. Matahari bersinar seperti biasa, tetapi di bawah tiang listrik, pohon, dan manusia, tanah tetap terang benderang.\n\nMula-mula warga senang. Pedagang es berkata dagangannya laku karena orang-orang merasa lebih bersih tanpa \"noda hitam\" yang mengikuti mereka. Wali kota berpidato bahwa Sentosa kini menjadi kota paling terang di dunia.\n\nNamun, seminggu kemudian, keanehan mulai muncul. Anak-anak tidak bisa lagi bermain tebak bayangan. Tukang jam matahari di alun-alun kehilangan pekerjaan. Orang-orang juga sulit menakar waktu, karena tidak ada lagi bayangan yang memanjang ketika sore tiba. Banyak yang terlambat pulang dan tersesat di jalan yang biasa mereka lalui.\n\nHanya Nenek Sumi, penjual tikar di ujung pasar, yang tampak tenang. Setiap sore ia duduk di bawah pohon ketapang dan menggelar tikar, seolah masih ada keteduhan di sana.\n\n\"Nek, untuk apa menggelar tikar? Pohonnya sudah tidak punya bayangan,\" tanya seorang anak.\n\n\"Bayangan itu bukan milik pohon, Nak,\" jawab Nenek Sumi. \"Ia milik kita yang mau berteduh. Kalau kita lupa butuh teduh, ia pergi.\"\n\nAnak itu tidak mengerti, tetapi esok harinya ia membawa teman-temannya duduk di tikar Nenek Sumi. Mereka bercerita, tertawa, dan berbagi bekal. Ketika matahari condong ke barat, seorang anak berteriak. Di bawah kaki mereka, sehelai bayangan tipis perlahan muncul kembali.",
+      "tipe": "benar-salah",
+      "label": [
+        "Benar",
+        "Salah"
+      ],
+      "teks": "Tentukan benar atau salah setiap pernyataan tentang unsur cerpen berikut.",
+      "pernyataan": [
+        {
+          "teks": "Konflik cerita bermula ketika bayangan seluruh kota hilang.",
+          "benar": true
+        },
+        {
+          "teks": "Sudut pandang cerita adalah orang pertama karena memakai kata 'aku'.",
+          "benar": false
+        },
+        {
+          "teks": "Pidato wali kota menunjukkan bahwa awalnya hilangnya bayangan dianggap kebanggaan.",
+          "benar": true
+        },
+        {
+          "teks": "Penyelesaian cerita terjadi karena wali kota mengeluarkan peraturan baru.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Pernyataan 1 benar. Pernyataan 2 salah, karena cerita memakai sudut pandang orang ketiga (tidak ada 'aku'). Pernyataan 3 benar, karena wali kota membanggakan kota paling terang. Pernyataan 4 salah, karena bayangan kembali saat anak-anak berkumpul di tikar Nenek Sumi."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 6 — Bank Sampah: Menabung dari Barang Bekas\n\n(1) Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah, seperti plastik, kertas, dan logam. Sampah itu ditimbang, dicatat dalam buku tabungan, lalu dihargai dengan sejumlah uang sesuai jenis dan beratnya. Uang tersebut dapat diambil sewaktu-waktu atau dikumpulkan untuk keperluan tertentu, misalnya membayar iuran sekolah.\n\n(2) Cara kerjanya sederhana. Pertama, warga memilah sampah di rumah berdasarkan jenisnya. Kedua, sampah yang sudah bersih dan kering dibawa ke bank sampah pada jadwal yang ditentukan. Ketiga, petugas menimbang dan mencatat nilai setoran. Keempat, pengelola menjual sampah yang terkumpul kepada pengepul atau industri daur ulang.\n\n(3) Keberadaan bank sampah membawa beberapa keuntungan. Volume sampah yang dikirim ke tempat pembuangan akhir berkurang. Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil. Yang tidak kalah penting, kebiasaan memilah sampah tumbuh sejak dari rumah.\n\n(4) Meskipun demikian, banyak bank sampah berhenti beroperasi setelah beberapa bulan. Penyebabnya beragam, antara lain harga jual sampah yang naik turun, pengelola yang bekerja tanpa imbalan, dan warga yang kehilangan minat. Bank sampah yang bertahan lama biasanya bekerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga memiliki pembeli tetap dan dukungan biaya operasional.",
+      "teks": "Langkah yang dilakukan setelah warga memilah sampah di rumah adalah ...",
+      "opsi": {
+        "A": "membawa sampah yang bersih dan kering ke bank sampah sesuai jadwal",
+        "B": "menjual sampah langsung ke industri daur ulang",
+        "C": "menimbang sampah sendiri di rumah",
+        "D": "mengambil uang tabungan di bank sampah",
+        "E": "membuang sampah ke tempat pembuangan akhir"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (2) menyebut urutan: memilah di rumah → membawa sampah bersih dan kering ke bank sampah sesuai jadwal → ditimbang dan dicatat → dijual oleh pengelola."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 6 — Bank Sampah: Menabung dari Barang Bekas\n\n(1) Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah, seperti plastik, kertas, dan logam. Sampah itu ditimbang, dicatat dalam buku tabungan, lalu dihargai dengan sejumlah uang sesuai jenis dan beratnya. Uang tersebut dapat diambil sewaktu-waktu atau dikumpulkan untuk keperluan tertentu, misalnya membayar iuran sekolah.\n\n(2) Cara kerjanya sederhana. Pertama, warga memilah sampah di rumah berdasarkan jenisnya. Kedua, sampah yang sudah bersih dan kering dibawa ke bank sampah pada jadwal yang ditentukan. Ketiga, petugas menimbang dan mencatat nilai setoran. Keempat, pengelola menjual sampah yang terkumpul kepada pengepul atau industri daur ulang.\n\n(3) Keberadaan bank sampah membawa beberapa keuntungan. Volume sampah yang dikirim ke tempat pembuangan akhir berkurang. Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil. Yang tidak kalah penting, kebiasaan memilah sampah tumbuh sejak dari rumah.\n\n(4) Meskipun demikian, banyak bank sampah berhenti beroperasi setelah beberapa bulan. Penyebabnya beragam, antara lain harga jual sampah yang naik turun, pengelola yang bekerja tanpa imbalan, dan warga yang kehilangan minat. Bank sampah yang bertahan lama biasanya bekerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga memiliki pembeli tetap dan dukungan biaya operasional.",
+      "teks": "Hubungan isi paragraf (3) dan paragraf (4) adalah ...",
+      "opsi": {
+        "A": "paragraf (3) berisi keuntungan, paragraf (4) berisi kendala yang dihadapi",
+        "B": "paragraf (4) mengulang isi paragraf (3) dengan kata lain",
+        "C": "paragraf (3) berisi sebab, paragraf (4) berisi langkah kerja",
+        "D": "paragraf (4) berisi contoh dari paragraf (3)",
+        "E": "keduanya berisi pengertian bank sampah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (3) menjelaskan keuntungan bank sampah. Paragraf (4) dibuka dengan konjungsi 'meskipun demikian', yang menandai pertentangan, lalu memaparkan kendala yang membuat bank sampah berhenti beroperasi."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 6 — Bank Sampah: Menabung dari Barang Bekas\n\n(1) Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah, seperti plastik, kertas, dan logam. Sampah itu ditimbang, dicatat dalam buku tabungan, lalu dihargai dengan sejumlah uang sesuai jenis dan beratnya. Uang tersebut dapat diambil sewaktu-waktu atau dikumpulkan untuk keperluan tertentu, misalnya membayar iuran sekolah.\n\n(2) Cara kerjanya sederhana. Pertama, warga memilah sampah di rumah berdasarkan jenisnya. Kedua, sampah yang sudah bersih dan kering dibawa ke bank sampah pada jadwal yang ditentukan. Ketiga, petugas menimbang dan mencatat nilai setoran. Keempat, pengelola menjual sampah yang terkumpul kepada pengepul atau industri daur ulang.\n\n(3) Keberadaan bank sampah membawa beberapa keuntungan. Volume sampah yang dikirim ke tempat pembuangan akhir berkurang. Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil. Yang tidak kalah penting, kebiasaan memilah sampah tumbuh sejak dari rumah.\n\n(4) Meskipun demikian, banyak bank sampah berhenti beroperasi setelah beberapa bulan. Penyebabnya beragam, antara lain harga jual sampah yang naik turun, pengelola yang bekerja tanpa imbalan, dan warga yang kehilangan minat. Bank sampah yang bertahan lama biasanya bekerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga memiliki pembeli tetap dan dukungan biaya operasional.",
+      "tipe": "majemuk",
+      "teks": "Faktor yang membuat bank sampah dapat bertahan lama menurut teks adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "memiliki pembeli sampah yang tetap",
+        "B": "mendapat dukungan biaya operasional",
+        "C": "bekerja sama dengan pemerintah desa, sekolah, atau perusahaan",
+        "D": "harga sampah yang selalu naik",
+        "E": "pengelola bekerja tanpa imbalan"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "Kalimat terakhir paragraf (4) menyebut kerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga punya pembeli tetap dan dukungan biaya operasional. D keliru, karena harga disebut naik turun. E justru menjadi penyebab berhenti."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 6 — Bank Sampah: Menabung dari Barang Bekas\n\n(1) Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah, seperti plastik, kertas, dan logam. Sampah itu ditimbang, dicatat dalam buku tabungan, lalu dihargai dengan sejumlah uang sesuai jenis dan beratnya. Uang tersebut dapat diambil sewaktu-waktu atau dikumpulkan untuk keperluan tertentu, misalnya membayar iuran sekolah.\n\n(2) Cara kerjanya sederhana. Pertama, warga memilah sampah di rumah berdasarkan jenisnya. Kedua, sampah yang sudah bersih dan kering dibawa ke bank sampah pada jadwal yang ditentukan. Ketiga, petugas menimbang dan mencatat nilai setoran. Keempat, pengelola menjual sampah yang terkumpul kepada pengepul atau industri daur ulang.\n\n(3) Keberadaan bank sampah membawa beberapa keuntungan. Volume sampah yang dikirim ke tempat pembuangan akhir berkurang. Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil. Yang tidak kalah penting, kebiasaan memilah sampah tumbuh sejak dari rumah.\n\n(4) Meskipun demikian, banyak bank sampah berhenti beroperasi setelah beberapa bulan. Penyebabnya beragam, antara lain harga jual sampah yang naik turun, pengelola yang bekerja tanpa imbalan, dan warga yang kehilangan minat. Bank sampah yang bertahan lama biasanya bekerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga memiliki pembeli tetap dan dukungan biaya operasional.",
+      "teks": "Kalimat yang menunjukkan penulis tetap bersikap seimbang dalam menilai manfaat ekonomi bank sampah adalah ...",
+      "opsi": {
+        "A": "Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil.",
+        "B": "Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah.",
+        "C": "Cara kerjanya sederhana.",
+        "D": "Petugas menimbang dan mencatat nilai setoran.",
+        "E": "Uang tersebut dapat diambil sewaktu-waktu."
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis menyebut manfaat (penghasilan tambahan) sekaligus batasannya (jumlahnya kecil), sehingga penilaiannya tidak berlebihan. Kalimat lain hanya berisi informasi."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 6 — Bank Sampah: Menabung dari Barang Bekas\n\n(1) Bank sampah adalah tempat warga menyetorkan sampah yang sudah dipilah, seperti plastik, kertas, dan logam. Sampah itu ditimbang, dicatat dalam buku tabungan, lalu dihargai dengan sejumlah uang sesuai jenis dan beratnya. Uang tersebut dapat diambil sewaktu-waktu atau dikumpulkan untuk keperluan tertentu, misalnya membayar iuran sekolah.\n\n(2) Cara kerjanya sederhana. Pertama, warga memilah sampah di rumah berdasarkan jenisnya. Kedua, sampah yang sudah bersih dan kering dibawa ke bank sampah pada jadwal yang ditentukan. Ketiga, petugas menimbang dan mencatat nilai setoran. Keempat, pengelola menjual sampah yang terkumpul kepada pengepul atau industri daur ulang.\n\n(3) Keberadaan bank sampah membawa beberapa keuntungan. Volume sampah yang dikirim ke tempat pembuangan akhir berkurang. Warga memperoleh penghasilan tambahan, meskipun jumlahnya kecil. Yang tidak kalah penting, kebiasaan memilah sampah tumbuh sejak dari rumah.\n\n(4) Meskipun demikian, banyak bank sampah berhenti beroperasi setelah beberapa bulan. Penyebabnya beragam, antara lain harga jual sampah yang naik turun, pengelola yang bekerja tanpa imbalan, dan warga yang kehilangan minat. Bank sampah yang bertahan lama biasanya bekerja sama dengan pemerintah desa, sekolah, atau perusahaan sehingga memiliki pembeli tetap dan dukungan biaya operasional.",
+      "teks": "Sekolahmu ingin mendirikan bank sampah. Berdasarkan teks, saran yang paling tepat agar bank sampah itu tidak cepat berhenti adalah ...",
+      "opsi": {
+        "A": "menjalin kerja sama dengan pengepul tetap dan menyiapkan dukungan bagi pengelola",
+        "B": "menerima semua sampah tanpa perlu dipilah",
+        "C": "membuka bank sampah hanya saat ada lomba kebersihan",
+        "D": "menetapkan harga sampah yang tinggi tanpa melihat harga pasar",
+        "E": "mewajibkan guru menjadi pengelola tanpa imbalan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menyebut penyebab berhenti adalah harga naik turun, pengelola tanpa imbalan, dan warga kehilangan minat. Saran A menjawab dua penyebab sekaligus. B bertentangan dengan cara kerja, C bersifat seremonial, D tidak realistis, dan E mengulangi penyebab kegagalan."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
