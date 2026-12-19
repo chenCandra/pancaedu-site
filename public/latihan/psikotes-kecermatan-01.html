@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psikotes: Tes Kecermatan — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "psikotes-kecermatan-01",
+  "judul": "Psikotes: Tes Kecermatan — Part 1",
+  "kategori": "Psikotes",
+  "deskripsi": "Simulasi tes kecermatan seperti CAT psikologi Polri: cari karakter yang hilang secepat dan seteliti mungkin, 10 kolom × 60 detik.",
+  "ikon": "⚡",
+  "warna": "oranye",
+  "jumlahSoal": 10,
+  "satuanSoal": "kolom",
+  "waktuMenit": 10,
+  "untuk": "Calon Polri, TNI & taruna",
+  "sorotan": [
+    "Angka",
+    "Huruf",
+    "Simbol",
+    "Kecepatan · ketelitian · ketahanan"
+  ]
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="/latihan/mesin.js"></script>
+  <script src="/latihan/kecermatan.js"></script>
+  <script>
+    // Jumlah kolom & waktu per kolom di tes asli ditentukan panitia;
+    // 10 kolom x 60 detik adalah format simulasi yang umum dipakai.
+    TesKecermatan.mulai({
+      id: "psikotes-kecermatan-01",
+      judul: "Psikotes: Tes Kecermatan — Part 1",
+      kategori: "Psikotes",
+      deskripsi: "Simulasi tes kecermatan seperti CAT psikologi Polri: cari karakter yang hilang secepat dan seteliti mungkin, 10 kolom × 60 detik.",
+      jumlahKolom: 10,
+      detikPerKolom: 60
+    });
+  </script>
+</body>
+</html>
