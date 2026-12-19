@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TOEFL ITP: Structure & Written Expression — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "toefl-structure-01",
+  "judul": "Simulasi TOEFL ITP: Structure & Written Expression — Part 1",
+  "kategori": "Simulasi TOEFL ITP",
+  "deskripsi": "Simulasi Section 2 TOEFL ITP Level 1: 40 soal dalam 25 menit. Soal 1–15 melengkapi kalimat, soal 16–40 mencari bagian kalimat yang salah.",
+  "ikon": "🗣️",
+  "warna": "ungu",
+  "waktuMenit": 25,
+  "untuk": "Persiapan seleksi & beasiswa",
+  "sorotan": [
+    "Structure 15 soal",
+    "Written Expression 25 soal",
+    "Pembahasan grammar"
+  ],
+  "jumlahSoal": 40
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format: TOEFL ITP Level 1, Section 2 (ets.org). Soal disusun sendiri, bukan salinan soal ETS.
+    window.DATA_LATIHAN = {
+  "id": "toefl-structure-01",
+  "judul": "Simulasi TOEFL ITP: Structure & Written Expression — Part 1",
+  "kategori": "Simulasi TOEFL ITP",
+  "deskripsi": "Simulasi Section 2 TOEFL ITP Level 1: 40 soal dalam 25 menit. Soal 1–15 melengkapi kalimat, soal 16–40 mencari bagian kalimat yang salah.",
+  "waktuMenit": 25,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–D",
+  "keteranganMulai": [
+    "Sama seperti Section 2 TOEFL ITP Level 1: 40 soal, 25 menit (± 37 detik per soal).",
+    "Soal 1–15 (Structure): pilih kata atau frasa yang paling tepat untuk mengisi bagian kosong.",
+    "Soal 16–40 (Written Expression): empat bagian kalimat diberi garis bawah dan huruf A–D. Pilih bagian yang SALAH.",
+    "Hasil ditampilkan sebagai jumlah benar. Skor resmi TOEFL (31–68 untuk bagian ini) dihitung ETS dengan tabel konversi yang tidak dipublikasikan, jadi di sini tidak ditebak."
+  ],
+  "soal": [
+    {
+      "topik": "Structure: Reduced Clause",
+      "tingkat": "sedang",
+      "teks": "______ the most abundant element in the universe, hydrogen is also the simplest.",
+      "opsi": {
+        "A": "As",
+        "B": "It is",
+        "C": "That is",
+        "D": "Which is"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat utama sudah lengkap (hydrogen is also the simplest), sehingga bagian depan harus berupa frasa keterangan, bukan klausa lengkap. \"As the most abundant element\" = \"sebagai unsur paling melimpah\". \"It is\" membuat dua klausa tanpa kata sambung, sedangkan \"That is\" dan \"Which is\" tidak bisa membuka kalimat seperti ini."
+    },
+    {
+      "topik": "Structure: Missing Verb",
+      "tingkat": "sedang",
+      "teks": "The Amazon rainforest ______ more than half of the world's remaining tropical forests.",
+      "opsi": {
+        "A": "contains",
+        "B": "containing",
+        "C": "it contains",
+        "D": "to contain"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat sudah punya subjek (The Amazon rainforest) tetapi belum punya kata kerja utama. Yang dibutuhkan adalah verb finite tunggal: contains. \"Containing\" dan \"to contain\" bukan kata kerja utama, sedangkan \"it contains\" mengulang subjek."
+    },
+    {
+      "topik": "Structure: Inversion",
+      "tingkat": "sedang",
+      "teks": "Not until the invention of the telescope ______ the moons of Jupiter.",
+      "opsi": {
+        "A": "could astronomers see",
+        "B": "astronomers could see",
+        "C": "astronomers seeing",
+        "D": "seen by astronomers"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat yang diawali ungkapan negatif seperti \"Not until\", \"Never\", atau \"Only rarely\" memakai inversi: kata kerja bantu diletakkan sebelum subjek (could astronomers see)."
+    },
+    {
+      "topik": "Structure: Adjective Clause",
+      "tingkat": "sedang",
+      "teks": "Coral reefs, ______ cover less than one percent of the ocean floor, support about a quarter of all marine species.",
+      "opsi": {
+        "A": "which",
+        "B": "they",
+        "C": "what",
+        "D": "where"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bagian di antara koma adalah klausa sifat yang menerangkan \"coral reefs\" dan membutuhkan kata ganti relatif sebagai subjek: which. \"They\" membentuk dua klausa tanpa penghubung, \"what\" bukan kata ganti relatif untuk benda yang sudah disebut, dan \"where\" menyatakan tempat."
+    },
+    {
+      "topik": "Structure: Comparison",
+      "tingkat": "sedang",
+      "teks": "The more carefully a scientist records data, ______.",
+      "opsi": {
+        "A": "the more reliable the results are",
+        "B": "the results are more reliable",
+        "C": "more reliable are the results",
+        "D": "results more reliable"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola perbandingan ganda: The + comparative + S + V, the + comparative + S + V. Bagian kedua harus mengikuti pola yang sama: the more reliable the results are."
+    },
+    {
+      "topik": "Structure: Reduced Clause",
+      "tingkat": "sedang",
+      "teks": "______ in 1945, the United Nations was created to maintain international peace.",
+      "opsi": {
+        "A": "Founded",
+        "B": "It was founded",
+        "C": "Founding",
+        "D": "To found"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bentuk lengkapnya \"Having been founded in 1945\" atau \"After it was founded in 1945\". Karena PBB didirikan (pasif), dipakai past participle: Founded. \"Founding\" bermakna aktif (PBB yang mendirikan), sedangkan \"It was founded\" membentuk dua klausa tanpa penghubung."
+    },
+    {
+      "topik": "Structure: Conjunction",
+      "tingkat": "sedang",
+      "teks": "Bamboo grows so quickly ______ some species can increase in height by nearly a meter a day.",
+      "opsi": {
+        "A": "that",
+        "B": "because",
+        "C": "than",
+        "D": "as"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola so + adjektiva/adverbia + that menyatakan akibat: \"so quickly that ...\" = begitu cepat sehingga ..."
+    },
+    {
+      "topik": "Structure: Subjunctive",
+      "tingkat": "sedang",
+      "teks": "The committee recommended that every applicant ______ an interview.",
+      "opsi": {
+        "A": "attend",
+        "B": "attends",
+        "C": "attended",
+        "D": "attending"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah kata kerja seperti recommend, suggest, insist, dan require yang diikuti that, kata kerja memakai bentuk dasar (subjunctive), tanpa -s walaupun subjeknya tunggal: every applicant attend."
+    },
+    {
+      "topik": "Structure: Reduced Clause",
+      "tingkat": "sedang",
+      "teks": "Mauna Kea is taller than Mount Everest ______ from its base on the ocean floor.",
+      "opsi": {
+        "A": "when measured",
+        "B": "when measuring",
+        "C": "it measures",
+        "D": "measure"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gunung itu diukur (pasif), sehingga bentuk yang tepat adalah \"when (it is) measured\". \"When measuring\" berarti gunung itu yang melakukan pengukuran."
+    },
+    {
+      "topik": "Structure: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "Neither the teacher nor the students ______ aware of the schedule change.",
+      "opsi": {
+        "A": "were",
+        "B": "was",
+        "C": "has been",
+        "D": "being"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pada pola neither ... nor ..., kata kerja mengikuti subjek yang paling dekat. Subjek terdekat adalah \"the students\" (jamak), sehingga dipakai were."
+    },
+    {
+      "topik": "Structure: Conjunction",
+      "tingkat": "sedang",
+      "teks": "______ a common cold is caused by a virus, antibiotics are not effective against it.",
+      "opsi": {
+        "A": "Since",
+        "B": "Because of",
+        "C": "Despite",
+        "D": "Due to"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bagian yang kosong diikuti klausa lengkap (a common cold is caused by a virus), sehingga dibutuhkan konjungsi: Since (karena). \"Because of\" dan \"Due to\" harus diikuti frasa benda, dan \"Despite\" bermakna pertentangan."
+    },
+    {
+      "topik": "Structure: Gerund",
+      "tingkat": "sedang",
+      "teks": "Honeybees communicate the location of food ______ a series of movements known as the waggle dance.",
+      "opsi": {
+        "A": "by performing",
+        "B": "performed",
+        "C": "to perform them",
+        "D": "they perform"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah preposisi \"by\" (dengan cara) dipakai gerund: by performing. Polanya: melakukan sesuatu by + V-ing."
+    },
+    {
+      "topik": "Structure: Cleft Sentence",
+      "tingkat": "sedang",
+      "teks": "It was in 1928 ______ Alexander Fleming discovered penicillin.",
+      "opsi": {
+        "A": "that",
+        "B": "when that",
+        "C": "which",
+        "D": "since"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat penegasan (cleft sentence) berpola It was + keterangan + that + klausa. Dalam pola ini, kata \"that\" tetap dipakai walaupun yang ditegaskan adalah waktu."
+    },
+    {
+      "topik": "Structure: Inversion",
+      "tingkat": "sedang",
+      "teks": "Only rarely ______ in the deserts of North Africa.",
+      "opsi": {
+        "A": "does snow fall",
+        "B": "snow falls",
+        "C": "snow does fall",
+        "D": "falling snow"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Only rarely\" di awal kalimat menuntut inversi: kata kerja bantu (does) diletakkan sebelum subjek (snow), lalu diikuti kata kerja dasar (fall)."
+    },
+    {
+      "topik": "Structure: Reduced Clause",
+      "tingkat": "sedang",
+      "teks": "The Great Wall of China, ______ over many centuries, stretches for thousands of kilometers.",
+      "opsi": {
+        "A": "built",
+        "B": "was built",
+        "C": "which built",
+        "D": "it was built"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bagian di antara koma adalah klausa sifat yang diringkas dari \"which was built\". Bentuk ringkasnya past participle: built. \"Which built\" bermakna aktif (tembok yang membangun), dan \"was built\" membuat dua kata kerja utama."
+    },
+    {
+      "topik": "Written Expression: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "The {A|first} successful airplane flight {B|were} made by the Wright brothers {C|in} 1903 {D|near} Kitty Hawk.",
+      "opsi": {
+        "A": "first",
+        "B": "were",
+        "C": "in",
+        "D": "near"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Subjeknya \"flight\" (tunggal), sehingga kata kerjanya \"was\", bukan \"were\"."
+    },
+    {
+      "topik": "Written Expression: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "Many {A|species} of birds {B|migrates} thousands of kilometers {C|each} year {D|to find} food.",
+      "opsi": {
+        "A": "species",
+        "B": "migrates",
+        "C": "each",
+        "D": "to find"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Subjeknya \"many species\" (jamak), sehingga kata kerja tidak memakai -s: migrate. Kata \"species\" bentuknya sama untuk tunggal dan jamak; di sini jamak karena didahului \"many\"."
+    },
+    {
+      "topik": "Written Expression: Verb Form",
+      "tingkat": "sedang",
+      "teks": "Photosynthesis is the process {A|by which} green plants {B|use} sunlight {C|to producing} {D|their own} food.",
+      "opsi": {
+        "A": "by which",
+        "B": "use",
+        "C": "to producing",
+        "D": "their own"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "To-infinitive selalu diikuti kata kerja bentuk dasar: to produce, bukan to producing."
+    },
+    {
+      "topik": "Written Expression: Singular/Plural",
+      "tingkat": "sedang",
+      "teks": "{A|Although} the cheetah is the {B|fastest} land animal, it can only {C|maintain} its top speed for {D|a short distances}.",
+      "opsi": {
+        "A": "Although",
+        "B": "fastest",
+        "C": "maintain",
+        "D": "a short distances"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Artikel \"a\" hanya untuk benda tunggal. Yang benar: \"a short distance\" atau \"short distances\"."
+    },
+    {
+      "topik": "Written Expression: Verb Form",
+      "tingkat": "sedang",
+      "teks": "The human brain contains {A|approximately} 86 billion neurons, {B|each} of {C|them} {D|connect} to thousands of others.",
+      "opsi": {
+        "A": "approximately",
+        "B": "each",
+        "C": "them",
+        "D": "connect"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Bagian \"each of them ...\" adalah frasa keterangan tanpa kata kerja utama, sehingga dipakai participle: \"each of them connected to thousands of others\". Jika ingin memakai kata kerja finite, polanya \"each of which is connected\"."
+    },
+    {
+      "topik": "Written Expression: Word Form",
+      "tingkat": "sedang",
+      "teks": "Volcanic eruptions can {A|be} {B|extremely} {C|harmful} and {D|danger} to nearby communities.",
+      "opsi": {
+        "A": "be",
+        "B": "extremely",
+        "C": "harmful",
+        "D": "danger"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Setelah linking verb \"be\" dan sejajar dengan adjektiva \"harmful\", dibutuhkan adjektiva: dangerous. \"Danger\" adalah nomina."
+    },
+    {
+      "topik": "Written Expression: Verb Form",
+      "tingkat": "sedang",
+      "teks": "Thomas Edison, {A|who} invented the phonograph, {B|also} {C|developing} a practical {D|electric} light bulb.",
+      "opsi": {
+        "A": "who",
+        "B": "also",
+        "C": "developing",
+        "D": "electric"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "Kalimat ini belum punya kata kerja utama untuk subjek \"Thomas Edison\". Yang dibutuhkan bentuk lampau finite: developed."
+    },
+    {
+      "topik": "Written Expression: Singular/Plural",
+      "tingkat": "sedang",
+      "teks": "The Pacific Ocean is {A|larger} {B|than} {C|all of} the {D|continent} combined.",
+      "opsi": {
+        "A": "larger",
+        "B": "than",
+        "C": "all of",
+        "D": "continent"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "\"All of the ...\" diikuti benda jamak karena ada lebih dari satu benua: continents."
+    },
+    {
+      "topik": "Written Expression: Preposition",
+      "tingkat": "sedang",
+      "teks": "{A|Despite of} the heavy rain, the volunteers {B|continued} {C|to distribute} supplies {D|throughout} the night.",
+      "opsi": {
+        "A": "Despite of",
+        "B": "continued",
+        "C": "to distribute",
+        "D": "throughout"
+      },
+      "jawaban": "A",
+      "opsiTetap": true,
+      "pembahasan": "\"Despite\" langsung diikuti nomina tanpa \"of\". Pilihannya \"despite the heavy rain\" atau \"in spite of the heavy rain\"."
+    },
+    {
+      "topik": "Written Expression: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "Each of the students {A|in} the class {B|have} {C|submitted} {D|a} research paper.",
+      "opsi": {
+        "A": "in",
+        "B": "have",
+        "C": "submitted",
+        "D": "a"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Subjek \"each of ...\" selalu tunggal, sehingga kata kerjanya \"has submitted\"."
+    },
+    {
+      "topik": "Written Expression: Word Form",
+      "tingkat": "sedang",
+      "teks": "Bats are the only mammals {A|capable} {B|of} {C|true} {D|flies}.",
+      "opsi": {
+        "A": "capable",
+        "B": "of",
+        "C": "true",
+        "D": "flies"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Setelah preposisi \"of\" dan adjektiva \"true\" dibutuhkan nomina: flight (kemampuan terbang). \"Flies\" adalah kata kerja atau nama serangga."
+    },
+    {
+      "topik": "Written Expression: Parallelism",
+      "tingkat": "sedang",
+      "teks": "The museum's collection {A|includes} paintings, sculptures, and {B|it has} {C|ancient} {D|manuscripts}.",
+      "opsi": {
+        "A": "includes",
+        "B": "it has",
+        "C": "ancient",
+        "D": "manuscripts"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Daftar setelah \"includes\" harus sejajar, yaitu nomina semua: paintings, sculptures, and ancient manuscripts. Tambahan \"it has\" merusak kesejajaran."
+    },
+    {
+      "topik": "Written Expression: Comparison",
+      "tingkat": "sedang",
+      "teks": "Water {A|boils} at a {B|lower} temperature at high altitudes {C|because} the air pressure is {D|more low}.",
+      "opsi": {
+        "A": "boils",
+        "B": "lower",
+        "C": "because",
+        "D": "more low"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Adjektiva satu suku kata membentuk komparatif dengan -er: lower, bukan \"more low\"."
+    },
+    {
+      "topik": "Written Expression: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "{A|Most} of the information {B|were} collected {C|by} researchers {D|over} a period of ten years.",
+      "opsi": {
+        "A": "Most",
+        "B": "were",
+        "C": "by",
+        "D": "over"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "\"Information\" adalah nomina tak terhitung (uncountable), sehingga \"most of the information\" diikuti kata kerja tunggal: was."
+    },
+    {
+      "topik": "Written Expression: Singular/Plural",
+      "tingkat": "sedang",
+      "teks": "The deer {A|is} {B|a} herbivore that feeds {C|mainly} on {D|grasses and leaf}.",
+      "opsi": {
+        "A": "is",
+        "B": "a",
+        "C": "mainly",
+        "D": "grasses and leaf"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "\"Leaf\" harus jamak supaya sejajar dengan \"grasses\" dan bermakna umum: grasses and leaves."
+    },
+    {
+      "topik": "Written Expression: Verb Tense",
+      "tingkat": "sedang",
+      "teks": "Scientists believe {A|that} the dinosaurs {B|become} extinct {C|approximately} 66 million years {D|ago}.",
+      "opsi": {
+        "A": "that",
+        "B": "become",
+        "C": "approximately",
+        "D": "ago"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Keterangan waktu \"66 million years ago\" menuntut past tense: became."
+    },
+    {
+      "topik": "Written Expression: Comparison",
+      "tingkat": "sedang",
+      "teks": "The {A|invention} of the printing press made books {B|much} {C|more cheaper} and {D|more widely} available.",
+      "opsi": {
+        "A": "invention",
+        "B": "much",
+        "C": "more cheaper",
+        "D": "more widely"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "\"Cheaper\" sudah bentuk komparatif, sehingga tidak boleh ditambah \"more\". Yang benar: much cheaper."
+    },
+    {
+      "topik": "Written Expression: Inversion",
+      "tingkat": "sedang",
+      "teks": "{A|Rarely} {B|scientists have} observed this species {C|in} {D|its} natural habitat.",
+      "opsi": {
+        "A": "Rarely",
+        "B": "scientists have",
+        "C": "in",
+        "D": "its"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kata keterangan negatif \"Rarely\" di awal kalimat menuntut inversi: Rarely have scientists observed ..."
+    },
+    {
+      "topik": "Written Expression: Verb Form",
+      "tingkat": "sedang",
+      "teks": "Glaciers {A|are formed} {B|when} snow accumulates {C|faster} than it {D|melting}.",
+      "opsi": {
+        "A": "are formed",
+        "B": "when",
+        "C": "faster",
+        "D": "melting"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Setelah \"than it\" dibutuhkan kata kerja finite yang sejajar dengan \"accumulates\": melts."
+    },
+    {
+      "topik": "Written Expression: Pronoun",
+      "tingkat": "sedang",
+      "teks": "Mahatma Gandhi {A|was known} for {B|its} {C|commitment} to {D|non-violent} resistance.",
+      "opsi": {
+        "A": "was known",
+        "B": "its",
+        "C": "commitment",
+        "D": "non-violent"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kata ganti untuk orang (Gandhi, laki-laki) adalah \"his\", bukan \"its\"."
+    },
+    {
+      "topik": "Written Expression: Word Choice",
+      "tingkat": "sedang",
+      "teks": "The {A|amount} of students {B|enrolled} in online courses {C|has increased} {D|dramatically}.",
+      "opsi": {
+        "A": "amount",
+        "B": "enrolled",
+        "C": "has increased",
+        "D": "dramatically"
+      },
+      "jawaban": "A",
+      "opsiTetap": true,
+      "pembahasan": "\"Amount\" dipakai untuk nomina tak terhitung. \"Students\" bisa dihitung, sehingga dipakai \"number\": The number of students."
+    },
+    {
+      "topik": "Written Expression: Comparison",
+      "tingkat": "sedang",
+      "teks": "Mercury is {A|the} planet {B|closest} to the Sun, {C|but} it is not the {D|hotter} planet.",
+      "opsi": {
+        "A": "the",
+        "B": "closest",
+        "C": "but",
+        "D": "hotter"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Dibandingkan dengan semua planet, sehingga dipakai superlatif: the hottest planet."
+    },
+    {
+      "topik": "Written Expression: Verb Form",
+      "tingkat": "sedang",
+      "teks": "The children {A|were} {B|so} excited {C|that} they could not {D|to sleep}.",
+      "opsi": {
+        "A": "were",
+        "B": "so",
+        "C": "that",
+        "D": "to sleep"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Modal \"could not\" diikuti kata kerja bentuk dasar tanpa \"to\": could not sleep."
+    },
+    {
+      "topik": "Written Expression: Parallelism",
+      "tingkat": "sedang",
+      "teks": "Penguins use {A|their} wings {B|for} swimming {C|rather than} {D|fly}.",
+      "opsi": {
+        "A": "their",
+        "B": "for",
+        "C": "rather than",
+        "D": "fly"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "\"Rather than\" menghubungkan dua unsur yang sejajar. Karena unsur pertama gerund (swimming), unsur kedua juga gerund: flying."
+    },
+    {
+      "topik": "Written Expression: Subject-Verb Agreement",
+      "tingkat": "sedang",
+      "teks": "A {A|number} of {B|important} discoveries {C|has been} made {D|since} 2000.",
+      "opsi": {
+        "A": "number",
+        "B": "important",
+        "C": "has been",
+        "D": "since"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "\"A number of\" + nomina jamak bermakna \"banyak\" dan diikuti kata kerja jamak: have been made. Bedakan dengan \"the number of\" yang diikuti kata kerja tunggal."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

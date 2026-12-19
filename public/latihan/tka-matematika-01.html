@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Matematika — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-matematika-01",
+  "judul": "Simulasi TKA SMA Matematika — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Bilangan",
+    "Aljabar",
+    "Geometri",
+    "Trigonometri",
+    "Data & Peluang"
+  ],
+  "jumlahSoal": 25
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format & cakupan: kerangka TKA SMA (BSKAP 045/H/AN/2025; Kepmendikdasmen 56/2026). Soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-matematika-01",
+  "judul": "Simulasi TKA SMA Matematika — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA mata uji Matematika: 25 soal, 75 menit.",
+    "Ada 3 bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan.",
+    "Soal PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Cakupan: bilangan, aljabar & fungsi, geometri & pengukuran, trigonometri, serta data & peluang."
+  ],
+  "soal": [
+    {
+      "topik": "Bilangan",
+      "tingkat": "mudah",
+      "teks": "Bentuk sederhana dari (2⁵ × 4⁻¹) : 8^(1/3) adalah ...",
+      "opsi": {
+        "A": "4",
+        "B": "2",
+        "C": "8",
+        "D": "16",
+        "E": "1/2"
+      },
+      "jawaban": "A",
+      "pembahasan": "2⁵ = 32 dan 4⁻¹ = 1/4, sehingga 32 × 1/4 = 8. Lalu 8^(1/3) = ∛8 = 2. Hasilnya 8 : 2 = 4.",
+      "trik": "Ubah semua ke basis 2: 2⁵ × 2⁻² : 2¹ = 2^(5−2−1) = 2² = 4."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Nilai dari ²log 48 − ²log 3 + ²log (1/2) adalah ...",
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "5",
+        "E": "−1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gunakan sifat logaritma: ²log 48 − ²log 3 + ²log (1/2) = ²log (48 : 3 × 1/2) = ²log 8 = 3.",
+      "jebakan": "²log (1/2) bernilai −1, bukan 1/2."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Rani menabung Rp2.000.000 di bank dengan bunga majemuk 5% per tahun. Tanpa penarikan dan setoran tambahan, saldo tabungannya setelah 2 tahun adalah ...",
+      "opsi": {
+        "A": "Rp2.205.000",
+        "B": "Rp2.200.000",
+        "C": "Rp2.100.000",
+        "D": "Rp2.210.000",
+        "E": "Rp2.250.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bunga majemuk: M = M₀(1 + i)ⁿ = 2.000.000 × 1,05² = 2.000.000 × 1,1025 = Rp2.205.000.",
+      "jebakan": "Rp2.200.000 adalah hasil bunga tunggal (5% × 2 tahun = 10%). Pada bunga majemuk, bunga tahun ke-2 dihitung dari saldo yang sudah bertambah."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Sebuah gedung pertunjukan memiliki 15 baris kursi. Baris pertama berisi 20 kursi, dan setiap baris berikutnya berisi 3 kursi lebih banyak daripada baris sebelumnya. Banyak kursi seluruhnya adalah ...",
+      "opsi": {
+        "A": "615",
+        "B": "530",
+        "C": "645",
+        "D": "600",
+        "E": "690"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ini deret aritmetika dengan a = 20, b = 3, n = 15. Sₙ = n/2 × (2a + (n − 1)b) = 15/2 × (40 + 42) = 15/2 × 82 = 615 kursi."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "stimulus": "Sebuah bola dijatuhkan dari ketinggian 8 meter ke lantai. Setiap kali memantul, bola mencapai ketinggian 3/4 dari ketinggian sebelumnya. Bola terus memantul sampai akhirnya berhenti.",
+      "teks": "Berdasarkan informasi tersebut, pernyataan yang benar adalah ...",
+      "opsi": {
+        "A": "Tinggi pantulan pertama adalah 6 meter.",
+        "B": "Tinggi pantulan ketiga adalah 3,5 meter.",
+        "C": "Panjang seluruh lintasan bola sampai berhenti adalah 56 meter.",
+        "D": "Rasio barisan tinggi pantulan adalah 4/3.",
+        "E": "Tinggi pantulan kedua lebih dari 5 meter."
+      },
+      "jawaban": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "Tinggi pantulan membentuk barisan geometri dengan r = 3/4: 6 m, 4,5 m, 3,375 m, dan seterusnya. Panjang lintasan = 8 (jatuh pertama) + 2 × (jumlah tak hingga pantulan) = 8 + 2 × (6 / (1 − 3/4)) = 8 + 2 × 24 = 56 m. Jadi A dan C benar; pantulan ketiga 3,375 m (bukan 3,5), rasio 3/4 (bukan 4/3), dan pantulan kedua 4,5 m (kurang dari 5).",
+      "trik": "Lintasan bola memantul = h + 2 × (h·r)/(1 − r). Setiap pantulan dihitung dua kali: naik dan turun.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "mudah",
+      "teks": "Diketahui f(x) = 2x − 3 dan g(x) = x² + 1. Nilai (g ∘ f)(2) adalah ...",
+      "opsi": {
+        "A": "2",
+        "B": "5",
+        "C": "1",
+        "D": "10",
+        "E": "3"
+      },
+      "jawaban": "A",
+      "pembahasan": "(g ∘ f)(2) = g(f(2)). f(2) = 2(2) − 3 = 1, lalu g(1) = 1² + 1 = 2.",
+      "jebakan": "(f ∘ g)(2) = f(5) = 7 berbeda dengan (g ∘ f)(2). Urutan komposisi penting."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Invers dari fungsi f(x) = (3x + 2)/(x − 1), x ≠ 1, adalah f⁻¹(x) = ...",
+      "opsi": {
+        "A": "(x + 2)/(x − 3), x ≠ 3",
+        "B": "(x − 2)/(x + 3), x ≠ −3",
+        "C": "(x + 2)/(3 − x), x ≠ 3",
+        "D": "(x − 1)/(3x + 2), x ≠ −2/3",
+        "E": "(2x + 1)/(x − 3), x ≠ 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Misalkan y = (3x + 2)/(x − 1). Maka y(x − 1) = 3x + 2 → xy − y = 3x + 2 → x(y − 3) = y + 2 → x = (y + 2)/(y − 3). Jadi f⁻¹(x) = (x + 2)/(x − 3).",
+      "trik": "Untuk f(x) = (ax + b)/(cx + d), inversnya (−dx + b)/(cx − a). Di sini a = 3, b = 2, c = 1, d = −1 → (x + 2)/(x − 3)."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "teks": "Ani membeli 2 buku, 1 pensil, dan 1 penghapus seharga Rp16.000. Budi membeli 1 buku, 2 pensil, dan 1 penghapus seharga Rp13.000. Cici membeli 1 buku, 1 pensil, dan 2 penghapus seharga Rp11.000. Harga 1 buku, 1 pensil, dan 1 penghapus jika dibeli bersama adalah ...",
+      "opsi": {
+        "A": "Rp10.000",
+        "B": "Rp9.000",
+        "C": "Rp11.000",
+        "D": "Rp13.333",
+        "E": "Rp12.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlahkan ketiga persamaan: 4 buku + 4 pensil + 4 penghapus = 16.000 + 13.000 + 11.000 = 40.000. Jadi 1 buku + 1 pensil + 1 penghapus = 40.000 : 4 = Rp10.000. (Harga masing-masing: buku Rp6.000, pensil Rp3.000, penghapus Rp1.000.)",
+      "trik": "Pada SPLTV yang koefisiennya simetris, menjumlahkan semua persamaan sering langsung memberi jawaban tanpa mencari tiap variabel."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Diketahui fungsi kuadrat f(x) = x² − 6x + 5. Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Grafik memotong sumbu X di titik (1, 0) dan (5, 0).",
+          "benar": true
+        },
+        {
+          "teks": "Titik puncak grafik adalah (3, −4).",
+          "benar": true
+        },
+        {
+          "teks": "Grafik terbuka ke bawah.",
+          "benar": false
+        },
+        {
+          "teks": "Sumbu simetri grafik adalah x = −3.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "x² − 6x + 5 = (x − 1)(x − 5), jadi akar-akarnya 1 dan 5. Sumbu simetri x = −b/2a = 6/2 = 3, dan f(3) = 9 − 18 + 5 = −4, jadi puncaknya (3, −4). Koefisien x² positif (a = 1), sehingga grafik terbuka ke atas."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "teks": "Sebuah taman berbentuk persegi panjang memiliki panjang 4 meter lebih dari lebarnya. Agar luas taman tidak kurang dari 60 m², lebar taman paling sedikit adalah ...",
+      "opsi": {
+        "A": "6 meter",
+        "B": "4 meter",
+        "C": "10 meter",
+        "D": "5 meter",
+        "E": "8 meter"
+      },
+      "jawaban": "A",
+      "pembahasan": "Misal lebar x, panjang x + 4. Syarat: x(x + 4) ≥ 60 → x² + 4x − 60 ≥ 0 → (x + 10)(x − 6) ≥ 0 → x ≤ −10 atau x ≥ 6. Karena lebar positif, x ≥ 6. Lebar minimal 6 meter.",
+      "jebakan": "Nilai x = −10 memenuhi pertidaksamaan, tetapi panjang tidak mungkin negatif."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "mudah",
+      "teks": "Sebuah tangga sepanjang 6,5 meter disandarkan pada dinding tegak. Ujung atas tangga menyentuh dinding pada ketinggian 6 meter dari lantai. Jarak kaki tangga ke dinding adalah ...",
+      "opsi": {
+        "A": "2,5 meter",
+        "B": "0,5 meter",
+        "C": "3 meter",
+        "D": "3,5 meter",
+        "E": "2 meter"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gunakan teorema Pythagoras: jarak = √(6,5² − 6²) = √(42,25 − 36) = √6,25 = 2,5 meter.",
+      "trik": "6,5 : 6 : 2,5 adalah kelipatan tripel 13 : 12 : 5 (dibagi 2)."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sedang",
+      "teks": "Selembar karton berukuran 30 cm × 20 cm akan dibuat kotak tanpa tutup dengan memotong persegi berukuran 5 cm × 5 cm di setiap sudutnya, lalu melipat sisi-sisinya ke atas. Volume kotak yang terbentuk adalah ...",
+      "opsi": {
+        "A": "1.000 cm³",
+        "B": "3.000 cm³",
+        "C": "1.500 cm³",
+        "D": "2.000 cm³",
+        "E": "750 cm³"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah dipotong, alas kotak berukuran (30 − 2×5) × (20 − 2×5) = 20 × 10 cm, dengan tinggi 5 cm. Volume = 20 × 10 × 5 = 1.000 cm³.",
+      "jebakan": "Panjang dan lebar masing-masing berkurang 2 × 5 cm karena dipotong di kedua ujung."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Titik P(2, −3) ditransformasikan dengan beberapa cara berikut. Pilih semua hasil transformasi yang BENAR.",
+      "opsi": {
+        "A": "Rotasi 90° berlawanan arah jarum jam terhadap O menghasilkan (3, 2).",
+        "B": "Refleksi terhadap sumbu X menghasilkan (2, 3).",
+        "C": "Refleksi terhadap garis y = x menghasilkan (3, −2).",
+        "D": "Dilatasi dengan pusat O dan faktor skala 2 menghasilkan (4, 6).",
+        "E": "Translasi oleh vektor (1, 4) menghasilkan (3, 1)."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "E"
+      ],
+      "pembahasan": "Rotasi 90° (berlawanan jarum jam) terhadap O: (x, y) → (−y, x) = (3, 2). Benar. Refleksi sumbu X: (x, y) → (x, −y) = (2, 3). Benar. Refleksi y = x: (x, y) → (y, x) = (−3, 2), bukan (3, −2). Salah. Dilatasi faktor 2: (4, −6), bukan (4, 6). Salah. Translasi (1, 4): (2 + 1, −3 + 4) = (3, 1). Benar.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sedang",
+      "teks": "Persamaan lingkaran yang berpusat di (2, −1) dan berjari-jari 3 adalah ...",
+      "opsi": {
+        "A": "x² + y² − 4x + 2y − 4 = 0",
+        "B": "x² + y² + 4x − 2y − 4 = 0",
+        "C": "x² + y² − 4x + 2y + 4 = 0",
+        "D": "x² + y² − 4x − 2y − 4 = 0",
+        "E": "x² + y² − 2x + y − 9 = 0"
+      },
+      "jawaban": "A",
+      "pembahasan": "(x − 2)² + (y + 1)² = 9 → x² − 4x + 4 + y² + 2y + 1 − 9 = 0 → x² + y² − 4x + 2y − 4 = 0.",
+      "jebakan": "Pusat (a, b) membuat suku −2ax dan −2by. Untuk b = −1, suku y menjadi +2y."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Seorang siswa berdiri 12 meter dari tiang bendera dan melihat puncak tiang dengan sudut elevasi 30°. Jika tinggi mata siswa dari tanah 1,5 meter, tinggi tiang bendera adalah ...",
+      "opsi": {
+        "A": "(1,5 + 4√3) meter",
+        "B": "(1,5 + 12√3) meter",
+        "C": "(1,5 + 6√3) meter",
+        "D": "4√3 meter",
+        "E": "(1,5 + 6) meter"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tinggi di atas mata = 12 × tan 30° = 12 × (√3/3) = 4√3 m. Tinggi tiang = 1,5 + 4√3 ≈ 8,43 meter.",
+      "jebakan": "Jangan lupa menambahkan tinggi mata 1,5 m. Opsi (1,5 + 6) memakai sin 30°, padahal yang diketahui sisi mendatar sehingga dipakai tan."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Pada segitiga ABC diketahui panjang sisi a = 5 cm, b = 8 cm, dan besar sudut C = 60°. Panjang sisi c adalah ...",
+      "opsi": {
+        "A": "7 cm",
+        "B": "√89 cm",
+        "C": "6 cm",
+        "D": "√129 cm",
+        "E": "9 cm"
+      },
+      "jawaban": "A",
+      "pembahasan": "Aturan kosinus: c² = a² + b² − 2ab cos C = 25 + 64 − 2(5)(8)(1/2) = 89 − 40 = 49. Jadi c = 7 cm.",
+      "jebakan": "√89 diperoleh jika lupa mengurangkan 2ab cos C; √129 jika tanda minus diganti plus."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "mudah",
+      "tipe": "benar-salah",
+      "teks": "Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "sin 150° = 1/2",
+          "benar": true
+        },
+        {
+          "teks": "cos 120° = 1/2",
+          "benar": false
+        },
+        {
+          "teks": "tan 225° = 1",
+          "benar": true
+        },
+        {
+          "teks": "sin² x + cos² x = 1 untuk setiap nilai x",
+          "benar": true
+        }
+      ],
+      "pembahasan": "sin 150° = sin (180° − 30°) = sin 30° = 1/2. cos 120° = −cos 60° = −1/2 (kuadran II, kosinus negatif). tan 225° = tan (180° + 45°) = tan 45° = 1 (kuadran III, tangen positif). sin² x + cos² x = 1 adalah identitas dasar yang berlaku untuk setiap x.",
+      "trik": "Kuadran tanda positif: I semua, II sin, III tan, IV cos."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Sebidang lahan berbentuk segitiga memiliki dua sisi yang panjangnya 8 m dan 10 m, dengan sudut apit 30°. Luas lahan tersebut adalah ...",
+      "opsi": {
+        "A": "20 m²",
+        "B": "40 m²",
+        "C": "20√3 m²",
+        "D": "40√3 m²",
+        "E": "80 m²"
+      },
+      "jawaban": "A",
+      "pembahasan": "Luas segitiga = 1/2 × a × b × sin C = 1/2 × 8 × 10 × sin 30° = 40 × 1/2 = 20 m².",
+      "jebakan": "20√3 m² diperoleh jika memakai sin 60°."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "mudah",
+      "teks": "Nilai ulangan lima siswa adalah 70, 75, 80, 85, dan x. Jika rata-rata nilai kelima siswa adalah 80, nilai x adalah ...",
+      "opsi": {
+        "A": "90",
+        "B": "85",
+        "C": "80",
+        "D": "95",
+        "E": "100"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlah nilai = 5 × 80 = 400. 70 + 75 + 80 + 85 = 310, sehingga x = 400 − 310 = 90."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "stimulus": "Tabel nilai ujian 20 siswa:\nNilai 60 → 3 siswa\nNilai 70 → 5 siswa\nNilai 80 → 8 siswa\nNilai 90 → 4 siswa",
+      "teks": "Median nilai ujian tersebut adalah ...",
+      "opsi": {
+        "A": "80",
+        "B": "70",
+        "C": "75",
+        "D": "85",
+        "E": "76"
+      },
+      "jawaban": "A",
+      "pembahasan": "n = 20 (genap), median = rata-rata data ke-10 dan ke-11. Frekuensi kumulatif: nilai 60 sampai data ke-3, nilai 70 sampai ke-8, nilai 80 sampai ke-16. Data ke-10 dan ke-11 sama-sama 80, jadi median = 80.",
+      "jebakan": "75 adalah nilai tengah dari daftar nilai (60, 70, 80, 90) tanpa memperhatikan frekuensi."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "stimulus": "Data jumlah push-up dalam 1 menit dari 9 calon peserta seleksi:\n4, 6, 6, 7, 8, 9, 9, 9, 12",
+      "teks": "Pilih semua pernyataan yang BENAR tentang data tersebut.",
+      "opsi": {
+        "A": "Modus data adalah 9.",
+        "B": "Median data adalah 8.",
+        "C": "Rata-rata data lebih besar daripada median.",
+        "D": "Jangkauan data adalah 8.",
+        "E": "Jika data 12 diganti menjadi 20, median data ikut berubah."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Modus = 9 (muncul 3 kali). Median = data ke-5 = 8. Rata-rata = 70 : 9 ≈ 7,78, lebih kecil dari median, jadi C salah. Jangkauan = 12 − 4 = 8. Mengubah data terbesar tidak menggeser data ke-5, jadi median tetap 8 dan E salah.",
+      "trik": "Median hanya bergantung pada posisi tengah, sehingga tidak terpengaruh nilai ekstrem. Rata-rata justru terpengaruh.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "mudah",
+      "teks": "Dua buah dadu dilempar bersamaan satu kali. Peluang muncul mata dadu berjumlah 8 adalah ...",
+      "opsi": {
+        "A": "5/36",
+        "B": "1/6",
+        "C": "1/9",
+        "D": "7/36",
+        "E": "2/9"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasangan berjumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2), yaitu 5 kejadian dari 36 kemungkinan. Peluangnya 5/36.",
+      "jebakan": "(3,5) dan (5,3) dihitung sebagai dua kejadian berbeda."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dari 8 siswa terbaik, sekolah akan memilih 3 siswa untuk mengikuti lomba cerdas cermat sebagai satu regu (tanpa memperhatikan jabatan). Banyak cara memilih regu tersebut adalah ...",
+      "opsi": {
+        "A": "56",
+        "B": "336",
+        "C": "24",
+        "D": "512",
+        "E": "40"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan tidak diperhatikan, jadi gunakan kombinasi: C(8, 3) = 8! / (3! × 5!) = (8 × 7 × 6) / (3 × 2 × 1) = 56.",
+      "jebakan": "336 adalah permutasi P(8, 3), yang dipakai jika ketiga posisi berbeda (misalnya ketua, wakil, anggota)."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "stimulus": "Sebuah kotak berisi 5 kelereng merah dan 3 kelereng biru. Dua kelereng diambil sekaligus secara acak.",
+      "teks": "Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Peluang terambil dua kelereng merah adalah 5/14.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil dua kelereng biru adalah 3/28.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil satu merah dan satu biru adalah 1/2.",
+          "benar": false
+        },
+        {
+          "teks": "Peluang terambil minimal satu kelereng biru adalah 9/14.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Banyak cara mengambil 2 dari 8 = C(8, 2) = 28. Dua merah: C(5, 2) = 10 → 10/28 = 5/14. Dua biru: C(3, 2) = 3 → 3/28. Satu merah satu biru: 5 × 3 = 15 → 15/28, bukan 1/2. Minimal satu biru = 1 − P(dua merah) = 1 − 10/28 = 18/28 = 9/14."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sulit",
+      "teks": "Sebuah toko memberi diskon 20% untuk sepatu seharga Rp500.000, lalu memberi diskon tambahan 10% dari harga setelah diskon pertama. Harga akhir sepatu dan besar diskon totalnya adalah ...",
+      "opsi": {
+        "A": "Rp360.000, setara diskon 28%",
+        "B": "Rp350.000, setara diskon 30%",
+        "C": "Rp360.000, setara diskon 30%",
+        "D": "Rp340.000, setara diskon 32%",
+        "E": "Rp400.000, setara diskon 20%"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah diskon 20%: 500.000 × 0,8 = 400.000. Setelah diskon 10%: 400.000 × 0,9 = 360.000. Total potongan 140.000 dari 500.000 = 28%.",
+      "jebakan": "Diskon bertingkat 20% + 10% tidak sama dengan diskon 30%, karena diskon kedua dihitung dari harga yang sudah turun."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

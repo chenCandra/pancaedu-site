@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psikotes: Tes Kecerdasan — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "psikotes-kecerdasan-01",
+  "judul": "Psikotes: Tes Kecerdasan — Part 1",
+  "kategori": "Psikotes",
+  "deskripsi": "Enam subtes verbal & numerik bergaya IST yang sering dipakai di seleksi kedinasan, TNI, dan Polri: 48 soal dalam 25 menit.",
+  "ikon": "🧠",
+  "warna": "oranye",
+  "waktuMenit": 25,
+  "untuk": "Calon taruna, TNI & Polri",
+  "sorotan": [
+    "Melengkapi kalimat",
+    "Analogi",
+    "Kesamaan makna",
+    "Hitungan",
+    "Deret angka"
+  ],
+  "jumlahSoal": 48
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Gaya soal mengikuti subtes verbal & numerik IST (SE, WA, AN, GE, RA, ZR). Soal disusun sendiri.
+    window.DATA_LATIHAN = {
+  "id": "psikotes-kecerdasan-01",
+  "judul": "Psikotes: Tes Kecerdasan — Part 1",
+  "kategori": "Psikotes",
+  "deskripsi": "Enam subtes verbal & numerik bergaya IST yang sering dipakai di seleksi kedinasan, TNI, dan Polri: 48 soal dalam 25 menit.",
+  "waktuMenit": 25,
+  "acakSoal": false,
+  "keteranganMulai": [
+    "Urutan subtes: Melengkapi Kalimat, Kata Berbeda, Analogi, Kesamaan Makna, Hitungan, Deret Angka (masing-masing 8 soal).",
+    "Waktunya ketat seperti psikotes asli (± 30 detik per soal). Lewati soal yang sulit, lalu kembali jika masih ada waktu.",
+    "Part 1 berisi bagian verbal & numerik. Subtes gambar (figural, kubus) dan ingatan menyusul di part berikutnya."
+  ],
+  "soal": [
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "mudah",
+      "teks": "Ciri yang PASTI dimiliki setiap segitiga adalah ...",
+      "opsi": {
+        "A": "tiga sudut",
+        "B": "satu sudut siku-siku",
+        "C": "tiga sisi sama panjang",
+        "D": "luas 1 cm²",
+        "E": "alas yang mendatar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap segitiga pasti memiliki tiga sudut dan tiga sisi. Sudut siku-siku, sisi sama panjang, dan posisi alas hanya dimiliki segitiga tertentu."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "mudah",
+      "teks": "Lawan kata \"ceroboh\" adalah ...",
+      "opsi": {
+        "A": "teliti",
+        "B": "lambat",
+        "C": "malas",
+        "D": "santai",
+        "E": "gugup"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ceroboh berarti kurang hati-hati, sehingga lawannya teliti atau cermat."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "sedang",
+      "teks": "Seseorang yang berani mengakui kesalahannya dengan jujur menunjukkan sikap ...",
+      "opsi": {
+        "A": "kesatria",
+        "B": "pengecut",
+        "C": "angkuh",
+        "D": "ragu-ragu",
+        "E": "pasrah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Berani mengakui kesalahan adalah sikap kesatria. Pengecut dan angkuh justru menghindari pengakuan."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "mudah",
+      "teks": "Air selalu mengalir dari tempat yang ... ke tempat yang lebih rendah.",
+      "opsi": {
+        "A": "lebih tinggi",
+        "B": "lebih luas",
+        "C": "lebih dingin",
+        "D": "lebih jernih",
+        "E": "lebih dalam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Air mengalir karena gravitasi, dari tempat yang lebih tinggi ke tempat yang lebih rendah."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "sedang",
+      "teks": "Jika semua pengendara menaati rambu lalu lintas, jumlah kecelakaan kemungkinan besar akan ...",
+      "opsi": {
+        "A": "berkurang",
+        "B": "bertambah",
+        "C": "tetap",
+        "D": "hilang sama sekali",
+        "E": "tidak terpengaruh"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ketaatan pada rambu menurunkan risiko kecelakaan. \"Hilang sama sekali\" terlalu mutlak, karena kecelakaan juga dipengaruhi faktor lain seperti cuaca dan kondisi kendaraan."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "sedang",
+      "teks": "Kemampuan fisik paling efektif ditingkatkan dengan latihan yang dilakukan secara ...",
+      "opsi": {
+        "A": "teratur dan bertahap",
+        "B": "sesekali tetapi berat",
+        "C": "mendadak menjelang tes",
+        "D": "berlebihan setiap hari",
+        "E": "tanpa istirahat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Prinsip latihan: teratur, bertahap, dan diberi waktu pemulihan. Latihan mendadak atau berlebihan meningkatkan risiko cedera."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "sedang",
+      "teks": "Alat yang digunakan untuk mengukur tekanan udara adalah ...",
+      "opsi": {
+        "A": "barometer",
+        "B": "termometer",
+        "C": "higrometer",
+        "D": "anemometer",
+        "E": "speedometer"
+      },
+      "jawaban": "A",
+      "pembahasan": "Barometer mengukur tekanan udara. Termometer mengukur suhu, higrometer kelembapan, anemometer kecepatan angin, dan speedometer kecepatan kendaraan."
+    },
+    {
+      "topik": "Melengkapi Kalimat",
+      "tingkat": "sedang",
+      "teks": "Sumber energi berikut yang TIDAK dapat diperbarui adalah ...",
+      "opsi": {
+        "A": "batu bara",
+        "B": "tenaga surya",
+        "C": "biogas",
+        "D": "tenaga angin",
+        "E": "tenaga air"
+      },
+      "jawaban": "A",
+      "pembahasan": "Batu bara adalah bahan bakar fosil yang terbentuk selama jutaan tahun, sehingga tidak dapat diperbarui dalam waktu singkat."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "mudah",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "beringin",
+        "B": "mawar",
+        "C": "melati",
+        "D": "anggrek",
+        "E": "kenanga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mawar, melati, anggrek, dan kenanga adalah tanaman bunga. Beringin adalah pohon besar."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "termometer",
+        "B": "meter",
+        "C": "liter",
+        "D": "kilogram",
+        "E": "detik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Meter, liter, kilogram, dan detik adalah satuan ukuran. Termometer adalah alat ukur."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "Bulan",
+        "B": "Merkurius",
+        "C": "Venus",
+        "D": "Mars",
+        "E": "Saturnus"
+      },
+      "jawaban": "A",
+      "pembahasan": "Merkurius, Venus, Mars, dan Saturnus adalah planet. Bulan adalah satelit alami Bumi."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "seruling",
+        "B": "gitar",
+        "C": "biola",
+        "D": "kecapi",
+        "E": "harpa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gitar, biola, kecapi, dan harpa adalah alat musik berdawai. Seruling adalah alat musik tiup."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "lingkaran",
+        "B": "segitiga",
+        "C": "persegi",
+        "D": "trapesium",
+        "E": "jajargenjang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Segitiga, persegi, trapesium, dan jajargenjang adalah bangun bersisi lurus (memiliki sudut). Lingkaran tidak memiliki sisi lurus maupun sudut."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "Jawa Barat",
+        "B": "Surabaya",
+        "C": "Bandung",
+        "D": "Semarang",
+        "E": "Medan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Surabaya, Bandung, Semarang, dan Medan adalah kota. Jawa Barat adalah provinsi."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "mudah",
+      "teks": "Pilih kata yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "cemas",
+        "B": "senang",
+        "C": "gembira",
+        "D": "bahagia",
+        "E": "riang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Senang, gembira, bahagia, dan riang adalah perasaan positif. Cemas adalah perasaan negatif."
+    },
+    {
+      "topik": "Kata Berbeda",
+      "tingkat": "sedang",
+      "teks": "Pilih bilangan yang TIDAK sejenis dengan yang lain.",
+      "opsi": {
+        "A": "32",
+        "B": "9",
+        "C": "15",
+        "D": "21",
+        "E": "27"
+      },
+      "jawaban": "A",
+      "pembahasan": "9, 15, 21, dan 27 adalah bilangan ganjil kelipatan 3. Angka 32 adalah bilangan genap dan bukan kelipatan 3."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "mudah",
+      "teks": "SUHU : TERMOMETER = BERAT : ...",
+      "opsi": {
+        "A": "timbangan",
+        "B": "meteran",
+        "C": "jam",
+        "D": "kompas",
+        "E": "penggaris"
+      },
+      "jawaban": "A",
+      "pembahasan": "Termometer adalah alat untuk mengukur suhu. Alat untuk mengukur berat adalah timbangan."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "GURU : MURID = DOKTER : ...",
+      "opsi": {
+        "A": "pasien",
+        "B": "rumah sakit",
+        "C": "obat",
+        "D": "perawat",
+        "E": "stetoskop"
+      },
+      "jawaban": "A",
+      "pembahasan": "Guru melayani murid, dokter melayani pasien. Hubungannya pemberi layanan dengan penerima layanan."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "ULAT : KUPU-KUPU = BERUDU : ...",
+      "opsi": {
+        "A": "katak",
+        "B": "ikan",
+        "C": "kadal",
+        "D": "kecebong",
+        "E": "ular"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ulat adalah tahap muda kupu-kupu, berudu adalah tahap muda katak (metamorfosis). Kecebong adalah nama lain berudu, bukan bentuk dewasanya."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "mudah",
+      "teks": "JARUM : MENJAHIT = GERGAJI : ...",
+      "opsi": {
+        "A": "memotong",
+        "B": "mengukur",
+        "C": "memaku",
+        "D": "mengecat",
+        "E": "mengamplas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jarum adalah alat untuk menjahit, dan gergaji adalah alat untuk memotong (kayu)."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "HARI : MINGGU = BULAN : ...",
+      "opsi": {
+        "A": "tahun",
+        "B": "hari",
+        "C": "jam",
+        "D": "abad",
+        "E": "musim"
+      },
+      "jawaban": "A",
+      "pembahasan": "Satu minggu terdiri atas beberapa hari, dan satu tahun terdiri atas beberapa bulan. Hubungannya bagian dengan satuan yang lebih besar langsung di atasnya."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "LAPAR : MAKAN = HAUS : ...",
+      "opsi": {
+        "A": "minum",
+        "B": "air",
+        "C": "gelas",
+        "D": "kering",
+        "E": "tidur"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rasa lapar diatasi dengan makan, rasa haus diatasi dengan minum. Hubungannya kebutuhan dengan tindakan pemenuhannya (kata kerja dengan kata kerja)."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "KAKI : SEPATU = TANGAN : ...",
+      "opsi": {
+        "A": "sarung tangan",
+        "B": "cincin",
+        "C": "jam tangan",
+        "D": "gelang",
+        "E": "jari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sepatu menutupi dan melindungi kaki, sarung tangan menutupi dan melindungi tangan. Cincin, gelang, dan jam tangan adalah perhiasan atau aksesori."
+    },
+    {
+      "topik": "Analogi",
+      "tingkat": "sedang",
+      "teks": "GELAP : TERANG = KERING : ...",
+      "opsi": {
+        "A": "basah",
+        "B": "panas",
+        "C": "gersang",
+        "D": "lembap",
+        "E": "dingin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gelap berlawanan dengan terang, dan kering berlawanan dengan basah. Lembap hanya sedikit basah, bukan lawan kata yang tepat."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara MATA dan TELINGA adalah ...",
+      "opsi": {
+        "A": "alat indra",
+        "B": "bagian kepala",
+        "C": "berpasangan",
+        "D": "organ tubuh",
+        "E": "dapat ditutup"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mata dan telinga sama-sama alat indra. \"Organ tubuh\" terlalu umum dan \"dapat ditutup\" hanya berlaku untuk mata. Pilih kategori yang paling khusus dan tepat."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara GEMPA dan BANJIR adalah ...",
+      "opsi": {
+        "A": "bencana alam",
+        "B": "peristiwa",
+        "C": "terjadi di musim hujan",
+        "D": "disebabkan manusia",
+        "E": "merusak tanah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keduanya bencana alam. \"Peristiwa\" terlalu umum, dan gempa tidak bergantung pada musim hujan."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "mudah",
+      "teks": "Persamaan yang paling tepat antara PENSIL dan KAPUR adalah ...",
+      "opsi": {
+        "A": "alat tulis",
+        "B": "terbuat dari kayu",
+        "C": "berwarna putih",
+        "D": "benda",
+        "E": "dipakai guru"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pensil dan kapur sama-sama alat tulis. Hanya pensil yang berbahan kayu, dan hanya kapur yang umumnya putih."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara EMAS dan PERAK adalah ...",
+      "opsi": {
+        "A": "logam mulia",
+        "B": "perhiasan",
+        "C": "berwarna kuning",
+        "D": "barang mahal",
+        "E": "hasil tambang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Emas dan perak termasuk logam mulia. Perhiasan adalah bentuk olahannya, dan \"hasil tambang\" terlalu umum karena batu bara juga hasil tambang."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara HIDUNG dan PARU-PARU adalah ...",
+      "opsi": {
+        "A": "alat pernapasan",
+        "B": "alat indra",
+        "C": "organ dalam",
+        "D": "berjumlah dua",
+        "E": "bagian wajah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hidung dan paru-paru sama-sama bagian sistem pernapasan. Hidung juga alat indra, tetapi paru-paru bukan."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara BIOLA dan GITAR adalah ...",
+      "opsi": {
+        "A": "alat musik berdawai",
+        "B": "alat musik",
+        "C": "dimainkan dengan digesek",
+        "D": "terbuat dari kayu",
+        "E": "alat musik tradisional"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keduanya alat musik berdawai. \"Alat musik\" benar tetapi kurang khusus. Gitar dipetik, bukan digesek."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sedang",
+      "teks": "Persamaan yang paling tepat antara JUJUR dan ADIL adalah ...",
+      "opsi": {
+        "A": "sikap terpuji",
+        "B": "sifat bawaan",
+        "C": "kewajiban hukum",
+        "D": "perasaan",
+        "E": "kebiasaan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jujur dan adil sama-sama sikap atau akhlak terpuji. Keduanya bukan perasaan dan bukan sifat bawaan sejak lahir."
+    },
+    {
+      "topik": "Kesamaan Makna",
+      "tingkat": "sulit",
+      "teks": "Persamaan yang paling tepat antara KOMPAS dan PETA adalah ...",
+      "opsi": {
+        "A": "alat bantu navigasi",
+        "B": "alat ukur",
+        "C": "terbuat dari kertas",
+        "D": "benda pramuka",
+        "E": "petunjuk arah mata angin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kompas dan peta sama-sama alat bantu navigasi (menentukan posisi dan arah perjalanan). Hanya peta yang terbuat dari kertas, dan peta tidak selalu menunjukkan arah mata angin seperti kompas."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "mudah",
+      "teks": "Seorang pedagang membeli 12 lusin pensil dengan harga Rp1.800 per batang. Total uang yang dibayarkan adalah ...",
+      "opsi": {
+        "A": "Rp259.200",
+        "B": "Rp21.600",
+        "C": "Rp216.000",
+        "D": "Rp252.000",
+        "E": "Rp269.200"
+      },
+      "jawaban": "A",
+      "pembahasan": "12 lusin = 12 × 12 = 144 batang. 144 × Rp1.800 = Rp259.200."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "mudah",
+      "teks": "3/4 dari 2/3 dari 360 adalah ...",
+      "opsi": {
+        "A": "180",
+        "B": "240",
+        "C": "270",
+        "D": "160",
+        "E": "200"
+      },
+      "jawaban": "A",
+      "pembahasan": "2/3 × 360 = 240, lalu 3/4 × 240 = 180."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "sedang",
+      "teks": "Sebuah mobil menempuh 180 km dengan 15 liter bensin. Untuk menempuh 300 km, bensin yang dibutuhkan adalah ...",
+      "opsi": {
+        "A": "25 liter",
+        "B": "20 liter",
+        "C": "30 liter",
+        "D": "22,5 liter",
+        "E": "27 liter"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsumsi 180 : 15 = 12 km per liter. Untuk 300 km dibutuhkan 300 : 12 = 25 liter."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "sedang",
+      "teks": "Setelah naik 25%, harga sebuah barang menjadi Rp50.000. Harga barang sebelum naik adalah ...",
+      "opsi": {
+        "A": "Rp40.000",
+        "B": "Rp37.500",
+        "C": "Rp45.000",
+        "D": "Rp42.500",
+        "E": "Rp35.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Harga baru = 125% × harga lama, sehingga harga lama = 50.000 : 1,25 = Rp40.000."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "sulit",
+      "teks": "Umur ayah sekarang 3 kali umur anaknya. Dua belas tahun lagi, umur ayah menjadi 2 kali umur anaknya. Umur anak sekarang adalah ...",
+      "opsi": {
+        "A": "12 tahun",
+        "B": "10 tahun",
+        "C": "14 tahun",
+        "D": "16 tahun",
+        "E": "8 tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Misal umur anak x, umur ayah 3x. Dua belas tahun lagi: 3x + 12 = 2(x + 12) → 3x + 12 = 2x + 24 → x = 12 tahun."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "sedang",
+      "teks": "Sebuah pekerjaan dapat diselesaikan 8 orang dalam 15 hari. Jika dikerjakan 10 orang dengan kecepatan kerja yang sama, pekerjaan itu selesai dalam ...",
+      "opsi": {
+        "A": "12 hari",
+        "B": "18 hari",
+        "C": "10 hari",
+        "D": "13 hari",
+        "E": "19 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perbandingan berbalik nilai: 8 × 15 = 10 × n, sehingga n = 120 : 10 = 12 hari."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "mudah",
+      "teks": "Latihan dimulai pukul 08.15 dan berakhir pukul 11.50. Lama latihan adalah ...",
+      "opsi": {
+        "A": "3 jam 35 menit",
+        "B": "3 jam 45 menit",
+        "C": "3 jam 25 menit",
+        "D": "4 jam 35 menit",
+        "E": "3 jam 15 menit"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dari 08.15 sampai 11.15 = 3 jam, lalu 11.15 sampai 11.50 = 35 menit. Total 3 jam 35 menit."
+    },
+    {
+      "topik": "Hitungan",
+      "tingkat": "sulit",
+      "teks": "Keliling sebuah persegi panjang 56 cm dengan perbandingan panjang dan lebar 4 : 3. Luas persegi panjang itu adalah ...",
+      "opsi": {
+        "A": "192 cm²",
+        "B": "168 cm²",
+        "C": "196 cm²",
+        "D": "144 cm²",
+        "E": "224 cm²"
+      },
+      "jawaban": "A",
+      "pembahasan": "p + l = 56 : 2 = 28. Panjang = 4/7 × 28 = 16 cm, lebar = 3/7 × 28 = 12 cm. Luas = 16 × 12 = 192 cm²."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "mudah",
+      "teks": "3, 6, 12, 24, ...",
+      "opsi": {
+        "A": "48",
+        "B": "36",
+        "C": "30",
+        "D": "42",
+        "E": "60"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku dikali 2: 24 × 2 = 48."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sedang",
+      "teks": "2, 5, 9, 14, 20, ...",
+      "opsi": {
+        "A": "27",
+        "B": "26",
+        "C": "25",
+        "D": "28",
+        "E": "24"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya naik satu per satu: +3, +4, +5, +6, lalu +7. 20 + 7 = 27."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "mudah",
+      "teks": "81, 27, 9, 3, ...",
+      "opsi": {
+        "A": "1",
+        "B": "0",
+        "C": "1/3",
+        "D": "2",
+        "E": "3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku dibagi 3: 3 : 3 = 1."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sedang",
+      "teks": "4, 7, 6, 9, 8, 11, ...",
+      "opsi": {
+        "A": "10",
+        "B": "13",
+        "C": "12",
+        "D": "9",
+        "E": "14"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polanya bergantian +3 dan −1: 4 → 7 → 6 → 9 → 8 → 11 → 10."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sulit",
+      "teks": "1, 2, 6, 24, 120, ...",
+      "opsi": {
+        "A": "720",
+        "B": "240",
+        "C": "600",
+        "D": "144",
+        "E": "360"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dikalikan berurutan ×2, ×3, ×4, ×5, lalu ×6: 120 × 6 = 720 (bilangan faktorial)."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sedang",
+      "teks": "100, 95, 85, 70, 50, ...",
+      "opsi": {
+        "A": "25",
+        "B": "30",
+        "C": "20",
+        "D": "35",
+        "E": "15"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya −5, −10, −15, −20, lalu −25: 50 − 25 = 25."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sedang",
+      "teks": "2, 3, 5, 8, 13, 21, ...",
+      "opsi": {
+        "A": "34",
+        "B": "29",
+        "C": "31",
+        "D": "33",
+        "E": "42"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku adalah jumlah dua suku sebelumnya: 13 + 21 = 34."
+    },
+    {
+      "topik": "Deret Angka",
+      "tingkat": "sulit",
+      "teks": "6, 12, 9, 18, 15, 30, ...",
+      "opsi": {
+        "A": "27",
+        "B": "60",
+        "C": "33",
+        "D": "24",
+        "E": "45"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polanya bergantian ×2 lalu −3: 6 → 12 → 9 → 18 → 15 → 30 → 27."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

@@ -88,3 +88,24 @@ sekolah kedinasan (contoh lengkap: `skd-01.html`):
   (nilai 1–5 per opsi, kosong 0).
 - `ambangBatas: { TWK: 65, TIU: 80, TKP: 156 }` menentukan status lulus.
   Cek ulang angka ini setiap tahun saat pengumuman resmi terbit.
+
+## Bentuk soal lain (TKA, TOEFL, psikotes)
+
+Selain pilihan ganda biasa, `mesin.js` mendukung (lihat contoh di
+`tka-matematika-01.html` dan `toefl-structure-01.html`):
+
+- `tipe: "majemuk"` -- pilihan ganda kompleks: `jawaban: ["A", "C"]`.
+  Benar hanya jika semua pilihan tepat. Tambahkan `opsiTetap: true` kalau
+  pembahasan menyebut huruf opsi.
+- `tipe: "benar-salah"` -- tanpa `opsi`, tetapi
+  `pernyataan: [{ teks: "...", benar: true }, ...]` dan opsional
+  `label: ["Sesuai", "Tidak sesuai"]`.
+- `stimulus: "..."` -- bacaan/tabel di atas soal (baris baru tetap tampil).
+- `{A|kata}` di teks soal -- bagian bergaris bawah berlabel A (soal
+  Written Expression TOEFL).
+- Di `DATA_LATIHAN`: `acakSoal: false` (urutan soal tetap),
+  `formatSoal: "..."` dan `keteranganMulai: ["...", "..."]` untuk info di
+  layar mulai.
+
+Tes kecermatan memakai mesin sendiri: `kecermatan.js` (lihat
+`psikotes-kecermatan-01.html`).

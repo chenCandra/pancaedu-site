@@ -110,6 +110,49 @@
   // BAGIAN KUIS
   // ====================================================================
 
+  // ---------- Tipe soal ----------
+  // tipe default  : pilihan ganda satu jawaban (jawaban: "C")
+  // "majemuk"     : pilihan ganda kompleks, jawaban lebih dari satu
+  //                 (jawaban: ["A", "C"]) -- benar jika SEMUA pilihan tepat
+  // "benar-salah" : pilihan ganda kompleks kategori; tanpa opsi, tetapi
+  //                 pernyataan: [{ teks: "...", benar: true }, ...] dan
+  //                 opsional label: ["Benar", "Salah"] -- benar jika semua
+  //                 pernyataan dinilai tepat
+  // Field opsional lain:
+  //   stimulus : teks bacaan/data yang ditampilkan di atas soal (soal grup)
+  //   Di teks soal/stimulus, tulis {A|kata} untuk bagian bergaris bawah
+  //   berlabel A (dipakai soal Written Expression TOEFL).
+  // Di DATA_LATIHAN: acakSoal: false agar urutan soal tidak diacak
+  // (wajib untuk soal grup yang berbagi satu stimulus), dan
+  // keteranganMulai: ["...", "..."] untuk catatan format di layar mulai.
+
+  function teksSoalHtml(teks) {
+    return escapeHtml(teks).replace(/\{([A-E])\|([^}]+)\}/g, '<span class="garis-opsi"><u>$2</u><sup>$1</sup></span>');
+  }
+
+  function stimulusHtml(soal) {
+    return soal.stimulus ? '<div class="stimulus">' + teksSoalHtml(soal.stimulus) + '</div>' : '';
+  }
+
+  function sudahDijawab(soal, j) {
+    if (j === undefined || j === null) return false;
+    if (soal.tipe === 'benar-salah') return Object.keys(j).length > 0;
+    if (soal.tipe === 'majemuk') return j.length > 0;
+    return true;
+  }
+
+  function jawabanBenar(soal, j) {
+    if (!sudahDijawab(soal, j)) return false;
+    if (soal.tipe === 'benar-salah') {
+      return soal.pernyataan.every(function (p, k) { return j[k] === p.benar; });
+    }
+    if (soal.tipe === 'majemuk') {
+      var a = j.slice().sort().join(','), b = soal.jawaban.slice().sort().join(',');
+      return a === b;
+    }
+    return j === soal.jawaban;
+  }
+
   var URUTAN_SUBTES = ['TWK', 'TIU', 'TKP'];
   var NAMA_SUBTES = {
     TWK: 'Tes Wawasan Kebangsaan',
@@ -152,15 +195,18 @@
         '<div class="info-baris">' +
         '<span>📝 ' + dataLatihan.soal.length + ' soal</span>' +
         '<span>⏱️ ' + (dataLatihan.waktuMenit || 30) + ' menit</span>' +
-        '<span>🔤 Pilihan ganda A–E</span>' +
+        '<span>🔤 ' + escapeHtml(dataLatihan.formatSoal || 'Pilihan ganda A–E') + '</span>' +
         '</div>' +
         (modeSkd ? infoSkdHtml() : '') +
+        (Array.isArray(dataLatihan.keteranganMulai) && dataLatihan.keteranganMulai.length
+          ? '<ul class="keterangan-mulai">' + dataLatihan.keteranganMulai.map(function (x) { return '<li>' + escapeHtml(x) + '</li>'; }).join('') + '</ul>'
+          : '') +
         '<div class="bidang-nama">' +
         '<label for="input-nama-mulai">Nama kamu</label>' +
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + namaAwal + '" maxlength="60">' +
         '</div>' +
         '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Latihan</button>' +
-        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.') + '</p>' +
+        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : (dataLatihan.acakSoal === false ? 'Urutan soal mengikuti format tes asli.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.')) + '</p>' +
         '</div>' +
         '</div>';
 
@@ -204,24 +250,26 @@
           urutanSoal = urutanSoal.concat(kocokArray(dataLatihan.soal.filter(function (s) { return s.subtes === st; })));
         });
       } else {
-        urutanSoal = kocokArray(dataLatihan.soal);
+        urutanSoal = dataLatihan.acakSoal === false ? dataLatihan.soal.slice() : kocokArray(dataLatihan.soal);
       }
       state.soalAcak = urutanSoal.map(function (s) {
+        if (s.tipe === 'benar-salah') return s;
+        var majemuk = s.tipe === 'majemuk';
         var hurufAsli = ['A', 'B', 'C', 'D', 'E'].filter(function (h) {
           return s.opsi[h] !== undefined && s.opsi[h] !== null && s.opsi[h] !== '';
         });
         var pasangan = hurufAsli.map(function (h) {
-          return { teks: s.opsi[h], benar: h === s.jawaban, skor: s.skor ? (s.skor[h] || 0) : null };
+          return { teks: s.opsi[h], benar: majemuk ? s.jawaban.indexOf(h) !== -1 : h === s.jawaban, skor: s.skor ? (s.skor[h] || 0) : null };
         });
         // Opsi yang ditandai `opsiTetap: true` (mis. soal "semua benar") tidak diacak
         var pasanganAcak = s.opsiTetap ? pasangan : kocokArray(pasangan);
         var opsiBaru = {};
         var skorBaru = s.skor ? {} : null;
-        var hurufJawabanBaru = null;
+        var hurufJawabanBaru = majemuk ? [] : null;
         pasanganAcak.forEach(function (item, i) {
           var hurufBaru = ['A', 'B', 'C', 'D', 'E'][i];
           opsiBaru[hurufBaru] = item.teks;
-          if (item.benar) hurufJawabanBaru = hurufBaru;
+          if (item.benar) { if (majemuk) hurufJawabanBaru.push(hurufBaru); else hurufJawabanBaru = hurufBaru; }
           if (skorBaru) skorBaru[hurufBaru] = item.skor;
         });
         var klon = {};
@@ -282,7 +330,7 @@
       for (var n = 0; n < total; n++) {
         var kelas = 'nav-' + n;
         var cls = [];
-        if (state.jawabanUser[n] !== undefined) cls.push('terjawab');
+        if (sudahDijawab(state.soalAcak[n], state.jawabanUser[n])) cls.push('terjawab');
         if (state.raguUser[n]) cls.push('ragu');
         if (n === i) cls.push('aktif');
         if (modeSkd && (n === 0 || state.soalAcak[n].subtes !== state.soalAcak[n - 1].subtes)) {
@@ -292,15 +340,31 @@
       }
 
       var opsiHtml = '';
-      ['A', 'B', 'C', 'D', 'E'].forEach(function (h) {
-        if (soal.opsi[h] === undefined) return;
-        var terpilih = hurufDijawab === h;
-        opsiHtml +=
-          '<div class="opsi-item' + (terpilih ? ' terpilih' : '') + '" data-pilih="' + h + '" role="button" tabindex="0">' +
-          '<span class="opsi-huruf">' + h + '</span>' +
-          '<span class="opsi-teks">' + escapeHtml(soal.opsi[h]) + '</span>' +
-          '</div>';
-      });
+      var petunjukTipe = '';
+      if (soal.tipe === 'benar-salah') {
+        var label = soal.label || ['Benar', 'Salah'];
+        var jBs = hurufDijawab || {};
+        petunjukTipe = 'Tentukan ' + label[0] + ' atau ' + label[1] + ' untuk setiap pernyataan.';
+        opsiHtml = '<table class="tabel-bs"><thead><tr><th>Pernyataan</th><th>' + escapeHtml(label[0]) + '</th><th>' + escapeHtml(label[1]) + '</th></tr></thead><tbody>' +
+          soal.pernyataan.map(function (p, k) {
+            return '<tr><td>' + teksSoalHtml(p.teks) + '</td>' +
+              [true, false].map(function (v) {
+                return '<td><button type="button" class="bs-pilih' + (jBs[k] === v ? ' terpilih' : '') + '" data-bs="' + k + '" data-nilai="' + (v ? '1' : '0') + '" aria-label="' + escapeHtml(v ? label[0] : label[1]) + '">' + (jBs[k] === v ? '●' : '○') + '</button></td>';
+              }).join('') + '</tr>';
+          }).join('') + '</tbody></table>';
+      } else {
+        var majemuk = soal.tipe === 'majemuk';
+        if (majemuk) petunjukTipe = 'Pilih SEMUA jawaban yang benar (bisa lebih dari satu).';
+        ['A', 'B', 'C', 'D', 'E'].forEach(function (h) {
+          if (soal.opsi[h] === undefined) return;
+          var terpilih = majemuk ? (hurufDijawab || []).indexOf(h) !== -1 : hurufDijawab === h;
+          opsiHtml +=
+            '<div class="opsi-item' + (majemuk ? ' opsi-majemuk' : '') + (terpilih ? ' terpilih' : '') + '" data-pilih="' + h + '" role="' + (majemuk ? 'checkbox' : 'button') + '"' + (majemuk ? ' aria-checked="' + terpilih + '"' : '') + ' tabindex="0">' +
+            '<span class="opsi-huruf">' + (majemuk ? (terpilih ? '☑' : '☐') : h) + '</span>' +
+            '<span class="opsi-teks">' + (majemuk ? '<strong>' + h + '.</strong> ' : '') + teksSoalHtml(soal.opsi[h]) + '</span>' +
+            '</div>';
+        });
+      }
 
       elApp.innerHTML =
         '<div class="header-kuis"><div class="kontainer">' +
@@ -314,7 +378,9 @@
         '<div class="nav-nomor">' + navHtml + '</div>' +
         '<div class="kartu">' +
         '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
-        '<div class="soal-teks">' + escapeHtml(soal.teks) + '</div>' +
+        stimulusHtml(soal) +
+        '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
+        (petunjukTipe ? '<p class="petunjuk-tipe">' + petunjukTipe + '</p>' : '') +
         '<div class="opsi-list">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-ragu">' + (state.raguUser[i] ? '🚩 Batal Tandai' : '🚩 Tandai Ragu-ragu') + '</button>' +
@@ -332,7 +398,15 @@
 
       elApp.querySelectorAll('.opsi-item').forEach(function (el) {
         var pilihOpsi = function () {
-          state.jawabanUser[i] = el.getAttribute('data-pilih');
+          var h = el.getAttribute('data-pilih');
+          if (soal.tipe === 'majemuk') {
+            var arr = (state.jawabanUser[i] || []).slice();
+            var pos = arr.indexOf(h);
+            if (pos === -1) arr.push(h); else arr.splice(pos, 1);
+            if (arr.length) state.jawabanUser[i] = arr; else delete state.jawabanUser[i];
+          } else {
+            state.jawabanUser[i] = h;
+          }
           renderSoal();
         };
         el.addEventListener('click', pilihOpsi);
@@ -341,6 +415,16 @@
             e.preventDefault();
             pilihOpsi();
           }
+        });
+      });
+      elApp.querySelectorAll('[data-bs]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var obj = {};
+          var lama = state.jawabanUser[i] || {};
+          for (var kk in lama) if (Object.prototype.hasOwnProperty.call(lama, kk)) obj[kk] = lama[kk];
+          obj[el.getAttribute('data-bs')] = el.getAttribute('data-nilai') === '1';
+          state.jawabanUser[i] = obj;
+          renderSoal();
         });
       });
       elApp.querySelectorAll('[data-goto]').forEach(function (el) {
@@ -368,7 +452,7 @@
 
     function modalKonfirmasiHtml() {
       var total = state.soalAcak.length;
-      var terjawab = Object.keys(state.jawabanUser).length;
+      var terjawab = state.soalAcak.filter(function (s, k) { return sudahDijawab(s, state.jawabanUser[k]); }).length;
       var belum = total - terjawab;
       var raguJumlah = Object.keys(state.raguUser).filter(function (k) { return state.raguUser[k]; }).length;
       return (
@@ -411,7 +495,7 @@
         var topik = soal.topik || 'Umum';
         if (!perTopik[topik]) perTopik[topik] = { benar: 0, total: 0 };
         perTopik[topik].total++;
-        if (state.jawabanUser[i] === soal.jawaban) {
+        if (jawabanBenar(soal, state.jawabanUser[i])) {
           benar++;
           perTopik[topik].benar++;
         }
@@ -603,19 +687,33 @@
       filter = filter || 'semua';
       var itemHtml = state.soalAcak.map(function (soal, i) {
         var hurufUser = state.jawabanUser[i];
-        var benar = hurufUser === soal.jawaban;
+        var benar = jawabanBenar(soal, hurufUser);
         if (filter === 'salah' && benar) return '';
-        var opsiHtml = ['A', 'B', 'C', 'D', 'E'].filter(function (h) { return soal.opsi[h] !== undefined; }).map(function (h) {
+        var majemuk = soal.tipe === 'majemuk';
+        var opsiHtml;
+        if (soal.tipe === 'benar-salah') {
+          var lbl = soal.label || ['Benar', 'Salah'];
+          var jb = hurufUser || {};
+          opsiHtml = '<table class="tabel-bs tabel-bs-bahas"><thead><tr><th>Pernyataan</th><th>Kunci</th><th>Jawabanmu</th></tr></thead><tbody>' +
+            soal.pernyataan.map(function (p, k) {
+              var jw = jb[k] === undefined ? '–' : (jb[k] ? lbl[0] : lbl[1]);
+              var cocok = jb[k] === p.benar;
+              return '<tr class="' + (cocok ? 'bs-cocok' : 'bs-tidak') + '"><td>' + teksSoalHtml(p.teks) + '</td><td>' + escapeHtml(p.benar ? lbl[0] : lbl[1]) + '</td><td>' + escapeHtml(jw) + (cocok ? ' ✓' : ' ✗') + '</td></tr>';
+            }).join('') + '</tbody></table>';
+        } else opsiHtml = ['A', 'B', 'C', 'D', 'E'].filter(function (h) { return soal.opsi[h] !== undefined; }).map(function (h) {
+          var kunci = majemuk ? soal.jawaban.indexOf(h) !== -1 : h === soal.jawaban;
+          var dipilih = majemuk ? (hurufUser || []).indexOf(h) !== -1 : h === hurufUser;
           var cls = '';
-          if (h === soal.jawaban) cls = 'jawaban-benar';
-          else if (h === hurufUser) cls = 'jawaban-salah-dipilih';
-          var tanda = h === soal.jawaban ? ' ✓' : (h === hurufUser ? ' ✗' : '');
+          if (kunci) cls = 'jawaban-benar';
+          else if (dipilih) cls = 'jawaban-salah-dipilih';
+          var tanda = kunci ? ' ✓' : (dipilih ? ' ✗' : '');
+          if (majemuk && kunci && !dipilih) tanda = ' ✓ (tidak kamu pilih)';
           if (soal.skor) {
             tanda = ' <span class="skor-opsi">' + soal.skor[h] + ' poin</span>' + (h === hurufUser ? ' ← pilihanmu' : '');
           }
-          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + escapeHtml(soal.opsi[h]) + tanda + '</div>';
+          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + teksSoalHtml(soal.opsi[h]) + tanda + '</div>';
         }).join('');
-        var status = benar ? 'Benar' : (hurufUser ? 'Salah' : 'Tidak Dijawab');
+        var status = benar ? 'Benar' : (sudahDijawab(soal, hurufUser) ? 'Salah' : 'Tidak Dijawab');
         if (soal.skor) status = hurufUser ? ('Skor ' + soal.skor[hurufUser] + '/5') : 'Tidak Dijawab (0)';
 
         var blokTambahan = '';
@@ -626,7 +724,8 @@
         return (
           '<div class="pembahasan-item ' + (benar ? 'benar' : 'salah') + '">' +
           '<span class="pembahasan-status">' + status + (modeSkd && soal.subtes ? ' · ' + escapeHtml(soal.subtes) : '') + '</span>' +
-          '<div class="pembahasan-soal">' + (i + 1) + '. ' + escapeHtml(soal.teks) + '</div>' +
+          (soal.stimulus && (i === 0 || state.soalAcak[i - 1].stimulus !== soal.stimulus) ? stimulusHtml(soal) : '') +
+          '<div class="pembahasan-soal">' + (i + 1) + '. ' + teksSoalHtml(soal.teks) + '</div>' +
           opsiHtml +
           blokTambahan +
           '</div>'
@@ -713,7 +812,7 @@
           '<p>' + escapeHtml(item.deskripsi || '') + '</p>' +
           sorotanHtml +
           '<div class="kartu-latihan-kaki">' +
-          '<div class="kartu-latihan-meta"><span>📝 ' + item.jumlahSoal + ' soal</span><span>⏱️ ' + item.waktuMenit + ' menit</span></div>' +
+          '<div class="kartu-latihan-meta"><span>📝 ' + item.jumlahSoal + ' ' + escapeHtml(item.satuanSoal || 'soal') + '</span><span>⏱️ ' + item.waktuMenit + ' menit</span></div>' +
           '<span class="kartu-latihan-cta">Mulai →</span>' +
           '</div>' +
           skorHtml +
@@ -724,7 +823,7 @@
       var elStatLatihan = document.getElementById('stat-latihan');
       var elStatSoal = document.getElementById('stat-soal');
       if (elStatLatihan) elStatLatihan.textContent = daftar.length;
-      if (elStatSoal) elStatSoal.textContent = daftar.reduce(function (n, x) { return n + (Number(x.jumlahSoal) || 0); }, 0);
+      if (elStatSoal) elStatSoal.textContent = daftar.reduce(function (n, x) { return n + (x.satuanSoal ? 0 : (Number(x.jumlahSoal) || 0)); }, 0);
 
       // Semua latihan dalam SATU grid (Try Out paling depan sebagai kartu
       // unggulan) + tombol filter per kategori seleksi/tes.
@@ -766,7 +865,7 @@
       if (elHapusRiwayat) elHapusRiwayat.hidden = false;
 
       elRiwayat.innerHTML = riwayat.slice(0, 20).map(function (r) {
-        var kelas = r.skd ? (r.lulus ? 'tinggi' : 'rendah') : (r.nilai >= 80 ? 'tinggi' : (r.nilai >= 60 ? 'sedang' : 'rendah'));
+        var kelas = r.kelas ? r.kelas : r.skd ? (r.lulus ? 'tinggi' : 'rendah') : (r.nilai >= 80 ? 'tinggi' : (r.nilai >= 60 ? 'sedang' : 'rendah'));
         return (
           '<div class="riwayat-item">' +
           '<div class="riwayat-item-info">' +
@@ -794,5 +893,14 @@
   window.LatihanKenzie = {
     mulaiKuis: mulaiKuis,
     mulaiBeranda: mulaiBeranda,
+    // dipakai laman latihan khusus (mis. kecermatan.js) yang punya mesin sendiri
+    util: {
+      escapeHtml: escapeHtml,
+      formatWaktu: formatWaktu,
+      namaTersimpan: namaTersimpan,
+      simpanNama: simpanNama,
+      tambahRiwayat: tambahRiwayat,
+      kocokArray: kocokArray,
+    },
   };
 })();

@@ -1,5 +1,43 @@
 [
   {
+    "id": "psikotes-kecerdasan-01",
+    "judul": "Psikotes: Tes Kecerdasan — Part 1",
+    "kategori": "Psikotes",
+    "deskripsi": "Enam subtes verbal & numerik bergaya IST yang sering dipakai di seleksi kedinasan, TNI, dan Polri: 48 soal dalam 25 menit.",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 48,
+    "waktuMenit": 25,
+    "untuk": "Calon taruna, TNI & Polri",
+    "sorotan": [
+      "Melengkapi kalimat",
+      "Analogi",
+      "Kesamaan makna",
+      "Hitungan",
+      "Deret angka"
+    ],
+    "path": "/latihan/psikotes-kecerdasan-01.html"
+  },
+  {
+    "id": "psikotes-kecermatan-01",
+    "judul": "Psikotes: Tes Kecermatan — Part 1",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi tes kecermatan seperti CAT psikologi Polri: cari karakter yang hilang secepat dan seteliti mungkin, 10 kolom × 60 detik.",
+    "ikon": "⚡",
+    "warna": "oranye",
+    "jumlahSoal": 10,
+    "waktuMenit": 10,
+    "untuk": "Calon Polri, TNI & taruna",
+    "satuanSoal": "kolom",
+    "sorotan": [
+      "Angka",
+      "Huruf",
+      "Simbol",
+      "Kecepatan · ketelitian · ketahanan"
+    ],
+    "path": "/latihan/psikotes-kecermatan-01.html"
+  },
+  {
     "id": "paskibra-00",
     "judul": "Paskibra — Latihan 1",
     "kategori": "Seleksi Paskibra",
@@ -32,6 +70,42 @@
       "PBB"
     ],
     "path": "/latihan/paskibra-01.html"
+  },
+  {
+    "id": "tka-matematika-01",
+    "judul": "Simulasi TKA SMA Matematika — Part 1",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "sorotan": [
+      "Bilangan",
+      "Aljabar",
+      "Geometri",
+      "Trigonometri",
+      "Data & Peluang"
+    ],
+    "path": "/latihan/tka-matematika-01.html"
+  },
+  {
+    "id": "toefl-structure-01",
+    "judul": "Simulasi TOEFL ITP: Structure & Written Expression — Part 1",
+    "kategori": "Simulasi TOEFL ITP",
+    "deskripsi": "Simulasi Section 2 TOEFL ITP Level 1: 40 soal dalam 25 menit. Soal 1–15 melengkapi kalimat, soal 16–40 mencari bagian kalimat yang salah.",
+    "ikon": "🗣️",
+    "warna": "ungu",
+    "jumlahSoal": 40,
+    "waktuMenit": 25,
+    "untuk": "Persiapan seleksi & beasiswa",
+    "sorotan": [
+      "Structure 15 soal",
+      "Written Expression 25 soal",
+      "Pembahasan grammar"
+    ],
+    "path": "/latihan/toefl-structure-01.html"
   },
   {
     "id": "skd-01",

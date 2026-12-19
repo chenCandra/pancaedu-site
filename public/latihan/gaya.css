@@ -453,3 +453,60 @@ html { scroll-behavior: smooth; }
 }
 .kartu-unggulan { padding: 1.5rem; }
 .kartu-unggulan h3 { font-size: 1.35rem; }
+
+/* ---------- Tipe soal tambahan (stimulus, PG kompleks, benar-salah) ---------- */
+.stimulus {
+  white-space: pre-line; background: var(--kertas-alt); border-left: 4px solid var(--biru);
+  border-radius: var(--radius-kecil); padding: 0.9rem 1rem; margin: 0.75rem 0 1rem;
+  font-size: 0.9375rem; line-height: 1.6; max-height: 22rem; overflow-y: auto;
+}
+.garis-opsi u { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.garis-opsi sup { font-size: 0.7em; font-weight: 800; color: var(--biru); margin-left: 1px; }
+.petunjuk-tipe { font-size: 0.8125rem; font-weight: 700; color: var(--biru); margin: 0.25rem 0 0.5rem; }
+.opsi-majemuk .opsi-huruf { font-size: 1.15rem; }
+.tabel-bs { width: 100%; border-collapse: collapse; font-size: 0.9375rem; margin-top: 0.5rem; }
+.tabel-bs th, .tabel-bs td { padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--garis); text-align: left; vertical-align: top; }
+.tabel-bs th:not(:first-child), .tabel-bs td:not(:first-child) { text-align: center; width: 4.5rem; }
+.tabel-bs th { font-size: 0.75rem; color: var(--tinta-faint); text-transform: uppercase; }
+.bs-pilih {
+  width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 2px solid var(--garis);
+  background: #fff; color: var(--biru); font-size: 1rem; cursor: pointer;
+}
+.bs-pilih.terpilih { border-color: var(--biru); background: var(--biru-lembut); }
+.tabel-bs-bahas .bs-cocok td:last-child { color: var(--benar); font-weight: 700; }
+.tabel-bs-bahas .bs-tidak td:last-child { color: var(--salah); font-weight: 700; }
+.keterangan-mulai { text-align: left; font-size: 0.875rem; color: var(--tinta-lembut); margin: 0.75rem 0 0; padding-left: 1.2rem; }
+.keterangan-mulai li { margin-bottom: 0.3rem; }
+
+/* ---------- Tes Kecermatan ---------- */
+.contoh-kecermatan { text-align: left; background: var(--kertas-alt); border-radius: var(--radius-sedang); padding: 0.9rem 1rem; margin-top: 1rem; font-size: 0.9rem; }
+.contoh-kecermatan p { margin: 0.35rem 0; }
+.pilih-jenis { width: 100%; font: inherit; font-size: 1rem; padding: 0.7rem 1rem; border-radius: var(--radius-tombol); border: 2px solid var(--garis); background: #fff; }
+.kunci-kecermatan { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; margin-top: 0.5rem; }
+.kunci-kecermatan div { display: flex; flex-direction: column; align-items: center; border: 2px solid var(--tinta); border-radius: var(--radius-kecil); overflow: hidden; background: #fff; }
+.kunci-kecermatan span { font-size: 1.9rem; font-weight: 800; padding: 0.35rem 0; font-family: 'Segoe UI Symbol', 'Noto Sans Symbols 2', var(--font-teks); }
+.kunci-kecermatan small { width: 100%; text-align: center; background: var(--tinta); color: #fff; font-weight: 800; padding: 0.15rem 0; }
+.kunci-kecermatan.kecil span { font-size: 1.25rem; }
+.soal-contoh { letter-spacing: 0.1em; }
+.soal-kecermatan { display: flex; justify-content: center; gap: 0.6rem; margin: 0.6rem 0 1.1rem; }
+.soal-kecermatan span {
+  min-width: 3.4rem; text-align: center; font-size: 2.2rem; font-weight: 800; padding: 0.4rem 0.3rem;
+  border-radius: var(--radius-kecil); background: var(--biru-lembut); color: var(--tinta);
+  font-family: 'Segoe UI Symbol', 'Noto Sans Symbols 2', var(--font-teks);
+}
+.soal-kecermatan.kedip span { animation: kedip-soal 0.18s ease; }
+@keyframes kedip-soal { from { opacity: 0.25; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+.jawab-kecermatan { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; }
+.jawab-kecermatan button {
+  font-family: var(--font-judul); font-size: 1.6rem; font-weight: 800; padding: 0.85rem 0;
+  border-radius: var(--radius-sedang); border: 2px solid var(--biru); background: #fff; color: var(--biru);
+  cursor: pointer; touch-action: manipulation;
+}
+.jawab-kecermatan button:active { background: var(--biru); color: #fff; }
+.catatan-kecermatan { text-align: center; font-size: 0.8125rem; color: var(--tinta-faint); margin-top: 0.85rem; }
+.grafik-kecermatan { display: flex; align-items: flex-end; gap: 0.35rem; height: 11rem; margin-top: 0.75rem; padding-bottom: 2.4rem; }
+.grafik-kolom { flex: 1; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.15rem; }
+.grafik-batang { width: 100%; background: var(--salah-lembut); border-radius: 6px 6px 0 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; min-height: 2px; }
+.grafik-benar { background: var(--benar); width: 100%; }
+.grafik-kolom small { font-size: 0.6875rem; color: var(--tinta-faint); }
+.grafik-angka { white-space: nowrap; }
