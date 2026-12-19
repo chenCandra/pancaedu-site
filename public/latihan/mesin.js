@@ -130,6 +130,15 @@
     return escapeHtml(teks).replace(/\{([A-E])\|([^}]+)\}/g, '<span class="garis-opsi"><u>$2</u><sup>$1</sup></span>');
   }
 
+  // Soal gambar: soal.gambar = string SVG (data milik sendiri, tidak di-escape);
+  // soal.opsiGambar = true berarti setiap opsi berisi string SVG.
+  function gambarHtml(soal) {
+    return soal.gambar ? '<div class="soal-gambar">' + soal.gambar + '</div>' : '';
+  }
+  function opsiIsiHtml(soal, h) {
+    return soal.opsiGambar ? '<span class="opsi-gambar">' + soal.opsi[h] + '</span>' : teksSoalHtml(soal.opsi[h]);
+  }
+
   function stimulusHtml(soal) {
     return soal.stimulus ? '<div class="stimulus">' + teksSoalHtml(soal.stimulus) + '</div>' : '';
   }
@@ -434,7 +443,7 @@
           opsiHtml +=
             '<div class="opsi-item' + (majemuk ? ' opsi-majemuk' : '') + (terpilih ? ' terpilih' : '') + '" data-pilih="' + h + '" role="' + (majemuk ? 'checkbox' : 'button') + '"' + (majemuk ? ' aria-checked="' + terpilih + '"' : '') + ' tabindex="0">' +
             '<span class="opsi-huruf">' + (majemuk ? (terpilih ? '☑' : '☐') : h) + '</span>' +
-            '<span class="opsi-teks">' + (majemuk ? '<strong>' + h + '.</strong> ' : '') + teksSoalHtml(soal.opsi[h]) + '</span>' +
+            '<span class="opsi-teks">' + (majemuk ? '<strong>' + h + '.</strong> ' : '') + opsiIsiHtml(soal, h) + '</span>' +
             '</div>';
         });
       }
@@ -454,8 +463,9 @@
         stimulusHtml(soal) +
         audioHtml(soal) +
         '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
+        gambarHtml(soal) +
         (petunjukTipe ? '<p class="petunjuk-tipe">' + petunjukTipe + '</p>' : '') +
-        '<div class="opsi-list">' + opsiHtml + '</div>' +
+        '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + '">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-ragu">' + (state.raguUser[i] ? '🚩 Batal Tandai' : '🚩 Tandai Ragu-ragu') + '</button>' +
         '<button type="button" class="tombol-merah tombol" id="btn-selesai">✅ Selesai</button>' +
@@ -789,7 +799,7 @@
           if (soal.skor) {
             tanda = ' <span class="skor-opsi">' + soal.skor[h] + ' poin</span>' + (h === hurufUser ? ' ← pilihanmu' : '');
           }
-          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + teksSoalHtml(soal.opsi[h]) + tanda + '</div>';
+          return '<div class="pembahasan-opsi ' + cls + '">' + h + '. ' + opsiIsiHtml(soal, h) + tanda + '</div>';
         }).join('');
         var status = benar ? 'Benar' : (sudahDijawab(soal, hurufUser) ? 'Salah' : 'Tidak Dijawab');
         if (soal.skor) status = hurufUser ? ('Skor ' + soal.skor[hurufUser] + '/5') : 'Tidak Dijawab (0)';
@@ -805,6 +815,7 @@
           '<span class="pembahasan-status">' + status + (modeSkd && soal.subtes ? ' · ' + escapeHtml(soal.subtes) : '') + '</span>' +
           (soal.stimulus && (i === 0 || state.soalAcak[i - 1].stimulus !== soal.stimulus) ? stimulusHtml(soal) : '') +
           '<div class="pembahasan-soal">' + (i + 1) + '. ' + teksSoalHtml(soal.teks) + '</div>' +
+          gambarHtml(soal) +
           opsiHtml +
           blokTambahan +
           '</div>'

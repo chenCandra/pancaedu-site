@@ -576,3 +576,12 @@ html { scroll-behavior: smooth; }
 .audio-naskah p { margin: 0.35rem 0; }
 .audio-naskah-review { margin: 0.75rem 0; }
 .audio-naskah-review summary { cursor: pointer; font-weight: 700; color: var(--biru); }
+
+/* ---------- Soal gambar (psikotes figural) ---------- */
+.soal-gambar { margin: 0.5rem 0 1rem; overflow-x: auto; text-align: center; }
+.soal-gambar svg { max-width: 100%; height: auto; }
+.opsi-list-gambar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
+.opsi-list-gambar .opsi-item { flex-direction: column; align-items: center; padding: 0.5rem 0.25rem; gap: 0.35rem; }
+.opsi-list-gambar .opsi-teks { width: 100%; }
+.opsi-gambar svg { width: 100%; max-width: 5rem; height: auto; display: block; margin: 0 auto; }
+.pembahasan-opsi .opsi-gambar { display: inline-block; width: 3.5rem; vertical-align: middle; }
