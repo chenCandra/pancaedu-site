@@ -9,6 +9,7 @@
     "jumlahSoal": 48,
     "waktuMenit": 25,
     "untuk": "Calon taruna, TNI & Polri",
+    "label": "Tes Kecerdasan · Part 1",
     "sorotan": [
       "Melengkapi kalimat",
       "Analogi",
@@ -29,6 +30,7 @@
     "waktuMenit": 10,
     "untuk": "Calon Polri, TNI & taruna",
     "satuanSoal": "kolom",
+    "label": "Tes Kecermatan · Part 1",
     "sorotan": [
       "Angka",
       "Huruf",
@@ -47,6 +49,7 @@
     "jumlahSoal": 20,
     "waktuMenit": 30,
     "untuk": "Calon anggota Paskibraka",
+    "label": "Latihan 1",
     "sorotan": [
       "Pancasila & UUD 1945",
       "Sejarah proklamasi",
@@ -64,6 +67,7 @@
     "jumlahSoal": 20,
     "waktuMenit": 30,
     "untuk": "Calon anggota Paskibraka",
+    "label": "Latihan 2",
     "sorotan": [
       "Lembaga negara",
       "Perpres Paskibraka",
@@ -81,6 +85,7 @@
     "jumlahSoal": 25,
     "waktuMenit": 75,
     "untuk": "Siswa SMA kelas XII",
+    "label": "Matematika · Part 1",
     "sorotan": [
       "Bilangan",
       "Aljabar",
@@ -100,6 +105,7 @@
     "jumlahSoal": 40,
     "waktuMenit": 25,
     "untuk": "Persiapan seleksi & beasiswa",
+    "label": "Structure & Written Expression · Part 1",
     "sorotan": [
       "Structure 15 soal",
       "Written Expression 25 soal",
@@ -111,12 +117,13 @@
     "id": "skd-01",
     "judul": "Try Out SKD Kedinasan — Paket 1",
     "kategori": "Try Out SKD Kedinasan",
-    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit, dinilai dengan ambang batas sekolah kedinasan 2025.",
+    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit, dinilai dengan ambang batas sekolah kedinasan 2026.",
     "ikon": "🎖️",
     "warna": "merah",
     "jumlahSoal": 110,
     "waktuMenit": 100,
     "untuk": "Calon peserta sekolah kedinasan",
+    "label": "Paket 1",
     "sorotan": [
       "TWK 30 soal",
       "TIU 35 soal",
@@ -124,5 +131,24 @@
       "Nilai + ambang batas"
     ],
     "path": "/latihan/skd-01.html"
+  },
+  {
+    "id": "skd-02",
+    "judul": "Try Out SKD Kedinasan — Paket 2",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit, dinilai dengan ambang batas sekolah kedinasan 2026.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "untuk": "Calon peserta sekolah kedinasan",
+    "label": "Paket 2",
+    "sorotan": [
+      "TWK 30 soal",
+      "TIU 35 soal",
+      "TKP 45 soal",
+      "Nilai + ambang batas"
+    ],
+    "path": "/latihan/skd-02.html"
   }
 ]

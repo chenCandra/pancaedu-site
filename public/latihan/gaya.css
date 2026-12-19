@@ -510,3 +510,59 @@ html { scroll-behavior: smooth; }
 .grafik-benar { background: var(--benar); width: 100%; }
 .grafik-kolom small { font-size: 0.6875rem; color: var(--tinta-faint); }
 .grafik-angka { white-space: nowrap; }
+
+/* ---------- Beranda: kelompok per jenis tes + daftar paket ---------- */
+.grid-jenis { display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 1rem; }
+.kartu-jenis {
+  display: flex; flex-direction: column; gap: 0.7rem; padding: 1.15rem;
+  background: #fff; border: 1px solid var(--garis); border-top: 4px solid var(--biru);
+  border-radius: var(--radius-sedang); box-shadow: var(--bayangan);
+}
+.kartu-jenis[hidden] { display: none; }
+.kartu-jenis.kartu-unggulan { grid-column: 1 / -1; }
+.kartu-jenis.warna-merah { border-top-color: var(--merah); }
+.kartu-jenis.warna-hijau { border-top-color: var(--hijau); }
+.kartu-jenis.warna-ungu { border-top-color: var(--ungu); }
+.kartu-jenis.warna-oranye { border-top-color: var(--oranye); }
+.kartu-jenis.warna-teal { border-top-color: var(--teal); }
+.kartu-jenis.warna-pink { border-top-color: var(--pink); }
+.kartu-jenis-kepala { display: flex; align-items: center; gap: 0.75rem; }
+.kartu-jenis-kepala > div { flex: 1; display: flex; flex-direction: column; gap: 0.1rem; }
+.kartu-jenis-kepala h3 { font-size: 1.15rem; }
+.kartu-jenis-jumlah {
+  font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.65rem; border-radius: var(--radius-tombol);
+  background: var(--kertas-alt); color: var(--tinta-lembut); white-space: nowrap;
+}
+.kartu-jenis-desk { margin: 0; font-size: 0.875rem; color: var(--tinta-lembut); }
+.kartu-jenis-progres small { font-size: 0.75rem; color: var(--tinta-faint); }
+.kartu-jenis-progres .progres-track { margin-bottom: 0.25rem; }
+.paket-list { display: flex; flex-direction: column; gap: 0.45rem; }
+.paket-baris[hidden] { display: none; }
+.paket-baris {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0.75rem;
+  border: 1px solid var(--garis); border-radius: var(--radius-kecil); text-decoration: none; color: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.paket-baris:hover { border-color: var(--biru); background: var(--kertas-alt); }
+.paket-centang {
+  flex-shrink: 0; display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--kertas-alt); color: var(--tinta-lembut); font-family: var(--font-judul); font-weight: 800; font-size: 0.875rem;
+}
+.paket-sudah .paket-centang { background: var(--benar-lembut); color: var(--benar); }
+.paket-info { flex: 1; display: flex; flex-direction: column; gap: 0.05rem; min-width: 0; }
+.paket-info strong { font-family: var(--font-judul); font-size: 0.975rem; }
+.paket-info small { font-size: 0.75rem; color: var(--tinta-faint); }
+.paket-status { font-size: 0.75rem; font-weight: 700; color: var(--tinta-faint); }
+.paket-status.sudah { color: var(--benar); }
+.paket-mulai {
+  flex-shrink: 0; font-family: var(--font-judul); font-weight: 700; font-size: 0.875rem; color: #fff;
+  background: var(--biru); padding: 0.3rem 0.8rem; border-radius: var(--radius-tombol);
+}
+.kartu-jenis.warna-merah .paket-mulai { background: var(--merah); }
+.kartu-jenis.warna-hijau .paket-mulai { background: var(--hijau); }
+.kartu-jenis.warna-ungu .paket-mulai { background: var(--ungu); }
+.kartu-jenis.warna-oranye .paket-mulai { background: var(--oranye); }
+.kartu-jenis.warna-teal .paket-mulai { background: var(--teal); }
+.kartu-jenis.warna-pink .paket-mulai { background: var(--pink); }
+.paket-sudah .paket-mulai { background: #fff !important; color: var(--tinta-lembut); border: 1px solid var(--garis); }
+.paket-lebih { font-size: 0.8125rem; padding: 0.5rem 1rem; }

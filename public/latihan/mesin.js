@@ -787,37 +787,17 @@
         elGrid.innerHTML = '<p class="pesan-kosong">Belum ada latihan yang tersedia.</p>';
         return;
       }
+      // Ringkasan riwayat per latihan: nilai terakhir & berapa kali dikerjakan
       var riwayat = riwayatTersimpan();
-      var nilaiTerakhirPerId = {};
+      var terakhir = {}, kali = {};
       riwayat.forEach(function (r) {
-        if (nilaiTerakhirPerId[r.id] === undefined) nilaiTerakhirPerId[r.id] = r.skd ? (r.nilai + '/' + r.maks + (r.lulus ? ' ✓' : '')) : r.nilai;
+        kali[r.id] = (kali[r.id] || 0) + 1;
+        if (terakhir[r.id] === undefined) terakhir[r.id] = r;
       });
-
-      function kartuHtml(item, unggulan) {
-        var skorHtml = nilaiTerakhirPerId[item.id] !== undefined
-          ? '<span class="kartu-latihan-skor">Nilai terakhir: ' + escapeHtml(nilaiTerakhirPerId[item.id]) + '</span>'
-          : '';
-        var sorotanHtml = Array.isArray(item.sorotan) && item.sorotan.length
-          ? '<div class="kartu-latihan-sorotan">' + item.sorotan.map(function (x) { return '<span>' + escapeHtml(x) + '</span>'; }).join('') + '</div>'
-          : '';
-        return (
-          '<a class="kartu-latihan warna-' + escapeHtml(item.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" href="' + item.path + '" data-kategori="' + escapeHtml(item.kategori) + '">' +
-          '<div class="kartu-latihan-kepala">' +
-          '<span class="kartu-latihan-ikon" aria-hidden="true">' + escapeHtml(item.ikon || '📝') + '</span>' +
-          '<span class="kartu-latihan-kategori">' + escapeHtml(item.kategori) + '</span>' +
-          '</div>' +
-          (unggulan ? '<span class="pita-unggulan">⭐ Simulasi lengkap</span>' : '') +
-          '<h3>' + escapeHtml(item.judul) + '</h3>' +
-          (item.untuk ? '<span class="kartu-latihan-untuk">👥 ' + escapeHtml(item.untuk) + '</span>' : '') +
-          '<p>' + escapeHtml(item.deskripsi || '') + '</p>' +
-          sorotanHtml +
-          '<div class="kartu-latihan-kaki">' +
-          '<div class="kartu-latihan-meta"><span>📝 ' + item.jumlahSoal + ' ' + escapeHtml(item.satuanSoal || 'soal') + '</span><span>⏱️ ' + item.waktuMenit + ' menit</span></div>' +
-          '<span class="kartu-latihan-cta">Mulai →</span>' +
-          '</div>' +
-          skorHtml +
-          '</a>'
-        );
+      function nilaiRingkas(r) {
+        if (r.skd) return r.nilai + '/' + r.maks + (r.lulus ? ' ✓' : '');
+        if (r.kelas && r.rincian) return r.nilai + '%';
+        return String(r.nilai);
       }
 
       var elStatLatihan = document.getElementById('stat-latihan');
@@ -825,27 +805,76 @@
       if (elStatLatihan) elStatLatihan.textContent = daftar.length;
       if (elStatSoal) elStatSoal.textContent = daftar.reduce(function (n, x) { return n + (x.satuanSoal ? 0 : (Number(x.jumlahSoal) || 0)); }, 0);
 
-      // Semua latihan dalam SATU grid (Try Out paling depan sebagai kartu
-      // unggulan) + tombol filter per kategori seleksi/tes.
-      var adalahTryOut = function (x) { return /^try out/i.test(x.kategori); };
-      var urut = daftar.filter(adalahTryOut).concat(daftar.filter(function (x) { return !adalahTryOut(x); }));
-      var kategoriList = [];
-      urut.forEach(function (x) { if (kategoriList.indexOf(x.kategori) === -1) kategoriList.push(x.kategori); });
+      // Kelompokkan per jenis tes (field kategori). Try Out paling atas.
+      var grup = {}, urutan = [];
+      daftar.forEach(function (x) {
+        if (!grup[x.kategori]) { grup[x.kategori] = []; urutan.push(x.kategori); }
+        grup[x.kategori].push(x);
+      });
+      urutan.sort(function (a, b) { return (/^try out/i.test(b) ? 1 : 0) - (/^try out/i.test(a) ? 1 : 0); });
+
+      var BATAS_TAMPIL = 5; // paket berikutnya disembunyikan di balik tombol "Lihat semua"
+
+      function barisPaket(item, k) {
+        var r = terakhir[item.id];
+        var status = r
+          ? '<span class="paket-status sudah">Nilai terakhir ' + escapeHtml(nilaiRingkas(r)) + (kali[item.id] > 1 ? ' · ' + kali[item.id] + '×' : '') + '</span>'
+          : '<span class="paket-status">Belum dikerjakan</span>';
+        var label = item.label || (item.judul.indexOf(' — ') !== -1 ? item.judul.split(' — ').pop() : item.judul);
+        return (
+          '<a class="paket-baris' + (r ? ' paket-sudah' : '') + '" href="' + item.path + '"' + (k >= BATAS_TAMPIL ? ' data-lebih hidden' : '') + '>' +
+          '<span class="paket-centang" aria-hidden="true">' + (r ? '✓' : (k + 1)) + '</span>' +
+          '<span class="paket-info"><strong>' + escapeHtml(label) + '</strong>' +
+          '<small>📝 ' + item.jumlahSoal + ' ' + escapeHtml(item.satuanSoal || 'soal') + ' · ⏱️ ' + item.waktuMenit + ' menit</small>' + status + '</span>' +
+          '<span class="paket-mulai">' + (r ? 'Ulangi' : 'Mulai') + ' →</span>' +
+          '</a>'
+        );
+      }
 
       var html = '';
-      if (kategoriList.length > 1) {
-        html += '<div class="filter-kategori" role="group" aria-label="Saring jenis seleksi">' +
+      if (urutan.length > 1) {
+        html += '<div class="filter-kategori" role="group" aria-label="Saring jenis tes">' +
           '<button type="button" class="aktif" data-saring="">Semua</button>' +
-          kategoriList.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
+          urutan.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
           '</div>';
       }
-      html += '<div class="grid-latihan" id="grid-biasa">' + urut.map(function (x) { return kartuHtml(x, adalahTryOut(x)); }).join('') + '</div>';
+      html += '<div class="grid-jenis">';
+      urutan.forEach(function (kat) {
+        var isi = grup[kat];
+        var contoh = isi[0];
+        var selesai = isi.filter(function (x) { return terakhir[x.id]; }).length;
+        var persen = Math.round((selesai / isi.length) * 100);
+        var unggulan = /^try out/i.test(kat);
+        html +=
+          '<section class="kartu-jenis warna-' + escapeHtml(contoh.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" data-kategori="' + escapeHtml(kat) + '">' +
+          '<div class="kartu-jenis-kepala">' +
+          '<span class="kartu-latihan-ikon" aria-hidden="true">' + escapeHtml(contoh.ikon || '📝') + '</span>' +
+          '<div><h3>' + escapeHtml(kat) + '</h3>' +
+          (contoh.untuk ? '<span class="kartu-latihan-untuk">👥 ' + escapeHtml(contoh.untuk) + '</span>' : '') + '</div>' +
+          '<span class="kartu-jenis-jumlah">' + isi.length + ' paket</span>' +
+          '</div>' +
+          (isi.length === 1 && contoh.deskripsi ? '<p class="kartu-jenis-desk">' + escapeHtml(contoh.deskripsi) + '</p>' : '') +
+          '<div class="kartu-jenis-progres" title="Paket yang sudah dikerjakan di perangkat ini">' +
+          '<div class="progres-track"><div class="progres-isi" style="width:' + persen + '%"></div></div>' +
+          '<small>' + selesai + ' dari ' + isi.length + ' paket sudah dikerjakan</small></div>' +
+          '<div class="paket-list">' + isi.map(barisPaket).join('') + '</div>' +
+          (isi.length > BATAS_TAMPIL ? '<button type="button" class="tombol-luar tombol paket-lebih" data-buka>Lihat semua ' + isi.length + ' paket ↓</button>' : '') +
+          '</section>';
+      });
+      html += '</div>';
       elGrid.innerHTML = html;
+
+      elGrid.querySelectorAll('[data-buka]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          b.closest('.kartu-jenis').querySelectorAll('[data-lebih]').forEach(function (x) { x.hidden = false; });
+          b.remove();
+        });
+      });
       elGrid.querySelectorAll('[data-saring]').forEach(function (tombol) {
         tombol.addEventListener('click', function () {
           var k = tombol.getAttribute('data-saring');
           elGrid.querySelectorAll('[data-saring]').forEach(function (t) { t.classList.toggle('aktif', t === tombol); });
-          elGrid.querySelectorAll('#grid-biasa .kartu-latihan').forEach(function (kartu) {
+          elGrid.querySelectorAll('.kartu-jenis').forEach(function (kartu) {
             kartu.hidden = !!k && kartu.getAttribute('data-kategori') !== k;
           });
         });
