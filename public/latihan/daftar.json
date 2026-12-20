@@ -19,6 +19,25 @@
     "path": "/latihan/psikotes-gambar-01.html"
   },
   {
+    "id": "psikotes-gambar-02",
+    "judul": "Psikotes Tes Gambar (Figural) — Part 2",
+    "kategori": "Psikotes",
+    "deskripsi": "30 soal gambar dalam 20 menit: deret gambar, matriks 3×3, klasifikasi (cari yang berbeda), dan analogi gambar.",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 30,
+    "waktuMenit": 20,
+    "untuk": "Calon taruna, TNI & Polri",
+    "label": "Tes Gambar (Figural) · Part 2",
+    "sorotan": [
+      "Deret gambar",
+      "Matriks 3×3",
+      "Cari yang berbeda",
+      "Analogi gambar"
+    ],
+    "path": "/latihan/psikotes-gambar-02.html"
+  },
+  {
     "id": "psikotes-ist-lengkap-01",
     "judul": "Simulasi Tes Kecerdasan (gaya IST) Lengkap — Paket 1",
     "kategori": "Psikotes",
@@ -134,6 +153,24 @@
     "path": "/latihan/psikotes-sikap-kerja-01.html"
   },
   {
+    "id": "psikotes-sikap-kerja-02",
+    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 2",
+    "kategori": "Psikotes",
+    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "ikon": "🧭",
+    "warna": "oranye",
+    "jumlahSoal": 40,
+    "waktuMenit": 30,
+    "untuk": "Calon taruna, TNI, Polri & kedinasan",
+    "label": "Sikap Kerja & Kepribadian · Part 2",
+    "sorotan": [
+      "Nilai bertingkat 1–5",
+      "8 aspek sikap",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-sikap-kerja-02.html"
+  },
+  {
     "id": "paskibra-00",
     "judul": "Paskibra — Latihan 1",
     "kategori": "Seleksi Paskibra",
@@ -222,6 +259,24 @@
       "Pembahasan + dasar hukum"
     ],
     "path": "/latihan/tni-mental-ideologi-01.html"
+  },
+  {
+    "id": "tni-mental-ideologi-02",
+    "judul": "Simulasi Tes Mental Ideologi TNI — Paket 2",
+    "kategori": "Seleksi TNI",
+    "deskripsi": "62 soal: 42 pengetahuan (Pancasila, UUD 1945, NKRI & bela negara, Bhinneka Tunggal Ika, sejarah & bahaya ideologi, ke-TNI-an) dan 20 soal sikap bernilai 1–5.",
+    "ikon": "🦅",
+    "warna": "hijau",
+    "jumlahSoal": 62,
+    "waktuMenit": 45,
+    "untuk": "Calon Akmil, Bintara & Tamtama TNI",
+    "label": "Mental Ideologi · Paket 2",
+    "sorotan": [
+      "42 pengetahuan + 20 sikap",
+      "Bahan wawancara",
+      "Pembahasan + dasar hukum"
+    ],
+    "path": "/latihan/tni-mental-ideologi-02.html"
   },
   {
     "id": "unhan-tpa-01",
