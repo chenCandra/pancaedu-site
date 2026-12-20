@@ -546,7 +546,7 @@
         '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
         gambarHtml(soal) +
         (petunjukTipe ? '<p class="petunjuk-tipe">' + petunjukTipe + '</p>' : '') +
-        '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + '">' + opsiHtml + '</div>' +
+        '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + (soal.opsiBesar ? ' opsi-besar' : '') + '">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-ragu">' + (state.raguUser[i] ? '🚩 Batal Tandai' : '🚩 Tandai Ragu-ragu') + '</button>' +
         '<button type="button" class="tombol-merah tombol" id="btn-selesai">' + (bg && state.bagianIdx < state.bagian.length - 1 ? '⏭️ Selesai Bagian' : '✅ Selesai') + '</button>' +
