@@ -76,6 +76,44 @@
     "path": "/latihan/paskibra-01.html"
   },
   {
+    "id": "tka-bahasa-indonesia-01",
+    "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bacaan (informasi & sastra), berisi PG, PG kompleks, dan benar-salah.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Indonesia · Part 1",
+    "sorotan": [
+      "Teks informasi",
+      "Cerpen",
+      "Fakta & opini",
+      "Simpulan"
+    ],
+    "path": "/latihan/tka-bahasa-indonesia-01.html"
+  },
+  {
+    "id": "tka-bahasa-inggris-01",
+    "judul": "Simulasi TKA SMA Bahasa Inggris — Part 1",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (notice, cerita, artikel, email, data, opini), level B1.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Inggris · Part 1",
+    "sorotan": [
+      "Notice & email",
+      "Narrative",
+      "Fact & opinion",
+      "Data"
+    ],
+    "path": "/latihan/tka-bahasa-inggris-01.html"
+  },
+  {
     "id": "tka-matematika-01",
     "judul": "Simulasi TKA SMA Matematika — Part 1",
     "kategori": "Simulasi TKA SMA",

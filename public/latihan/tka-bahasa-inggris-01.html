@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Inggris — Part 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-inggris-01",
+  "label": "Bahasa Inggris · Part 1",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (notice, cerita, artikel, email, data, opini), level B1.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Notice & email",
+    "Narrative",
+    "Fact & opinion",
+    "Data"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format & cakupan: kerangka TKA SMA (Pusmendik). Teks dan soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-inggris-01",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 1",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (notice, cerita, artikel, email, data, opini), level B1.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Inggris: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 1 — Notice\n\nGREEN VALLEY HIGH SCHOOL LIBRARY\nNew Rules Starting Monday, 4 January\n\n• Opening hours: 07.00–16.00 (Monday–Thursday), 07.00–11.00 (Friday). The library is closed on Saturdays.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once, online or at the front desk.\n• A fine of Rp1.000 per day is charged for each late book.\n• The Quiet Zone on the second floor is for individual study only. Group discussions must take place in the Discussion Room, which can be booked at the front desk for a maximum of 2 hours.\n• Food is not allowed anywhere in the library. Drinks are allowed only in closed bottles.\n• Laptops may be used, but the six library computers are reserved for research and printing.\n\nQuestions? Contact Mrs. Rahma, Head Librarian, at the front desk.",
+      "teks": "What is the main purpose of the notice?",
+      "opsi": {
+        "A": "To inform students about the library's new rules",
+        "B": "To invite students to join a reading club",
+        "C": "To announce that the library will be closed",
+        "D": "To advertise new computers in the library",
+        "E": "To introduce the new head librarian"
+      },
+      "jawaban": "A",
+      "pembahasan": "Judul notice adalah 'New Rules Starting Monday', dan isinya daftar aturan. Jadi tujuannya memberi tahu aturan baru perpustakaan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 1 — Notice\n\nGREEN VALLEY HIGH SCHOOL LIBRARY\nNew Rules Starting Monday, 4 January\n\n• Opening hours: 07.00–16.00 (Monday–Thursday), 07.00–11.00 (Friday). The library is closed on Saturdays.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once, online or at the front desk.\n• A fine of Rp1.000 per day is charged for each late book.\n• The Quiet Zone on the second floor is for individual study only. Group discussions must take place in the Discussion Room, which can be booked at the front desk for a maximum of 2 hours.\n• Food is not allowed anywhere in the library. Drinks are allowed only in closed bottles.\n• Laptops may be used, but the six library computers are reserved for research and printing.\n\nQuestions? Contact Mrs. Rahma, Head Librarian, at the front desk.",
+      "teks": "A student borrows a book on Monday and renews it once. What is the longest time he can keep the book without paying a fine?",
+      "opsi": {
+        "A": "14 days",
+        "B": "7 days",
+        "C": "3 days",
+        "D": "10 days",
+        "E": "21 days"
+      },
+      "jawaban": "A",
+      "pembahasan": "Masa pinjam 7 hari dan boleh diperpanjang satu kali (renewed once). Jadi 7 + 7 = 14 hari.",
+      "jebakan": "21 hari keliru, karena perpanjangan hanya boleh sekali."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 1 — Notice\n\nGREEN VALLEY HIGH SCHOOL LIBRARY\nNew Rules Starting Monday, 4 January\n\n• Opening hours: 07.00–16.00 (Monday–Thursday), 07.00–11.00 (Friday). The library is closed on Saturdays.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once, online or at the front desk.\n• A fine of Rp1.000 per day is charged for each late book.\n• The Quiet Zone on the second floor is for individual study only. Group discussions must take place in the Discussion Room, which can be booked at the front desk for a maximum of 2 hours.\n• Food is not allowed anywhere in the library. Drinks are allowed only in closed bottles.\n• Laptops may be used, but the six library computers are reserved for research and printing.\n\nQuestions? Contact Mrs. Rahma, Head Librarian, at the front desk.",
+      "tipe": "benar-salah",
+      "label": [
+        "Allowed",
+        "Not allowed"
+      ],
+      "teks": "Based on the notice, decide whether each action is allowed or not allowed.",
+      "pernyataan": [
+        {
+          "teks": "Four students discuss their group project in the Quiet Zone.",
+          "benar": false
+        },
+        {
+          "teks": "A student drinks water from a closed bottle while reading.",
+          "benar": true
+        },
+        {
+          "teks": "A student eats a sandwich in the Discussion Room.",
+          "benar": false
+        },
+        {
+          "teks": "A student uses her own laptop to write an essay.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "1: Quiet Zone hanya untuk belajar sendiri, diskusi kelompok harus di Discussion Room. 2: minuman boleh jika dalam botol tertutup. 3: makanan dilarang di seluruh perpustakaan (anywhere). 4: laptop boleh dipakai."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 1 — Notice\n\nGREEN VALLEY HIGH SCHOOL LIBRARY\nNew Rules Starting Monday, 4 January\n\n• Opening hours: 07.00–16.00 (Monday–Thursday), 07.00–11.00 (Friday). The library is closed on Saturdays.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once, online or at the front desk.\n• A fine of Rp1.000 per day is charged for each late book.\n• The Quiet Zone on the second floor is for individual study only. Group discussions must take place in the Discussion Room, which can be booked at the front desk for a maximum of 2 hours.\n• Food is not allowed anywhere in the library. Drinks are allowed only in closed bottles.\n• Laptops may be used, but the six library computers are reserved for research and printing.\n\nQuestions? Contact Mrs. Rahma, Head Librarian, at the front desk.",
+      "teks": "Rafi wants to print his research paper on Friday at 1 p.m. What will most likely happen?",
+      "opsi": {
+        "A": "He cannot print it because the library closes at 11.00 on Friday.",
+        "B": "He can print it using his own laptop.",
+        "C": "He must pay a fine of Rp1.000.",
+        "D": "He has to book the Discussion Room first.",
+        "E": "He can print it because the computers are for printing."
+      },
+      "jawaban": "A",
+      "pembahasan": "Hari Jumat perpustakaan buka 07.00–11.00. Pukul 1 siang (13.00) perpustakaan sudah tutup.",
+      "jebakan": "E benar soal fungsi komputer, tetapi mengabaikan jam buka hari Jumat."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 1 — Notice\n\nGREEN VALLEY HIGH SCHOOL LIBRARY\nNew Rules Starting Monday, 4 January\n\n• Opening hours: 07.00–16.00 (Monday–Thursday), 07.00–11.00 (Friday). The library is closed on Saturdays.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once, online or at the front desk.\n• A fine of Rp1.000 per day is charged for each late book.\n• The Quiet Zone on the second floor is for individual study only. Group discussions must take place in the Discussion Room, which can be booked at the front desk for a maximum of 2 hours.\n• Food is not allowed anywhere in the library. Drinks are allowed only in closed bottles.\n• Laptops may be used, but the six library computers are reserved for research and printing.\n\nQuestions? Contact Mrs. Rahma, Head Librarian, at the front desk.",
+      "teks": "The word \"reserved\" in the notice is closest in meaning to ...",
+      "opsi": {
+        "A": "kept for a particular purpose",
+        "B": "repaired",
+        "C": "sold",
+        "D": "switched off",
+        "E": "borrowed by teachers"
+      },
+      "jawaban": "A",
+      "pembahasan": "'Reserved for research and printing' berarti disediakan khusus untuk riset dan mencetak, yaitu kept for a particular purpose."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 2 — The Lighthouse Keeper's Daughter\n\nNara lived with her father in a small lighthouse on a rocky island. Every evening, her father climbed the narrow stairs to light the great lamp, and every evening Nara counted the steps: one hundred and twelve.\n\nOne stormy night, her father fell ill with a high fever. He tried to stand but his legs were too weak. Outside, the wind howled and the waves crashed against the rocks. Nara knew that the fishing boats from the village would be returning soon. Without the light, they could hit the rocks.\n\n\"I can do it,\" Nara said, although her voice was shaking.\n\nShe took the lantern and began to climb. At step fifty, the lantern blew out. At step eighty, she slipped and hurt her knee. But she kept counting, step by step, in the dark, until she reached one hundred and twelve.\n\nHer hands remembered what her eyes could not see. She turned the handle, opened the valve, and struck the match the way she had watched her father do a hundred times. The great lamp burst into life, and its beam swept across the angry sea.\n\nTwo hours later, the first boat arrived safely at the harbour, followed by six more. The next morning, the fishermen came to the island with medicine for her father and a basket of fish for Nara.\n\nHer father smiled weakly from his bed. \"I always thought you were just counting the stairs,\" he said.\n\n\"I was,\" Nara answered. \"I was also learning.\"",
+      "teks": "Why did Nara have to light the lamp that night?",
+      "opsi": {
+        "A": "Her father was too sick to do it.",
+        "B": "Her father was in the village.",
+        "C": "The fishermen asked her to do it.",
+        "D": "The lamp was broken.",
+        "E": "She wanted to prove she was brave."
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menyebut ayahnya demam tinggi dan kakinya terlalu lemah untuk berdiri."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 2 — The Lighthouse Keeper's Daughter\n\nNara lived with her father in a small lighthouse on a rocky island. Every evening, her father climbed the narrow stairs to light the great lamp, and every evening Nara counted the steps: one hundred and twelve.\n\nOne stormy night, her father fell ill with a high fever. He tried to stand but his legs were too weak. Outside, the wind howled and the waves crashed against the rocks. Nara knew that the fishing boats from the village would be returning soon. Without the light, they could hit the rocks.\n\n\"I can do it,\" Nara said, although her voice was shaking.\n\nShe took the lantern and began to climb. At step fifty, the lantern blew out. At step eighty, she slipped and hurt her knee. But she kept counting, step by step, in the dark, until she reached one hundred and twelve.\n\nHer hands remembered what her eyes could not see. She turned the handle, opened the valve, and struck the match the way she had watched her father do a hundred times. The great lamp burst into life, and its beam swept across the angry sea.\n\nTwo hours later, the first boat arrived safely at the harbour, followed by six more. The next morning, the fishermen came to the island with medicine for her father and a basket of fish for Nara.\n\nHer father smiled weakly from his bed. \"I always thought you were just counting the stairs,\" he said.\n\n\"I was,\" Nara answered. \"I was also learning.\"",
+      "teks": "\"Her hands remembered what her eyes could not see.\" This sentence means that Nara ...",
+      "opsi": {
+        "A": "could do the task in the dark because she had watched it many times",
+        "B": "had injured her hands and eyes",
+        "C": "could not remember how to light the lamp",
+        "D": "used a new method to light the lamp",
+        "E": "asked her father for instructions"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lantera padam sehingga Nara tidak bisa melihat. Namun, ia sudah ratusan kali melihat ayahnya menyalakan lampu, sehingga tangannya hafal gerakannya."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 2 — The Lighthouse Keeper's Daughter\n\nNara lived with her father in a small lighthouse on a rocky island. Every evening, her father climbed the narrow stairs to light the great lamp, and every evening Nara counted the steps: one hundred and twelve.\n\nOne stormy night, her father fell ill with a high fever. He tried to stand but his legs were too weak. Outside, the wind howled and the waves crashed against the rocks. Nara knew that the fishing boats from the village would be returning soon. Without the light, they could hit the rocks.\n\n\"I can do it,\" Nara said, although her voice was shaking.\n\nShe took the lantern and began to climb. At step fifty, the lantern blew out. At step eighty, she slipped and hurt her knee. But she kept counting, step by step, in the dark, until she reached one hundred and twelve.\n\nHer hands remembered what her eyes could not see. She turned the handle, opened the valve, and struck the match the way she had watched her father do a hundred times. The great lamp burst into life, and its beam swept across the angry sea.\n\nTwo hours later, the first boat arrived safely at the harbour, followed by six more. The next morning, the fishermen came to the island with medicine for her father and a basket of fish for Nara.\n\nHer father smiled weakly from his bed. \"I always thought you were just counting the stairs,\" he said.\n\n\"I was,\" Nara answered. \"I was also learning.\"",
+      "tipe": "majemuk",
+      "teks": "Which statements show that Nara was determined? (Choose more than one.)",
+      "opsi": {
+        "A": "She kept climbing after the lantern blew out.",
+        "B": "She continued counting after hurting her knee.",
+        "C": "Her voice was shaking when she spoke.",
+        "D": "She reached the top in the dark.",
+        "E": "The fishermen gave her a basket of fish."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "A, B, dan D menunjukkan Nara pantang menyerah meski ada rintangan. C menunjukkan ia takut, bukan tekadnya. E adalah tindakan nelayan, bukan sikap Nara."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 2 — The Lighthouse Keeper's Daughter\n\nNara lived with her father in a small lighthouse on a rocky island. Every evening, her father climbed the narrow stairs to light the great lamp, and every evening Nara counted the steps: one hundred and twelve.\n\nOne stormy night, her father fell ill with a high fever. He tried to stand but his legs were too weak. Outside, the wind howled and the waves crashed against the rocks. Nara knew that the fishing boats from the village would be returning soon. Without the light, they could hit the rocks.\n\n\"I can do it,\" Nara said, although her voice was shaking.\n\nShe took the lantern and began to climb. At step fifty, the lantern blew out. At step eighty, she slipped and hurt her knee. But she kept counting, step by step, in the dark, until she reached one hundred and twelve.\n\nHer hands remembered what her eyes could not see. She turned the handle, opened the valve, and struck the match the way she had watched her father do a hundred times. The great lamp burst into life, and its beam swept across the angry sea.\n\nTwo hours later, the first boat arrived safely at the harbour, followed by six more. The next morning, the fishermen came to the island with medicine for her father and a basket of fish for Nara.\n\nHer father smiled weakly from his bed. \"I always thought you were just counting the stairs,\" he said.\n\n\"I was,\" Nara answered. \"I was also learning.\"",
+      "teks": "What is the moral value of the story?",
+      "opsi": {
+        "A": "Small things we learn every day can help us in difficult times.",
+        "B": "Children should never go near the sea.",
+        "C": "Lighthouses are no longer needed today.",
+        "D": "We should always wait for adults to solve problems.",
+        "E": "Counting is the most important skill in life."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat penutup 'I was also learning' menegaskan bahwa hal kecil yang diamati Nara setiap hari ternyata menyelamatkan para nelayan saat keadaan sulit.",
+      "jebakan": "E terlalu harfiah. Berhitung anak tangga hanyalah simbol dari belajar lewat kebiasaan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 2 — The Lighthouse Keeper's Daughter\n\nNara lived with her father in a small lighthouse on a rocky island. Every evening, her father climbed the narrow stairs to light the great lamp, and every evening Nara counted the steps: one hundred and twelve.\n\nOne stormy night, her father fell ill with a high fever. He tried to stand but his legs were too weak. Outside, the wind howled and the waves crashed against the rocks. Nara knew that the fishing boats from the village would be returning soon. Without the light, they could hit the rocks.\n\n\"I can do it,\" Nara said, although her voice was shaking.\n\nShe took the lantern and began to climb. At step fifty, the lantern blew out. At step eighty, she slipped and hurt her knee. But she kept counting, step by step, in the dark, until she reached one hundred and twelve.\n\nHer hands remembered what her eyes could not see. She turned the handle, opened the valve, and struck the match the way she had watched her father do a hundred times. The great lamp burst into life, and its beam swept across the angry sea.\n\nTwo hours later, the first boat arrived safely at the harbour, followed by six more. The next morning, the fishermen came to the island with medicine for her father and a basket of fish for Nara.\n\nHer father smiled weakly from his bed. \"I always thought you were just counting the stairs,\" he said.\n\n\"I was,\" Nara answered. \"I was also learning.\"",
+      "teks": "How many boats arrived safely that night?",
+      "opsi": {
+        "A": "Seven",
+        "B": "Six",
+        "C": "Two",
+        "D": "Twelve",
+        "E": "One hundred and twelve"
+      },
+      "jawaban": "A",
+      "pembahasan": "'The first boat arrived safely … followed by six more': 1 + 6 = 7 perahu.",
+      "jebakan": "Six keliru, karena itu jumlah perahu setelah perahu pertama."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 3 — The Komodo Dragon\n\nThe Komodo dragon is the largest living lizard in the world. Adult males can grow up to three metres long and weigh more than 70 kilograms. These reptiles are found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores.\n\nKomodo dragons are powerful predators. They eat almost anything, from deer and wild pigs to dead animals. They usually hunt by waiting quietly near animal paths and attacking suddenly. Their sharp, curved teeth cause deep wounds. For many years, scientists believed that bacteria in the dragon's mouth caused its victims to die slowly. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting, which weakens the prey.\n\nA Komodo dragon has an excellent sense of smell. It uses its long, forked tongue to collect scent particles from the air and can detect a dead animal from several kilometres away.\n\nKomodo dragons are listed as an endangered species. Rising sea levels, loss of habitat, and a decrease in the number of prey animals are serious threats. To protect them, the Indonesian government established Komodo National Park in 1980. The park was later named a UNESCO World Heritage Site. Today, visitors may only enter certain areas of the park and must always be accompanied by a ranger.",
+      "teks": "Where can wild Komodo dragons be found?",
+      "opsi": {
+        "A": "Only on a few islands in East Nusa Tenggara",
+        "B": "In many parts of Southeast Asia",
+        "C": "In all national parks in Indonesia",
+        "D": "Only on Komodo Island",
+        "E": "In zoos around the world"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 1: 'found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores'.",
+      "jebakan": "D keliru, karena Rinca dan Flores juga disebut."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 3 — The Komodo Dragon\n\nThe Komodo dragon is the largest living lizard in the world. Adult males can grow up to three metres long and weigh more than 70 kilograms. These reptiles are found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores.\n\nKomodo dragons are powerful predators. They eat almost anything, from deer and wild pigs to dead animals. They usually hunt by waiting quietly near animal paths and attacking suddenly. Their sharp, curved teeth cause deep wounds. For many years, scientists believed that bacteria in the dragon's mouth caused its victims to die slowly. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting, which weakens the prey.\n\nA Komodo dragon has an excellent sense of smell. It uses its long, forked tongue to collect scent particles from the air and can detect a dead animal from several kilometres away.\n\nKomodo dragons are listed as an endangered species. Rising sea levels, loss of habitat, and a decrease in the number of prey animals are serious threats. To protect them, the Indonesian government established Komodo National Park in 1980. The park was later named a UNESCO World Heritage Site. Today, visitors may only enter certain areas of the park and must always be accompanied by a ranger.",
+      "teks": "What does paragraph 2 mainly tell us?",
+      "opsi": {
+        "A": "How Komodo dragons hunt and weaken their prey",
+        "B": "Where Komodo dragons build their nests",
+        "C": "Why Komodo dragons are endangered",
+        "D": "How tourists should behave in the park",
+        "E": "How long Komodo dragons can live"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2 membahas makanan, cara berburu (menunggu lalu menyerang), gigi, dan bisa yang membuat mangsa lemah."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 3 — The Komodo Dragon\n\nThe Komodo dragon is the largest living lizard in the world. Adult males can grow up to three metres long and weigh more than 70 kilograms. These reptiles are found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores.\n\nKomodo dragons are powerful predators. They eat almost anything, from deer and wild pigs to dead animals. They usually hunt by waiting quietly near animal paths and attacking suddenly. Their sharp, curved teeth cause deep wounds. For many years, scientists believed that bacteria in the dragon's mouth caused its victims to die slowly. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting, which weakens the prey.\n\nA Komodo dragon has an excellent sense of smell. It uses its long, forked tongue to collect scent particles from the air and can detect a dead animal from several kilometres away.\n\nKomodo dragons are listed as an endangered species. Rising sea levels, loss of habitat, and a decrease in the number of prey animals are serious threats. To protect them, the Indonesian government established Komodo National Park in 1980. The park was later named a UNESCO World Heritage Site. Today, visitors may only enter certain areas of the park and must always be accompanied by a ranger.",
+      "teks": "Why does the writer mention the old belief about bacteria?",
+      "opsi": {
+        "A": "To show how scientific understanding has changed with new research",
+        "B": "To prove that the old belief is still correct",
+        "C": "To warn readers not to touch Komodo dragons",
+        "D": "To explain why Komodo dragons are endangered",
+        "E": "To compare Komodo dragons with snakes"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis menyebut keyakinan lama lalu menyambungnya dengan 'More recent research, however, found…'. Tujuannya menunjukkan pemahaman ilmiah berubah karena penelitian baru."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 3 — The Komodo Dragon\n\nThe Komodo dragon is the largest living lizard in the world. Adult males can grow up to three metres long and weigh more than 70 kilograms. These reptiles are found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores.\n\nKomodo dragons are powerful predators. They eat almost anything, from deer and wild pigs to dead animals. They usually hunt by waiting quietly near animal paths and attacking suddenly. Their sharp, curved teeth cause deep wounds. For many years, scientists believed that bacteria in the dragon's mouth caused its victims to die slowly. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting, which weakens the prey.\n\nA Komodo dragon has an excellent sense of smell. It uses its long, forked tongue to collect scent particles from the air and can detect a dead animal from several kilometres away.\n\nKomodo dragons are listed as an endangered species. Rising sea levels, loss of habitat, and a decrease in the number of prey animals are serious threats. To protect them, the Indonesian government established Komodo National Park in 1980. The park was later named a UNESCO World Heritage Site. Today, visitors may only enter certain areas of the park and must always be accompanied by a ranger.",
+      "teks": "The word \"detect\" in paragraph 3 is closest in meaning to ...",
+      "opsi": {
+        "A": "notice",
+        "B": "attack",
+        "C": "carry",
+        "D": "avoid",
+        "E": "eat"
+      },
+      "jawaban": "A",
+      "pembahasan": "'Detect a dead animal from several kilometres away' berarti mendeteksi atau mengetahui keberadaannya, sinonimnya notice."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 3 — The Komodo Dragon\n\nThe Komodo dragon is the largest living lizard in the world. Adult males can grow up to three metres long and weigh more than 70 kilograms. These reptiles are found only in a few islands in East Nusa Tenggara, Indonesia, including Komodo, Rinca, and parts of Flores.\n\nKomodo dragons are powerful predators. They eat almost anything, from deer and wild pigs to dead animals. They usually hunt by waiting quietly near animal paths and attacking suddenly. Their sharp, curved teeth cause deep wounds. For many years, scientists believed that bacteria in the dragon's mouth caused its victims to die slowly. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting, which weakens the prey.\n\nA Komodo dragon has an excellent sense of smell. It uses its long, forked tongue to collect scent particles from the air and can detect a dead animal from several kilometres away.\n\nKomodo dragons are listed as an endangered species. Rising sea levels, loss of habitat, and a decrease in the number of prey animals are serious threats. To protect them, the Indonesian government established Komodo National Park in 1980. The park was later named a UNESCO World Heritage Site. Today, visitors may only enter certain areas of the park and must always be accompanied by a ranger.",
+      "tipe": "benar-salah",
+      "label": [
+        "True",
+        "False"
+      ],
+      "teks": "Decide whether each statement is true or false according to the text.",
+      "pernyataan": [
+        {
+          "teks": "The venom of the Komodo dragon stops the prey's blood from clotting.",
+          "benar": true
+        },
+        {
+          "teks": "Komodo dragons only eat animals that they have killed themselves.",
+          "benar": false
+        },
+        {
+          "teks": "Visitors may explore every part of Komodo National Park on their own.",
+          "benar": false
+        },
+        {
+          "teks": "Fewer prey animals is one of the threats to Komodo dragons.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "1 benar (paragraf 2). 2 salah, karena mereka juga memakan bangkai (dead animals). 3 salah, karena pengunjung hanya boleh ke area tertentu dan harus didampingi ranger. 4 benar (paragraf 4)."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 4 — Email\n\nFrom: Dimas Prasetyo\nTo: Members of the Science Club\nSubject: Science Fair — We Need Your Help!\n\nHi everyone,\n\nAs you know, our school will host the Regional Science Fair on Saturday, 23 January. Twelve schools have confirmed that they will join, so we expect around 400 visitors.\n\nMr. Hendra has asked our club to manage three things: the registration desk, the guide team, and the \"Mini Lab\" corner, where visitors can try simple experiments. Each team needs at least five people.\n\nPlease fill in the form I have shared in our group chat by Wednesday, 13 January. Choose the team you want to join and write down the time you are available. If a team gets too many volunteers, I will move some people to other teams, so please also write your second choice.\n\nThere will be a short meeting on Friday, 15 January, at 14.00 in the physics lab to discuss each team's tasks. Members of the Mini Lab team must attend because we will practise the experiments together.\n\nDon't forget: volunteers will receive a certificate and lunch on the day.\n\nThanks, and let's make our school proud!\n\nDimas\nChair, Science Club",
+      "teks": "Why did Dimas write the email?",
+      "opsi": {
+        "A": "To ask club members to volunteer for the science fair",
+        "B": "To invite other schools to the science fair",
+        "C": "To report the results of the science fair",
+        "D": "To complain about Mr. Hendra's decision",
+        "E": "To sell tickets for the science fair"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjek email 'We Need Your Help!' dan isinya meminta anggota mengisi formulir untuk bergabung dengan tim relawan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 4 — Email\n\nFrom: Dimas Prasetyo\nTo: Members of the Science Club\nSubject: Science Fair — We Need Your Help!\n\nHi everyone,\n\nAs you know, our school will host the Regional Science Fair on Saturday, 23 January. Twelve schools have confirmed that they will join, so we expect around 400 visitors.\n\nMr. Hendra has asked our club to manage three things: the registration desk, the guide team, and the \"Mini Lab\" corner, where visitors can try simple experiments. Each team needs at least five people.\n\nPlease fill in the form I have shared in our group chat by Wednesday, 13 January. Choose the team you want to join and write down the time you are available. If a team gets too many volunteers, I will move some people to other teams, so please also write your second choice.\n\nThere will be a short meeting on Friday, 15 January, at 14.00 in the physics lab to discuss each team's tasks. Members of the Mini Lab team must attend because we will practise the experiments together.\n\nDon't forget: volunteers will receive a certificate and lunch on the day.\n\nThanks, and let's make our school proud!\n\nDimas\nChair, Science Club",
+      "teks": "What is the deadline for filling in the form?",
+      "opsi": {
+        "A": "Wednesday, 13 January",
+        "B": "Friday, 15 January",
+        "C": "Saturday, 23 January",
+        "D": "Monday, 4 January",
+        "E": "Thursday, 14 January"
+      },
+      "jawaban": "A",
+      "pembahasan": "'Please fill in the form … by Wednesday, 13 January.' Tanggal 15 adalah rapat, dan 23 adalah hari pameran."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Dimas Prasetyo\nTo: Members of the Science Club\nSubject: Science Fair — We Need Your Help!\n\nHi everyone,\n\nAs you know, our school will host the Regional Science Fair on Saturday, 23 January. Twelve schools have confirmed that they will join, so we expect around 400 visitors.\n\nMr. Hendra has asked our club to manage three things: the registration desk, the guide team, and the \"Mini Lab\" corner, where visitors can try simple experiments. Each team needs at least five people.\n\nPlease fill in the form I have shared in our group chat by Wednesday, 13 January. Choose the team you want to join and write down the time you are available. If a team gets too many volunteers, I will move some people to other teams, so please also write your second choice.\n\nThere will be a short meeting on Friday, 15 January, at 14.00 in the physics lab to discuss each team's tasks. Members of the Mini Lab team must attend because we will practise the experiments together.\n\nDon't forget: volunteers will receive a certificate and lunch on the day.\n\nThanks, and let's make our school proud!\n\nDimas\nChair, Science Club",
+      "teks": "Why should members write down a second choice?",
+      "opsi": {
+        "A": "They may be moved to another team if their first choice is full.",
+        "B": "Every member must join two teams.",
+        "C": "Mr. Hendra will choose the team for them.",
+        "D": "The Mini Lab team has been cancelled.",
+        "E": "They will receive two certificates."
+      },
+      "jawaban": "A",
+      "pembahasan": "Dimas menulis: jika satu tim kelebihan relawan, sebagian akan dipindah ke tim lain. Pilihan kedua membantu pemindahan itu."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Dimas Prasetyo\nTo: Members of the Science Club\nSubject: Science Fair — We Need Your Help!\n\nHi everyone,\n\nAs you know, our school will host the Regional Science Fair on Saturday, 23 January. Twelve schools have confirmed that they will join, so we expect around 400 visitors.\n\nMr. Hendra has asked our club to manage three things: the registration desk, the guide team, and the \"Mini Lab\" corner, where visitors can try simple experiments. Each team needs at least five people.\n\nPlease fill in the form I have shared in our group chat by Wednesday, 13 January. Choose the team you want to join and write down the time you are available. If a team gets too many volunteers, I will move some people to other teams, so please also write your second choice.\n\nThere will be a short meeting on Friday, 15 January, at 14.00 in the physics lab to discuss each team's tasks. Members of the Mini Lab team must attend because we will practise the experiments together.\n\nDon't forget: volunteers will receive a certificate and lunch on the day.\n\nThanks, and let's make our school proud!\n\nDimas\nChair, Science Club",
+      "tipe": "benar-salah",
+      "label": [
+        "True",
+        "False"
+      ],
+      "teks": "Decide whether each statement is true or false based on the email.",
+      "pernyataan": [
+        {
+          "teks": "The science club must provide at least 15 volunteers.",
+          "benar": true
+        },
+        {
+          "teks": "All volunteers must attend the meeting on 15 January.",
+          "benar": false
+        },
+        {
+          "teks": "About 400 visitors are expected at the fair.",
+          "benar": true
+        },
+        {
+          "teks": "Volunteers will be paid for their work.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "1 benar: 3 tim × minimal 5 orang = 15. 2 salah: yang wajib hadir hanya tim Mini Lab. 3 benar. 4 salah: relawan mendapat sertifikat dan makan siang, bukan bayaran."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Dimas Prasetyo\nTo: Members of the Science Club\nSubject: Science Fair — We Need Your Help!\n\nHi everyone,\n\nAs you know, our school will host the Regional Science Fair on Saturday, 23 January. Twelve schools have confirmed that they will join, so we expect around 400 visitors.\n\nMr. Hendra has asked our club to manage three things: the registration desk, the guide team, and the \"Mini Lab\" corner, where visitors can try simple experiments. Each team needs at least five people.\n\nPlease fill in the form I have shared in our group chat by Wednesday, 13 January. Choose the team you want to join and write down the time you are available. If a team gets too many volunteers, I will move some people to other teams, so please also write your second choice.\n\nThere will be a short meeting on Friday, 15 January, at 14.00 in the physics lab to discuss each team's tasks. Members of the Mini Lab team must attend because we will practise the experiments together.\n\nDon't forget: volunteers will receive a certificate and lunch on the day.\n\nThanks, and let's make our school proud!\n\nDimas\nChair, Science Club",
+      "teks": "Which phrase shows that Dimas wants to motivate the members?",
+      "opsi": {
+        "A": "\"let's make our school proud!\"",
+        "B": "\"Twelve schools have confirmed\"",
+        "C": "\"Each team needs at least five people.\"",
+        "D": "\"in the physics lab\"",
+        "E": "\"Chair, Science Club\""
+      },
+      "jawaban": "A",
+      "pembahasan": "Ajakan 'let's make our school proud!' membangkitkan semangat. Opsi lain hanya berisi informasi."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 5 — How Do Teenagers Spend Their Screen Time?\n\nA youth organisation surveyed 500 students aged 15–18 about how they use their phones on a typical school day. Average daily screen time was 6.5 hours. The chart below shows how that time was divided.\n\n• Social media ........................ 2.4 hours\n• Watching videos ................... 1.6 hours\n• Online games ....................... 1.0 hour\n• Messaging ............................ 0.8 hour\n• Studying / school work ........ 0.7 hour\n\nThe survey also found that students who used their phones for more than 2 hours after 9 p.m. reported feeling tired in the morning twice as often as those who did not.\n\nWhen asked what would help them reduce screen time, 48% of students chose \"turning off notifications\", 27% chose \"keeping the phone outside the bedroom\", and 25% chose \"using a screen-time app\".",
+      "teks": "Which activity took the most screen time?",
+      "opsi": {
+        "A": "Social media",
+        "B": "Watching videos",
+        "C": "Online games",
+        "D": "Messaging",
+        "E": "Studying"
+      },
+      "jawaban": "A",
+      "pembahasan": "Social media 2,4 jam, angka terbesar dalam daftar."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 5 — How Do Teenagers Spend Their Screen Time?\n\nA youth organisation surveyed 500 students aged 15–18 about how they use their phones on a typical school day. Average daily screen time was 6.5 hours. The chart below shows how that time was divided.\n\n• Social media ........................ 2.4 hours\n• Watching videos ................... 1.6 hours\n• Online games ....................... 1.0 hour\n• Messaging ............................ 0.8 hour\n• Studying / school work ........ 0.7 hour\n\nThe survey also found that students who used their phones for more than 2 hours after 9 p.m. reported feeling tired in the morning twice as often as those who did not.\n\nWhen asked what would help them reduce screen time, 48% of students chose \"turning off notifications\", 27% chose \"keeping the phone outside the bedroom\", and 25% chose \"using a screen-time app\".",
+      "teks": "About what percentage of daily screen time was used for studying?",
+      "opsi": {
+        "A": "About 11%",
+        "B": "About 7%",
+        "C": "About 25%",
+        "D": "About 37%",
+        "E": "About 50%"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,7 jam dari total 6,5 jam: 0,7 : 6,5 ≈ 0,108, atau sekitar 11%.",
+      "jebakan": "7% keliru, karena itu angka 0,7 yang langsung dibaca sebagai persen."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 5 — How Do Teenagers Spend Their Screen Time?\n\nA youth organisation surveyed 500 students aged 15–18 about how they use their phones on a typical school day. Average daily screen time was 6.5 hours. The chart below shows how that time was divided.\n\n• Social media ........................ 2.4 hours\n• Watching videos ................... 1.6 hours\n• Online games ....................... 1.0 hour\n• Messaging ............................ 0.8 hour\n• Studying / school work ........ 0.7 hour\n\nThe survey also found that students who used their phones for more than 2 hours after 9 p.m. reported feeling tired in the morning twice as often as those who did not.\n\nWhen asked what would help them reduce screen time, 48% of students chose \"turning off notifications\", 27% chose \"keeping the phone outside the bedroom\", and 25% chose \"using a screen-time app\".",
+      "tipe": "majemuk",
+      "teks": "Which conclusions are supported by the survey? (Choose more than one.)",
+      "opsi": {
+        "A": "Students spent more time on entertainment than on studying.",
+        "B": "Late-night phone use is linked to feeling tired in the morning.",
+        "C": "Turning off notifications was the most popular suggestion.",
+        "D": "All students used their phones for 6.5 hours a day.",
+        "E": "Screen-time apps are the most effective way to reduce phone use."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "A didukung (media sosial, video, dan gim jauh lebih lama dari belajar). B didukung (lelah dua kali lebih sering). C didukung (48%). D salah, karena 6,5 jam adalah rata-rata. E tidak didukung, karena survei hanya menanyakan pilihan siswa, bukan efektivitasnya."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 5 — How Do Teenagers Spend Their Screen Time?\n\nA youth organisation surveyed 500 students aged 15–18 about how they use their phones on a typical school day. Average daily screen time was 6.5 hours. The chart below shows how that time was divided.\n\n• Social media ........................ 2.4 hours\n• Watching videos ................... 1.6 hours\n• Online games ....................... 1.0 hour\n• Messaging ............................ 0.8 hour\n• Studying / school work ........ 0.7 hour\n\nThe survey also found that students who used their phones for more than 2 hours after 9 p.m. reported feeling tired in the morning twice as often as those who did not.\n\nWhen asked what would help them reduce screen time, 48% of students chose \"turning off notifications\", 27% chose \"keeping the phone outside the bedroom\", and 25% chose \"using a screen-time app\".",
+      "teks": "How many students chose \"keeping the phone outside the bedroom\"?",
+      "opsi": {
+        "A": "135",
+        "B": "27",
+        "C": "125",
+        "D": "240",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "27% dari 500 siswa = 0,27 × 500 = 135 siswa."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 5 — How Do Teenagers Spend Their Screen Time?\n\nA youth organisation surveyed 500 students aged 15–18 about how they use their phones on a typical school day. Average daily screen time was 6.5 hours. The chart below shows how that time was divided.\n\n• Social media ........................ 2.4 hours\n• Watching videos ................... 1.6 hours\n• Online games ....................... 1.0 hour\n• Messaging ............................ 0.8 hour\n• Studying / school work ........ 0.7 hour\n\nThe survey also found that students who used their phones for more than 2 hours after 9 p.m. reported feeling tired in the morning twice as often as those who did not.\n\nWhen asked what would help them reduce screen time, 48% of students chose \"turning off notifications\", 27% chose \"keeping the phone outside the bedroom\", and 25% chose \"using a screen-time app\".",
+      "teks": "Which additional information would make the survey's claim about tiredness stronger?",
+      "opsi": {
+        "A": "How many hours the students actually slept each night",
+        "B": "Which social media apps were most popular",
+        "C": "The price of the students' phones",
+        "D": "The students' favourite video channels",
+        "E": "How many students owned laptops"
+      },
+      "jawaban": "A",
+      "pembahasan": "Klaim bahwa pemakaian ponsel larut malam terkait dengan rasa lelah akan lebih kuat jika ada data lama tidur, karena kurang tidur adalah penghubung yang paling mungkin. Informasi lain tidak berhubungan dengan rasa lelah."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 6 — Should School Start Later?\n\nIn many countries, including ours, school usually starts at 7 a.m. or even earlier. Some people now argue that school should start later, at around 8 or 8.30 a.m.\n\nSupporters of a later start say that teenagers' body clocks are different from those of adults and children. During adolescence, the body tends to release the sleep hormone, melatonin, later at night. As a result, many teenagers find it hard to fall asleep early, even when they try. If they must wake up at 5 a.m., they will not get enough sleep. Studies in several countries have reported that students who start school later are more alert in class and have fewer absences.\n\nOn the other hand, a later start creates practical problems. Parents who start work early may not be able to drop their children off. School buses might have to change their routes and schedules. Afternoon activities such as sports and scouting would also finish later, leaving less time for homework.\n\nIn my view, the benefits are worth trying. Schools do not have to change everything at once. They could test a later start for one semester and then compare attendance, grades, and students' health. Decisions about our education should be based on evidence, not only on habit.",
+      "teks": "According to the text, why do many teenagers find it hard to sleep early?",
+      "opsi": {
+        "A": "Their bodies release melatonin later at night.",
+        "B": "They have too much homework.",
+        "C": "Their parents start work early.",
+        "D": "School buses arrive late.",
+        "E": "They play sports in the afternoon."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2: pada masa remaja, tubuh cenderung melepaskan hormon tidur (melatonin) lebih larut."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 6 — Should School Start Later?\n\nIn many countries, including ours, school usually starts at 7 a.m. or even earlier. Some people now argue that school should start later, at around 8 or 8.30 a.m.\n\nSupporters of a later start say that teenagers' body clocks are different from those of adults and children. During adolescence, the body tends to release the sleep hormone, melatonin, later at night. As a result, many teenagers find it hard to fall asleep early, even when they try. If they must wake up at 5 a.m., they will not get enough sleep. Studies in several countries have reported that students who start school later are more alert in class and have fewer absences.\n\nOn the other hand, a later start creates practical problems. Parents who start work early may not be able to drop their children off. School buses might have to change their routes and schedules. Afternoon activities such as sports and scouting would also finish later, leaving less time for homework.\n\nIn my view, the benefits are worth trying. Schools do not have to change everything at once. They could test a later start for one semester and then compare attendance, grades, and students' health. Decisions about our education should be based on evidence, not only on habit.",
+      "teks": "What is the main idea of paragraph 3?",
+      "opsi": {
+        "A": "A later school start would cause some practical difficulties.",
+        "B": "Parents prefer schools to start later.",
+        "C": "Sports should be removed from school.",
+        "D": "Students should do homework at school.",
+        "E": "School buses are too expensive."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 3 dibuka dengan 'On the other hand, a later start creates practical problems', lalu memberi contoh masalah orang tua, bus, dan kegiatan sore."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Text 6 — Should School Start Later?\n\nIn many countries, including ours, school usually starts at 7 a.m. or even earlier. Some people now argue that school should start later, at around 8 or 8.30 a.m.\n\nSupporters of a later start say that teenagers' body clocks are different from those of adults and children. During adolescence, the body tends to release the sleep hormone, melatonin, later at night. As a result, many teenagers find it hard to fall asleep early, even when they try. If they must wake up at 5 a.m., they will not get enough sleep. Studies in several countries have reported that students who start school later are more alert in class and have fewer absences.\n\nOn the other hand, a later start creates practical problems. Parents who start work early may not be able to drop their children off. School buses might have to change their routes and schedules. Afternoon activities such as sports and scouting would also finish later, leaving less time for homework.\n\nIn my view, the benefits are worth trying. Schools do not have to change everything at once. They could test a later start for one semester and then compare attendance, grades, and students' health. Decisions about our education should be based on evidence, not only on habit.",
+      "teks": "What is the writer's position on the issue?",
+      "opsi": {
+        "A": "The writer supports trying a later start and evaluating it with evidence.",
+        "B": "The writer strongly opposes any change to school hours.",
+        "C": "The writer has no opinion and only gives facts.",
+        "D": "The writer wants school to start at 5 a.m.",
+        "E": "The writer thinks only parents should decide."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf terakhir: 'In my view, the benefits are worth trying', lalu penulis mengusulkan uji coba satu semester dan evaluasi berdasarkan bukti."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 6 — Should School Start Later?\n\nIn many countries, including ours, school usually starts at 7 a.m. or even earlier. Some people now argue that school should start later, at around 8 or 8.30 a.m.\n\nSupporters of a later start say that teenagers' body clocks are different from those of adults and children. During adolescence, the body tends to release the sleep hormone, melatonin, later at night. As a result, many teenagers find it hard to fall asleep early, even when they try. If they must wake up at 5 a.m., they will not get enough sleep. Studies in several countries have reported that students who start school later are more alert in class and have fewer absences.\n\nOn the other hand, a later start creates practical problems. Parents who start work early may not be able to drop their children off. School buses might have to change their routes and schedules. Afternoon activities such as sports and scouting would also finish later, leaving less time for homework.\n\nIn my view, the benefits are worth trying. Schools do not have to change everything at once. They could test a later start for one semester and then compare attendance, grades, and students' health. Decisions about our education should be based on evidence, not only on habit.",
+      "tipe": "benar-salah",
+      "label": [
+        "Fact",
+        "Opinion"
+      ],
+      "teks": "Decide whether each sentence from the text is a fact or an opinion.",
+      "pernyataan": [
+        {
+          "teks": "During adolescence, the body tends to release the sleep hormone, melatonin, later at night.",
+          "benar": true
+        },
+        {
+          "teks": "In my view, the benefits are worth trying.",
+          "benar": false
+        },
+        {
+          "teks": "Decisions about our education should be based on evidence, not only on habit.",
+          "benar": false
+        },
+        {
+          "teks": "In many countries, school usually starts at 7 a.m. or even earlier.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "1 dan 4 adalah fakta yang bisa diperiksa kebenarannya. 2 adalah opini (ditandai 'In my view'). 3 adalah opini atau saran (ditandai 'should')."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Text 6 — Should School Start Later?\n\nIn many countries, including ours, school usually starts at 7 a.m. or even earlier. Some people now argue that school should start later, at around 8 or 8.30 a.m.\n\nSupporters of a later start say that teenagers' body clocks are different from those of adults and children. During adolescence, the body tends to release the sleep hormone, melatonin, later at night. As a result, many teenagers find it hard to fall asleep early, even when they try. If they must wake up at 5 a.m., they will not get enough sleep. Studies in several countries have reported that students who start school later are more alert in class and have fewer absences.\n\nOn the other hand, a later start creates practical problems. Parents who start work early may not be able to drop their children off. School buses might have to change their routes and schedules. Afternoon activities such as sports and scouting would also finish later, leaving less time for homework.\n\nIn my view, the benefits are worth trying. Schools do not have to change everything at once. They could test a later start for one semester and then compare attendance, grades, and students' health. Decisions about our education should be based on evidence, not only on habit.",
+      "teks": "The writer suggests testing a later start for one semester because ...",
+      "opsi": {
+        "A": "the school can compare the results before making a permanent decision",
+        "B": "one semester is the time needed to change bus routes",
+        "C": "students will forget the old schedule",
+        "D": "parents asked for a short trial",
+        "E": "the government requires all schools to do it"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis ingin keputusan berdasarkan bukti. Uji coba satu semester memungkinkan sekolah membandingkan kehadiran, nilai, dan kesehatan siswa sebelum memutuskan secara permanen."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
