@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Indonesia — Part 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-indonesia-02",
+  "label": "Bahasa Indonesia · Part 2",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Artikel & opini",
+    "Cerpen & puisi",
+    "Data survei",
+    "Fakta & opini"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-indonesia-02",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Indonesia: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 1 — Harga Murah Pakaian Kita\n\n(1) Dalam satu dekade terakhir, harga pakaian terasa makin murah. Kaus baru bisa dibeli seharga semangkuk bakso, dan toko daring menawarkan model baru hampir setiap pekan. Pola produksi dan konsumsi pakaian yang cepat dan murah ini dikenal dengan istilah fast fashion.\n\n(2) Di balik harga murah, ada biaya yang tidak tercantum di label. Industri tekstil membutuhkan air dalam jumlah besar, terutama untuk menanam kapas dan mewarnai kain. Limbah pewarna yang dibuang tanpa diolah dapat mencemari sungai di sekitar pabrik. Selain itu, sebagian besar pakaian murah dibuat dari serat sintetis yang, ketika dicuci, melepaskan serat mikroplastik ke saluran air.\n\n(3) Masalah juga muncul setelah pakaian dibeli. Karena murah, pakaian lebih mudah dibuang. Banyak pakaian hanya dipakai beberapa kali sebelum berakhir di tempat pembuangan sampah, padahal serat sintetis membutuhkan waktu sangat lama untuk terurai.\n\n(4) Konsumen sebenarnya memiliki pilihan. Membeli lebih sedikit tetapi berkualitas, merawat pakaian agar awet, memperbaiki yang robek, serta menukar atau membeli pakaian bekas layak pakai dapat memperpanjang umur pakaian. Beberapa merek juga mulai menerima pakaian lama untuk didaur ulang.\n\n(5) Perubahan kebiasaan memang tidak mudah ketika iklan terus mendorong kita membeli. Namun, setiap pakaian yang dipakai lebih lama berarti mengurangi air, energi, dan limbah yang dibutuhkan untuk membuat pakaian baru.",
+      "teks": "Istilah \"fast fashion\" dalam teks merujuk pada ...",
+      "opsi": {
+        "A": "pola produksi dan konsumsi pakaian yang cepat dan murah",
+        "B": "pakaian olahraga untuk berlari cepat",
+        "C": "toko daring yang mengirim barang dengan cepat",
+        "D": "pakaian bekas layak pakai",
+        "E": "merek pakaian yang mendaur ulang kain"
+      },
+      "jawaban": "A",
+      "pembahasan": "Definisi ada di akhir paragraf (1)."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 1 — Harga Murah Pakaian Kita\n\n(1) Dalam satu dekade terakhir, harga pakaian terasa makin murah. Kaus baru bisa dibeli seharga semangkuk bakso, dan toko daring menawarkan model baru hampir setiap pekan. Pola produksi dan konsumsi pakaian yang cepat dan murah ini dikenal dengan istilah fast fashion.\n\n(2) Di balik harga murah, ada biaya yang tidak tercantum di label. Industri tekstil membutuhkan air dalam jumlah besar, terutama untuk menanam kapas dan mewarnai kain. Limbah pewarna yang dibuang tanpa diolah dapat mencemari sungai di sekitar pabrik. Selain itu, sebagian besar pakaian murah dibuat dari serat sintetis yang, ketika dicuci, melepaskan serat mikroplastik ke saluran air.\n\n(3) Masalah juga muncul setelah pakaian dibeli. Karena murah, pakaian lebih mudah dibuang. Banyak pakaian hanya dipakai beberapa kali sebelum berakhir di tempat pembuangan sampah, padahal serat sintetis membutuhkan waktu sangat lama untuk terurai.\n\n(4) Konsumen sebenarnya memiliki pilihan. Membeli lebih sedikit tetapi berkualitas, merawat pakaian agar awet, memperbaiki yang robek, serta menukar atau membeli pakaian bekas layak pakai dapat memperpanjang umur pakaian. Beberapa merek juga mulai menerima pakaian lama untuk didaur ulang.\n\n(5) Perubahan kebiasaan memang tidak mudah ketika iklan terus mendorong kita membeli. Namun, setiap pakaian yang dipakai lebih lama berarti mengurangi air, energi, dan limbah yang dibutuhkan untuk membuat pakaian baru.",
+      "tipe": "majemuk",
+      "teks": "Biaya tersembunyi dari pakaian murah yang disebutkan dalam teks adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "penggunaan air dalam jumlah besar",
+        "B": "pencemaran sungai oleh limbah pewarna",
+        "C": "pelepasan serat mikroplastik saat dicuci",
+        "D": "kenaikan harga kapas di pasar dunia",
+        "E": "berkurangnya jumlah toko daring"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "A, B, dan C disebut di paragraf (2). D dan E tidak disebut dalam teks."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 1 — Harga Murah Pakaian Kita\n\n(1) Dalam satu dekade terakhir, harga pakaian terasa makin murah. Kaus baru bisa dibeli seharga semangkuk bakso, dan toko daring menawarkan model baru hampir setiap pekan. Pola produksi dan konsumsi pakaian yang cepat dan murah ini dikenal dengan istilah fast fashion.\n\n(2) Di balik harga murah, ada biaya yang tidak tercantum di label. Industri tekstil membutuhkan air dalam jumlah besar, terutama untuk menanam kapas dan mewarnai kain. Limbah pewarna yang dibuang tanpa diolah dapat mencemari sungai di sekitar pabrik. Selain itu, sebagian besar pakaian murah dibuat dari serat sintetis yang, ketika dicuci, melepaskan serat mikroplastik ke saluran air.\n\n(3) Masalah juga muncul setelah pakaian dibeli. Karena murah, pakaian lebih mudah dibuang. Banyak pakaian hanya dipakai beberapa kali sebelum berakhir di tempat pembuangan sampah, padahal serat sintetis membutuhkan waktu sangat lama untuk terurai.\n\n(4) Konsumen sebenarnya memiliki pilihan. Membeli lebih sedikit tetapi berkualitas, merawat pakaian agar awet, memperbaiki yang robek, serta menukar atau membeli pakaian bekas layak pakai dapat memperpanjang umur pakaian. Beberapa merek juga mulai menerima pakaian lama untuk didaur ulang.\n\n(5) Perubahan kebiasaan memang tidak mudah ketika iklan terus mendorong kita membeli. Namun, setiap pakaian yang dipakai lebih lama berarti mengurangi air, energi, dan limbah yang dibutuhkan untuk membuat pakaian baru.",
+      "teks": "Mengapa pakaian murah disebut \"lebih mudah dibuang\" pada paragraf (3)?",
+      "opsi": {
+        "A": "karena nilainya rendah sehingga pemiliknya tidak merasa rugi membuangnya",
+        "B": "karena bahannya mudah terurai",
+        "C": "karena tempat pembuangan sampah menerima pakaian",
+        "D": "karena modelnya selalu sama",
+        "E": "karena pakaian murah tidak bisa dicuci"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat \"Karena murah, pakaian lebih mudah dibuang\" menunjukkan hubungan harga rendah dengan kemudahan membuang. B berlawanan dengan teks (serat sintetis lama terurai)."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 1 — Harga Murah Pakaian Kita\n\n(1) Dalam satu dekade terakhir, harga pakaian terasa makin murah. Kaus baru bisa dibeli seharga semangkuk bakso, dan toko daring menawarkan model baru hampir setiap pekan. Pola produksi dan konsumsi pakaian yang cepat dan murah ini dikenal dengan istilah fast fashion.\n\n(2) Di balik harga murah, ada biaya yang tidak tercantum di label. Industri tekstil membutuhkan air dalam jumlah besar, terutama untuk menanam kapas dan mewarnai kain. Limbah pewarna yang dibuang tanpa diolah dapat mencemari sungai di sekitar pabrik. Selain itu, sebagian besar pakaian murah dibuat dari serat sintetis yang, ketika dicuci, melepaskan serat mikroplastik ke saluran air.\n\n(3) Masalah juga muncul setelah pakaian dibeli. Karena murah, pakaian lebih mudah dibuang. Banyak pakaian hanya dipakai beberapa kali sebelum berakhir di tempat pembuangan sampah, padahal serat sintetis membutuhkan waktu sangat lama untuk terurai.\n\n(4) Konsumen sebenarnya memiliki pilihan. Membeli lebih sedikit tetapi berkualitas, merawat pakaian agar awet, memperbaiki yang robek, serta menukar atau membeli pakaian bekas layak pakai dapat memperpanjang umur pakaian. Beberapa merek juga mulai menerima pakaian lama untuk didaur ulang.\n\n(5) Perubahan kebiasaan memang tidak mudah ketika iklan terus mendorong kita membeli. Namun, setiap pakaian yang dipakai lebih lama berarti mengurangi air, energi, dan limbah yang dibutuhkan untuk membuat pakaian baru.",
+      "tipe": "benar-salah",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "teks": "Tentukan apakah setiap simpulan berikut sesuai atau tidak sesuai dengan isi teks.",
+      "pernyataan": [
+        {
+          "teks": "Penulis menganjurkan berhenti membeli pakaian sama sekali.",
+          "benar": false
+        },
+        {
+          "teks": "Memperbaiki pakaian yang robek termasuk cara memperpanjang umur pakaian.",
+          "benar": true
+        },
+        {
+          "teks": "Iklan menjadi salah satu hambatan perubahan kebiasaan konsumen.",
+          "benar": true
+        },
+        {
+          "teks": "Semua merek pakaian sudah menerima pakaian lama untuk didaur ulang.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "1: penulis menyarankan membeli lebih sedikit, bukan berhenti. 2: paragraf (4). 3: paragraf (5). 4: teks hanya menyebut \"beberapa merek\"."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 1 — Harga Murah Pakaian Kita\n\n(1) Dalam satu dekade terakhir, harga pakaian terasa makin murah. Kaus baru bisa dibeli seharga semangkuk bakso, dan toko daring menawarkan model baru hampir setiap pekan. Pola produksi dan konsumsi pakaian yang cepat dan murah ini dikenal dengan istilah fast fashion.\n\n(2) Di balik harga murah, ada biaya yang tidak tercantum di label. Industri tekstil membutuhkan air dalam jumlah besar, terutama untuk menanam kapas dan mewarnai kain. Limbah pewarna yang dibuang tanpa diolah dapat mencemari sungai di sekitar pabrik. Selain itu, sebagian besar pakaian murah dibuat dari serat sintetis yang, ketika dicuci, melepaskan serat mikroplastik ke saluran air.\n\n(3) Masalah juga muncul setelah pakaian dibeli. Karena murah, pakaian lebih mudah dibuang. Banyak pakaian hanya dipakai beberapa kali sebelum berakhir di tempat pembuangan sampah, padahal serat sintetis membutuhkan waktu sangat lama untuk terurai.\n\n(4) Konsumen sebenarnya memiliki pilihan. Membeli lebih sedikit tetapi berkualitas, merawat pakaian agar awet, memperbaiki yang robek, serta menukar atau membeli pakaian bekas layak pakai dapat memperpanjang umur pakaian. Beberapa merek juga mulai menerima pakaian lama untuk didaur ulang.\n\n(5) Perubahan kebiasaan memang tidak mudah ketika iklan terus mendorong kita membeli. Namun, setiap pakaian yang dipakai lebih lama berarti mengurangi air, energi, dan limbah yang dibutuhkan untuk membuat pakaian baru.",
+      "teks": "Tujuan penulis menyusun teks tersebut adalah ...",
+      "opsi": {
+        "A": "menyadarkan pembaca akan dampak pakaian murah dan mengajak mengubah kebiasaan",
+        "B": "mempromosikan toko pakaian bekas",
+        "C": "menjelaskan cara mewarnai kain",
+        "D": "membandingkan harga kaus dan bakso",
+        "E": "mengkritik petani kapas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks memaparkan dampak (paragraf 2–3), pilihan konsumen (paragraf 4), dan ajakan (paragraf 5)."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 2 — Sepatu Lari Ayah (cerpen)\n\nSol sepatu itu sudah menipis di bagian tumit. Talinya diganti dua kali, dan warnanya yang dulu biru kini kelabu. Sepatu itu milik Ayah, dipakainya berlari setiap subuh selama bertahun-tahun sebelum lututnya tidak lagi kuat.\n\n\"Pakai saja, Dan,\" kata Ayah ketika Dani bercerita bahwa ia ingin ikut seleksi taruna. \"Ukurannya pas, kan?\"\n\nDani mengangguk, meskipun dalam hati ia membayangkan sepatu baru seperti milik teman-temannya di klub lari. Pagi-pagi ia berlari di jalan desa, melewati sawah yang masih berkabut. Sepatu Ayah berdecit di tikungan, tetapi tidak pernah membuat kakinya lecet.\n\nSuatu sore, Dani pulang dengan wajah murung. Waktunya pada lari dua belas menit tidak bertambah selama sebulan. Ayah mendengarkan, lalu mengambil buku catatan lusuh dari lemari. Di dalamnya tertulis catatan lari Ayah dari tahun ke tahun, lengkap dengan tanggal, jarak, dan keterangan singkat: \"hujan\", \"lutut sakit\", \"lebih baik dari kemarin\".\n\n\"Ayah dulu juga pernah berhenti di angka yang sama berbulan-bulan,\" katanya. \"Yang penting jangan berhenti mencatat dan jangan berhenti berlari.\"\n\nMalam itu Dani membeli buku tulis baru. Di halaman pertama ia menulis tanggal hari itu, jaraknya, dan satu kalimat: \"Memakai sepatu Ayah.\"",
+      "teks": "Mengapa Ayah tidak lagi memakai sepatu larinya?",
+      "opsi": {
+        "A": "lututnya tidak lagi kuat untuk berlari",
+        "B": "sepatunya terlalu kecil",
+        "C": "ia sudah membeli sepatu baru",
+        "D": "ia tidak suka berlari",
+        "E": "sepatunya hilang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama: \"sebelum lututnya tidak lagi kuat\"."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Sepatu Lari Ayah (cerpen)\n\nSol sepatu itu sudah menipis di bagian tumit. Talinya diganti dua kali, dan warnanya yang dulu biru kini kelabu. Sepatu itu milik Ayah, dipakainya berlari setiap subuh selama bertahun-tahun sebelum lututnya tidak lagi kuat.\n\n\"Pakai saja, Dan,\" kata Ayah ketika Dani bercerita bahwa ia ingin ikut seleksi taruna. \"Ukurannya pas, kan?\"\n\nDani mengangguk, meskipun dalam hati ia membayangkan sepatu baru seperti milik teman-temannya di klub lari. Pagi-pagi ia berlari di jalan desa, melewati sawah yang masih berkabut. Sepatu Ayah berdecit di tikungan, tetapi tidak pernah membuat kakinya lecet.\n\nSuatu sore, Dani pulang dengan wajah murung. Waktunya pada lari dua belas menit tidak bertambah selama sebulan. Ayah mendengarkan, lalu mengambil buku catatan lusuh dari lemari. Di dalamnya tertulis catatan lari Ayah dari tahun ke tahun, lengkap dengan tanggal, jarak, dan keterangan singkat: \"hujan\", \"lutut sakit\", \"lebih baik dari kemarin\".\n\n\"Ayah dulu juga pernah berhenti di angka yang sama berbulan-bulan,\" katanya. \"Yang penting jangan berhenti mencatat dan jangan berhenti berlari.\"\n\nMalam itu Dani membeli buku tulis baru. Di halaman pertama ia menulis tanggal hari itu, jaraknya, dan satu kalimat: \"Memakai sepatu Ayah.\"",
+      "teks": "Kalimat \"Dani mengangguk, meskipun dalam hati ia membayangkan sepatu baru\" menunjukkan bahwa Dani ...",
+      "opsi": {
+        "A": "menerima pemberian Ayah walaupun sebenarnya menginginkan sepatu baru",
+        "B": "menolak sepatu Ayah",
+        "C": "tidak ingin ikut seleksi",
+        "D": "iri kepada Ayah",
+        "E": "sudah memiliki sepatu baru"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ia mengangguk (menerima), tetapi dalam hati menginginkan sepatu baru: konflik batin kecil."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Sepatu Lari Ayah (cerpen)\n\nSol sepatu itu sudah menipis di bagian tumit. Talinya diganti dua kali, dan warnanya yang dulu biru kini kelabu. Sepatu itu milik Ayah, dipakainya berlari setiap subuh selama bertahun-tahun sebelum lututnya tidak lagi kuat.\n\n\"Pakai saja, Dan,\" kata Ayah ketika Dani bercerita bahwa ia ingin ikut seleksi taruna. \"Ukurannya pas, kan?\"\n\nDani mengangguk, meskipun dalam hati ia membayangkan sepatu baru seperti milik teman-temannya di klub lari. Pagi-pagi ia berlari di jalan desa, melewati sawah yang masih berkabut. Sepatu Ayah berdecit di tikungan, tetapi tidak pernah membuat kakinya lecet.\n\nSuatu sore, Dani pulang dengan wajah murung. Waktunya pada lari dua belas menit tidak bertambah selama sebulan. Ayah mendengarkan, lalu mengambil buku catatan lusuh dari lemari. Di dalamnya tertulis catatan lari Ayah dari tahun ke tahun, lengkap dengan tanggal, jarak, dan keterangan singkat: \"hujan\", \"lutut sakit\", \"lebih baik dari kemarin\".\n\n\"Ayah dulu juga pernah berhenti di angka yang sama berbulan-bulan,\" katanya. \"Yang penting jangan berhenti mencatat dan jangan berhenti berlari.\"\n\nMalam itu Dani membeli buku tulis baru. Di halaman pertama ia menulis tanggal hari itu, jaraknya, dan satu kalimat: \"Memakai sepatu Ayah.\"",
+      "teks": "Fungsi buku catatan lusuh milik Ayah dalam cerita adalah ...",
+      "opsi": {
+        "A": "menunjukkan kepada Dani bahwa kemajuan butuh ketekunan dan pernah mengalami masa mandek",
+        "B": "membuktikan Ayah pernah juara lari nasional",
+        "C": "menjelaskan harga sepatu lari",
+        "D": "menunjukkan bahwa Ayah tidak suka hujan",
+        "E": "menggantikan pelatih Dani"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ayah menunjukkan catatan dan berkata pernah berhenti di angka yang sama berbulan-bulan."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 2 — Sepatu Lari Ayah (cerpen)\n\nSol sepatu itu sudah menipis di bagian tumit. Talinya diganti dua kali, dan warnanya yang dulu biru kini kelabu. Sepatu itu milik Ayah, dipakainya berlari setiap subuh selama bertahun-tahun sebelum lututnya tidak lagi kuat.\n\n\"Pakai saja, Dan,\" kata Ayah ketika Dani bercerita bahwa ia ingin ikut seleksi taruna. \"Ukurannya pas, kan?\"\n\nDani mengangguk, meskipun dalam hati ia membayangkan sepatu baru seperti milik teman-temannya di klub lari. Pagi-pagi ia berlari di jalan desa, melewati sawah yang masih berkabut. Sepatu Ayah berdecit di tikungan, tetapi tidak pernah membuat kakinya lecet.\n\nSuatu sore, Dani pulang dengan wajah murung. Waktunya pada lari dua belas menit tidak bertambah selama sebulan. Ayah mendengarkan, lalu mengambil buku catatan lusuh dari lemari. Di dalamnya tertulis catatan lari Ayah dari tahun ke tahun, lengkap dengan tanggal, jarak, dan keterangan singkat: \"hujan\", \"lutut sakit\", \"lebih baik dari kemarin\".\n\n\"Ayah dulu juga pernah berhenti di angka yang sama berbulan-bulan,\" katanya. \"Yang penting jangan berhenti mencatat dan jangan berhenti berlari.\"\n\nMalam itu Dani membeli buku tulis baru. Di halaman pertama ia menulis tanggal hari itu, jaraknya, dan satu kalimat: \"Memakai sepatu Ayah.\"",
+      "tipe": "majemuk",
+      "teks": "Nilai yang dapat diteladani dari cerpen tersebut adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "tekun berlatih meskipun hasil belum terlihat",
+        "B": "menghargai pemberian orang tua",
+        "C": "membiasakan mencatat perkembangan diri",
+        "D": "membeli peralatan termahal agar berhasil",
+        "E": "berhenti berlatih ketika hasil tidak naik"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "A, B, C tercermin dari sikap Dani dan nasihat Ayah. D dan E bertentangan dengan pesan cerita."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 2 — Sepatu Lari Ayah (cerpen)\n\nSol sepatu itu sudah menipis di bagian tumit. Talinya diganti dua kali, dan warnanya yang dulu biru kini kelabu. Sepatu itu milik Ayah, dipakainya berlari setiap subuh selama bertahun-tahun sebelum lututnya tidak lagi kuat.\n\n\"Pakai saja, Dan,\" kata Ayah ketika Dani bercerita bahwa ia ingin ikut seleksi taruna. \"Ukurannya pas, kan?\"\n\nDani mengangguk, meskipun dalam hati ia membayangkan sepatu baru seperti milik teman-temannya di klub lari. Pagi-pagi ia berlari di jalan desa, melewati sawah yang masih berkabut. Sepatu Ayah berdecit di tikungan, tetapi tidak pernah membuat kakinya lecet.\n\nSuatu sore, Dani pulang dengan wajah murung. Waktunya pada lari dua belas menit tidak bertambah selama sebulan. Ayah mendengarkan, lalu mengambil buku catatan lusuh dari lemari. Di dalamnya tertulis catatan lari Ayah dari tahun ke tahun, lengkap dengan tanggal, jarak, dan keterangan singkat: \"hujan\", \"lutut sakit\", \"lebih baik dari kemarin\".\n\n\"Ayah dulu juga pernah berhenti di angka yang sama berbulan-bulan,\" katanya. \"Yang penting jangan berhenti mencatat dan jangan berhenti berlari.\"\n\nMalam itu Dani membeli buku tulis baru. Di halaman pertama ia menulis tanggal hari itu, jaraknya, dan satu kalimat: \"Memakai sepatu Ayah.\"",
+      "teks": "Kalimat terakhir yang ditulis Dani, \"Memakai sepatu Ayah\", paling tepat dimaknai sebagai ...",
+      "opsi": {
+        "A": "tanda bahwa Dani kini bangga dan menerima warisan semangat Ayahnya",
+        "B": "keluhan karena tidak punya sepatu baru",
+        "C": "catatan bahwa sepatunya rusak",
+        "D": "pengingat untuk mengembalikan sepatu",
+        "E": "alasan waktunya tidak bertambah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dani meniru kebiasaan mencatat Ayah dan menuliskan sepatu itu di halaman pertama: menandai penerimaan dan kebanggaan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 3 — Seberapa Sering Remaja Membaca Buku?\n\nOSIS sebuah SMA melakukan survei terhadap 200 siswa tentang kebiasaan membaca buku (selain buku pelajaran) dalam satu bulan terakhir.\n\n| Jumlah buku yang dibaca | Kelas X | Kelas XI | Kelas XII |\n| 0 buku | 20 | 24 | 30 |\n| 1 buku | 28 | 22 | 16 |\n| 2 buku atau lebih | 22 | 18 | 0 |\n| Jumlah responden | 70 | 64 | 46 |\n\nCatatan: 20 siswa lainnya tidak mengisi kuesioner dengan lengkap sehingga tidak dihitung.\n\nSaat ditanya alasan tidak membaca, jawaban terbanyak adalah \"tidak punya waktu\" (41%), disusul \"lebih suka menonton video\" (33%) dan \"tidak tahu buku apa yang menarik\" (26%). Ketua OSIS menyimpulkan bahwa perpustakaan sekolah perlu mengadakan program rekomendasi buku setiap bulan.",
+      "teks": "Berapa jumlah siswa yang datanya dihitung dalam tabel?",
+      "opsi": {
+        "A": "180",
+        "B": "200",
+        "C": "220",
+        "D": "160",
+        "E": "170"
+      },
+      "jawaban": "A",
+      "pembahasan": "70 + 64 + 46 = 180 (20 dari 200 siswa tidak dihitung)."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "stimulus": "Teks 3 — Seberapa Sering Remaja Membaca Buku?\n\nOSIS sebuah SMA melakukan survei terhadap 200 siswa tentang kebiasaan membaca buku (selain buku pelajaran) dalam satu bulan terakhir.\n\n| Jumlah buku yang dibaca | Kelas X | Kelas XI | Kelas XII |\n| 0 buku | 20 | 24 | 30 |\n| 1 buku | 28 | 22 | 16 |\n| 2 buku atau lebih | 22 | 18 | 0 |\n| Jumlah responden | 70 | 64 | 46 |\n\nCatatan: 20 siswa lainnya tidak mengisi kuesioner dengan lengkap sehingga tidak dihitung.\n\nSaat ditanya alasan tidak membaca, jawaban terbanyak adalah \"tidak punya waktu\" (41%), disusul \"lebih suka menonton video\" (33%) dan \"tidak tahu buku apa yang menarik\" (26%). Ketua OSIS menyimpulkan bahwa perpustakaan sekolah perlu mengadakan program rekomendasi buku setiap bulan.",
+      "teks": "Berapa persen siswa kelas XII yang tidak membaca buku sama sekali dalam sebulan terakhir (dibulatkan)?",
+      "opsi": {
+        "A": "65%",
+        "B": "30%",
+        "C": "46%",
+        "D": "35%",
+        "E": "54%"
+      },
+      "jawaban": "A",
+      "pembahasan": "30 : 46 ≈ 0,652 → 65%."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 3 — Seberapa Sering Remaja Membaca Buku?\n\nOSIS sebuah SMA melakukan survei terhadap 200 siswa tentang kebiasaan membaca buku (selain buku pelajaran) dalam satu bulan terakhir.\n\n| Jumlah buku yang dibaca | Kelas X | Kelas XI | Kelas XII |\n| 0 buku | 20 | 24 | 30 |\n| 1 buku | 28 | 22 | 16 |\n| 2 buku atau lebih | 22 | 18 | 0 |\n| Jumlah responden | 70 | 64 | 46 |\n\nCatatan: 20 siswa lainnya tidak mengisi kuesioner dengan lengkap sehingga tidak dihitung.\n\nSaat ditanya alasan tidak membaca, jawaban terbanyak adalah \"tidak punya waktu\" (41%), disusul \"lebih suka menonton video\" (33%) dan \"tidak tahu buku apa yang menarik\" (26%). Ketua OSIS menyimpulkan bahwa perpustakaan sekolah perlu mengadakan program rekomendasi buku setiap bulan.",
+      "tipe": "benar-salah",
+      "label": [
+        "Didukung data",
+        "Tidak didukung"
+      ],
+      "teks": "Tentukan apakah setiap pernyataan berikut didukung atau tidak didukung oleh data survei.",
+      "pernyataan": [
+        {
+          "teks": "Makin tinggi tingkat kelas, makin besar jumlah siswa yang tidak membaca buku.",
+          "benar": true
+        },
+        {
+          "teks": "Tidak ada siswa kelas XII yang membaca dua buku atau lebih.",
+          "benar": true
+        },
+        {
+          "teks": "Kelas XII tidak membaca karena sibuk mempersiapkan ujian.",
+          "benar": false
+        },
+        {
+          "teks": "Lebih dari separuh siswa kelas X membaca minimal satu buku.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "1: 20, 24, 30 naik. 2: kelas XII \"2 buku atau lebih\" = 0. 3: alasan per kelas tidak ada dalam data. 4: kelas X 28 + 22 = 50 dari 70 (71%)."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 3 — Seberapa Sering Remaja Membaca Buku?\n\nOSIS sebuah SMA melakukan survei terhadap 200 siswa tentang kebiasaan membaca buku (selain buku pelajaran) dalam satu bulan terakhir.\n\n| Jumlah buku yang dibaca | Kelas X | Kelas XI | Kelas XII |\n| 0 buku | 20 | 24 | 30 |\n| 1 buku | 28 | 22 | 16 |\n| 2 buku atau lebih | 22 | 18 | 0 |\n| Jumlah responden | 70 | 64 | 46 |\n\nCatatan: 20 siswa lainnya tidak mengisi kuesioner dengan lengkap sehingga tidak dihitung.\n\nSaat ditanya alasan tidak membaca, jawaban terbanyak adalah \"tidak punya waktu\" (41%), disusul \"lebih suka menonton video\" (33%) dan \"tidak tahu buku apa yang menarik\" (26%). Ketua OSIS menyimpulkan bahwa perpustakaan sekolah perlu mengadakan program rekomendasi buku setiap bulan.",
+      "teks": "Usulan Ketua OSIS paling tepat menjawab alasan tidak membaca yang mana?",
+      "opsi": {
+        "A": "tidak tahu buku apa yang menarik",
+        "B": "tidak punya waktu",
+        "C": "lebih suka menonton video",
+        "D": "buku terlalu mahal",
+        "E": "perpustakaan terlalu jauh"
+      },
+      "jawaban": "A",
+      "pembahasan": "Program rekomendasi buku langsung menjawab alasan \"tidak tahu buku apa yang menarik\"."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 3 — Seberapa Sering Remaja Membaca Buku?\n\nOSIS sebuah SMA melakukan survei terhadap 200 siswa tentang kebiasaan membaca buku (selain buku pelajaran) dalam satu bulan terakhir.\n\n| Jumlah buku yang dibaca | Kelas X | Kelas XI | Kelas XII |\n| 0 buku | 20 | 24 | 30 |\n| 1 buku | 28 | 22 | 16 |\n| 2 buku atau lebih | 22 | 18 | 0 |\n| Jumlah responden | 70 | 64 | 46 |\n\nCatatan: 20 siswa lainnya tidak mengisi kuesioner dengan lengkap sehingga tidak dihitung.\n\nSaat ditanya alasan tidak membaca, jawaban terbanyak adalah \"tidak punya waktu\" (41%), disusul \"lebih suka menonton video\" (33%) dan \"tidak tahu buku apa yang menarik\" (26%). Ketua OSIS menyimpulkan bahwa perpustakaan sekolah perlu mengadakan program rekomendasi buku setiap bulan.",
+      "teks": "Penilaian yang paling tepat terhadap simpulan Ketua OSIS adalah ...",
+      "opsi": {
+        "A": "masuk akal, tetapi belum menyentuh alasan terbanyak, yaitu tidak punya waktu",
+        "B": "sangat tepat karena menyelesaikan semua alasan",
+        "C": "keliru karena tidak ada siswa yang menyukai video",
+        "D": "tidak berhubungan dengan data sama sekali",
+        "E": "tepat karena perpustakaan pasti dikunjungi semua siswa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rekomendasi buku hanya menjawab 26% alasan; alasan terbanyak (41%) adalah waktu."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 4 — Pekerjaan Rumah: Perlu atau Tidak?\n\n(1) Setiap kali tahun ajaran baru dimulai, perdebatan tentang pekerjaan rumah (PR) kembali muncul. Sebagian orang tua mengeluh anaknya belajar sampai larut malam, sementara sebagian guru khawatir siswa tidak akan berlatih jika PR dihapus.\n\n(2) Menurut saya, persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya. PR yang hanya menyalin atau mengulang soal yang sama berpuluh kali jarang menambah pemahaman. Sebaliknya, PR singkat yang meminta siswa menerapkan konsep pada masalah nyata, misalnya menghitung pengeluaran listrik rumah, dapat memperkuat pelajaran di kelas.\n\n(3) Penelitian pendidikan juga menunjukkan bahwa manfaat PR bagi siswa sekolah menengah ada batasnya. Setelah durasi tertentu, tambahan waktu mengerjakan PR tidak lagi meningkatkan hasil belajar, bahkan dapat mengurangi waktu tidur dan istirahat.\n\n(4) Karena itu, sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran. Guru dapat berkoordinasi agar tugas tidak menumpuk pada hari yang sama. Dengan begitu, PR kembali pada fungsinya sebagai latihan, bukan beban.",
+      "teks": "Menurut penulis, persoalan utama PR terletak pada ...",
+      "opsi": {
+        "A": "jenis dan jumlahnya",
+        "B": "ada atau tidaknya PR",
+        "C": "jam pelajaran di sekolah",
+        "D": "biaya buku pelajaran",
+        "E": "jarak rumah ke sekolah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (2), kalimat pertama."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 4 — Pekerjaan Rumah: Perlu atau Tidak?\n\n(1) Setiap kali tahun ajaran baru dimulai, perdebatan tentang pekerjaan rumah (PR) kembali muncul. Sebagian orang tua mengeluh anaknya belajar sampai larut malam, sementara sebagian guru khawatir siswa tidak akan berlatih jika PR dihapus.\n\n(2) Menurut saya, persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya. PR yang hanya menyalin atau mengulang soal yang sama berpuluh kali jarang menambah pemahaman. Sebaliknya, PR singkat yang meminta siswa menerapkan konsep pada masalah nyata, misalnya menghitung pengeluaran listrik rumah, dapat memperkuat pelajaran di kelas.\n\n(3) Penelitian pendidikan juga menunjukkan bahwa manfaat PR bagi siswa sekolah menengah ada batasnya. Setelah durasi tertentu, tambahan waktu mengerjakan PR tidak lagi meningkatkan hasil belajar, bahkan dapat mengurangi waktu tidur dan istirahat.\n\n(4) Karena itu, sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran. Guru dapat berkoordinasi agar tugas tidak menumpuk pada hari yang sama. Dengan begitu, PR kembali pada fungsinya sebagai latihan, bukan beban.",
+      "teks": "Contoh \"menghitung pengeluaran listrik rumah\" digunakan penulis untuk menggambarkan ...",
+      "opsi": {
+        "A": "PR yang menerapkan konsep pada masalah nyata",
+        "B": "PR yang hanya menyalin",
+        "C": "beban PR yang berlebihan",
+        "D": "tugas orang tua di rumah",
+        "E": "cara menghemat listrik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Contoh itu mengikuti frasa \"menerapkan konsep pada masalah nyata\"."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 4 — Pekerjaan Rumah: Perlu atau Tidak?\n\n(1) Setiap kali tahun ajaran baru dimulai, perdebatan tentang pekerjaan rumah (PR) kembali muncul. Sebagian orang tua mengeluh anaknya belajar sampai larut malam, sementara sebagian guru khawatir siswa tidak akan berlatih jika PR dihapus.\n\n(2) Menurut saya, persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya. PR yang hanya menyalin atau mengulang soal yang sama berpuluh kali jarang menambah pemahaman. Sebaliknya, PR singkat yang meminta siswa menerapkan konsep pada masalah nyata, misalnya menghitung pengeluaran listrik rumah, dapat memperkuat pelajaran di kelas.\n\n(3) Penelitian pendidikan juga menunjukkan bahwa manfaat PR bagi siswa sekolah menengah ada batasnya. Setelah durasi tertentu, tambahan waktu mengerjakan PR tidak lagi meningkatkan hasil belajar, bahkan dapat mengurangi waktu tidur dan istirahat.\n\n(4) Karena itu, sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran. Guru dapat berkoordinasi agar tugas tidak menumpuk pada hari yang sama. Dengan begitu, PR kembali pada fungsinya sebagai latihan, bukan beban.",
+      "tipe": "majemuk",
+      "teks": "Pernyataan berikut yang merupakan opini penulis adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "Persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya.",
+        "B": "Sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran.",
+        "C": "Setiap tahun ajaran baru dimulai, perdebatan tentang PR kembali muncul.",
+        "D": "Sebagian orang tua mengeluh anaknya belajar sampai larut malam.",
+        "E": "PR kembali pada fungsinya sebagai latihan, bukan beban."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "E"
+      ],
+      "pembahasan": "A (\"Menurut saya\"), B (\"sebaiknya\"), dan E (harapan penulis) adalah opini. C dan D adalah fakta yang diamati."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 4 — Pekerjaan Rumah: Perlu atau Tidak?\n\n(1) Setiap kali tahun ajaran baru dimulai, perdebatan tentang pekerjaan rumah (PR) kembali muncul. Sebagian orang tua mengeluh anaknya belajar sampai larut malam, sementara sebagian guru khawatir siswa tidak akan berlatih jika PR dihapus.\n\n(2) Menurut saya, persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya. PR yang hanya menyalin atau mengulang soal yang sama berpuluh kali jarang menambah pemahaman. Sebaliknya, PR singkat yang meminta siswa menerapkan konsep pada masalah nyata, misalnya menghitung pengeluaran listrik rumah, dapat memperkuat pelajaran di kelas.\n\n(3) Penelitian pendidikan juga menunjukkan bahwa manfaat PR bagi siswa sekolah menengah ada batasnya. Setelah durasi tertentu, tambahan waktu mengerjakan PR tidak lagi meningkatkan hasil belajar, bahkan dapat mengurangi waktu tidur dan istirahat.\n\n(4) Karena itu, sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran. Guru dapat berkoordinasi agar tugas tidak menumpuk pada hari yang sama. Dengan begitu, PR kembali pada fungsinya sebagai latihan, bukan beban.",
+      "teks": "Fungsi paragraf (3) dalam teks adalah ...",
+      "opsi": {
+        "A": "memperkuat pendapat penulis dengan hasil penelitian",
+        "B": "membantah pendapat penulis",
+        "C": "menceritakan pengalaman pribadi",
+        "D": "memberikan definisi PR",
+        "E": "menutup teks dengan ringkasan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (3) menyajikan temuan penelitian yang mendukung argumen pembatasan PR."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 4 — Pekerjaan Rumah: Perlu atau Tidak?\n\n(1) Setiap kali tahun ajaran baru dimulai, perdebatan tentang pekerjaan rumah (PR) kembali muncul. Sebagian orang tua mengeluh anaknya belajar sampai larut malam, sementara sebagian guru khawatir siswa tidak akan berlatih jika PR dihapus.\n\n(2) Menurut saya, persoalannya bukan ada atau tidaknya PR, melainkan jenis dan jumlahnya. PR yang hanya menyalin atau mengulang soal yang sama berpuluh kali jarang menambah pemahaman. Sebaliknya, PR singkat yang meminta siswa menerapkan konsep pada masalah nyata, misalnya menghitung pengeluaran listrik rumah, dapat memperkuat pelajaran di kelas.\n\n(3) Penelitian pendidikan juga menunjukkan bahwa manfaat PR bagi siswa sekolah menengah ada batasnya. Setelah durasi tertentu, tambahan waktu mengerjakan PR tidak lagi meningkatkan hasil belajar, bahkan dapat mengurangi waktu tidur dan istirahat.\n\n(4) Karena itu, sekolah sebaiknya menyepakati batas waktu PR harian lintas mata pelajaran. Guru dapat berkoordinasi agar tugas tidak menumpuk pada hari yang sama. Dengan begitu, PR kembali pada fungsinya sebagai latihan, bukan beban.",
+      "teks": "Jika seorang guru matematika memberi 50 soal yang sama jenisnya setiap hari, penulis kemungkinan besar akan menilai bahwa tugas itu ...",
+      "opsi": {
+        "A": "kurang bermanfaat karena hanya pengulangan dan berpotensi menjadi beban",
+        "B": "sangat baik karena makin banyak makin baik",
+        "C": "sesuai karena PR tidak boleh dihapus",
+        "D": "tepat karena siswa harus belajar sampai larut",
+        "E": "tidak berkaitan dengan pendapatnya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (2): PR yang mengulang soal sama berpuluh kali jarang menambah pemahaman; paragraf (3)–(4): PR berlebihan menjadi beban."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 5 — Pelabuhan (puisi)\n\nDi pelabuhan senja ini\nkapal-kapal menurunkan sauh lelahnya,\ndan ibu masih menghitung ombak\nseperti menghitung hari kepulanganmu.\n\nAngin membawa garam ke rambutnya,\nmemutihkan tahun demi tahun,\ntetapi matanya tetap biru laut\nsetiap kali peluit kapal berbunyi.\n\nPulanglah, Nak,\nmeski hanya membawa cerita,\nsebab dermaga ini\ntak pernah meminta lebih dari langkahmu.",
+      "teks": "Tokoh yang menunggu dalam puisi tersebut adalah ...",
+      "opsi": {
+        "A": "seorang ibu",
+        "B": "seorang nelayan",
+        "C": "nakhoda kapal",
+        "D": "penjaga dermaga",
+        "E": "seorang anak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bait pertama: \"ibu masih menghitung ombak\"."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 5 — Pelabuhan (puisi)\n\nDi pelabuhan senja ini\nkapal-kapal menurunkan sauh lelahnya,\ndan ibu masih menghitung ombak\nseperti menghitung hari kepulanganmu.\n\nAngin membawa garam ke rambutnya,\nmemutihkan tahun demi tahun,\ntetapi matanya tetap biru laut\nsetiap kali peluit kapal berbunyi.\n\nPulanglah, Nak,\nmeski hanya membawa cerita,\nsebab dermaga ini\ntak pernah meminta lebih dari langkahmu.",
+      "teks": "Larik \"Angin membawa garam ke rambutnya, / memutihkan tahun demi tahun\" bermakna ...",
+      "opsi": {
+        "A": "sang ibu menua selama lama menunggu",
+        "B": "rambut sang ibu terkena air laut",
+        "C": "angin laut sangat kencang",
+        "D": "sang ibu bekerja sebagai petani garam",
+        "E": "sang ibu mengecat rambutnya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rambut memutih \"tahun demi tahun\" melambangkan penuaan selama penantian."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Teks 5 — Pelabuhan (puisi)\n\nDi pelabuhan senja ini\nkapal-kapal menurunkan sauh lelahnya,\ndan ibu masih menghitung ombak\nseperti menghitung hari kepulanganmu.\n\nAngin membawa garam ke rambutnya,\nmemutihkan tahun demi tahun,\ntetapi matanya tetap biru laut\nsetiap kali peluit kapal berbunyi.\n\nPulanglah, Nak,\nmeski hanya membawa cerita,\nsebab dermaga ini\ntak pernah meminta lebih dari langkahmu.",
+      "teks": "Majas yang terdapat pada larik \"kapal-kapal menurunkan sauh lelahnya\" adalah ...",
+      "opsi": {
+        "A": "personifikasi",
+        "B": "hiperbola",
+        "C": "litotes",
+        "D": "ironi",
+        "E": "metonimia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kapal diberi sifat manusia (lelah): personifikasi."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 5 — Pelabuhan (puisi)\n\nDi pelabuhan senja ini\nkapal-kapal menurunkan sauh lelahnya,\ndan ibu masih menghitung ombak\nseperti menghitung hari kepulanganmu.\n\nAngin membawa garam ke rambutnya,\nmemutihkan tahun demi tahun,\ntetapi matanya tetap biru laut\nsetiap kali peluit kapal berbunyi.\n\nPulanglah, Nak,\nmeski hanya membawa cerita,\nsebab dermaga ini\ntak pernah meminta lebih dari langkahmu.",
+      "tipe": "benar-salah",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "teks": "Tentukan apakah setiap penafsiran berikut sesuai atau tidak sesuai dengan puisi.",
+      "pernyataan": [
+        {
+          "teks": "Sang ibu mengharapkan anaknya pulang membawa harta yang banyak.",
+          "benar": false
+        },
+        {
+          "teks": "Bunyi peluit kapal selalu membangkitkan harapan sang ibu.",
+          "benar": true
+        },
+        {
+          "teks": "Suasana puisi didominasi kerinduan.",
+          "benar": true
+        },
+        {
+          "teks": "Anak dalam puisi sudah pulang ke pelabuhan.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "1: \"meski hanya membawa cerita… tak pernah meminta lebih dari langkahmu\". 2: \"matanya tetap biru laut setiap kali peluit kapal berbunyi\". 3: penantian dan ajakan pulang. 4: anak masih diminta pulang."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Teks 5 — Pelabuhan (puisi)\n\nDi pelabuhan senja ini\nkapal-kapal menurunkan sauh lelahnya,\ndan ibu masih menghitung ombak\nseperti menghitung hari kepulanganmu.\n\nAngin membawa garam ke rambutnya,\nmemutihkan tahun demi tahun,\ntetapi matanya tetap biru laut\nsetiap kali peluit kapal berbunyi.\n\nPulanglah, Nak,\nmeski hanya membawa cerita,\nsebab dermaga ini\ntak pernah meminta lebih dari langkahmu.",
+      "teks": "Amanat yang paling tepat dari puisi tersebut adalah ...",
+      "opsi": {
+        "A": "kehadiran anak lebih berharga bagi orang tua daripada apa pun yang dibawanya",
+        "B": "merantau harus menghasilkan kekayaan",
+        "C": "pelabuhan adalah tempat yang berbahaya",
+        "D": "orang tua sebaiknya ikut merantau",
+        "E": "kapal harus berlabuh tepat waktu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bait terakhir: \"meski hanya membawa cerita… dermaga ini tak pernah meminta lebih dari langkahmu\"."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Teks 6 — Batik, dari Kain Menjadi Identitas\n\n(1) Pada 2 Oktober 2009, UNESCO menetapkan batik Indonesia sebagai Warisan Budaya Takbenda Kemanusiaan. Sejak itu, tanggal 2 Oktober diperingati sebagai Hari Batik Nasional. Yang diakui UNESCO bukan sekadar kainnya, melainkan juga teknik, simbol, dan budaya yang menyertainya.\n\n(2) Batik tulis dibuat dengan menorehkan lilin panas (malam) memakai canting pada kain. Bagian yang tertutup lilin tidak menyerap warna ketika kain dicelup. Proses menutup dan mencelup diulang untuk setiap warna, sehingga sehelai batik tulis halus dapat memerlukan waktu berminggu-minggu.\n\n(3) Setiap daerah memiliki ciri motif. Batik pesisiran, seperti dari Pekalongan dan Cirebon, cenderung berwarna cerah dan mendapat pengaruh budaya pendatang. Batik pedalaman dari Yogyakarta dan Surakarta umumnya berwarna sogan (cokelat) dengan motif yang sarat makna filosofis.\n\n(4) Kini batik menghadapi tantangan dari kain bermotif batik hasil cetak pabrik yang jauh lebih murah. Kain cetak itu tidak melalui proses perintangan warna dengan lilin, sehingga secara teknik bukan batik. Pembeli yang tidak memahami perbedaannya sering mengira keduanya sama.\n\n(5) Melestarikan batik berarti menghargai prosesnya, bukan hanya mengenakan motifnya. Membeli batik tulis atau cap dari perajin, walaupun lebih mahal, membantu menjaga keterampilan yang diwariskan turun-temurun.",
+      "teks": "Hari Batik Nasional diperingati setiap tanggal 2 Oktober karena ...",
+      "opsi": {
+        "A": "pada tanggal itu tahun 2009 UNESCO menetapkan batik sebagai Warisan Budaya Takbenda",
+        "B": "pada tanggal itu batik pertama kali dibuat",
+        "C": "pada tanggal itu canting ditemukan",
+        "D": "tanggal itu adalah hari lahir perajin batik terkenal",
+        "E": "tanggal itu ditetapkan oleh Pekalongan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (1)."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "stimulus": "Teks 6 — Batik, dari Kain Menjadi Identitas\n\n(1) Pada 2 Oktober 2009, UNESCO menetapkan batik Indonesia sebagai Warisan Budaya Takbenda Kemanusiaan. Sejak itu, tanggal 2 Oktober diperingati sebagai Hari Batik Nasional. Yang diakui UNESCO bukan sekadar kainnya, melainkan juga teknik, simbol, dan budaya yang menyertainya.\n\n(2) Batik tulis dibuat dengan menorehkan lilin panas (malam) memakai canting pada kain. Bagian yang tertutup lilin tidak menyerap warna ketika kain dicelup. Proses menutup dan mencelup diulang untuk setiap warna, sehingga sehelai batik tulis halus dapat memerlukan waktu berminggu-minggu.\n\n(3) Setiap daerah memiliki ciri motif. Batik pesisiran, seperti dari Pekalongan dan Cirebon, cenderung berwarna cerah dan mendapat pengaruh budaya pendatang. Batik pedalaman dari Yogyakarta dan Surakarta umumnya berwarna sogan (cokelat) dengan motif yang sarat makna filosofis.\n\n(4) Kini batik menghadapi tantangan dari kain bermotif batik hasil cetak pabrik yang jauh lebih murah. Kain cetak itu tidak melalui proses perintangan warna dengan lilin, sehingga secara teknik bukan batik. Pembeli yang tidak memahami perbedaannya sering mengira keduanya sama.\n\n(5) Melestarikan batik berarti menghargai prosesnya, bukan hanya mengenakan motifnya. Membeli batik tulis atau cap dari perajin, walaupun lebih mahal, membantu menjaga keterampilan yang diwariskan turun-temurun.",
+      "teks": "Dalam proses membatik, lilin (malam) berfungsi untuk ...",
+      "opsi": {
+        "A": "menutup bagian kain agar tidak menyerap warna",
+        "B": "memberi warna cokelat pada kain",
+        "C": "menghaluskan permukaan kain",
+        "D": "membuat kain lebih tebal",
+        "E": "mempercepat pengeringan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (2): bagian yang tertutup lilin tidak menyerap warna."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Teks 6 — Batik, dari Kain Menjadi Identitas\n\n(1) Pada 2 Oktober 2009, UNESCO menetapkan batik Indonesia sebagai Warisan Budaya Takbenda Kemanusiaan. Sejak itu, tanggal 2 Oktober diperingati sebagai Hari Batik Nasional. Yang diakui UNESCO bukan sekadar kainnya, melainkan juga teknik, simbol, dan budaya yang menyertainya.\n\n(2) Batik tulis dibuat dengan menorehkan lilin panas (malam) memakai canting pada kain. Bagian yang tertutup lilin tidak menyerap warna ketika kain dicelup. Proses menutup dan mencelup diulang untuk setiap warna, sehingga sehelai batik tulis halus dapat memerlukan waktu berminggu-minggu.\n\n(3) Setiap daerah memiliki ciri motif. Batik pesisiran, seperti dari Pekalongan dan Cirebon, cenderung berwarna cerah dan mendapat pengaruh budaya pendatang. Batik pedalaman dari Yogyakarta dan Surakarta umumnya berwarna sogan (cokelat) dengan motif yang sarat makna filosofis.\n\n(4) Kini batik menghadapi tantangan dari kain bermotif batik hasil cetak pabrik yang jauh lebih murah. Kain cetak itu tidak melalui proses perintangan warna dengan lilin, sehingga secara teknik bukan batik. Pembeli yang tidak memahami perbedaannya sering mengira keduanya sama.\n\n(5) Melestarikan batik berarti menghargai prosesnya, bukan hanya mengenakan motifnya. Membeli batik tulis atau cap dari perajin, walaupun lebih mahal, membantu menjaga keterampilan yang diwariskan turun-temurun.",
+      "tipe": "majemuk",
+      "teks": "Berdasarkan teks, perbedaan batik pesisiran dan batik pedalaman adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "batik pesisiran cenderung berwarna cerah",
+        "B": "batik pedalaman umumnya berwarna sogan",
+        "C": "batik pesisiran mendapat pengaruh budaya pendatang",
+        "D": "batik pedalaman dibuat tanpa lilin",
+        "E": "batik pesisiran hanya dibuat dengan mesin cetak"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "A, B, C dari paragraf (3). D dan E tidak sesuai teks."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Teks 6 — Batik, dari Kain Menjadi Identitas\n\n(1) Pada 2 Oktober 2009, UNESCO menetapkan batik Indonesia sebagai Warisan Budaya Takbenda Kemanusiaan. Sejak itu, tanggal 2 Oktober diperingati sebagai Hari Batik Nasional. Yang diakui UNESCO bukan sekadar kainnya, melainkan juga teknik, simbol, dan budaya yang menyertainya.\n\n(2) Batik tulis dibuat dengan menorehkan lilin panas (malam) memakai canting pada kain. Bagian yang tertutup lilin tidak menyerap warna ketika kain dicelup. Proses menutup dan mencelup diulang untuk setiap warna, sehingga sehelai batik tulis halus dapat memerlukan waktu berminggu-minggu.\n\n(3) Setiap daerah memiliki ciri motif. Batik pesisiran, seperti dari Pekalongan dan Cirebon, cenderung berwarna cerah dan mendapat pengaruh budaya pendatang. Batik pedalaman dari Yogyakarta dan Surakarta umumnya berwarna sogan (cokelat) dengan motif yang sarat makna filosofis.\n\n(4) Kini batik menghadapi tantangan dari kain bermotif batik hasil cetak pabrik yang jauh lebih murah. Kain cetak itu tidak melalui proses perintangan warna dengan lilin, sehingga secara teknik bukan batik. Pembeli yang tidak memahami perbedaannya sering mengira keduanya sama.\n\n(5) Melestarikan batik berarti menghargai prosesnya, bukan hanya mengenakan motifnya. Membeli batik tulis atau cap dari perajin, walaupun lebih mahal, membantu menjaga keterampilan yang diwariskan turun-temurun.",
+      "teks": "Menurut teks, kain bermotif batik hasil cetak pabrik secara teknik bukan batik karena ...",
+      "opsi": {
+        "A": "tidak melalui proses perintangan warna dengan lilin",
+        "B": "harganya lebih murah",
+        "C": "motifnya tidak bermakna",
+        "D": "dibuat di luar negeri",
+        "E": "warnanya terlalu cerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (4), kalimat kedua."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Teks 6 — Batik, dari Kain Menjadi Identitas\n\n(1) Pada 2 Oktober 2009, UNESCO menetapkan batik Indonesia sebagai Warisan Budaya Takbenda Kemanusiaan. Sejak itu, tanggal 2 Oktober diperingati sebagai Hari Batik Nasional. Yang diakui UNESCO bukan sekadar kainnya, melainkan juga teknik, simbol, dan budaya yang menyertainya.\n\n(2) Batik tulis dibuat dengan menorehkan lilin panas (malam) memakai canting pada kain. Bagian yang tertutup lilin tidak menyerap warna ketika kain dicelup. Proses menutup dan mencelup diulang untuk setiap warna, sehingga sehelai batik tulis halus dapat memerlukan waktu berminggu-minggu.\n\n(3) Setiap daerah memiliki ciri motif. Batik pesisiran, seperti dari Pekalongan dan Cirebon, cenderung berwarna cerah dan mendapat pengaruh budaya pendatang. Batik pedalaman dari Yogyakarta dan Surakarta umumnya berwarna sogan (cokelat) dengan motif yang sarat makna filosofis.\n\n(4) Kini batik menghadapi tantangan dari kain bermotif batik hasil cetak pabrik yang jauh lebih murah. Kain cetak itu tidak melalui proses perintangan warna dengan lilin, sehingga secara teknik bukan batik. Pembeli yang tidak memahami perbedaannya sering mengira keduanya sama.\n\n(5) Melestarikan batik berarti menghargai prosesnya, bukan hanya mengenakan motifnya. Membeli batik tulis atau cap dari perajin, walaupun lebih mahal, membantu menjaga keterampilan yang diwariskan turun-temurun.",
+      "teks": "Pernyataan yang paling sejalan dengan pandangan penulis di paragraf (5) adalah ...",
+      "opsi": {
+        "A": "Memakai kain bermotif batik cetak belum tentu ikut melestarikan batik.",
+        "B": "Semua orang wajib memakai batik setiap hari.",
+        "C": "Batik cetak harus dilarang beredar.",
+        "D": "Batik tulis terlalu mahal sehingga tidak perlu dibeli.",
+        "E": "Motif batik lebih penting daripada prosesnya."
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis menekankan menghargai proses, bukan hanya mengenakan motif."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

@@ -300,6 +300,25 @@
     "path": "/latihan/tka-bahasa-indonesia-01.html"
   },
   {
+    "id": "tka-bahasa-indonesia-02",
+    "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 2",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Indonesia · Part 2",
+    "sorotan": [
+      "Artikel & opini",
+      "Cerpen & puisi",
+      "Data survei",
+      "Fakta & opini"
+    ],
+    "path": "/latihan/tka-bahasa-indonesia-02.html"
+  },
+  {
     "id": "tka-bahasa-inggris-01",
     "judul": "Simulasi TKA SMA Bahasa Inggris — Part 1",
     "kategori": "Simulasi TKA SMA",
@@ -317,6 +336,25 @@
       "Data"
     ],
     "path": "/latihan/tka-bahasa-inggris-01.html"
+  },
+  {
+    "id": "tka-bahasa-inggris-02",
+    "judul": "Simulasi TKA SMA Bahasa Inggris — Part 2",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Inggris · Part 2",
+    "sorotan": [
+      "Announcement & email",
+      "Short story",
+      "Data",
+      "Opinion"
+    ],
+    "path": "/latihan/tka-bahasa-inggris-02.html"
   },
   {
     "id": "tka-fisika-01",
@@ -379,6 +417,26 @@
       "Data & Peluang"
     ],
     "path": "/latihan/tka-matematika-01.html"
+  },
+  {
+    "id": "tka-matematika-02",
+    "judul": "Simulasi TKA SMA Matematika — Part 2",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Matematika · Part 2",
+    "sorotan": [
+      "Bilangan",
+      "Aljabar",
+      "Geometri",
+      "Trigonometri",
+      "Data & Peluang"
+    ],
+    "path": "/latihan/tka-matematika-02.html"
   },
   {
     "id": "toefl-itp-utuh-01",

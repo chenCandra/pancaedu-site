@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Matematika — Part 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-matematika-02",
+  "label": "Matematika · Part 2",
+  "judul": "Simulasi TKA SMA Matematika — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Bilangan",
+    "Aljabar",
+    "Geometri",
+    "Trigonometri",
+    "Data & Peluang"
+  ],
+  "jumlahSoal": 25
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-matematika-02",
+  "judul": "Simulasi TKA SMA Matematika — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA mata uji Matematika: 25 soal, 75 menit.",
+    "Ada 3 bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan.",
+    "Soal PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Cakupan: bilangan, aljabar & fungsi, geometri & pengukuran, trigonometri, serta data & peluang."
+  ],
+  "soal": [
+    {
+      "topik": "Bilangan",
+      "tingkat": "mudah",
+      "teks": "Bentuk sederhana dari (3⁴ × 9⁻¹) : 27^(1/3) adalah ...",
+      "opsi": {
+        "A": "3",
+        "B": "9",
+        "C": "27",
+        "D": "1/3",
+        "E": "1"
+      },
+      "jawaban": "A",
+      "pembahasan": "3⁴ × 9⁻¹ = 81 : 9 = 9, dan 27^(1/3) = 3. Hasilnya 9 : 3 = 3.",
+      "trik": "Basis 3: 3^(4 − 2 − 1) = 3¹."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Nilai dari ³log 54 − ³log 2 + ³log (1/9) adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "3",
+        "C": "−1",
+        "D": "2",
+        "E": "5"
+      },
+      "jawaban": "A",
+      "pembahasan": "³log 54 − ³log 2 = ³log 27 = 3, dan ³log (1/9) = −2. Jadi 3 − 2 = 1.",
+      "jebakan": "³log (1/9) bernilai −2, bukan 1/2."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Harga sebuah sepeda motor Rp20.000.000 dan nilainya menyusut 10% setiap tahun dari nilai tahun sebelumnya. Nilai sepeda motor setelah 2 tahun adalah ...",
+      "opsi": {
+        "A": "Rp16.200.000",
+        "B": "Rp16.000.000",
+        "C": "Rp18.000.000",
+        "D": "Rp16.400.000",
+        "E": "Rp15.800.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "20.000.000 × 0,9² = 20.000.000 × 0,81 = 16.200.000.",
+      "jebakan": "Rp16.000.000 adalah hasil penyusutan 20% sekaligus dari nilai awal (penyusutan linear)."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sulit",
+      "teks": "Bentuk rasional dari 6 / (√5 − √2) adalah ...",
+      "opsi": {
+        "A": "2√5 + 2√2",
+        "B": "2√5 − 2√2",
+        "C": "6√5 + 6√2",
+        "D": "√5 + √2",
+        "E": "3√5 − 3√2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalikan dengan sekawan (√5 + √2): 6(√5 + √2) / (5 − 2) = 2(√5 + √2) = 2√5 + 2√2."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Kenzie menabung Rp5.000 pada minggu pertama, lalu setiap minggu tabungannya Rp2.000 lebih banyak daripada minggu sebelumnya. Jumlah tabungan selama 12 minggu adalah ...",
+      "opsi": {
+        "A": "Rp192.000",
+        "B": "Rp180.000",
+        "C": "Rp27.000",
+        "D": "Rp204.000",
+        "E": "Rp162.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deret aritmetika a = 5.000, b = 2.000, n = 12: S₁₂ = 12/2 × (2 × 5.000 + 11 × 2.000) = 6 × 32.000 = 192.000.",
+      "jebakan": "Rp27.000 adalah tabungan minggu ke-12 saja (U₁₂), bukan jumlahnya."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "stimulus": "Diketahui fungsi f(x) = 2x − 1 dan g(x) = x² + 1.",
+      "teks": "Pilih semua pernyataan yang BENAR.",
+      "opsi": {
+        "A": "(f∘g)(x) = 2x² + 1",
+        "B": "(g∘f)(1) = 2",
+        "C": "f⁻¹(x) = (x + 1)/2",
+        "D": "(g∘f)(x) = 4x² + 2",
+        "E": "g(−2) = −3"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "A: 2(x² + 1) − 1 = 2x² + 1. B: f(1) = 1, g(1) = 2. C: y = 2x − 1 → x = (y + 1)/2. D salah: (2x − 1)² + 1 = 4x² − 4x + 2. E salah: g(−2) = 4 + 1 = 5."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Diketahui fungsi kuadrat f(x) = −x² + 4x + 5. Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Grafik memotong sumbu Y di titik (0, 5).",
+          "benar": true
+        },
+        {
+          "teks": "Titik puncak grafik adalah (2, 9).",
+          "benar": true
+        },
+        {
+          "teks": "Grafik terbuka ke atas.",
+          "benar": false
+        },
+        {
+          "teks": "Pembuat nol fungsi adalah x = −1 dan x = 5.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "f(0) = 5. Sumbu simetri x = −4/(2 × −1) = 2, f(2) = −4 + 8 + 5 = 9. a = −1 < 0 sehingga terbuka ke bawah. −x² + 4x + 5 = 0 → x² − 4x − 5 = 0 → (x − 5)(x + 1) = 0."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Banyak bilangan bulat x yang memenuhi x² − 2x − 15 ≤ 0 adalah ...",
+      "opsi": {
+        "A": "9",
+        "B": "8",
+        "C": "7",
+        "D": "10",
+        "E": "2"
+      },
+      "jawaban": "A",
+      "pembahasan": "(x − 5)(x + 3) ≤ 0 → −3 ≤ x ≤ 5. Bilangan bulatnya −3, −2, …, 5 ada 9.",
+      "jebakan": "Batas −3 dan 5 ikut dihitung karena tanda ≤."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Harga 2 pensil dan 3 buku Rp23.000, sedangkan harga 4 pensil dan 1 buku Rp11.000. Harga 3 pensil dan 2 buku adalah ...",
+      "opsi": {
+        "A": "Rp17.000",
+        "B": "Rp15.000",
+        "C": "Rp19.000",
+        "D": "Rp21.000",
+        "E": "Rp14.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dari persamaan kedua: buku = 11.000 − 4p. Substitusi: 2p + 3(11.000 − 4p) = 23.000 → −10p = −10.000 → p = 1.000, buku = 7.000. Jadi 3.000 + 14.000 = 17.000."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "mudah",
+      "teks": "Banyak bakteri mula-mula 500 dan menjadi dua kali lipat setiap 3 jam. Banyak bakteri setelah 12 jam adalah ...",
+      "opsi": {
+        "A": "8.000",
+        "B": "4.000",
+        "C": "6.000",
+        "D": "16.000",
+        "E": "2.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "12 jam = 4 kali pelipatan: 500 × 2⁴ = 8.000."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "teks": "Nilai maksimum f(x, y) = 3x + 2y dengan kendala x + y ≤ 6, x ≤ 4, x ≥ 0, dan y ≥ 0 adalah ...",
+      "opsi": {
+        "A": "16",
+        "B": "12",
+        "C": "18",
+        "D": "14",
+        "E": "20"
+      },
+      "jawaban": "A",
+      "pembahasan": "Titik pojok: (0, 0) → 0; (4, 0) → 12; (4, 2) → 16; (0, 6) → 12. Maksimum 16.",
+      "jebakan": "18 diperoleh dari (6, 0), padahal x ≤ 4."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "mudah",
+      "teks": "Volume kerucut dengan jari-jari alas 6 cm dan tinggi 8 cm (π = 3,14) adalah ...",
+      "opsi": {
+        "A": "301,44 cm³",
+        "B": "904,32 cm³",
+        "C": "150,72 cm³",
+        "D": "226,08 cm³",
+        "E": "602,88 cm³"
+      },
+      "jawaban": "A",
+      "pembahasan": "V = 1/3 × 3,14 × 36 × 8 = 301,44 cm³.",
+      "jebakan": "904,32 adalah volume tabung (lupa dikali 1/3)."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Titik Q(−1, 4) ditransformasikan dengan beberapa cara berikut. Pilih semua hasil transformasi yang BENAR.",
+      "opsi": {
+        "A": "Refleksi terhadap sumbu Y menghasilkan (1, 4).",
+        "B": "Rotasi 180° terhadap O menghasilkan (−1, −4).",
+        "C": "Translasi oleh vektor (3, −2) menghasilkan (2, 2).",
+        "D": "Refleksi terhadap garis y = x menghasilkan (−4, −1).",
+        "E": "Dilatasi dengan pusat O dan faktor skala 3 menghasilkan (−3, 12)."
+      },
+      "jawaban": [
+        "A",
+        "C",
+        "E"
+      ],
+      "pembahasan": "A benar. B salah: rotasi 180° → (1, −4). C benar: (−1 + 3, 4 − 2). D salah: refleksi y = x → (4, −1). E benar: (3 × −1, 3 × 4)."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "mudah",
+      "teks": "Jarak antara titik A(1, 2) dan B(7, 10) adalah ...",
+      "opsi": {
+        "A": "10",
+        "B": "14",
+        "C": "8",
+        "D": "12",
+        "E": "100"
+      },
+      "jawaban": "A",
+      "pembahasan": "√((7 − 1)² + (10 − 2)²) = √(36 + 64) = 10."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sedang",
+      "teks": "Sebuah tandon air berbentuk tabung tertutup dengan jari-jari 7 dm dan tinggi 10 dm akan dicat seluruh permukaannya (π = 22/7). Luas yang dicat adalah ...",
+      "opsi": {
+        "A": "748 dm²",
+        "B": "440 dm²",
+        "C": "594 dm²",
+        "D": "1.540 dm²",
+        "E": "308 dm²"
+      },
+      "jawaban": "A",
+      "pembahasan": "L = 2πr(r + t) = 2 × 22/7 × 7 × 17 = 748 dm².",
+      "jebakan": "594 hanya menghitung selimut ditambah satu tutup."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "mudah",
+      "teks": "Jika sin A = 3/5 dan A sudut lancip, nilai tan A adalah ...",
+      "opsi": {
+        "A": "3/4",
+        "B": "4/3",
+        "C": "4/5",
+        "D": "5/3",
+        "E": "3/5"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sisi depan 3, miring 5, samping 4. tan A = 3/4."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Seorang siswa yang tinggi matanya 1,5 m melihat puncak tiang bendera dengan sudut elevasi 60°. Jarak siswa ke tiang 20 m. Tinggi tiang bendera adalah ...",
+      "opsi": {
+        "A": "(20√3 + 1,5) m",
+        "B": "20√3 m",
+        "C": "(10√3 + 1,5) m",
+        "D": "21,5 m",
+        "E": "(20 + 1,5√3) m"
+      },
+      "jawaban": "A",
+      "pembahasan": "tan 60° = h/20 → h = 20√3. Ditambah tinggi mata: 20√3 + 1,5 meter.",
+      "jebakan": "Lupa menambahkan tinggi mata 1,5 m."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Pada segitiga ABC, panjang sisi a = 5 cm, b = 8 cm, dan besar sudut C = 60°. Panjang sisi c adalah ...",
+      "opsi": {
+        "A": "7 cm",
+        "B": "√89 cm",
+        "C": "6 cm",
+        "D": "9 cm",
+        "E": "√129 cm"
+      },
+      "jawaban": "A",
+      "pembahasan": "Aturan cosinus: c² = 25 + 64 − 2 × 5 × 8 × ½ = 49 → c = 7.",
+      "jebakan": "√129 diperoleh jika cos 60° dianggap −½."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "mudah",
+      "tipe": "benar-salah",
+      "teks": "Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "sin 150° = 1/2",
+          "benar": true
+        },
+        {
+          "teks": "cos 120° = 1/2",
+          "benar": false
+        },
+        {
+          "teks": "tan 225° = 1",
+          "benar": true
+        },
+        {
+          "teks": "sin² x + cos² x = 1 untuk setiap x",
+          "benar": true
+        }
+      ],
+      "pembahasan": "sin 150° = sin 30° = ½. cos 120° = −cos 60° = −½. tan 225° = tan 45° = 1 (kuadran III, tan positif). Identitas Pythagoras berlaku untuk semua x."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "mudah",
+      "stimulus": "Tabel nilai ulangan 20 siswa:\nNilai 5 → 2 siswa\nNilai 6 → 4 siswa\nNilai 7 → 8 siswa\nNilai 8 → 4 siswa\nNilai 9 → 2 siswa",
+      "teks": "Rata-rata nilai ulangan tersebut adalah ...",
+      "opsi": {
+        "A": "7",
+        "B": "7,5",
+        "C": "6,5",
+        "D": "8",
+        "E": "7,2"
+      },
+      "jawaban": "A",
+      "pembahasan": "(5 × 2 + 6 × 4 + 7 × 8 + 8 × 4 + 9 × 2) : 20 = 140 : 20 = 7."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "stimulus": "Tabel nilai ulangan 20 siswa:\nNilai 5 → 2 siswa\nNilai 6 → 4 siswa\nNilai 7 → 8 siswa\nNilai 8 → 4 siswa\nNilai 9 → 2 siswa",
+      "teks": "Pilih semua pernyataan yang BENAR tentang data tersebut.",
+      "opsi": {
+        "A": "Rata-ratanya 7.",
+        "B": "Mediannya 7.",
+        "C": "Modusnya 8.",
+        "D": "Jangkauannya 4.",
+        "E": "Ada 8 siswa yang nilainya di atas rata-rata."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "A benar (140 : 20). B: data ke-10 dan ke-11 bernilai 7. C salah: modus 7 (8 siswa). D: 9 − 5 = 4. E salah: di atas 7 ada 4 + 2 = 6 siswa."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "mudah",
+      "teks": "Dua dadu dilempar bersamaan. Peluang muncul jumlah mata dadu 9 adalah ...",
+      "opsi": {
+        "A": "1/9",
+        "B": "1/6",
+        "C": "1/12",
+        "D": "5/36",
+        "E": "1/4"
+      },
+      "jawaban": "A",
+      "pembahasan": "(3, 6), (4, 5), (5, 4), (6, 3): 4/36 = 1/9."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dari 5 siswa putra dan 4 siswa putri akan dipilih 3 putra dan 2 putri untuk tim cerdas cermat. Banyak susunan tim yang mungkin adalah ...",
+      "opsi": {
+        "A": "60",
+        "B": "126",
+        "C": "16",
+        "D": "20",
+        "E": "240"
+      },
+      "jawaban": "A",
+      "pembahasan": "C(5, 3) × C(4, 2) = 10 × 6 = 60.",
+      "jebakan": "126 = C(9, 5) mengabaikan syarat 3 putra dan 2 putri."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "stimulus": "Sebuah kotak berisi 4 bola merah dan 6 bola putih. Dua bola diambil sekaligus secara acak.",
+      "teks": "Tentukan benar atau salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Peluang terambil keduanya merah adalah 2/15.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil keduanya putih adalah 3/5.",
+          "benar": false
+        },
+        {
+          "teks": "Peluang terambil dua bola berbeda warna adalah 1/2.",
+          "benar": false
+        },
+        {
+          "teks": "Peluang terambil paling sedikit satu bola merah adalah 2/3.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Ruang sampel C(10, 2) = 45. Merah-merah: C(4, 2) = 6 → 6/45 = 2/15. Putih-putih: C(6, 2) = 15 → 1/3. Berbeda: 4 × 6 = 24 → 8/15. Paling sedikit satu merah: 1 − 1/3 = 2/3."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dari 6 calon pengurus akan dipilih ketua, sekretaris, dan bendahara (tidak boleh rangkap). Banyak susunan pengurus yang mungkin adalah ...",
+      "opsi": {
+        "A": "120",
+        "B": "20",
+        "C": "216",
+        "D": "18",
+        "E": "720"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan jabatan diperhatikan: P(6, 3) = 6 × 5 × 4 = 120.",
+      "jebakan": "20 = C(6, 3) mengabaikan perbedaan jabatan."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Inggris — Part 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-inggris-02",
+  "label": "Bahasa Inggris · Part 2",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Announcement & email",
+    "Short story",
+    "Data",
+    "Opinion"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-inggris-02",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Inggris: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 1 — Announcement\n\nSUNRISE CITY 5K FUN RUN\nSunday, 7 March · Start: City Square, 6.00 a.m.\n\n• Open to everyone aged 12 and over. Runners under 17 must bring a consent form signed by a parent.\n• Registration fee: Rp50,000 (students with a valid student card: Rp30,000). The fee includes a T-shirt and a medal for every finisher.\n• Online registration closes on 28 February. On-the-day registration is available until 5.30 a.m. for Rp75,000, but T-shirts are not guaranteed.\n• Water stations are at kilometre 2 and kilometre 4. Bicycles, skateboards, and pets are not permitted on the route.\n• Headphones are allowed, but please keep the volume low so you can hear instructions from marshals.\n\nAll profits will be donated to the city's public library.",
+      "teks": "How much does a student with a valid student card pay for online registration?",
+      "opsi": {
+        "A": "Rp30,000",
+        "B": "Rp50,000",
+        "C": "Rp75,000",
+        "D": "Rp20,000",
+        "E": "It is free"
+      },
+      "jawaban": "A",
+      "pembahasan": "Second bullet point."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 1 — Announcement\n\nSUNRISE CITY 5K FUN RUN\nSunday, 7 March · Start: City Square, 6.00 a.m.\n\n• Open to everyone aged 12 and over. Runners under 17 must bring a consent form signed by a parent.\n• Registration fee: Rp50,000 (students with a valid student card: Rp30,000). The fee includes a T-shirt and a medal for every finisher.\n• Online registration closes on 28 February. On-the-day registration is available until 5.30 a.m. for Rp75,000, but T-shirts are not guaranteed.\n• Water stations are at kilometre 2 and kilometre 4. Bicycles, skateboards, and pets are not permitted on the route.\n• Headphones are allowed, but please keep the volume low so you can hear instructions from marshals.\n\nAll profits will be donated to the city's public library.",
+      "tipe": "benar-salah",
+      "label": [
+        "Allowed",
+        "Not allowed"
+      ],
+      "teks": "Decide whether each of the following is allowed or not allowed according to the announcement.",
+      "pernyataan": [
+        {
+          "teks": "A 15-year-old runs with a consent form signed by his mother.",
+          "benar": true
+        },
+        {
+          "teks": "A runner brings her small dog on the route.",
+          "benar": false
+        },
+        {
+          "teks": "A runner listens to music at low volume.",
+          "benar": true
+        },
+        {
+          "teks": "An 11-year-old joins the run with his older brother.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "1: under 17 with a signed form is allowed. 2: pets are not permitted. 3: headphones allowed at low volume. 4: participants must be 12 or over."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 1 — Announcement\n\nSUNRISE CITY 5K FUN RUN\nSunday, 7 March · Start: City Square, 6.00 a.m.\n\n• Open to everyone aged 12 and over. Runners under 17 must bring a consent form signed by a parent.\n• Registration fee: Rp50,000 (students with a valid student card: Rp30,000). The fee includes a T-shirt and a medal for every finisher.\n• Online registration closes on 28 February. On-the-day registration is available until 5.30 a.m. for Rp75,000, but T-shirts are not guaranteed.\n• Water stations are at kilometre 2 and kilometre 4. Bicycles, skateboards, and pets are not permitted on the route.\n• Headphones are allowed, but please keep the volume low so you can hear instructions from marshals.\n\nAll profits will be donated to the city's public library.",
+      "teks": "A runner who registers at 5.15 a.m. on the race day will most likely ...",
+      "opsi": {
+        "A": "pay Rp75,000 and may not get a T-shirt",
+        "B": "pay Rp30,000 and get a T-shirt",
+        "C": "not be allowed to run",
+        "D": "pay Rp50,000 and get a medal only",
+        "E": "receive a free T-shirt and water"
+      },
+      "jawaban": "A",
+      "pembahasan": "On-the-day registration until 5.30 a.m. costs Rp75,000 and T-shirts are not guaranteed."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 1 — Announcement\n\nSUNRISE CITY 5K FUN RUN\nSunday, 7 March · Start: City Square, 6.00 a.m.\n\n• Open to everyone aged 12 and over. Runners under 17 must bring a consent form signed by a parent.\n• Registration fee: Rp50,000 (students with a valid student card: Rp30,000). The fee includes a T-shirt and a medal for every finisher.\n• Online registration closes on 28 February. On-the-day registration is available until 5.30 a.m. for Rp75,000, but T-shirts are not guaranteed.\n• Water stations are at kilometre 2 and kilometre 4. Bicycles, skateboards, and pets are not permitted on the route.\n• Headphones are allowed, but please keep the volume low so you can hear instructions from marshals.\n\nAll profits will be donated to the city's public library.",
+      "teks": "Where will the money earned from the event go?",
+      "opsi": {
+        "A": "to the city's public library",
+        "B": "to the marshals",
+        "C": "to the runners",
+        "D": "to City Square",
+        "E": "to a sports club"
+      },
+      "jawaban": "A",
+      "pembahasan": "Last line."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 1 — Announcement\n\nSUNRISE CITY 5K FUN RUN\nSunday, 7 March · Start: City Square, 6.00 a.m.\n\n• Open to everyone aged 12 and over. Runners under 17 must bring a consent form signed by a parent.\n• Registration fee: Rp50,000 (students with a valid student card: Rp30,000). The fee includes a T-shirt and a medal for every finisher.\n• Online registration closes on 28 February. On-the-day registration is available until 5.30 a.m. for Rp75,000, but T-shirts are not guaranteed.\n• Water stations are at kilometre 2 and kilometre 4. Bicycles, skateboards, and pets are not permitted on the route.\n• Headphones are allowed, but please keep the volume low so you can hear instructions from marshals.\n\nAll profits will be donated to the city's public library.",
+      "teks": "Why does the announcement ask runners to keep their headphone volume low?",
+      "opsi": {
+        "A": "so that runners can still hear instructions for their safety",
+        "B": "so that other runners can enjoy the music",
+        "C": "to save the battery",
+        "D": "because music is not allowed",
+        "E": "to make the run quieter for residents"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"…so you can hear instructions from marshals.\""
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 2 — The Borrowed Bicycle\n\nEvery morning, Arif watched his neighbour, old Mr. Halim, cycle slowly past the house on a heavy black bicycle. The bicycle was older than Arif's father, but its bell still rang clearly.\n\nOne Monday, Arif's own bicycle had a flat tyre, and he was going to be late for his first exam. Mr. Halim saw him standing at the gate, looking worried. Without a word, he got off his bicycle and pushed it towards Arif.\n\n\"Bring it back after school,\" he said. \"And ring the bell at the corner. Nobody listens to bells any more.\"\n\nArif arrived just in time. During the exam, he kept thinking about the old man walking slowly to the market. After school, he not only returned the bicycle but also cleaned its chain and pumped its tyres.\n\nThe next morning, Arif heard a bell at the corner. Mr. Halim waved, and for the first time, Arif rang his own bell back.",
+      "teks": "Why did Arif need to borrow a bicycle?",
+      "opsi": {
+        "A": "His own bicycle had a flat tyre.",
+        "B": "He had never had a bicycle.",
+        "C": "His father took his bicycle.",
+        "D": "He wanted to ride an old bicycle.",
+        "E": "Mr. Halim asked him to test it."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 2 — The Borrowed Bicycle\n\nEvery morning, Arif watched his neighbour, old Mr. Halim, cycle slowly past the house on a heavy black bicycle. The bicycle was older than Arif's father, but its bell still rang clearly.\n\nOne Monday, Arif's own bicycle had a flat tyre, and he was going to be late for his first exam. Mr. Halim saw him standing at the gate, looking worried. Without a word, he got off his bicycle and pushed it towards Arif.\n\n\"Bring it back after school,\" he said. \"And ring the bell at the corner. Nobody listens to bells any more.\"\n\nArif arrived just in time. During the exam, he kept thinking about the old man walking slowly to the market. After school, he not only returned the bicycle but also cleaned its chain and pumped its tyres.\n\nThe next morning, Arif heard a bell at the corner. Mr. Halim waved, and for the first time, Arif rang his own bell back.",
+      "teks": "What can be inferred about Mr. Halim from the phrase \"Without a word, he got off his bicycle\"?",
+      "opsi": {
+        "A": "He was kind and helped without being asked.",
+        "B": "He was angry with Arif.",
+        "C": "He did not like talking to children.",
+        "D": "He wanted to sell the bicycle.",
+        "E": "He was too tired to ride."
+      },
+      "jawaban": "A",
+      "pembahasan": "He immediately offered his bicycle when he saw Arif worried."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 2 — The Borrowed Bicycle\n\nEvery morning, Arif watched his neighbour, old Mr. Halim, cycle slowly past the house on a heavy black bicycle. The bicycle was older than Arif's father, but its bell still rang clearly.\n\nOne Monday, Arif's own bicycle had a flat tyre, and he was going to be late for his first exam. Mr. Halim saw him standing at the gate, looking worried. Without a word, he got off his bicycle and pushed it towards Arif.\n\n\"Bring it back after school,\" he said. \"And ring the bell at the corner. Nobody listens to bells any more.\"\n\nArif arrived just in time. During the exam, he kept thinking about the old man walking slowly to the market. After school, he not only returned the bicycle but also cleaned its chain and pumped its tyres.\n\nThe next morning, Arif heard a bell at the corner. Mr. Halim waved, and for the first time, Arif rang his own bell back.",
+      "teks": "Why did Arif clean the chain and pump the tyres?",
+      "opsi": {
+        "A": "to show his gratitude to Mr. Halim",
+        "B": "because Mr. Halim told him to",
+        "C": "because the bicycle was broken by Arif",
+        "D": "to sell it later",
+        "E": "because his teacher asked him"
+      },
+      "jawaban": "A",
+      "pembahasan": "He \"not only returned the bicycle but also\" took care of it: a sign of thanks."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Text 2 — The Borrowed Bicycle\n\nEvery morning, Arif watched his neighbour, old Mr. Halim, cycle slowly past the house on a heavy black bicycle. The bicycle was older than Arif's father, but its bell still rang clearly.\n\nOne Monday, Arif's own bicycle had a flat tyre, and he was going to be late for his first exam. Mr. Halim saw him standing at the gate, looking worried. Without a word, he got off his bicycle and pushed it towards Arif.\n\n\"Bring it back after school,\" he said. \"And ring the bell at the corner. Nobody listens to bells any more.\"\n\nArif arrived just in time. During the exam, he kept thinking about the old man walking slowly to the market. After school, he not only returned the bicycle but also cleaned its chain and pumped its tyres.\n\nThe next morning, Arif heard a bell at the corner. Mr. Halim waved, and for the first time, Arif rang his own bell back.",
+      "tipe": "majemuk",
+      "teks": "Which statements about the story are correct? (More than one answer is correct.)",
+      "opsi": {
+        "A": "The bicycle bell is an important symbol in the story.",
+        "B": "Arif and Mr. Halim become closer at the end.",
+        "C": "Arif failed his exam.",
+        "D": "Mr. Halim's bicycle was older than Arif's father.",
+        "E": "Mr. Halim asked Arif to pay for using the bicycle."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "A: the bell connects the characters at the start and end. B: Arif rings back for the first time. D: paragraph 1. C and E are not stated / contradict the story."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 2 — The Borrowed Bicycle\n\nEvery morning, Arif watched his neighbour, old Mr. Halim, cycle slowly past the house on a heavy black bicycle. The bicycle was older than Arif's father, but its bell still rang clearly.\n\nOne Monday, Arif's own bicycle had a flat tyre, and he was going to be late for his first exam. Mr. Halim saw him standing at the gate, looking worried. Without a word, he got off his bicycle and pushed it towards Arif.\n\n\"Bring it back after school,\" he said. \"And ring the bell at the corner. Nobody listens to bells any more.\"\n\nArif arrived just in time. During the exam, he kept thinking about the old man walking slowly to the market. After school, he not only returned the bicycle but also cleaned its chain and pumped its tyres.\n\nThe next morning, Arif heard a bell at the corner. Mr. Halim waved, and for the first time, Arif rang his own bell back.",
+      "teks": "What is the most suitable message of the story?",
+      "opsi": {
+        "A": "Small acts of kindness can build connections between people.",
+        "B": "Old bicycles are better than new ones.",
+        "C": "Students should not ride bicycles to exams.",
+        "D": "Never borrow things from neighbours.",
+        "E": "Bells are no longer useful."
+      },
+      "jawaban": "A",
+      "pembahasan": "Mr. Halim's kindness and Arif's response create a new friendship."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 3 — Subak: Sharing Water in Bali\n\nSubak is a traditional irrigation system that has been used in Bali for about a thousand years. In 2012, UNESCO recognised the Subak landscape as a World Heritage Site.\n\nA subak is not only a network of canals and tunnels; it is also a community of farmers who share the same water source. Members meet regularly to decide when each field will be flooded and planted. Because neighbouring fields are planted at about the same time, pests have fewer places to move to after the harvest, which helps reduce crop damage.\n\nThe system is based on the philosophy of Tri Hita Karana, which teaches harmony between people, nature, and the spiritual world. Water temples are located at important points along the canals, and ceremonies are held there throughout the farming season.\n\nToday, subak faces several challenges. Rice fields are being turned into hotels and villas, and many young people prefer to work in tourism rather than farming. Some villages are responding by offering eco-tours, so that visitors pay to learn about subak and farmers earn extra income.",
+      "teks": "When did UNESCO recognise the Subak landscape?",
+      "opsi": {
+        "A": "in 2012",
+        "B": "about a thousand years ago",
+        "C": "in 2009",
+        "D": "in 2002",
+        "E": "in 1012"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "stimulus": "Text 3 — Subak: Sharing Water in Bali\n\nSubak is a traditional irrigation system that has been used in Bali for about a thousand years. In 2012, UNESCO recognised the Subak landscape as a World Heritage Site.\n\nA subak is not only a network of canals and tunnels; it is also a community of farmers who share the same water source. Members meet regularly to decide when each field will be flooded and planted. Because neighbouring fields are planted at about the same time, pests have fewer places to move to after the harvest, which helps reduce crop damage.\n\nThe system is based on the philosophy of Tri Hita Karana, which teaches harmony between people, nature, and the spiritual world. Water temples are located at important points along the canals, and ceremonies are held there throughout the farming season.\n\nToday, subak faces several challenges. Rice fields are being turned into hotels and villas, and many young people prefer to work in tourism rather than farming. Some villages are responding by offering eco-tours, so that visitors pay to learn about subak and farmers earn extra income.",
+      "teks": "According to the text, how does planting neighbouring fields at the same time help farmers?",
+      "opsi": {
+        "A": "Pests have fewer places to move to after the harvest.",
+        "B": "Farmers need less water.",
+        "C": "Rice grows twice as fast.",
+        "D": "Tourists can see more fields.",
+        "E": "Temples receive more visitors."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2, last sentence."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 3 — Subak: Sharing Water in Bali\n\nSubak is a traditional irrigation system that has been used in Bali for about a thousand years. In 2012, UNESCO recognised the Subak landscape as a World Heritage Site.\n\nA subak is not only a network of canals and tunnels; it is also a community of farmers who share the same water source. Members meet regularly to decide when each field will be flooded and planted. Because neighbouring fields are planted at about the same time, pests have fewer places to move to after the harvest, which helps reduce crop damage.\n\nThe system is based on the philosophy of Tri Hita Karana, which teaches harmony between people, nature, and the spiritual world. Water temples are located at important points along the canals, and ceremonies are held there throughout the farming season.\n\nToday, subak faces several challenges. Rice fields are being turned into hotels and villas, and many young people prefer to work in tourism rather than farming. Some villages are responding by offering eco-tours, so that visitors pay to learn about subak and farmers earn extra income.",
+      "teks": "The word \"harmony\" in paragraph 3 is closest in meaning to ...",
+      "opsi": {
+        "A": "balance",
+        "B": "conflict",
+        "C": "music",
+        "D": "distance",
+        "E": "payment"
+      },
+      "jawaban": "A",
+      "pembahasan": "Harmony = a balanced, peaceful relationship."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 3 — Subak: Sharing Water in Bali\n\nSubak is a traditional irrigation system that has been used in Bali for about a thousand years. In 2012, UNESCO recognised the Subak landscape as a World Heritage Site.\n\nA subak is not only a network of canals and tunnels; it is also a community of farmers who share the same water source. Members meet regularly to decide when each field will be flooded and planted. Because neighbouring fields are planted at about the same time, pests have fewer places to move to after the harvest, which helps reduce crop damage.\n\nThe system is based on the philosophy of Tri Hita Karana, which teaches harmony between people, nature, and the spiritual world. Water temples are located at important points along the canals, and ceremonies are held there throughout the farming season.\n\nToday, subak faces several challenges. Rice fields are being turned into hotels and villas, and many young people prefer to work in tourism rather than farming. Some villages are responding by offering eco-tours, so that visitors pay to learn about subak and farmers earn extra income.",
+      "tipe": "benar-salah",
+      "label": [
+        "True",
+        "False"
+      ],
+      "teks": "Decide whether each statement is true or false according to the text.",
+      "pernyataan": [
+        {
+          "teks": "A subak includes both a water network and a community of farmers.",
+          "benar": true
+        },
+        {
+          "teks": "Each farmer in a subak decides alone when to flood his field.",
+          "benar": false
+        },
+        {
+          "teks": "Water temples are part of the subak system.",
+          "benar": true
+        },
+        {
+          "teks": "All young Balinese people prefer farming to tourism.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "1: paragraph 2. 2: members decide together. 3: paragraph 3. 4: the text says many prefer tourism."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 3 — Subak: Sharing Water in Bali\n\nSubak is a traditional irrigation system that has been used in Bali for about a thousand years. In 2012, UNESCO recognised the Subak landscape as a World Heritage Site.\n\nA subak is not only a network of canals and tunnels; it is also a community of farmers who share the same water source. Members meet regularly to decide when each field will be flooded and planted. Because neighbouring fields are planted at about the same time, pests have fewer places to move to after the harvest, which helps reduce crop damage.\n\nThe system is based on the philosophy of Tri Hita Karana, which teaches harmony between people, nature, and the spiritual world. Water temples are located at important points along the canals, and ceremonies are held there throughout the farming season.\n\nToday, subak faces several challenges. Rice fields are being turned into hotels and villas, and many young people prefer to work in tourism rather than farming. Some villages are responding by offering eco-tours, so that visitors pay to learn about subak and farmers earn extra income.",
+      "teks": "What is the purpose of the eco-tours mentioned in the last paragraph?",
+      "opsi": {
+        "A": "to help farmers earn income so that subak can survive",
+        "B": "to turn rice fields into villas",
+        "C": "to stop tourists from visiting Bali",
+        "D": "to replace farming completely",
+        "E": "to build more water temples"
+      },
+      "jawaban": "A",
+      "pembahasan": "Eco-tours respond to the challenges by giving farmers extra income."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 4 — Email\n\nFrom: Rina Kusuma\nTo: Customer Service, BukuKita Online Store\nSubject: Wrong item received (Order #20817)\n\nDear Customer Service Team,\n\nI am writing about my order #20817, which I placed on 2 February and received yesterday. I ordered the English–Indonesian dictionary (hardcover edition), but the package contained the paperback edition instead. In addition, the cover of the book is torn at one corner.\n\nI have attached two photos of the book and the delivery note. I would like to exchange the book for the correct hardcover edition. If the hardcover edition is no longer available, I would prefer a full refund rather than store credit.\n\nI need the dictionary for an exam on 20 February, so I would be grateful if you could reply by the end of this week.\n\nThank you for your help.\n\nYours faithfully,\nRina Kusuma",
+      "teks": "What is the main purpose of Rina's email?",
+      "opsi": {
+        "A": "to complain about a wrong and damaged item and request an exchange",
+        "B": "to order a new dictionary",
+        "C": "to ask about the price of a book",
+        "D": "to thank the store for fast delivery",
+        "E": "to cancel her order before delivery"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraphs 1–2."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Rina Kusuma\nTo: Customer Service, BukuKita Online Store\nSubject: Wrong item received (Order #20817)\n\nDear Customer Service Team,\n\nI am writing about my order #20817, which I placed on 2 February and received yesterday. I ordered the English–Indonesian dictionary (hardcover edition), but the package contained the paperback edition instead. In addition, the cover of the book is torn at one corner.\n\nI have attached two photos of the book and the delivery note. I would like to exchange the book for the correct hardcover edition. If the hardcover edition is no longer available, I would prefer a full refund rather than store credit.\n\nI need the dictionary for an exam on 20 February, so I would be grateful if you could reply by the end of this week.\n\nThank you for your help.\n\nYours faithfully,\nRina Kusuma",
+      "tipe": "majemuk",
+      "teks": "What problems does Rina report? (More than one answer is correct.)",
+      "opsi": {
+        "A": "She received the paperback instead of the hardcover edition.",
+        "B": "The cover of the book is torn.",
+        "C": "The package arrived after her exam.",
+        "D": "She was charged twice.",
+        "E": "The delivery note was missing."
+      },
+      "jawaban": [
+        "A",
+        "B"
+      ],
+      "pembahasan": "A and B are in paragraph 1. She attached the delivery note (E false); C and D are not mentioned."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Rina Kusuma\nTo: Customer Service, BukuKita Online Store\nSubject: Wrong item received (Order #20817)\n\nDear Customer Service Team,\n\nI am writing about my order #20817, which I placed on 2 February and received yesterday. I ordered the English–Indonesian dictionary (hardcover edition), but the package contained the paperback edition instead. In addition, the cover of the book is torn at one corner.\n\nI have attached two photos of the book and the delivery note. I would like to exchange the book for the correct hardcover edition. If the hardcover edition is no longer available, I would prefer a full refund rather than store credit.\n\nI need the dictionary for an exam on 20 February, so I would be grateful if you could reply by the end of this week.\n\nThank you for your help.\n\nYours faithfully,\nRina Kusuma",
+      "teks": "If the hardcover edition is out of stock, Rina wants ...",
+      "opsi": {
+        "A": "her money back",
+        "B": "store credit",
+        "C": "the paperback edition",
+        "D": "a different dictionary",
+        "E": "a discount voucher"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"I would prefer a full refund rather than store credit.\""
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 4 — Email\n\nFrom: Rina Kusuma\nTo: Customer Service, BukuKita Online Store\nSubject: Wrong item received (Order #20817)\n\nDear Customer Service Team,\n\nI am writing about my order #20817, which I placed on 2 February and received yesterday. I ordered the English–Indonesian dictionary (hardcover edition), but the package contained the paperback edition instead. In addition, the cover of the book is torn at one corner.\n\nI have attached two photos of the book and the delivery note. I would like to exchange the book for the correct hardcover edition. If the hardcover edition is no longer available, I would prefer a full refund rather than store credit.\n\nI need the dictionary for an exam on 20 February, so I would be grateful if you could reply by the end of this week.\n\nThank you for your help.\n\nYours faithfully,\nRina Kusuma",
+      "teks": "Why does Rina ask for a reply by the end of the week?",
+      "opsi": {
+        "A": "She needs the dictionary for an exam on 20 February.",
+        "B": "The store closes next week.",
+        "C": "Her order number will expire.",
+        "D": "She is moving house.",
+        "E": "She wants to order more books."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 3."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 4 — Email\n\nFrom: Rina Kusuma\nTo: Customer Service, BukuKita Online Store\nSubject: Wrong item received (Order #20817)\n\nDear Customer Service Team,\n\nI am writing about my order #20817, which I placed on 2 February and received yesterday. I ordered the English–Indonesian dictionary (hardcover edition), but the package contained the paperback edition instead. In addition, the cover of the book is torn at one corner.\n\nI have attached two photos of the book and the delivery note. I would like to exchange the book for the correct hardcover edition. If the hardcover edition is no longer available, I would prefer a full refund rather than store credit.\n\nI need the dictionary for an exam on 20 February, so I would be grateful if you could reply by the end of this week.\n\nThank you for your help.\n\nYours faithfully,\nRina Kusuma",
+      "teks": "Which feature makes Rina's complaint effective?",
+      "opsi": {
+        "A": "She gives specific details and evidence and states clearly what she wants.",
+        "B": "She uses angry words to pressure the store.",
+        "C": "She threatens to post a bad review.",
+        "D": "She does not mention the order number.",
+        "E": "She asks many unrelated questions."
+      },
+      "jawaban": "A",
+      "pembahasan": "She includes the order number, dates, photos, and a clear request, in a polite tone."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 5 — How Do Students Get to School?\n\nA school survey asked 400 students how they usually travel to school.\n\n| Way of travel | Number of students |\n| Motorcycle (driven by a parent) | 140 |\n| Walking | 80 |\n| Bicycle | 60 |\n| Public minibus (angkot) | 72 |\n| Private car | 48 |\n\nStudents who live less than 2 km from school were most likely to walk or cycle. The school is planning to build a covered bicycle parking area next semester and hopes that the number of cyclists will double within a year.",
+      "teks": "How do most students travel to school?",
+      "opsi": {
+        "A": "by motorcycle driven by a parent",
+        "B": "on foot",
+        "C": "by bicycle",
+        "D": "by public minibus",
+        "E": "by private car"
+      },
+      "jawaban": "A",
+      "pembahasan": "140 students, the largest number."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "stimulus": "Text 5 — How Do Students Get to School?\n\nA school survey asked 400 students how they usually travel to school.\n\n| Way of travel | Number of students |\n| Motorcycle (driven by a parent) | 140 |\n| Walking | 80 |\n| Bicycle | 60 |\n| Public minibus (angkot) | 72 |\n| Private car | 48 |\n\nStudents who live less than 2 km from school were most likely to walk or cycle. The school is planning to build a covered bicycle parking area next semester and hopes that the number of cyclists will double within a year.",
+      "teks": "What percentage of students cycle to school?",
+      "opsi": {
+        "A": "15%",
+        "B": "6%",
+        "C": "20%",
+        "D": "12%",
+        "E": "60%"
+      },
+      "jawaban": "A",
+      "pembahasan": "60 ÷ 400 = 15%."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 5 — How Do Students Get to School?\n\nA school survey asked 400 students how they usually travel to school.\n\n| Way of travel | Number of students |\n| Motorcycle (driven by a parent) | 140 |\n| Walking | 80 |\n| Bicycle | 60 |\n| Public minibus (angkot) | 72 |\n| Private car | 48 |\n\nStudents who live less than 2 km from school were most likely to walk or cycle. The school is planning to build a covered bicycle parking area next semester and hopes that the number of cyclists will double within a year.",
+      "teks": "If the school reaches its target, how many students will cycle to school?",
+      "opsi": {
+        "A": "120",
+        "B": "60",
+        "C": "90",
+        "D": "140",
+        "E": "200"
+      },
+      "jawaban": "A",
+      "pembahasan": "Double of 60 = 120."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 5 — How Do Students Get to School?\n\nA school survey asked 400 students how they usually travel to school.\n\n| Way of travel | Number of students |\n| Motorcycle (driven by a parent) | 140 |\n| Walking | 80 |\n| Bicycle | 60 |\n| Public minibus (angkot) | 72 |\n| Private car | 48 |\n\nStudents who live less than 2 km from school were most likely to walk or cycle. The school is planning to build a covered bicycle parking area next semester and hopes that the number of cyclists will double within a year.",
+      "tipe": "benar-salah",
+      "label": [
+        "Supported",
+        "Not supported"
+      ],
+      "teks": "Decide whether each statement is supported or not supported by the survey.",
+      "pernyataan": [
+        {
+          "teks": "More students walk than take the public minibus.",
+          "benar": true
+        },
+        {
+          "teks": "Half of the students use motorised transport (motorcycle, minibus, or car).",
+          "benar": false
+        },
+        {
+          "teks": "Students living near the school tend to walk or cycle.",
+          "benar": true
+        },
+        {
+          "teks": "Private car is the least common way of travel.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "1: 80 > 72. 2: 140 + 72 + 48 = 260 of 400 = 65%, not half. 3: stated below the table. 4: 48 is the smallest."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 5 — How Do Students Get to School?\n\nA school survey asked 400 students how they usually travel to school.\n\n| Way of travel | Number of students |\n| Motorcycle (driven by a parent) | 140 |\n| Walking | 80 |\n| Bicycle | 60 |\n| Public minibus (angkot) | 72 |\n| Private car | 48 |\n\nStudents who live less than 2 km from school were most likely to walk or cycle. The school is planning to build a covered bicycle parking area next semester and hopes that the number of cyclists will double within a year.",
+      "teks": "Which piece of information would best help the school judge whether its bicycle target is realistic?",
+      "opsi": {
+        "A": "how many students live less than 2 km from school but do not walk or cycle yet",
+        "B": "the colour of the new parking roof",
+        "C": "the price of a private car",
+        "D": "the number of teachers who drive",
+        "E": "the minibus routes in other cities"
+      },
+      "jawaban": "A",
+      "pembahasan": "Students close to school are the most likely to switch to cycling."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "stimulus": "Text 6 — Should Fried Snacks Be Banned from School Canteens?\n\nOur school canteen sells fried snacks every day, and they are always the first to sell out. Recently, the school health team suggested removing them completely. I think a total ban is not the best solution.\n\nFirst, banning a popular food may simply move students' spending to the shops outside the school gate, where food quality is not checked at all. Second, students would learn more from making their own healthy choices than from having choices taken away.\n\nInstead, the canteen could sell fried snacks only on certain days and offer cheaper healthy options, such as fruit cups and steamed snacks, every day. Prices matter: when healthy food is cheaper, more students will try it. The school could also display simple nutrition information next to each item.\n\nOf course, the health team is right that too much fried food is bad for us. But change works best when students are part of it, not when rules are simply announced.",
+      "teks": "What does the writer think about the health team's suggestion?",
+      "opsi": {
+        "A": "A total ban is not the best solution.",
+        "B": "The ban should start immediately.",
+        "C": "Fried snacks are healthy.",
+        "D": "The canteen should close.",
+        "E": "Students should bring food from home."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1, last sentence."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "stimulus": "Text 6 — Should Fried Snacks Be Banned from School Canteens?\n\nOur school canteen sells fried snacks every day, and they are always the first to sell out. Recently, the school health team suggested removing them completely. I think a total ban is not the best solution.\n\nFirst, banning a popular food may simply move students' spending to the shops outside the school gate, where food quality is not checked at all. Second, students would learn more from making their own healthy choices than from having choices taken away.\n\nInstead, the canteen could sell fried snacks only on certain days and offer cheaper healthy options, such as fruit cups and steamed snacks, every day. Prices matter: when healthy food is cheaper, more students will try it. The school could also display simple nutrition information next to each item.\n\nOf course, the health team is right that too much fried food is bad for us. But change works best when students are part of it, not when rules are simply announced.",
+      "teks": "According to the writer, what might happen if fried snacks are banned?",
+      "opsi": {
+        "A": "Students may buy food outside the school gate instead.",
+        "B": "Students will stop eating snacks.",
+        "C": "The canteen will earn more money.",
+        "D": "Students will cook at school.",
+        "E": "Prices of fruit will rise."
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "stimulus": "Text 6 — Should Fried Snacks Be Banned from School Canteens?\n\nOur school canteen sells fried snacks every day, and they are always the first to sell out. Recently, the school health team suggested removing them completely. I think a total ban is not the best solution.\n\nFirst, banning a popular food may simply move students' spending to the shops outside the school gate, where food quality is not checked at all. Second, students would learn more from making their own healthy choices than from having choices taken away.\n\nInstead, the canteen could sell fried snacks only on certain days and offer cheaper healthy options, such as fruit cups and steamed snacks, every day. Prices matter: when healthy food is cheaper, more students will try it. The school could also display simple nutrition information next to each item.\n\nOf course, the health team is right that too much fried food is bad for us. But change works best when students are part of it, not when rules are simply announced.",
+      "tipe": "majemuk",
+      "teks": "Which suggestions does the writer make? (More than one answer is correct.)",
+      "opsi": {
+        "A": "Sell fried snacks only on certain days.",
+        "B": "Make healthy options cheaper.",
+        "C": "Show nutrition information next to the food.",
+        "D": "Close the shops outside the school gate.",
+        "E": "Stop selling all snacks."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "All three are in paragraph 3. D and E are not suggested."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "stimulus": "Text 6 — Should Fried Snacks Be Banned from School Canteens?\n\nOur school canteen sells fried snacks every day, and they are always the first to sell out. Recently, the school health team suggested removing them completely. I think a total ban is not the best solution.\n\nFirst, banning a popular food may simply move students' spending to the shops outside the school gate, where food quality is not checked at all. Second, students would learn more from making their own healthy choices than from having choices taken away.\n\nInstead, the canteen could sell fried snacks only on certain days and offer cheaper healthy options, such as fruit cups and steamed snacks, every day. Prices matter: when healthy food is cheaper, more students will try it. The school could also display simple nutrition information next to each item.\n\nOf course, the health team is right that too much fried food is bad for us. But change works best when students are part of it, not when rules are simply announced.",
+      "teks": "The sentence \"Prices matter\" in paragraph 3 suggests that ...",
+      "opsi": {
+        "A": "cost influences what students choose to eat",
+        "B": "canteen food is too expensive",
+        "C": "fried snacks should be free",
+        "D": "students do not care about prices",
+        "E": "the health team sets the prices"
+      },
+      "jawaban": "A",
+      "pembahasan": "It is followed by \"when healthy food is cheaper, more students will try it.\""
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "stimulus": "Text 6 — Should Fried Snacks Be Banned from School Canteens?\n\nOur school canteen sells fried snacks every day, and they are always the first to sell out. Recently, the school health team suggested removing them completely. I think a total ban is not the best solution.\n\nFirst, banning a popular food may simply move students' spending to the shops outside the school gate, where food quality is not checked at all. Second, students would learn more from making their own healthy choices than from having choices taken away.\n\nInstead, the canteen could sell fried snacks only on certain days and offer cheaper healthy options, such as fruit cups and steamed snacks, every day. Prices matter: when healthy food is cheaper, more students will try it. The school could also display simple nutrition information next to each item.\n\nOf course, the health team is right that too much fried food is bad for us. But change works best when students are part of it, not when rules are simply announced.",
+      "teks": "Which statement best describes the writer's position?",
+      "opsi": {
+        "A": "agrees that fried food is a problem but prefers gradual change involving students",
+        "B": "completely rejects the health team's concerns",
+        "C": "supports an immediate total ban",
+        "D": "does not have an opinion",
+        "E": "wants more fried snacks in the canteen"
+      },
+      "jawaban": "A",
+      "pembahasan": "Last paragraph: the health team is right, but change works best when students are part of it."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
