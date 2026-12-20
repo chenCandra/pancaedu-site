@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Tes Masuk Unhan — Paket 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "unhan-tpa-01",
+  "label": "TPA & Bahasa Inggris · Paket 1",
+  "judul": "Simulasi Tes Masuk Unhan — Paket 1",
+  "kategori": "Seleksi Unhan",
+  "deskripsi": "80 soal dalam 90 menit: TPA model OTO Bappenas (verbal, numerik, penalaran) dan bahasa Inggris, sistem CAT.",
+  "ikon": "🛡️",
+  "warna": "hijau",
+  "waktuMenit": 90,
+  "untuk": "Calon mahasiswa S1 Universitas Pertahanan",
+  "sorotan": [
+    "TPA Verbal",
+    "TPA Numerik",
+    "Logika & analitis",
+    "Bahasa Inggris"
+  ],
+  "jumlahSoal": 80
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Cakupan dari pemberitaan dan panduan seleksi Unhan; soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "unhan-tpa-01",
+  "judul": "Simulasi Tes Masuk Unhan — Paket 1",
+  "kategori": "Seleksi Unhan",
+  "deskripsi": "80 soal dalam 90 menit: TPA model OTO Bappenas (verbal, numerik, penalaran) dan bahasa Inggris, sistem CAT.",
+  "waktuMenit": 90,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "keteranganMulai": [
+    "Seleksi S1 Unhan memakai TKD berbasis CAT BKN, lalu tes kesehatan, psikologi, dan tes lanjutan di kampus Unhan Sentul. Panduan persiapan umumnya menyarankan latihan TPA model OTO Bappenas dan bahasa Inggris setara TOEFL ± 500.",
+    "Soal 1–20 TPA Verbal (sinonim, antonim, analogi), 21–40 TPA Numerik, 41–60 TPA Penalaran (logika dan soal analitis), 61–80 Bahasa Inggris (structure dan reading).",
+    "Unhan tidak memublikasikan rincian jumlah soal per materi. Komposisi 80 soal dalam 90 menit ini adalah simulasi latihan.",
+    "Untuk latihan wawasan kebangsaan dan karakter, kerjakan juga Try Out SKD. Untuk bahasa Inggris yang lebih lengkap, kerjakan Simulasi TOEFL ITP."
+  ],
+  "soal": [
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Sinonim dari KONKLUSI adalah ...",
+      "opsi": {
+        "A": "simpulan",
+        "B": "pendahuluan",
+        "C": "pertanyaan",
+        "D": "permasalahan",
+        "E": "perbandingan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konklusi = simpulan atau kesimpulan."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Sinonim dari ABRASI adalah ...",
+      "opsi": {
+        "A": "pengikisan",
+        "B": "pengendapan",
+        "C": "peleburan",
+        "D": "pengeringan",
+        "E": "penimbunan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Abrasi = pengikisan daratan pantai oleh gelombang laut."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "Sinonim dari NISBI adalah ...",
+      "opsi": {
+        "A": "relatif",
+        "B": "mutlak",
+        "C": "pasti",
+        "D": "abadi",
+        "E": "tunggal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nisbi = relatif, tidak mutlak. \"Mutlak\" justru antonimnya."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "Sinonim dari ADHESI adalah ...",
+      "opsi": {
+        "A": "pelekatan",
+        "B": "pemisahan",
+        "C": "penguapan",
+        "D": "penyerapan",
+        "E": "pemuaian"
+      },
+      "jawaban": "A",
+      "pembahasan": "Adhesi = gaya tarik-menarik antarpartikel yang berbeda jenis, sehingga terjadi pelekatan."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "Sinonim dari KONTEMPORER adalah ...",
+      "opsi": {
+        "A": "masa kini",
+        "B": "kuno",
+        "C": "tradisional",
+        "D": "abadi",
+        "E": "sementara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kontemporer = pada waktu yang sama atau masa kini."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Sinonim dari INSOMNIA adalah ...",
+      "opsi": {
+        "A": "sulit tidur",
+        "B": "sering mengantuk",
+        "C": "mudah lupa",
+        "D": "takut gelap",
+        "E": "kurang makan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Insomnia = gangguan berupa sulit tidur."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Sinonim dari VAKUM adalah ...",
+      "opsi": {
+        "A": "hampa",
+        "B": "padat",
+        "C": "penuh",
+        "D": "sesak",
+        "E": "ramai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Vakum = kosong atau hampa udara. Juga dipakai untuk kegiatan yang terhenti."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari PROGRESIF adalah ...",
+      "opsi": {
+        "A": "regresif",
+        "B": "aktif",
+        "C": "maju",
+        "D": "dinamis",
+        "E": "cepat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Progresif = ke arah kemajuan; antonimnya regresif (mundur). Maju dan dinamis adalah sinonim."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari EKSPOR adalah ...",
+      "opsi": {
+        "A": "impor",
+        "B": "transfer",
+        "C": "produksi",
+        "D": "distribusi",
+        "E": "konsumsi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ekspor = mengirim barang ke luar negeri; impor = memasukkan barang dari luar negeri."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari ABSTRAK adalah ...",
+      "opsi": {
+        "A": "konkret",
+        "B": "samar",
+        "C": "semu",
+        "D": "khayal",
+        "E": "rumit"
+      },
+      "jawaban": "A",
+      "pembahasan": "Abstrak = tidak berwujud; antonimnya konkret (nyata, berwujud)."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "Antonim dari SPORADIS adalah ...",
+      "opsi": {
+        "A": "kerap",
+        "B": "jarang",
+        "C": "kadang-kadang",
+        "D": "acak",
+        "E": "tersebar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sporadis = terjadi sesekali dan tersebar; antonimnya kerap (sering)."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari MAYOR adalah ...",
+      "opsi": {
+        "A": "minor",
+        "B": "utama",
+        "C": "besar",
+        "D": "pokok",
+        "E": "kapten"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mayor (dalam arti umum) = besar atau utama; antonimnya minor. Opsi \"kapten\" menjebak dengan makna pangkat."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari HETEROGEN adalah ...",
+      "opsi": {
+        "A": "homogen",
+        "B": "beragam",
+        "C": "majemuk",
+        "D": "campuran",
+        "E": "kompleks"
+      },
+      "jawaban": "A",
+      "pembahasan": "Heterogen = beragam jenis; homogen = sejenis."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "Antonim dari OPTIMIS adalah ...",
+      "opsi": {
+        "A": "pesimis",
+        "B": "realistis",
+        "C": "yakin",
+        "D": "percaya diri",
+        "E": "antusias"
+      },
+      "jawaban": "A",
+      "pembahasan": "Optimis = berpandangan baik; pesimis = berpandangan buruk atau kurang berharap."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "PILOT : PESAWAT = NAKHODA : ...",
+      "opsi": {
+        "A": "kapal",
+        "B": "pelabuhan",
+        "C": "laut",
+        "D": "jangkar",
+        "E": "awak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pilot mengemudikan pesawat; nakhoda memimpin dan mengemudikan kapal."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "AIR : HAUS = MAKANAN : ...",
+      "opsi": {
+        "A": "lapar",
+        "B": "kenyang",
+        "C": "piring",
+        "D": "dapur",
+        "E": "gizi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Air menghilangkan rasa haus; makanan menghilangkan rasa lapar."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "mudah",
+      "teks": "GURU : MURID = PELATIH : ...",
+      "opsi": {
+        "A": "atlet",
+        "B": "stadion",
+        "C": "medali",
+        "D": "wasit",
+        "E": "penonton"
+      },
+      "jawaban": "A",
+      "pembahasan": "Guru mendidik murid; pelatih melatih atlet."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "KAKI : SEPATU = TANGAN : ...",
+      "opsi": {
+        "A": "sarung tangan",
+        "B": "jari",
+        "C": "cincin",
+        "D": "lengan",
+        "E": "jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sepatu melindungi dan membungkus kaki; sarung tangan melindungi dan membungkus tangan. Cincin dan jam tidak membungkus tangan."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "SUHU : TERMOMETER = GEMPA : ...",
+      "opsi": {
+        "A": "seismograf",
+        "B": "barometer",
+        "C": "anemometer",
+        "D": "higrometer",
+        "E": "altimeter"
+      },
+      "jawaban": "A",
+      "pembahasan": "Termometer mengukur suhu; seismograf mencatat getaran gempa. Barometer untuk tekanan udara, anemometer untuk kecepatan angin, higrometer untuk kelembapan, altimeter untuk ketinggian."
+    },
+    {
+      "topik": "TPA Verbal",
+      "tingkat": "sedang",
+      "teks": "KATA : KALIMAT = PRAJURIT : ...",
+      "opsi": {
+        "A": "pasukan",
+        "B": "senjata",
+        "C": "jenderal",
+        "D": "markas",
+        "E": "seragam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata adalah unsur penyusun kalimat; prajurit adalah unsur penyusun pasukan."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "12,5% × 640 = ...",
+      "opsi": {
+        "A": "80",
+        "B": "64",
+        "C": "75",
+        "D": "96",
+        "E": "125"
+      },
+      "jawaban": "A",
+      "pembahasan": "12,5% = 1/8, dan 640 : 8 = 80."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "1/8 + 0,375 = ...",
+      "opsi": {
+        "A": "0,5",
+        "B": "0,45",
+        "C": "0,625",
+        "D": "0,4",
+        "E": "0,75"
+      },
+      "jawaban": "A",
+      "pembahasan": "1/8 = 0,125, dan 0,125 + 0,375 = 0,5."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "4,8 : 0,12 = ...",
+      "opsi": {
+        "A": "40",
+        "B": "4",
+        "C": "0,4",
+        "D": "400",
+        "E": "24"
+      },
+      "jawaban": "A",
+      "pembahasan": "4,8 : 0,12 = 480 : 12 = 40."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 2, 5, 11, 23, ... adalah",
+      "opsi": {
+        "A": "47",
+        "B": "46",
+        "C": "35",
+        "D": "45",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polanya ×2 + 1: 23 × 2 + 1 = 47."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 100, 95, 85, 70, ... adalah",
+      "opsi": {
+        "A": "50",
+        "B": "55",
+        "C": "45",
+        "D": "60",
+        "E": "40"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pengurangnya bertambah 5: −5, −10, −15, lalu −20. Jadi 70 − 20 = 50."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 1, 1, 2, 3, 5, 8, ... adalah",
+      "opsi": {
+        "A": "13",
+        "B": "11",
+        "C": "12",
+        "D": "15",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deret Fibonacci: setiap suku adalah jumlah dua suku sebelumnya, 5 + 8 = 13."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 3, 6, 4, 8, 6, 12, ... adalah",
+      "opsi": {
+        "A": "10",
+        "B": "14",
+        "C": "24",
+        "D": "8",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola bergantian ×2 lalu −2: 3 → 6 → 4 → 8 → 6 → 12 → 10."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Huruf berikutnya dari deret A, C, F, J, ... adalah",
+      "opsi": {
+        "A": "O",
+        "B": "N",
+        "C": "P",
+        "D": "M",
+        "E": "Q"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lompatannya bertambah: +2 (A→C), +3 (C→F), +4 (F→J), lalu +5 (J→O)."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Jika x = 30% dari 50 dan y = 50% dari 30, maka ...",
+      "opsi": {
+        "A": "x = y",
+        "B": "x > y",
+        "C": "x < y",
+        "D": "x = 2y",
+        "E": "hubungan x dan y tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "x = 0,3 × 50 = 15 dan y = 0,5 × 30 = 15. Jadi x = y."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Jika x = √0,09 dan y = 0,3², maka ...",
+      "opsi": {
+        "A": "x > y",
+        "B": "x < y",
+        "C": "x = y",
+        "D": "x = 2y",
+        "E": "hubungan x dan y tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "x = 0,3 dan y = 0,09. Jadi x > y."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Suatu pekerjaan dapat diselesaikan 15 orang dalam 12 hari. Jika dikerjakan 20 orang, pekerjaan itu selesai dalam ...",
+      "opsi": {
+        "A": "9 hari",
+        "B": "16 hari",
+        "C": "10 hari",
+        "D": "8 hari",
+        "E": "15 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Berbalik nilai: 15 × 12 = 180 hari-orang. 180 : 20 = 9 hari."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "Barang dibeli seharga Rp80.000 dan dijual Rp92.000. Persentase keuntungannya adalah ...",
+      "opsi": {
+        "A": "15%",
+        "B": "12%",
+        "C": "13%",
+        "D": "20%",
+        "E": "18%"
+      },
+      "jawaban": "A",
+      "pembahasan": "Untung = 12.000. Persentase = 12.000/80.000 × 100% = 15% (dihitung dari harga beli)."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "Kecepatan 72 km/jam sama dengan ... m/detik.",
+      "opsi": {
+        "A": "20",
+        "B": "72",
+        "C": "7,2",
+        "D": "200",
+        "E": "12"
+      },
+      "jawaban": "A",
+      "pembahasan": "72 km/jam = 72.000 m : 3.600 detik = 20 m/detik."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Rata-rata empat bilangan adalah 15. Tiga di antaranya adalah 12, 14, dan 16. Bilangan keempat adalah ...",
+      "opsi": {
+        "A": "18",
+        "B": "15",
+        "C": "17",
+        "D": "20",
+        "E": "13"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlah empat bilangan = 4 × 15 = 60. 60 − (12 + 14 + 16) = 60 − 42 = 18."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sulit",
+      "teks": "Umur ayah sekarang tiga kali umur anaknya. Sepuluh tahun lagi, umur ayah menjadi dua kali umur anaknya. Umur anak sekarang adalah ...",
+      "opsi": {
+        "A": "10 tahun",
+        "B": "15 tahun",
+        "C": "20 tahun",
+        "D": "12 tahun",
+        "E": "8 tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Misal umur anak a, ayah 3a. Maka 3a + 10 = 2(a + 10), sehingga 3a + 10 = 2a + 20 dan a = 10."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Jarak dua kota pada peta berskala 1 : 250.000 adalah 4 cm. Jarak sebenarnya adalah ...",
+      "opsi": {
+        "A": "10 km",
+        "B": "1 km",
+        "C": "100 km",
+        "D": "25 km",
+        "E": "40 km"
+      },
+      "jawaban": "A",
+      "pembahasan": "4 × 250.000 = 1.000.000 cm = 10 km."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "Luas lingkaran berjari-jari 14 cm (π = 22/7) adalah ...",
+      "opsi": {
+        "A": "616 cm²",
+        "B": "88 cm²",
+        "C": "154 cm²",
+        "D": "308 cm²",
+        "E": "1.232 cm²"
+      },
+      "jawaban": "A",
+      "pembahasan": "L = π r² = 22/7 × 14 × 14 = 616 cm². 88 cm adalah kelilingnya."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sedang",
+      "teks": "Jika a = 3 dan b = −2, nilai a² − 2ab + b² adalah ...",
+      "opsi": {
+        "A": "25",
+        "B": "1",
+        "C": "13",
+        "D": "−1",
+        "E": "5"
+      },
+      "jawaban": "A",
+      "pembahasan": "a² − 2ab + b² = (a − b)² = (3 − (−2))² = 5² = 25."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "mudah",
+      "teks": "18 adalah berapa persen dari 24?",
+      "opsi": {
+        "A": "75%",
+        "B": "60%",
+        "C": "80%",
+        "D": "66%",
+        "E": "72%"
+      },
+      "jawaban": "A",
+      "pembahasan": "18/24 = 3/4 = 75%."
+    },
+    {
+      "topik": "TPA Numerik",
+      "tingkat": "sulit",
+      "teks": "Jika x = 2/5 dan y = 3/7, maka ...",
+      "opsi": {
+        "A": "x < y",
+        "B": "x > y",
+        "C": "x = y",
+        "D": "x + y = 1",
+        "E": "hubungan x dan y tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "x = 0,4 dan y ≈ 0,43, atau dengan kali silang: 2 × 7 = 14 < 3 × 5 = 15. Jadi x < y."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "mudah",
+      "teks": "Semua taruna wajib mengikuti apel pagi. Andi adalah taruna. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Andi wajib mengikuti apel pagi.",
+        "B": "Andi tidak wajib mengikuti apel pagi.",
+        "C": "Semua yang ikut apel pagi adalah taruna.",
+        "D": "Andi mungkin mengikuti apel pagi.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Silogisme: semua A adalah B, x adalah A, maka x adalah B."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sulit",
+      "teks": "Semua anggota tim memakai sepatu lari. Sebagian pemakai sepatu lari adalah atlet maraton. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Tidak dapat ditarik kesimpulan pasti tentang anggota tim dan atlet maraton.",
+        "B": "Sebagian anggota tim adalah atlet maraton.",
+        "C": "Semua anggota tim adalah atlet maraton.",
+        "D": "Tidak ada anggota tim yang menjadi atlet maraton.",
+        "E": "Semua atlet maraton adalah anggota tim."
+      },
+      "jawaban": "A",
+      "pembahasan": "Atlet maraton yang memakai sepatu lari belum tentu anggota tim. Tidak ada hubungan pasti, jadi tidak dapat disimpulkan."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "mudah",
+      "teks": "Jika hujan turun, lapangan basah. Lapangan tidak basah. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Hujan tidak turun.",
+        "B": "Hujan turun.",
+        "C": "Lapangan kering karena panas.",
+        "D": "Mungkin hujan turun.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens: jika p maka q; bukan q; maka bukan p."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Jika rajin berlatih, peserta lulus tes kesamaptaan. Budi tidak lulus tes kesamaptaan. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Budi tidak rajin berlatih.",
+        "B": "Budi rajin berlatih.",
+        "C": "Budi lulus tes lain.",
+        "D": "Budi sakit saat tes.",
+        "E": "Semua peserta tidak lulus."
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens: tidak lulus (bukan q) → tidak rajin berlatih (bukan p)."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari pernyataan \"Semua peserta hadir tepat waktu\" adalah ...",
+      "opsi": {
+        "A": "Ada peserta yang tidak hadir tepat waktu.",
+        "B": "Semua peserta tidak hadir tepat waktu.",
+        "C": "Tidak ada peserta yang hadir tepat waktu.",
+        "D": "Sebagian peserta hadir tepat waktu.",
+        "E": "Semua peserta hadir terlambat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"semua A adalah B\" adalah \"ada A yang bukan B\"."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sulit",
+      "teks": "Ingkaran dari pernyataan \"Jika lulus pendidikan, ia dilantik menjadi perwira\" adalah ...",
+      "opsi": {
+        "A": "Ia lulus pendidikan dan tidak dilantik menjadi perwira.",
+        "B": "Jika tidak lulus pendidikan, ia tidak dilantik.",
+        "C": "Ia tidak lulus pendidikan atau dilantik.",
+        "D": "Jika dilantik, ia lulus pendidikan.",
+        "E": "Ia tidak lulus pendidikan dan dilantik."
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran p → q adalah p ∧ ~q, yaitu \"lulus dan tidak dilantik\"."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Semua prajurit adalah warga negara. Tidak ada warga negara yang boleh melanggar hukum. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Tidak ada prajurit yang boleh melanggar hukum.",
+        "B": "Sebagian prajurit boleh melanggar hukum.",
+        "C": "Semua warga negara adalah prajurit.",
+        "D": "Sebagian warga negara adalah prajurit yang boleh melanggar hukum.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Semua A adalah B, tidak ada B yang C, maka tidak ada A yang C."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Jika Dani terlambat apel, ia mendapat hukuman lari. Jika mendapat hukuman lari, ia kelelahan. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Jika Dani terlambat apel, ia kelelahan.",
+        "B": "Jika Dani kelelahan, ia terlambat apel.",
+        "C": "Dani terlambat apel.",
+        "D": "Dani tidak kelelahan.",
+        "E": "Jika Dani tidak terlambat, ia tidak kelelahan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Silogisme hipotetis: p → q, q → r, maka p → r."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Kontraposisi dari \"Jika malam tiba, lampu jalan menyala\" adalah ...",
+      "opsi": {
+        "A": "Jika lampu jalan tidak menyala, malam belum tiba.",
+        "B": "Jika lampu jalan menyala, malam tiba.",
+        "C": "Jika malam belum tiba, lampu jalan tidak menyala.",
+        "D": "Malam tiba dan lampu jalan tidak menyala.",
+        "E": "Lampu jalan menyala jika dan hanya jika malam tiba."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kontraposisi p → q adalah ~q → ~p dan nilai kebenarannya sama dengan pernyataan awal."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Beberapa perwira adalah penerbang. Semua penerbang berbadan sehat. Kesimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Beberapa perwira berbadan sehat.",
+        "B": "Semua perwira berbadan sehat.",
+        "C": "Semua yang berbadan sehat adalah penerbang.",
+        "D": "Beberapa perwira tidak berbadan sehat.",
+        "E": "Tidak ada perwira yang berbadan sehat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Perwira yang menjadi penerbang pasti berbadan sehat, jadi beberapa perwira berbadan sehat. Perwira lain tidak dapat dipastikan."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Siapa yang piket hari Senin?",
+      "opsi": {
+        "A": "K",
+        "B": "N",
+        "C": "M",
+        "D": "O",
+        "E": "L"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasangan M–O harus berurutan dan tidak boleh memakai hari Rabu (milik L). Senin–Selasa tidak mungkin karena K harus sebelum M. Jadi M Kamis dan O Jumat. N tidak boleh Senin, maka N Selasa dan K Senin. Urutan: K, N, L, M, O.",
+      "stimulus": "Lima kadet (K, L, M, N, dan O) mendapat jadwal piket Senin sampai Jumat. Setiap hari hanya satu kadet yang piket, dan setiap kadet piket tepat satu kali.\n• L piket hari Rabu.\n• K piket pada hari sebelum M (tidak harus berurutan).\n• N tidak piket pada hari Senin maupun Jumat.\n• O piket tepat satu hari setelah M."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Siapa yang piket hari Kamis?",
+      "opsi": {
+        "A": "M",
+        "B": "N",
+        "C": "O",
+        "D": "K",
+        "E": "L"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dari urutan K (Sen), N (Sel), L (Rab), M (Kam), O (Jum), yang piket Kamis adalah M.",
+      "stimulus": "Lima kadet (K, L, M, N, dan O) mendapat jadwal piket Senin sampai Jumat. Setiap hari hanya satu kadet yang piket, dan setiap kadet piket tepat satu kali.\n• L piket hari Rabu.\n• K piket pada hari sebelum M (tidak harus berurutan).\n• N tidak piket pada hari Senin maupun Jumat.\n• O piket tepat satu hari setelah M."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Pernyataan berikut yang pasti benar adalah ...",
+      "opsi": {
+        "A": "N piket sebelum L.",
+        "B": "O piket sebelum L.",
+        "C": "K piket hari Selasa.",
+        "D": "M piket hari Jumat.",
+        "E": "N piket hari Kamis."
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan yang mungkin hanya satu: K, N, L, M, O. N (Selasa) piket sebelum L (Rabu).",
+      "stimulus": "Lima kadet (K, L, M, N, dan O) mendapat jadwal piket Senin sampai Jumat. Setiap hari hanya satu kadet yang piket, dan setiap kadet piket tepat satu kali.\n• L piket hari Rabu.\n• K piket pada hari sebelum M (tidak harus berurutan).\n• N tidak piket pada hari Senin maupun Jumat.\n• O piket tepat satu hari setelah M."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sulit",
+      "teks": "Jika syarat \"O piket tepat satu hari setelah M\" diganti menjadi \"O piket setelah M (tidak harus berurutan)\", siapa yang pasti piket hari Jumat?",
+      "opsi": {
+        "A": "O",
+        "B": "M",
+        "C": "N",
+        "D": "K",
+        "E": "Tidak dapat dipastikan"
+      },
+      "jawaban": "A",
+      "pembahasan": "K, M, O harus berurutan (K < M < O) pada tiga dari hari Senin, Selasa, Kamis, Jumat, dan N mengambil Selasa atau Kamis. Kemungkinannya K–M–O = Sen–Kam–Jum atau Sen–Sel–Jum. Dalam keduanya, O piket Jumat.",
+      "stimulus": "Lima kadet (K, L, M, N, dan O) mendapat jadwal piket Senin sampai Jumat. Setiap hari hanya satu kadet yang piket, dan setiap kadet piket tepat satu kali.\n• L piket hari Rabu.\n• K piket pada hari sebelum M (tidak harus berurutan).\n• N tidak piket pada hari Senin maupun Jumat.\n• O piket tepat satu hari setelah M."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Berdasarkan syarat awal, ada berapa kadet yang piket di antara hari piket K dan hari piket O?",
+      "opsi": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "1",
+        "E": "0"
+      },
+      "jawaban": "A",
+      "pembahasan": "K Senin dan O Jumat, sehingga di antaranya ada N, L, dan M: 3 kadet.",
+      "stimulus": "Lima kadet (K, L, M, N, dan O) mendapat jadwal piket Senin sampai Jumat. Setiap hari hanya satu kadet yang piket, dan setiap kadet piket tepat satu kali.\n• L piket hari Rabu.\n• K piket pada hari sebelum M (tidak harus berurutan).\n• N tidak piket pada hari Senin maupun Jumat.\n• O piket tepat satu hari setelah M."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Siapa yang finis pertama?",
+      "opsi": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A",
+        "E": "E"
+      },
+      "jawaban": "A",
+      "pembahasan": "E di posisi 5. B tidak pertama, dan D tidak mungkin pertama karena harus setelah B. A juga tidak bisa pertama karena C tepat sebelum A. Jadi C pertama dan A kedua, lalu B ketiga dan D keempat. Urutan: C, A, B, D, E.",
+      "stimulus": "Lima peserta (A, B, C, D, dan E) mengikuti lomba lari. Tidak ada peserta yang finis bersamaan.\n• C finis tepat sebelum A.\n• B finis sebelum D.\n• E finis paling akhir.\n• B bukan peserta yang finis pertama."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Di posisi berapa D finis?",
+      "opsi": {
+        "A": "Keempat",
+        "B": "Ketiga",
+        "C": "Kedua",
+        "D": "Kelima",
+        "E": "Pertama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan C, A, B, D, E: D finis keempat.",
+      "stimulus": "Lima peserta (A, B, C, D, dan E) mengikuti lomba lari. Tidak ada peserta yang finis bersamaan.\n• C finis tepat sebelum A.\n• B finis sebelum D.\n• E finis paling akhir.\n• B bukan peserta yang finis pertama."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Pernyataan berikut yang pasti benar adalah ...",
+      "opsi": {
+        "A": "A finis tepat sebelum B.",
+        "B": "B finis tepat sebelum A.",
+        "C": "D finis sebelum A.",
+        "D": "C finis setelah B.",
+        "E": "E finis sebelum D."
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan C, A, B, D, E: A (ke-2) tepat sebelum B (ke-3).",
+      "stimulus": "Lima peserta (A, B, C, D, dan E) mengikuti lomba lari. Tidak ada peserta yang finis bersamaan.\n• C finis tepat sebelum A.\n• B finis sebelum D.\n• E finis paling akhir.\n• B bukan peserta yang finis pertama."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sulit",
+      "teks": "Jika syarat \"E finis paling akhir\" dihapus, peserta yang MUNGKIN finis pertama adalah ...",
+      "opsi": {
+        "A": "C atau E",
+        "B": "C saja",
+        "C": "B atau E",
+        "D": "A atau C",
+        "E": "D atau E"
+      },
+      "jawaban": "A",
+      "pembahasan": "B tidak boleh pertama, D harus setelah B, dan A harus tepat setelah C. Jadi yang mungkin pertama hanya C atau E. Contoh urutan dengan E pertama: E, C, A, B, D.",
+      "stimulus": "Lima peserta (A, B, C, D, dan E) mengikuti lomba lari. Tidak ada peserta yang finis bersamaan.\n• C finis tepat sebelum A.\n• B finis sebelum D.\n• E finis paling akhir.\n• B bukan peserta yang finis pertama."
+    },
+    {
+      "topik": "TPA Penalaran",
+      "tingkat": "sedang",
+      "teks": "Berdasarkan syarat awal, berapa peserta yang finis di antara C dan D?",
+      "opsi": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "0",
+        "E": "4"
+      },
+      "jawaban": "A",
+      "pembahasan": "C ke-1 dan D ke-4, sehingga di antaranya ada A dan B: 2 peserta.",
+      "stimulus": "Lima peserta (A, B, C, D, dan E) mengikuti lomba lari. Tidak ada peserta yang finis bersamaan.\n• C finis tepat sebelum A.\n• B finis sebelum D.\n• E finis paling akhir.\n• B bukan peserta yang finis pertama."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The cadets ___ their training before the ceremony starts.",
+      "opsi": {
+        "A": "will have completed",
+        "B": "have completing",
+        "C": "completes",
+        "D": "had complete",
+        "E": "completing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Future perfect (will have + V3) untuk tindakan yang sudah selesai sebelum suatu waktu di masa depan."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Not only ___ fluent English, but she also speaks Arabic.",
+      "opsi": {
+        "A": "does she speak",
+        "B": "she speaks",
+        "C": "she does speak",
+        "D": "speaks she",
+        "E": "she speaking"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setelah \"Not only\" di awal kalimat terjadi inversi: auxiliary + subjek + verb, yaitu \"does she speak\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The new barracks ___ last year.",
+      "opsi": {
+        "A": "were built",
+        "B": "built",
+        "C": "was building",
+        "D": "have built",
+        "E": "are build"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasif masa lampau: were + V3 (barracks dipakai sebagai jamak)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "___ the heavy rain, the exercise continued as planned.",
+      "opsi": {
+        "A": "Despite",
+        "B": "Although",
+        "C": "Because",
+        "D": "However",
+        "E": "Since"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Despite\" diikuti frasa benda (the heavy rain). \"Although\" harus diikuti klausa lengkap."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The general, ___ visited the academy yesterday, gave an inspiring speech.",
+      "opsi": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose",
+        "E": "what"
+      },
+      "jawaban": "A",
+      "pembahasan": "Klausa relatif untuk orang yang berfungsi sebagai subjek memakai \"who\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Had they left earlier, they ___ the traffic jam.",
+      "opsi": {
+        "A": "would have avoided",
+        "B": "will avoid",
+        "C": "would avoid",
+        "D": "avoided",
+        "E": "had avoided"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inversi conditional tipe 3 (Had + subjek + V3) dipasangkan dengan would have + V3."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "Each of the soldiers ___ a different task.",
+      "opsi": {
+        "A": "has",
+        "B": "have",
+        "C": "are having",
+        "D": "were having",
+        "E": "having"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Each of\" diikuti kata kerja tunggal: has."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "It is important that every candidate ___ on time.",
+      "opsi": {
+        "A": "arrive",
+        "B": "arrives",
+        "C": "arrived",
+        "D": "is arriving",
+        "E": "will arrive"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjunctive setelah \"It is important that\" memakai bentuk dasar kata kerja (arrive) untuk semua subjek."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The instructor made the recruits ___ the drill again.",
+      "opsi": {
+        "A": "repeat",
+        "B": "to repeat",
+        "C": "repeating",
+        "D": "repeated",
+        "E": "repeats"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Make someone do something\": setelah make diikuti bare infinitive (repeat)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "She suggested ___ the meeting until next week.",
+      "opsi": {
+        "A": "postponing",
+        "B": "to postpone",
+        "C": "postpone",
+        "D": "postponed",
+        "E": "to postponing"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Suggest\" diikuti gerund (V-ing): suggested postponing."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the main topic of the passage?",
+      "opsi": {
+        "A": "UN peacekeeping and Indonesia's role in it",
+        "B": "The history of the Middle East",
+        "C": "How to become a soldier",
+        "D": "The UN Security Council's budget",
+        "E": "Training in local languages"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bacaan membahas sejarah dan tugas pasukan perdamaian PBB, lalu keikutsertaan Indonesia.",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "Why are peacekeepers called \"Blue Helmets\"?",
+      "opsi": {
+        "A": "Because of the colour of their helmets and berets",
+        "B": "Because they work at sea",
+        "C": "Because they come from one country",
+        "D": "Because they protect the sky",
+        "E": "Because of the UN flag on their uniforms"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"…often called 'Blue Helmets' because of their light-blue helmets and berets.\"",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "According to the passage, peacekeepers may use force ...",
+      "opsi": {
+        "A": "only in self-defence or to defend their mandate",
+        "B": "whenever one side breaks the ceasefire",
+        "C": "to choose the winner of a conflict",
+        "D": "to control elections",
+        "E": "at any time they want"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"They may use force only in self-defence or to defend their mandate.\"",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"mandate\" in paragraph 2 refers to ...",
+      "opsi": {
+        "A": "the set of tasks given by the UN Security Council",
+        "B": "a type of weapon",
+        "C": "a peace agreement between two countries",
+        "D": "the uniform of peacekeepers",
+        "E": "an election result"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks langsung menjelaskan: \"…their mandate, which is the set of tasks given to them by the UN Security Council.\"",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "When did Indonesia first send a peacekeeping contingent?",
+      "opsi": {
+        "A": "1957",
+        "B": "1948",
+        "C": "1945",
+        "D": "1967",
+        "E": "1975"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Indonesia has taken part in peacekeeping since 1957.\" Tahun 1948 adalah awal misi perdamaian PBB secara umum.",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Which of the following is NOT mentioned as a task of peacekeepers?",
+      "opsi": {
+        "A": "Collecting taxes",
+        "B": "Protecting civilians",
+        "C": "Monitoring ceasefires",
+        "D": "Supporting elections",
+        "E": "Helping former fighters return to normal life"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2 menyebut melindungi warga sipil, memantau gencatan senjata, membantu mantan kombatan, dan mendukung pemilu. Memungut pajak tidak disebut.",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"contributors\" in paragraph 3 is closest in meaning to ...",
+      "opsi": {
+        "A": "countries that provide",
+        "B": "countries that receive",
+        "C": "countries that refuse",
+        "D": "countries that criticise",
+        "E": "countries that observe"
+      },
+      "jawaban": "A",
+      "pembahasan": "Contributor = pihak yang menyumbang atau menyediakan (personel).",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Besides soldiers, Indonesia also sends ...",
+      "opsi": {
+        "A": "police officers, engineers, and medical teams",
+        "B": "only military observers",
+        "C": "teachers and students",
+        "D": "election officials",
+        "E": "journalists"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Besides soldiers, Indonesia also sends police officers, engineers, and medical teams.\"",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Why do many personnel learn local languages and cultures before deployment?",
+      "opsi": {
+        "A": "To work effectively and respectfully with local communities",
+        "B": "To become teachers after the mission",
+        "C": "To pass a university entrance test",
+        "D": "To choose which side to support",
+        "E": "To avoid wearing uniforms"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pelatihan bahasa dan budaya setempat membantu personel berkomunikasi dan bertugas dengan baik serta menghormati masyarakat lokal. Opsi D bertentangan dengan prinsip tidak memihak.",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "It can be inferred from the passage that peacekeepers must ...",
+      "opsi": {
+        "A": "remain neutral in a conflict",
+        "B": "come only from large countries",
+        "C": "be experts in elections",
+        "D": "stay in one country permanently",
+        "E": "be members of the Security Council"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2: \"Peacekeepers do not take sides in a conflict\", artinya mereka harus netral.",
+      "stimulus": "Read the passage to answer the questions.\n\nUnited Nations peacekeeping began in 1948, when military observers were sent to the Middle East to monitor a ceasefire. Since then, peacekeepers, who are often called \"Blue Helmets\" because of their light-blue helmets and berets, have served in dozens of operations around the world.\n\nPeacekeepers do not take sides in a conflict. Their main tasks are to protect civilians, monitor ceasefires, help former fighters return to normal life, and support elections. They may use force only in self-defence or to defend their mandate, which is the set of tasks given to them by the UN Security Council.\n\nIndonesia has taken part in peacekeeping since 1957, when it sent its first contingent, known as Kontingen Garuda, to the Sinai in Egypt. Today Indonesia is one of the largest contributors of personnel to UN missions. Besides soldiers, Indonesia also sends police officers, engineers, and medical teams. Many of these personnel receive special training before they are deployed, including lessons in local languages, cultures, and international humanitarian law."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
