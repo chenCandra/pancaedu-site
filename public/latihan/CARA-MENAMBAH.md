@@ -109,3 +109,19 @@ Selain pilihan ganda biasa, `mesin.js` mendukung (lihat contoh di
 
 Tes kecermatan memakai mesin sendiri: `kecermatan.js` (lihat
 `psikotes-kecermatan-01.html`).
+
+## Soal listening (audio dibacakan browser)
+
+Tambahkan field `audio` pada soal:
+
+```js
+{ audio: { id: "c1", naskah: [ { p: "M", t: "Good morning..." }, { p: "W", t: "..." } ] },
+  teks: "What is the talk mainly about?", opsi: {...}, jawaban: "A" }
+```
+
+- `p`: `"W"` (wanita), `"M"` (pria), `"N"` (narator). Setiap pembicara diberi suara/nada berbeda.
+- Audio dibacakan `speechSynthesis` browser dan **hanya bisa diputar sekali** per `id`.
+  Soal-soal yang memakai `id` yang sama (percakapan atau kuliah panjang) berbagi satu audio.
+- Browser tanpa dukungan suara akan menampilkan naskah sebagai gantinya.
+- Naskah lengkap tampil di halaman pembahasan.
+- Wajib `acakSoal: false` agar urutan Part A/B/C terjaga.

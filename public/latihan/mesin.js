@@ -179,7 +179,80 @@
       timerId: null,
       selesai: false,
       hasil: null,
+      audioDiputar: {}, // { idAudio: true } -- audio listening hanya boleh diputar sekali
+      audioSedang: null,
     };
+
+    // ---------- Audio listening (dibacakan suara browser, hanya sekali) ----------
+    // soal.audio = { id: "a1", naskah: [{ p: "W"|"M"|"N", t: "teks" }, ...] }
+    // Soal-soal yang berbagi id yang sama memakai satu audio (percakapan/talk panjang).
+    function audioDidukung() {
+      return typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined';
+    }
+    function pilihSuara() {
+      var semua = audioDidukung() ? window.speechSynthesis.getVoices() : [];
+      var en = semua.filter(function (v) { return /^en[-_]?(US|GB)?/i.test(v.lang); });
+      if (!en.length) en = semua.filter(function (v) { return /^en/i.test(v.lang); });
+      var cariNama = function (re) { return en.filter(function (v) { return re.test(v.name); })[0]; };
+      var w = cariNama(/female|samantha|zira|susan|karen|jenny|aria|libby|sonia|serena|victoria|google us english/i) || en[0] || null;
+      var m = cariNama(/\bmale|daniel|david|alex|fred|guy|ryan|george|mark|google uk english male/i) || en[1] || en[0] || null;
+      if (m && w && m === w && en.length > 1) m = en[1];
+      return { W: w, M: m, N: w || m };
+    }
+    function naskahHtml(audio) {
+      var nama = { W: 'Woman', M: 'Man', N: 'Narrator' };
+      return audio.naskah.map(function (b) {
+        return '<p><strong>' + (nama[b.p] || b.p) + ':</strong> ' + escapeHtml(b.t) + '</p>';
+      }).join('');
+    }
+    function audioHtml(soal) {
+      if (!soal.audio) return '';
+      var id = soal.audio.id;
+      if (!audioDidukung()) {
+        return '<div class="audio-blok"><p class="audio-catatan">Browser ini tidak bisa membacakan audio. Baca naskahnya sebagai gantinya:</p>' +
+          '<div class="audio-naskah">' + naskahHtml(soal.audio) + '</div></div>';
+      }
+      var label, dis = false;
+      if (state.audioSedang === id) { label = '🔊 Sedang diputar… dengarkan baik-baik'; dis = true; }
+      else if (state.audioDiputar[id]) { label = '✔️ Audio sudah diputar'; dis = true; }
+      else label = '▶️ Putar audio';
+      return '<div class="audio-blok">' +
+        '<button type="button" class="tombol tombol-audio" id="btn-audio"' + (dis ? ' disabled' : '') + '>' + label + '</button>' +
+        '<p class="audio-catatan">' + (state.audioDiputar[id] || state.audioSedang === id ? 'Seperti tes asli, audio hanya diputar satu kali.' : 'Audio hanya bisa diputar SATU kali. Siapkan diri sebelum menekan tombol.') + '</p>' +
+        '</div>';
+    }
+    function putarAudio(audio) {
+      if (!audioDidukung() || state.audioDiputar[audio.id] || state.audioSedang) return;
+      var synth = window.speechSynthesis;
+      synth.cancel();
+      var suara = pilihSuara();
+      state.audioSedang = audio.id;
+      var sisa = audio.naskah.length;
+      var selesai = function () {
+        if (state.audioSedang !== audio.id) return;
+        state.audioSedang = null;
+        state.audioDiputar[audio.id] = true;
+        if (!state.selesai) renderSoal();
+      };
+      audio.naskah.forEach(function (b) {
+        var u = new SpeechSynthesisUtterance(b.t);
+        u.lang = 'en-US';
+        if (suara[b.p]) u.voice = suara[b.p];
+        u.rate = 0.92;
+        u.pitch = b.p === 'M' ? 0.8 : (b.p === 'W' ? 1.15 : 1);
+        u.onend = u.onerror = function () { sisa--; if (sisa <= 0) selesai(); };
+        synth.speak(u);
+      });
+      // Pengaman: beberapa browser tidak memicu onend. Setelah perkiraan durasi
+      // (± 2 kata/detik) ditambah jeda, audio dianggap selesai.
+      var jumlahKata = audio.naskah.reduce(function (t, b) { return t + b.t.split(/\s+/).length; }, 0);
+      setTimeout(selesai, (jumlahKata / 2 + audio.naskah.length * 2 + 10) * 1000);
+      renderSoal();
+    }
+    if (audioDidukung()) {
+      // daftar suara di Chrome baru tersedia setelah event ini
+      try { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = function () {}; } catch (e) {}
+    }
 
     renderMulai();
 
@@ -379,6 +452,7 @@
         '<div class="kartu">' +
         '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
         stimulusHtml(soal) +
+        audioHtml(soal) +
         '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
         (petunjukTipe ? '<p class="petunjuk-tipe">' + petunjukTipe + '</p>' : '') +
         '<div class="opsi-list">' + opsiHtml + '</div>' +
@@ -433,6 +507,8 @@
           renderSoal();
         });
       });
+      var elAudio = document.getElementById('btn-audio');
+      if (elAudio) elAudio.addEventListener('click', function () { putarAudio(soal.audio); });
       document.getElementById('btn-ragu').addEventListener('click', function () {
         state.raguUser[i] = !state.raguUser[i];
         renderSoal();
@@ -484,6 +560,8 @@
     // ---------- Hitung & Layar Hasil ----------
     function selesaikanKuis(habisWaktu) {
       clearInterval(state.timerId);
+      if (audioDidukung()) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+      state.audioSedang = null;
       state.selesai = true;
       window.removeEventListener('beforeunload', konfirmasiKeluar);
 
@@ -717,6 +795,7 @@
         if (soal.skor) status = hurufUser ? ('Skor ' + soal.skor[hurufUser] + '/5') : 'Tidak Dijawab (0)';
 
         var blokTambahan = '';
+        if (soal.audio) blokTambahan += '<details class="audio-naskah-review"><summary>📜 Naskah audio</summary><div class="audio-naskah">' + naskahHtml(soal.audio) + '</div></details>';
         if (soal.pembahasan) blokTambahan += '<div class="pembahasan-blok"><strong>💡 Pembahasan</strong><p>' + escapeHtml(soal.pembahasan) + '</p></div>';
         if (soal.trik) blokTambahan += '<div class="pembahasan-blok"><strong>⚡ Trik Cepat</strong><p>' + escapeHtml(soal.trik) + '</p></div>';
         if (soal.jebakan) blokTambahan += '<div class="pembahasan-blok"><strong>⚠️ Jebakan Umum</strong><p>' + escapeHtml(soal.jebakan) + '</p></div>';

@@ -566,3 +566,13 @@ html { scroll-behavior: smooth; }
 .kartu-jenis.warna-pink .paket-mulai { background: var(--pink); }
 .paket-sudah .paket-mulai { background: #fff !important; color: var(--tinta-lembut); border: 1px solid var(--garis); }
 .paket-lebih { font-size: 0.8125rem; padding: 0.5rem 1rem; }
+
+/* ---------- Audio listening ---------- */
+.audio-blok { background: var(--biru-lembut); border-radius: var(--radius-kecil); padding: 0.85rem 1rem; margin: 0.75rem 0 1rem; }
+.tombol-audio { width: 100%; }
+.tombol-audio:disabled { opacity: 0.75; cursor: default; }
+.audio-catatan { font-size: 0.8125rem; color: var(--tinta-faint); margin: 0.5rem 0 0; }
+.audio-naskah { font-size: 0.9375rem; line-height: 1.55; }
+.audio-naskah p { margin: 0.35rem 0; }
+.audio-naskah-review { margin: 0.75rem 0; }
+.audio-naskah-review summary { cursor: pointer; font-weight: 700; color: var(--biru); }
