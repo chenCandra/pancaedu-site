@@ -264,6 +264,27 @@
     "path": "/latihan/tka-bahasa-inggris-01.html"
   },
   {
+    "id": "tka-fisika-01",
+    "judul": "Simulasi TKA SMA Fisika — Part 1",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Format TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah, dengan pembahasan dan pemetaan kisi-kisi.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 60,
+    "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+    "label": "Fisika · Part 1",
+    "sorotan": [
+      "Kinematika",
+      "Dinamika",
+      "Fluida",
+      "Gelombang",
+      "Kalor & Termodinamika",
+      "Kelistrikan"
+    ],
+    "path": "/latihan/tka-fisika-01.html"
+  },
+  {
     "id": "tka-matematika-01",
     "judul": "Simulasi TKA SMA Matematika — Part 1",
     "kategori": "Simulasi TKA SMA",
