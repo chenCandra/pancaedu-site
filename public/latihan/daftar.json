@@ -439,6 +439,42 @@
     "path": "/latihan/toefl-structure-01.html"
   },
   {
+    "id": "utbk-snbt-01",
+    "judul": "Simulasi UTBK-SNBT — Paket 1",
+    "kategori": "Simulasi UTBK-SNBT",
+    "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+    "ikon": "🎓",
+    "warna": "ungu",
+    "jumlahSoal": 160,
+    "waktuMenit": 195,
+    "untuk": "Calon mahasiswa PTN (jalur cadangan)",
+    "label": "Paket 1 · Lengkap 9 subtes",
+    "sorotan": [
+      "160 soal · 195 menit",
+      "9 subtes berwaktu",
+      "TPS + Literasi"
+    ],
+    "path": "/latihan/utbk-snbt-01.html"
+  },
+  {
+    "id": "utbk-snbt-02",
+    "judul": "Simulasi UTBK-SNBT — Paket 2",
+    "kategori": "Simulasi UTBK-SNBT",
+    "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+    "ikon": "🎓",
+    "warna": "ungu",
+    "jumlahSoal": 160,
+    "waktuMenit": 195,
+    "untuk": "Calon mahasiswa PTN (jalur cadangan)",
+    "label": "Paket 2 · Lengkap 9 subtes",
+    "sorotan": [
+      "160 soal · 195 menit",
+      "9 subtes berwaktu",
+      "TPS + Literasi"
+    ],
+    "path": "/latihan/utbk-snbt-02.html"
+  },
+  {
     "id": "skd-01",
     "judul": "Try Out SKD Kedinasan — Paket 1",
     "kategori": "Try Out SKD Kedinasan",

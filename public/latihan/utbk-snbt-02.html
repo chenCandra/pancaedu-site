@@ -1,0 +1,2461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi UTBK-SNBT — Paket 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "utbk-snbt-02",
+  "label": "Paket 2 · Lengkap 9 subtes",
+  "judul": "Simulasi UTBK-SNBT — Paket 2",
+  "kategori": "Simulasi UTBK-SNBT",
+  "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+  "ikon": "🎓",
+  "warna": "ungu",
+  "waktuMenit": 195,
+  "untuk": "Calon mahasiswa PTN (jalur cadangan)",
+  "sorotan": [
+    "160 soal · 195 menit",
+    "9 subtes berwaktu",
+    "TPS + Literasi"
+  ],
+  "jumlahSoal": 160
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Simulasi UTBK-SNBT, soal disusun sendiri.
+    window.DATA_LATIHAN = {
+  "id": "utbk-snbt-02",
+  "judul": "Simulasi UTBK-SNBT — Paket 2",
+  "kategori": "Simulasi UTBK-SNBT",
+  "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+  "waktuMenit": 195,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda",
+  "bagian": [
+    {
+      "nama": "PU · Penalaran Induktif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Temukan pola atau aturan dari deret, pasangan, atau susunan bilangan dan huruf."
+    },
+    {
+      "nama": "PU · Penalaran Deduktif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Tarik simpulan yang pasti benar dari pernyataan yang diberikan."
+    },
+    {
+      "nama": "PU · Penalaran Kuantitatif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Bandingkan kuantitas P dan Q, selesaikan soal hitungan singkat, dan nilai kecukupan data. Pada soal P–Q dan kecukupan data, urutan pilihan jawaban tetap."
+    },
+    {
+      "nama": "PPU · Pengetahuan dan Pemahaman Umum",
+      "jumlah": 20,
+      "menit": 15,
+      "petunjuk": "Makna kata, imbuhan, rujukan, dan hubungan antarkalimat dalam teks."
+    },
+    {
+      "nama": "PBM · Pemahaman Bacaan dan Menulis",
+      "jumlah": 20,
+      "menit": 25,
+      "petunjuk": "Ejaan, kalimat efektif, kata baku, konjungsi, dan kepaduan paragraf."
+    },
+    {
+      "nama": "PK · Pengetahuan Kuantitatif",
+      "jumlah": 20,
+      "menit": 20,
+      "petunjuk": "Aljabar, geometri, statistika, peluang, dan konsep matematika dasar."
+    },
+    {
+      "nama": "Literasi dalam Bahasa Indonesia",
+      "jumlah": 30,
+      "menit": 42.5,
+      "petunjuk": "Enam teks, masing-masing 5 soal: gagasan utama, informasi, simpulan, sikap penulis, dan data."
+    },
+    {
+      "nama": "Literasi dalam Bahasa Inggris",
+      "jumlah": 20,
+      "menit": 20,
+      "petunjuk": "Four passages with five questions each: main idea, details, vocabulary, inference."
+    },
+    {
+      "nama": "Penalaran Matematika",
+      "jumlah": 20,
+      "menit": 42.5,
+      "petunjuk": "Empat konteks sehari-hari, masing-masing 5 soal. Boleh mencorat-coret di kertas; tanpa kalkulator."
+    }
+  ],
+  "keteranganMulai": [
+    "Susunan, jumlah soal, dan waktu setiap subtes mengikuti UTBK-SNBT 2026 dari SNPMB: TPS 6 subtes (90 soal, 90 menit) dan Tes Literasi 3 subtes (70 soal, 105 menit).",
+    "Soal disusun sendiri untuk latihan, mengikuti jenis soal yang diujikan. UTBK asli juga memakai bentuk pilihan ganda kompleks dan isian singkat; di sini semua soal pilihan ganda.",
+    "Setiap subtes punya waktu sendiri dan tidak bisa dibuka kembali setelah lewat, seperti di ruang ujian. Siapkan ±3 jam 15 menit tanpa gangguan.",
+    "UTBK tidak memakai nilai minus. Isi semua soal; tebakan lebih baik daripada kosong."
+  ],
+  "soal": [
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "5, 8, 14, 26, 50, ...",
+      "opsi": {
+        "A": "98",
+        "B": "74",
+        "C": "100",
+        "D": "96",
+        "E": "86"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya 3, 6, 12, 24 (dikali 2), berikutnya +48: 50 + 48 = 98."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "81, 27, 9, 3, ...",
+      "opsi": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "1/3",
+        "E": "6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku dibagi 3: 3 : 3 = 1."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "2, 4, 3, 9, 4, 16, 5, ...",
+      "opsi": {
+        "A": "25",
+        "B": "20",
+        "C": "6",
+        "D": "10",
+        "E": "36"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasangan bilangan dan kuadratnya: (2, 4), (3, 9), (4, 16), (5, 25)."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "Z, X, U, Q, ...",
+      "opsi": {
+        "A": "L",
+        "B": "M",
+        "C": "K",
+        "D": "N",
+        "E": "O"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mundur 2, 3, 4, lalu 5 huruf: Q (17) − 5 = 12 = L."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "1, 1, 2, 3, 5, 8, 13, ...",
+      "opsi": {
+        "A": "21",
+        "B": "18",
+        "C": "20",
+        "D": "26",
+        "E": "19"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku = jumlah dua suku sebelumnya: 8 + 13 = 21."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "Pola: 3 → 11; 5 → 27; 7 → 51; 9 → ...",
+      "opsi": {
+        "A": "83",
+        "B": "81",
+        "C": "75",
+        "D": "99",
+        "E": "79"
+      },
+      "jawaban": "A",
+      "pembahasan": "Aturan n² + 2: 9² + 2 = 83."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "10, 12, 9, 13, 8, 14, ...",
+      "opsi": {
+        "A": "7",
+        "B": "15",
+        "C": "6",
+        "D": "9",
+        "E": "10"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dua deret berselang: 10, 9, 8, 7 dan 12, 13, 14. Suku berikutnya milik deret pertama: 7."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sulit",
+      "teks": "Baris 1: 6, 2, 4; baris 2: 15, 3, 6; baris 3: 28, 4, ?. Bilangan pengganti tanda tanya adalah ...",
+      "opsi": {
+        "A": "8",
+        "B": "7",
+        "C": "24",
+        "D": "12",
+        "E": "32"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bilangan ketiga = bilangan pertama : bilangan kedua + 1: 6 : 2 + 1 = 4; 15 : 3 + 1 = 6; 28 : 4 + 1 = 8."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sulit",
+      "teks": "C, F, I, L, ..., R",
+      "opsi": {
+        "A": "O",
+        "B": "N",
+        "C": "P",
+        "D": "M",
+        "E": "Q"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lompat 3 huruf: L (12) + 3 = O (15), lalu O + 3 = R."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sulit",
+      "teks": "2, 3, 7, 16, 32, 57, ...",
+      "opsi": {
+        "A": "93",
+        "B": "89",
+        "C": "82",
+        "D": "98",
+        "E": "86"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya bilangan kuadrat 1, 4, 9, 16, 25, berikutnya +36: 57 + 36 = 93."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Semua anggota paduan suara hadir latihan pada hari Rabu. Nadia tidak hadir latihan pada hari Rabu. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Nadia bukan anggota paduan suara",
+        "B": "Nadia anggota paduan suara",
+        "C": "Nadia sakit pada hari Rabu",
+        "D": "Latihan paduan suara dibatalkan",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Sebagian peserta olimpiade adalah siswa kelas X. Semua siswa kelas X mengikuti program literasi. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Sebagian peserta olimpiade mengikuti program literasi",
+        "B": "Semua peserta olimpiade mengikuti program literasi",
+        "C": "Semua peserta program literasi adalah peserta olimpiade",
+        "D": "Tidak ada peserta olimpiade yang mengikuti program literasi",
+        "E": "Semua siswa kelas X peserta olimpiade"
+      },
+      "jawaban": "A",
+      "pembahasan": "Peserta olimpiade yang kelas X pasti ikut program literasi."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Jika jalan licin, Pak Amir mengemudi pelan. Jika Pak Amir mengemudi pelan, ia tiba terlambat. Pak Amir tiba tepat waktu. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Jalan tidak licin",
+        "B": "Jalan licin",
+        "C": "Pak Amir mengemudi pelan",
+        "D": "Pak Amir mengemudi cepat sekali",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rantai: licin → terlambat. Tidak terlambat → tidak licin."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Pernyataan yang setara dengan \"Jika semua siswa hadir, maka rapat dimulai\" adalah ...",
+      "opsi": {
+        "A": "Jika rapat tidak dimulai, maka ada siswa yang tidak hadir",
+        "B": "Jika rapat dimulai, maka semua siswa hadir",
+        "C": "Jika ada siswa yang tidak hadir, maka rapat tidak dimulai",
+        "D": "Semua siswa hadir dan rapat tidak dimulai",
+        "E": "Ada siswa yang hadir atau rapat dimulai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kontraposisi: ~q → ~p; ingkaran \"semua hadir\" adalah \"ada yang tidak hadir\"."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Lima buku (Biologi, Ekonomi, Fisika, Kimia, Sejarah) disusun bertumpuk dari bawah ke atas. Kimia paling bawah. Fisika tepat di atas Biologi. Sejarah tidak bersebelahan dengan Kimia maupun Ekonomi. Ekonomi di bawah Biologi. Buku di posisi paling atas adalah ...",
+      "opsi": {
+        "A": "Sejarah",
+        "B": "Fisika",
+        "C": "Biologi",
+        "D": "Ekonomi",
+        "E": "Kimia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kimia di posisi 1, jadi Sejarah tidak di posisi 2. Jika Sejarah di 3: Biologi–Fisika di 4–5 dan Ekonomi di 2, padahal Sejarah bersebelahan dengan Ekonomi, gugur. Jika Sejarah di 4: Biologi–Fisika harus di 2–3 dan Ekonomi di 5, padahal Ekonomi harus di bawah Biologi, gugur. Jadi Sejarah di 5: Kimia, Ekonomi, Biologi, Fisika, Sejarah."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Hanya siswa yang memiliki kartu pelajar yang boleh meminjam buku. Riko meminjam buku. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Riko memiliki kartu pelajar",
+        "B": "Riko tidak memiliki kartu pelajar",
+        "C": "Riko petugas perpustakaan",
+        "D": "Semua pemilik kartu pelajar meminjam buku",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Hanya A yang B\" berarti B → A. Riko meminjam, maka ia memiliki kartu pelajar."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Ada peserta yang membawa telepon genggam ke ruang ujian\" adalah ...",
+      "opsi": {
+        "A": "Semua peserta tidak membawa telepon genggam ke ruang ujian",
+        "B": "Ada peserta yang tidak membawa telepon genggam",
+        "C": "Semua peserta membawa telepon genggam",
+        "D": "Beberapa peserta membawa telepon genggam",
+        "E": "Tidak semua peserta membawa telepon genggam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"ada yang …\" adalah \"semua tidak …\"."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sulit",
+      "teks": "Dalam sebuah lomba, nilai Lia lebih tinggi dari Mira. Nilai Nita lebih rendah dari Oka. Nilai Mira lebih tinggi dari Oka. Siapa yang nilainya kedua terendah?",
+      "opsi": {
+        "A": "Oka",
+        "B": "Mira",
+        "C": "Nita",
+        "D": "Lia",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan: Lia > Mira > Oka > Nita. Kedua terendah adalah Oka."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sulit",
+      "teks": "Jika Dimas belajar, ia lulus. Jika Dimas tidak belajar, ia bermain gim. Dimas tidak bermain gim. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Dimas lulus",
+        "B": "Dimas tidak lulus",
+        "C": "Dimas tidak belajar",
+        "D": "Dimas bermain gim",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tidak bermain gim → Dimas belajar (modus tollens) → Dimas lulus (modus ponens)."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sulit",
+      "teks": "Semua pemain inti berlatih setiap hari. Sebagian yang berlatih setiap hari mengalami cedera. Simpulan yang PASTI benar adalah ...",
+      "opsi": {
+        "A": "Tidak dapat dipastikan ada pemain inti yang cedera",
+        "B": "Sebagian pemain inti cedera",
+        "C": "Semua pemain inti cedera",
+        "D": "Tidak ada pemain inti yang cedera",
+        "E": "Semua yang cedera adalah pemain inti"
+      },
+      "jawaban": "A",
+      "pembahasan": "Yang cedera bisa saja bukan pemain inti. Tidak ada simpulan pasti tentang pemain inti yang cedera."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "P = 2⁵; Q = 5². Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "B",
+      "pembahasan": "P = 32, Q = 25, jadi P > Q.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Sebuah kelas terdiri atas 36 siswa. Perbandingan siswa laki-laki dan perempuan 4 : 5. Banyak siswa perempuan adalah ...",
+      "opsi": {
+        "A": "20",
+        "B": "16",
+        "C": "18",
+        "D": "24",
+        "E": "15"
+      },
+      "jawaban": "A",
+      "pembahasan": "5/9 × 36 = 20."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "x adalah bilangan bulat positif dan x < 3. P = x²; Q = 2x. Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "D",
+      "pembahasan": "x = 1: P = 1 < Q = 2. x = 2: P = 4 = Q. Hubungan tidak dapat dipastikan.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Sebuah mobil menempuh 180 km dalam 2 jam 30 menit. Kecepatan rata-ratanya adalah ...",
+      "opsi": {
+        "A": "72 km/jam",
+        "B": "90 km/jam",
+        "C": "60 km/jam",
+        "D": "75 km/jam",
+        "E": "80 km/jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "180 : 2,5 = 72 km/jam."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Jika 3/x = 12/20, nilai x adalah ...",
+      "opsi": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "8",
+        "E": "80"
+      },
+      "jawaban": "A",
+      "pembahasan": "3 × 20 = 12x → x = 5."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "P = rata-rata dari 4, 8, 12; Q = median dari 3, 8, 20. Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "A",
+      "pembahasan": "P = 24 : 3 = 8; Q = 8. Jadi P = Q.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Harga 5 kg beras Rp72.500. Harga 8 kg beras yang sama adalah ...",
+      "opsi": {
+        "A": "Rp116.000",
+        "B": "Rp112.000",
+        "C": "Rp120.000",
+        "D": "Rp108.000",
+        "E": "Rp114.500"
+      },
+      "jawaban": "A",
+      "pembahasan": "72.500 : 5 = 14.500 per kg; × 8 = 116.000."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Berapakah luas persegi panjang ABCD?\n(1) Panjang diagonalnya 10 cm\n(2) Kelilingnya 28 cm",
+      "opsi": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup",
+        "C": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "D": "Setiap pernyataan saja sudah cukup",
+        "E": "Pernyataan (1) dan (2) tidak cukup"
+      },
+      "jawaban": "C",
+      "pembahasan": "(1) saja atau (2) saja tidak cukup. Bersama: p + l = 14 dan p² + l² = 100 → (p + l)² − (p² + l²) = 2pl = 96 → luas = 48 cm².",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Bak mandi dapat diisi keran A dalam 6 menit dan keran B dalam 3 menit. Jika kedua keran dibuka bersamaan, bak penuh dalam ...",
+      "opsi": {
+        "A": "2 menit",
+        "B": "4,5 menit",
+        "C": "3 menit",
+        "D": "1,5 menit",
+        "E": "9 menit"
+      },
+      "jawaban": "A",
+      "pembahasan": "1/6 + 1/3 = 1/2 per menit → 2 menit."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Apakah bilangan bulat positif m habis dibagi 6?\n(1) m habis dibagi 3\n(2) m habis dibagi 4",
+      "opsi": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup",
+        "C": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "D": "Setiap pernyataan saja sudah cukup",
+        "E": "Pernyataan (1) dan (2) tidak cukup"
+      },
+      "jawaban": "C",
+      "pembahasan": "(1) saja: 3 tidak, 6 ya → tidak cukup. (2) saja: 4 tidak, 12 ya → tidak cukup. Bersama: m habis dibagi 12, pasti habis dibagi 6.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"dipilah\" pada kalimat (1) bermakna ...",
+      "opsi": {
+        "A": "dipisahkan menurut jenisnya",
+        "B": "dibuang",
+        "C": "dibakar",
+        "D": "dikumpulkan begitu saja",
+        "E": "dijual"
+      },
+      "jawaban": "A",
+      "pembahasan": "Memilah = memisah-misahkan menurut jenis.",
+      "stimulus": "(1) Bank sampah merupakan tempat warga menyetorkan sampah yang sudah dipilah. (2) Sampah yang disetor ditimbang, lalu dicatat sebagai tabungan yang dapat ditukar dengan uang atau kebutuhan pokok. (3) Selain mengurangi volume sampah ke tempat pembuangan akhir, bank sampah juga menumbuhkan kesadaran warga akan nilai ekonomis sampah. (4) Kendati demikian, keberlanjutan bank sampah sangat bergantung pada komitmen pengurus dan ketersediaan pembeli sampah daur ulang."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"volume\" pada kalimat (3) paling tepat diganti dengan ...",
+      "opsi": {
+        "A": "jumlah",
+        "B": "suara",
+        "C": "harga",
+        "D": "jenis",
+        "E": "bau"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dalam konteks sampah, volume = banyaknya/jumlah.",
+      "stimulus": "(1) Bank sampah merupakan tempat warga menyetorkan sampah yang sudah dipilah. (2) Sampah yang disetor ditimbang, lalu dicatat sebagai tabungan yang dapat ditukar dengan uang atau kebutuhan pokok. (3) Selain mengurangi volume sampah ke tempat pembuangan akhir, bank sampah juga menumbuhkan kesadaran warga akan nilai ekonomis sampah. (4) Kendati demikian, keberlanjutan bank sampah sangat bergantung pada komitmen pengurus dan ketersediaan pembeli sampah daur ulang."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"Kendati demikian\" pada kalimat (4) menyatakan hubungan ...",
+      "opsi": {
+        "A": "pertentangan",
+        "B": "sebab",
+        "C": "tujuan",
+        "D": "penjelasan",
+        "E": "urutan waktu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat (4) menyampaikan hal yang bertentangan dengan manfaat pada kalimat (3).",
+      "stimulus": "(1) Bank sampah merupakan tempat warga menyetorkan sampah yang sudah dipilah. (2) Sampah yang disetor ditimbang, lalu dicatat sebagai tabungan yang dapat ditukar dengan uang atau kebutuhan pokok. (3) Selain mengurangi volume sampah ke tempat pembuangan akhir, bank sampah juga menumbuhkan kesadaran warga akan nilai ekonomis sampah. (4) Kendati demikian, keberlanjutan bank sampah sangat bergantung pada komitmen pengurus dan ketersediaan pembeli sampah daur ulang."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"ekonomis\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "bernilai uang atau bermanfaat secara ekonomi",
+        "B": "hemat waktu",
+        "C": "mudah dibuang",
+        "D": "kotor",
+        "E": "berbahaya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nilai ekonomis = nilai yang dapat menghasilkan uang.",
+      "stimulus": "(1) Bank sampah merupakan tempat warga menyetorkan sampah yang sudah dipilah. (2) Sampah yang disetor ditimbang, lalu dicatat sebagai tabungan yang dapat ditukar dengan uang atau kebutuhan pokok. (3) Selain mengurangi volume sampah ke tempat pembuangan akhir, bank sampah juga menumbuhkan kesadaran warga akan nilai ekonomis sampah. (4) Kendati demikian, keberlanjutan bank sampah sangat bergantung pada komitmen pengurus dan ketersediaan pembeli sampah daur ulang."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Kata \"keberlanjutan\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "kelangsungan",
+        "B": "permulaan",
+        "C": "penghentian",
+        "D": "perubahan",
+        "E": "pendanaan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keberlanjutan = hal terus berlangsung.",
+      "stimulus": "(1) Bank sampah merupakan tempat warga menyetorkan sampah yang sudah dipilah. (2) Sampah yang disetor ditimbang, lalu dicatat sebagai tabungan yang dapat ditukar dengan uang atau kebutuhan pokok. (3) Selain mengurangi volume sampah ke tempat pembuangan akhir, bank sampah juga menumbuhkan kesadaran warga akan nilai ekonomis sampah. (4) Kendati demikian, keberlanjutan bank sampah sangat bergantung pada komitmen pengurus dan ketersediaan pembeli sampah daur ulang."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"terjangkau\" pada kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "dapat dibeli dengan kemampuan yang ada",
+        "B": "sangat mahal",
+        "C": "jauh letaknya",
+        "D": "langka",
+        "E": "impor"
+      },
+      "jawaban": "A",
+      "pembahasan": "Harga terjangkau = dapat dibeli.",
+      "stimulus": "(1) Ketahanan pangan tidak hanya berarti cukupnya persediaan beras. (2) Sebuah daerah dikatakan tahan pangan bila penduduknya mampu memperoleh makanan yang bergizi, aman, dan terjangkau sepanjang waktu. (3) Ketergantungan pada satu jenis bahan pokok membuat daerah rentan ketika panen gagal. (4) Oleh sebab itu, diversifikasi pangan, seperti memanfaatkan sagu, jagung, dan umbi-umbian, perlu digalakkan kembali."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"rentan\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "mudah terkena dampak buruk",
+        "B": "kuat",
+        "C": "kaya",
+        "D": "subur",
+        "E": "aman"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rentan = mudah terkena (penyakit, bahaya, dsb.).",
+      "stimulus": "(1) Ketahanan pangan tidak hanya berarti cukupnya persediaan beras. (2) Sebuah daerah dikatakan tahan pangan bila penduduknya mampu memperoleh makanan yang bergizi, aman, dan terjangkau sepanjang waktu. (3) Ketergantungan pada satu jenis bahan pokok membuat daerah rentan ketika panen gagal. (4) Oleh sebab itu, diversifikasi pangan, seperti memanfaatkan sagu, jagung, dan umbi-umbian, perlu digalakkan kembali."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"diversifikasi\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "penganekaragaman",
+        "B": "penyeragaman",
+        "C": "pengurangan",
+        "D": "pengawetan",
+        "E": "pembatasan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Diversifikasi pangan = penganekaragaman jenis pangan.",
+      "stimulus": "(1) Ketahanan pangan tidak hanya berarti cukupnya persediaan beras. (2) Sebuah daerah dikatakan tahan pangan bila penduduknya mampu memperoleh makanan yang bergizi, aman, dan terjangkau sepanjang waktu. (3) Ketergantungan pada satu jenis bahan pokok membuat daerah rentan ketika panen gagal. (4) Oleh sebab itu, diversifikasi pangan, seperti memanfaatkan sagu, jagung, dan umbi-umbian, perlu digalakkan kembali."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"digalakkan\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "digiatkan",
+        "B": "dilarang",
+        "C": "dikurangi",
+        "D": "dihentikan",
+        "E": "dirahasiakan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Menggalakkan = menggiatkan, mendorong.",
+      "stimulus": "(1) Ketahanan pangan tidak hanya berarti cukupnya persediaan beras. (2) Sebuah daerah dikatakan tahan pangan bila penduduknya mampu memperoleh makanan yang bergizi, aman, dan terjangkau sepanjang waktu. (3) Ketergantungan pada satu jenis bahan pokok membuat daerah rentan ketika panen gagal. (4) Oleh sebab itu, diversifikasi pangan, seperti memanfaatkan sagu, jagung, dan umbi-umbian, perlu digalakkan kembali."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Hubungan kalimat (3) dan (4) adalah ...",
+      "opsi": {
+        "A": "sebab dan akibat (kalimat 4 menjadi solusi atas masalah kalimat 3)",
+        "B": "pertentangan",
+        "C": "contoh dan simpulan umum",
+        "D": "urutan waktu",
+        "E": "perbandingan"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Oleh sebab itu\" menunjukkan kalimat (4) adalah akibat/solusi dari kalimat (3).",
+      "stimulus": "(1) Ketahanan pangan tidak hanya berarti cukupnya persediaan beras. (2) Sebuah daerah dikatakan tahan pangan bila penduduknya mampu memperoleh makanan yang bergizi, aman, dan terjangkau sepanjang waktu. (3) Ketergantungan pada satu jenis bahan pokok membuat daerah rentan ketika panen gagal. (4) Oleh sebab itu, diversifikasi pangan, seperti memanfaatkan sagu, jagung, dan umbi-umbian, perlu digalakkan kembali."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"berbenah\" pada kalimat (1) bermakna ...",
+      "opsi": {
+        "A": "memperbaiki diri",
+        "B": "berpindah tempat",
+        "C": "menutup diri",
+        "D": "menjual koleksi",
+        "E": "beristirahat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Berbenah = bersiap, memperbaiki diri.",
+      "stimulus": "(1) Museum kini berbenah agar tidak dianggap tempat yang membosankan. (2) Banyak museum menghadirkan layar sentuh, rekonstruksi digital, dan tur virtual. (3) Pengunjung tidak lagi sekadar melihat benda di balik kaca, tetapi dapat berinteraksi dengan koleksi. (4) Langkah ini terbukti menarik minat generasi muda; jumlah kunjungan pelajar meningkat di sejumlah kota."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"rekonstruksi\" pada kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "penyusunan kembali",
+        "B": "penghancuran",
+        "C": "pembelian",
+        "D": "penyimpanan",
+        "E": "pemotretan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rekonstruksi = penyusunan (penggambaran) kembali.",
+      "stimulus": "(1) Museum kini berbenah agar tidak dianggap tempat yang membosankan. (2) Banyak museum menghadirkan layar sentuh, rekonstruksi digital, dan tur virtual. (3) Pengunjung tidak lagi sekadar melihat benda di balik kaca, tetapi dapat berinteraksi dengan koleksi. (4) Langkah ini terbukti menarik minat generasi muda; jumlah kunjungan pelajar meningkat di sejumlah kota."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"berinteraksi\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "saling berhubungan atau berbuat sesuatu terhadap",
+        "B": "hanya melihat",
+        "C": "menghindari",
+        "D": "memiliki",
+        "E": "menyimpan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Interaksi = hal saling melakukan aksi.",
+      "stimulus": "(1) Museum kini berbenah agar tidak dianggap tempat yang membosankan. (2) Banyak museum menghadirkan layar sentuh, rekonstruksi digital, dan tur virtual. (3) Pengunjung tidak lagi sekadar melihat benda di balik kaca, tetapi dapat berinteraksi dengan koleksi. (4) Langkah ini terbukti menarik minat generasi muda; jumlah kunjungan pelajar meningkat di sejumlah kota."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Tanda titik koma (;) pada kalimat (4) digunakan untuk ...",
+      "opsi": {
+        "A": "memisahkan dua klausa setara yang berkaitan erat",
+        "B": "menandai singkatan",
+        "C": "mengawali kutipan",
+        "D": "menandai daftar alamat",
+        "E": "mengakhiri kalimat tanya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Titik koma memisahkan bagian kalimat setara dalam kalimat majemuk.",
+      "stimulus": "(1) Museum kini berbenah agar tidak dianggap tempat yang membosankan. (2) Banyak museum menghadirkan layar sentuh, rekonstruksi digital, dan tur virtual. (3) Pengunjung tidak lagi sekadar melihat benda di balik kaca, tetapi dapat berinteraksi dengan koleksi. (4) Langkah ini terbukti menarik minat generasi muda; jumlah kunjungan pelajar meningkat di sejumlah kota."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Kata \"sekadar\" pada kalimat (3) dapat diganti dengan ...",
+      "opsi": {
+        "A": "hanya",
+        "B": "sangat",
+        "C": "lebih",
+        "D": "jarang",
+        "E": "sudah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sekadar = hanya.",
+      "stimulus": "(1) Museum kini berbenah agar tidak dianggap tempat yang membosankan. (2) Banyak museum menghadirkan layar sentuh, rekonstruksi digital, dan tur virtual. (3) Pengunjung tidak lagi sekadar melihat benda di balik kaca, tetapi dapat berinteraksi dengan koleksi. (4) Langkah ini terbukti menarik minat generasi muda; jumlah kunjungan pelajar meningkat di sejumlah kota."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"fenomena\" pada kalimat (1) bermakna ...",
+      "opsi": {
+        "A": "gejala atau peristiwa yang dapat diamati",
+        "B": "peraturan",
+        "C": "cerita khayal",
+        "D": "penemuan ilmiah",
+        "E": "kebiasaan buruk"
+      },
+      "jawaban": "A",
+      "pembahasan": "Fenomena = hal yang dapat disaksikan, gejala.",
+      "stimulus": "(1) Fenomena \"tsundoku\" menggambarkan kebiasaan membeli buku tetapi tidak membacanya. (2) Istilah dari bahasa Jepang ini kian populer di media sosial. (3) Sebagian orang menganggapnya pemborosan, sementara yang lain memandangnya sebagai tanda keingintahuan yang besar. (4) Terlepas dari perdebatan itu, para pustakawan menyarankan agar pembaca menetapkan target baca yang realistis, misalnya satu bab setiap hari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"kian\" pada kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "makin",
+        "B": "kurang",
+        "C": "tidak",
+        "D": "pernah",
+        "E": "hampir"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kian = makin.",
+      "stimulus": "(1) Fenomena \"tsundoku\" menggambarkan kebiasaan membeli buku tetapi tidak membacanya. (2) Istilah dari bahasa Jepang ini kian populer di media sosial. (3) Sebagian orang menganggapnya pemborosan, sementara yang lain memandangnya sebagai tanda keingintahuan yang besar. (4) Terlepas dari perdebatan itu, para pustakawan menyarankan agar pembaca menetapkan target baca yang realistis, misalnya satu bab setiap hari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"sementara\" pada kalimat (3) berfungsi menyatakan ...",
+      "opsi": {
+        "A": "pertentangan antara dua pandangan",
+        "B": "waktu yang singkat",
+        "C": "tujuan",
+        "D": "syarat",
+        "E": "akibat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Membandingkan dua pandangan yang berlawanan.",
+      "stimulus": "(1) Fenomena \"tsundoku\" menggambarkan kebiasaan membeli buku tetapi tidak membacanya. (2) Istilah dari bahasa Jepang ini kian populer di media sosial. (3) Sebagian orang menganggapnya pemborosan, sementara yang lain memandangnya sebagai tanda keingintahuan yang besar. (4) Terlepas dari perdebatan itu, para pustakawan menyarankan agar pembaca menetapkan target baca yang realistis, misalnya satu bab setiap hari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Frasa \"Terlepas dari\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "tanpa memperhitungkan",
+        "B": "karena",
+        "C": "akibat",
+        "D": "mengenai",
+        "E": "bersama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Terlepas dari = tanpa memedulikan atau memperhitungkan.",
+      "stimulus": "(1) Fenomena \"tsundoku\" menggambarkan kebiasaan membeli buku tetapi tidak membacanya. (2) Istilah dari bahasa Jepang ini kian populer di media sosial. (3) Sebagian orang menganggapnya pemborosan, sementara yang lain memandangnya sebagai tanda keingintahuan yang besar. (4) Terlepas dari perdebatan itu, para pustakawan menyarankan agar pembaca menetapkan target baca yang realistis, misalnya satu bab setiap hari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Kata \"realistis\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "masuk akal dan dapat dicapai",
+        "B": "sangat tinggi",
+        "C": "mustahil",
+        "D": "mewah",
+        "E": "cepat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Realistis = sesuai kenyataan, dapat dicapai.",
+      "stimulus": "(1) Fenomena \"tsundoku\" menggambarkan kebiasaan membeli buku tetapi tidak membacanya. (2) Istilah dari bahasa Jepang ini kian populer di media sosial. (3) Sebagian orang menganggapnya pemborosan, sementara yang lain memandangnya sebagai tanda keingintahuan yang besar. (4) Terlepas dari perdebatan itu, para pustakawan menyarankan agar pembaca menetapkan target baca yang realistis, misalnya satu bab setiap hari."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kalimat (5) tidak efektif. Perbaikan yang tepat adalah ...",
+      "opsi": {
+        "A": "Dengan persiapan yang matang serta pikiran yang tenang, siswa dapat menghadapi ujian dengan percaya diri.",
+        "B": "Dengan persiapan yang matang serta pikiran yang tenang, maka siswa-siswa dapat menghadapi ujian.",
+        "C": "Persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian.",
+        "D": "Dengan persiapan yang matang, maka dengan pikiran tenang siswa menghadapi ujian.",
+        "E": "Dengan persiapan matang serta pikiran tenang maka, siswa percaya diri."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata \"maka\" tidak diperlukan setelah keterangan yang diawali \"dengan\".",
+      "stimulus": "(1) Setiap tahun, ribuan siswa mengikuti seleksi masuk perguruan tinggi negeri. (2) Persaingan yang ketat membuat banyak siswa merasa cemas. (3) Para psikolog menyarankan agar siswa mengatur waktu belajar, cukup tidur, dan berolahraga ringan. (4) Siswa juga disarankan untuk tidak membanding-bandingkan dirinya dengan orang lain secara berlebihan. (5) Dengan persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian dengan percaya diri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kata \"membanding-bandingkan\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "berulang-ulang membandingkan",
+        "B": "membandingkan satu kali",
+        "C": "dibandingkan orang lain",
+        "D": "saling membandingkan dengan sopan",
+        "E": "tidak membandingkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata ulang berimbuhan menyatakan perbuatan yang dilakukan berulang-ulang.",
+      "stimulus": "(1) Setiap tahun, ribuan siswa mengikuti seleksi masuk perguruan tinggi negeri. (2) Persaingan yang ketat membuat banyak siswa merasa cemas. (3) Para psikolog menyarankan agar siswa mengatur waktu belajar, cukup tidur, dan berolahraga ringan. (4) Siswa juga disarankan untuk tidak membanding-bandingkan dirinya dengan orang lain secara berlebihan. (5) Dengan persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian dengan percaya diri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kata \"matang\" pada kalimat (5) bermakna ...",
+      "opsi": {
+        "A": "siap sepenuhnya",
+        "B": "sudah masak (tentang buah)",
+        "C": "tergesa-gesa",
+        "D": "sederhana",
+        "E": "terlambat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Persiapan yang matang = persiapan yang sudah siap sepenuhnya (makna kiasan).",
+      "stimulus": "(1) Setiap tahun, ribuan siswa mengikuti seleksi masuk perguruan tinggi negeri. (2) Persaingan yang ketat membuat banyak siswa merasa cemas. (3) Para psikolog menyarankan agar siswa mengatur waktu belajar, cukup tidur, dan berolahraga ringan. (4) Siswa juga disarankan untuk tidak membanding-bandingkan dirinya dengan orang lain secara berlebihan. (5) Dengan persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian dengan percaya diri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kata \"ketat\" pada kalimat (2) paling tepat diganti dengan ...",
+      "opsi": {
+        "A": "sengit",
+        "B": "sempit",
+        "C": "kencang",
+        "D": "pelit",
+        "E": "erat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Persaingan ketat = persaingan sengit.",
+      "stimulus": "(1) Setiap tahun, ribuan siswa mengikuti seleksi masuk perguruan tinggi negeri. (2) Persaingan yang ketat membuat banyak siswa merasa cemas. (3) Para psikolog menyarankan agar siswa mengatur waktu belajar, cukup tidur, dan berolahraga ringan. (4) Siswa juga disarankan untuk tidak membanding-bandingkan dirinya dengan orang lain secara berlebihan. (5) Dengan persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian dengan percaya diri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Kalimat yang paling tepat disisipkan di antara kalimat (2) dan (3) adalah ...",
+      "opsi": {
+        "A": "Kecemasan yang berlebihan justru dapat menurunkan konsentrasi belajar.",
+        "B": "Perguruan tinggi negeri pertama didirikan pada tahun 1949.",
+        "C": "Biaya kuliah di luar negeri sangat mahal.",
+        "D": "Ujian dilaksanakan di banyak kota.",
+        "E": "Banyak siswa memilih jurusan kedokteran."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat ini menghubungkan kecemasan (kalimat 2) dengan saran psikolog (kalimat 3).",
+      "stimulus": "(1) Setiap tahun, ribuan siswa mengikuti seleksi masuk perguruan tinggi negeri. (2) Persaingan yang ketat membuat banyak siswa merasa cemas. (3) Para psikolog menyarankan agar siswa mengatur waktu belajar, cukup tidur, dan berolahraga ringan. (4) Siswa juga disarankan untuk tidak membanding-bandingkan dirinya dengan orang lain secara berlebihan. (5) Dengan persiapan yang matang serta pikiran yang tenang, maka siswa dapat menghadapi ujian dengan percaya diri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kata yang tepat untuk melengkapi kalimat (5) adalah ...",
+      "opsi": {
+        "A": "gizi buruk",
+        "B": "banjir",
+        "C": "kemacetan",
+        "D": "polusi udara",
+        "E": "pengangguran"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf membahas kandungan gizi kelor.",
+      "stimulus": "(1) Daun kelor mengandung banyak zat gizi, seperti vitamin A, vitamin C, kalsium, dan protein. (2) Tanaman ini mudah tumbuh di daerah kering dan tidak memerlukan perawatan rumit. (3) Karena itu, kelor sering disebut \"pohon ajaib\". (4) Di beberapa daerah, daun kelor diolah menjadi sayur bening, teh, atau bubuk tambahan makanan. (5) Pemerintah pun mulai mendorong pemanfaatan kelor untuk mengatasi masalah ...."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Penulisan tanda petik pada kalimat (3) digunakan untuk ...",
+      "opsi": {
+        "A": "menandai julukan atau istilah khusus",
+        "B": "mengapit judul buku",
+        "C": "menandai kalimat langsung",
+        "D": "menandai kata asing",
+        "E": "menandai singkatan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tanda petik dapat mengapit istilah atau julukan yang mempunyai arti khusus.",
+      "stimulus": "(1) Daun kelor mengandung banyak zat gizi, seperti vitamin A, vitamin C, kalsium, dan protein. (2) Tanaman ini mudah tumbuh di daerah kering dan tidak memerlukan perawatan rumit. (3) Karena itu, kelor sering disebut \"pohon ajaib\". (4) Di beberapa daerah, daun kelor diolah menjadi sayur bening, teh, atau bubuk tambahan makanan. (5) Pemerintah pun mulai mendorong pemanfaatan kelor untuk mengatasi masalah ...."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kalimat (2) dan (3) berhubungan secara ...",
+      "opsi": {
+        "A": "sebab-akibat",
+        "B": "pertentangan",
+        "C": "perbandingan",
+        "D": "urutan waktu",
+        "E": "syarat"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Karena itu\" menunjukkan kalimat (3) adalah akibat dari kalimat (1)–(2).",
+      "stimulus": "(1) Daun kelor mengandung banyak zat gizi, seperti vitamin A, vitamin C, kalsium, dan protein. (2) Tanaman ini mudah tumbuh di daerah kering dan tidak memerlukan perawatan rumit. (3) Karena itu, kelor sering disebut \"pohon ajaib\". (4) Di beberapa daerah, daun kelor diolah menjadi sayur bening, teh, atau bubuk tambahan makanan. (5) Pemerintah pun mulai mendorong pemanfaatan kelor untuk mengatasi masalah ...."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Penulisan nama zat gizi pada kalimat (1) yang sesuai ejaan adalah ...",
+      "opsi": {
+        "A": "vitamin A, vitamin C",
+        "B": "Vitamin A, Vitamin C",
+        "C": "vitamin a, vitamin c",
+        "D": "Vitamin-A, Vitamin-C",
+        "E": "vitamin-A, vitamin-C"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata \"vitamin\" ditulis huruf kecil karena bukan nama diri; huruf penanda (A, C) ditulis kapital.",
+      "stimulus": "(1) Daun kelor mengandung banyak zat gizi, seperti vitamin A, vitamin C, kalsium, dan protein. (2) Tanaman ini mudah tumbuh di daerah kering dan tidak memerlukan perawatan rumit. (3) Karena itu, kelor sering disebut \"pohon ajaib\". (4) Di beberapa daerah, daun kelor diolah menjadi sayur bening, teh, atau bubuk tambahan makanan. (5) Pemerintah pun mulai mendorong pemanfaatan kelor untuk mengatasi masalah ...."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Kata \"rumit\" pada kalimat (2) berantonim dengan ...",
+      "opsi": {
+        "A": "sederhana",
+        "B": "sulit",
+        "C": "kompleks",
+        "D": "berbelit",
+        "E": "pelik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rumit ↔ sederhana.",
+      "stimulus": "(1) Daun kelor mengandung banyak zat gizi, seperti vitamin A, vitamin C, kalsium, dan protein. (2) Tanaman ini mudah tumbuh di daerah kering dan tidak memerlukan perawatan rumit. (3) Karena itu, kelor sering disebut \"pohon ajaib\". (4) Di beberapa daerah, daun kelor diolah menjadi sayur bening, teh, atau bubuk tambahan makanan. (5) Pemerintah pun mulai mendorong pemanfaatan kelor untuk mengatasi masalah ...."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kesalahan penulisan pada kalimat (2) adalah ...",
+      "opsi": {
+        "A": "huruf awal kalimat seharusnya kapital: \"Kendaraan\"",
+        "B": "\"knalpot\" seharusnya \"kenalpot\"",
+        "C": "\"sehingga\" seharusnya \"sehinga\"",
+        "D": "\"ramah lingkungan\" seharusnya \"ramah-lingkungan\"",
+        "E": "tidak ada kesalahan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Huruf pertama kalimat ditulis kapital.",
+      "stimulus": "(1) Sejak beberapa tahun terakhir, kendaraan listrik semakin banyak terlihat di jalan raya. (2) kendaraan ini tidak mengeluarkan asap knalpot sehingga dianggap ramah lingkungan. (3) Akan tetapi, sumber listriknya sebagian besar masih berasal dari pembangkit batu bara. (4) Oleh karena itu, manfaat lingkungan kendaraan listrik akan lebih besar jika diiringi peralihan ke energi terbarukan. (5) Harga kendaraan listrik juga semakin terjangkau berkat insentif pajak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kalimat yang tidak padu dalam paragraf tersebut adalah ...",
+      "opsi": {
+        "A": "kalimat (5)",
+        "B": "kalimat (1)",
+        "C": "kalimat (2)",
+        "D": "kalimat (3)",
+        "E": "kalimat (4)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf membahas manfaat lingkungan; harga dan insentif pajak keluar dari gagasan utama.",
+      "stimulus": "(1) Sejak beberapa tahun terakhir, kendaraan listrik semakin banyak terlihat di jalan raya. (2) kendaraan ini tidak mengeluarkan asap knalpot sehingga dianggap ramah lingkungan. (3) Akan tetapi, sumber listriknya sebagian besar masih berasal dari pembangkit batu bara. (4) Oleh karena itu, manfaat lingkungan kendaraan listrik akan lebih besar jika diiringi peralihan ke energi terbarukan. (5) Harga kendaraan listrik juga semakin terjangkau berkat insentif pajak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Frasa \"Akan tetapi\" pada kalimat (3) dapat diganti dengan ...",
+      "opsi": {
+        "A": "Namun,",
+        "B": "Oleh sebab itu,",
+        "C": "Selanjutnya,",
+        "D": "Misalnya,",
+        "E": "Bahkan,"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keduanya menyatakan pertentangan.",
+      "stimulus": "(1) Sejak beberapa tahun terakhir, kendaraan listrik semakin banyak terlihat di jalan raya. (2) kendaraan ini tidak mengeluarkan asap knalpot sehingga dianggap ramah lingkungan. (3) Akan tetapi, sumber listriknya sebagian besar masih berasal dari pembangkit batu bara. (4) Oleh karena itu, manfaat lingkungan kendaraan listrik akan lebih besar jika diiringi peralihan ke energi terbarukan. (5) Harga kendaraan listrik juga semakin terjangkau berkat insentif pajak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kata \"diiringi\" pada kalimat (4) paling tepat diganti dengan ...",
+      "opsi": {
+        "A": "disertai",
+        "B": "didahului",
+        "C": "digantikan",
+        "D": "dihentikan",
+        "E": "dibandingkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Diiringi = disertai.",
+      "stimulus": "(1) Sejak beberapa tahun terakhir, kendaraan listrik semakin banyak terlihat di jalan raya. (2) kendaraan ini tidak mengeluarkan asap knalpot sehingga dianggap ramah lingkungan. (3) Akan tetapi, sumber listriknya sebagian besar masih berasal dari pembangkit batu bara. (4) Oleh karena itu, manfaat lingkungan kendaraan listrik akan lebih besar jika diiringi peralihan ke energi terbarukan. (5) Harga kendaraan listrik juga semakin terjangkau berkat insentif pajak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Kata \"terbarukan\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "dapat diperbarui dan tidak habis",
+        "B": "baru dibeli",
+        "C": "sudah usang",
+        "D": "mahal",
+        "E": "impor"
+      },
+      "jawaban": "A",
+      "pembahasan": "Energi terbarukan = energi dari sumber yang dapat diperbarui.",
+      "stimulus": "(1) Sejak beberapa tahun terakhir, kendaraan listrik semakin banyak terlihat di jalan raya. (2) kendaraan ini tidak mengeluarkan asap knalpot sehingga dianggap ramah lingkungan. (3) Akan tetapi, sumber listriknya sebagian besar masih berasal dari pembangkit batu bara. (4) Oleh karena itu, manfaat lingkungan kendaraan listrik akan lebih besar jika diiringi peralihan ke energi terbarukan. (5) Harga kendaraan listrik juga semakin terjangkau berkat insentif pajak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kalimat yang efektif adalah ...",
+      "opsi": {
+        "A": "Peserta diharapkan hadir tiga puluh menit sebelum ujian dimulai.",
+        "B": "Kepada para peserta-peserta diharapkan hadir lebih awal.",
+        "C": "Bagi peserta yang terlambat maka tidak diizinkan masuk.",
+        "D": "Para peserta-peserta ujian harap hadir tepat waktu.",
+        "E": "Agar supaya ujian lancar, peserta hadir lebih awal."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pilihan lain mengandung kata berlebihan (para…-peserta, agar supaya) atau subjek kabur (kepada/bagi…)."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Penulisan kata serapan yang benar adalah ...",
+      "opsi": {
+        "A": "kualitas, praktik, risiko",
+        "B": "kwalitas, praktek, resiko",
+        "C": "kualitas, praktek, risiko",
+        "D": "kwalitas, praktik, resiko",
+        "E": "kualitas, praktik, resiko"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bentuk baku: kualitas, praktik, risiko."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Penulisan huruf kapital yang benar adalah ...",
+      "opsi": {
+        "A": "Ia lahir di Bandung pada bulan Agustus.",
+        "B": "Ia lahir di bandung pada Bulan Agustus.",
+        "C": "Ia lahir di Bandung pada bulan agustus.",
+        "D": "Ia Lahir di Bandung pada Bulan Agustus.",
+        "E": "ia lahir di Bandung pada bulan Agustus."
+      },
+      "jawaban": "A",
+      "pembahasan": "Huruf awal kalimat, nama kota, dan nama bulan ditulis kapital; kata \"bulan\" tidak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Pemakaian tanda koma yang benar adalah ...",
+      "opsi": {
+        "A": "Jika cuaca cerah, kami akan berangkat pagi.",
+        "B": "Kami akan berangkat pagi, jika cuaca cerah.",
+        "C": "Kami, akan berangkat pagi jika cuaca cerah.",
+        "D": "Jika cuaca, cerah kami akan berangkat pagi.",
+        "E": "Jika cuaca cerah kami, akan berangkat pagi."
+      },
+      "jawaban": "A",
+      "pembahasan": "Koma dipakai setelah anak kalimat yang mendahului induk kalimat, bukan sebaliknya."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Kata berimbuhan yang ditulis dengan benar adalah ...",
+      "opsi": {
+        "A": "mengkritik",
+        "B": "mengeritik",
+        "C": "menkritik",
+        "D": "mekritik",
+        "E": "mencritik"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata dasar berawalan gugus konsonan (kritik) tidak luluh: mengkritik."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Nilai dari 5 − 3 × (−2) + 8 : 4 adalah ...",
+      "opsi": {
+        "A": "13",
+        "B": "6",
+        "C": "9",
+        "D": "17",
+        "E": "−2"
+      },
+      "jawaban": "A",
+      "pembahasan": "5 + 6 + 2 = 13 (kali/bagi didahulukan)."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Bentuk sederhana dari (a³b²)² : (a²b) adalah ...",
+      "opsi": {
+        "A": "a⁴b³",
+        "B": "a⁴b",
+        "C": "a⁸b³",
+        "D": "a³b²",
+        "E": "a⁶b⁴"
+      },
+      "jawaban": "A",
+      "pembahasan": "(a⁶b⁴) : (a²b) = a⁴b³."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Nilai x yang memenuhi 2ˣ = 64 adalah ...",
+      "opsi": {
+        "A": "6",
+        "B": "5",
+        "C": "8",
+        "D": "32",
+        "E": "4"
+      },
+      "jawaban": "A",
+      "pembahasan": "2⁶ = 64."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Hasil dari (2x + 3)(x − 4) adalah ...",
+      "opsi": {
+        "A": "2x² − 5x − 12",
+        "B": "2x² + 5x − 12",
+        "C": "2x² − 11x − 12",
+        "D": "2x² − 5x + 12",
+        "E": "2x² − 8x − 12"
+      },
+      "jawaban": "A",
+      "pembahasan": "2x² − 8x + 3x − 12."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Persamaan garis yang melalui titik (0, 3) dan bergradien 2 adalah ...",
+      "opsi": {
+        "A": "y = 2x + 3",
+        "B": "y = 3x + 2",
+        "C": "y = 2x − 3",
+        "D": "y = −2x + 3",
+        "E": "y = x + 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "y = mx + c dengan m = 2, c = 3."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Jika f(x) = 3x − 1, maka f⁻¹(8) adalah ...",
+      "opsi": {
+        "A": "3",
+        "B": "23",
+        "C": "9",
+        "D": "7",
+        "E": "7/3"
+      },
+      "jawaban": "A",
+      "pembahasan": "3x − 1 = 8 → x = 3."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Panjang sisi miring segitiga siku-siku dengan sisi tegak 6 cm dan 8 cm adalah ...",
+      "opsi": {
+        "A": "10 cm",
+        "B": "14 cm",
+        "C": "12 cm",
+        "D": "9 cm",
+        "E": "48 cm"
+      },
+      "jawaban": "A",
+      "pembahasan": "√(36 + 64) = 10."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Luas lingkaran berdiameter 14 cm (π = 22/7) adalah ...",
+      "opsi": {
+        "A": "154 cm²",
+        "B": "616 cm²",
+        "C": "44 cm²",
+        "D": "88 cm²",
+        "E": "308 cm²"
+      },
+      "jawaban": "A",
+      "pembahasan": "r = 7: 22/7 × 49 = 154."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Modus data 4, 6, 6, 7, 8, 8, 8, 9 adalah ...",
+      "opsi": {
+        "A": "8",
+        "B": "6",
+        "C": "7",
+        "D": "7,5",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "8 muncul paling sering (3 kali)."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Banyak susunan berbeda dari huruf-huruf pada kata \"BUKU\" adalah ...",
+      "opsi": {
+        "A": "12",
+        "B": "24",
+        "C": "6",
+        "D": "4",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "4! : 2! = 12 (huruf U muncul dua kali)."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Sebuah kantong berisi 4 bola merah dan 6 bola biru. Diambil 1 bola secara acak. Peluang terambil bola merah adalah ...",
+      "opsi": {
+        "A": "2/5",
+        "B": "3/5",
+        "C": "1/4",
+        "D": "2/3",
+        "E": "1/10"
+      },
+      "jawaban": "A",
+      "pembahasan": "4/10 = 2/5."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Nilai ³log 81 − ²log 8 adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "7",
+        "C": "2",
+        "D": "0",
+        "E": "3"
+      },
+      "jawaban": "A",
+      "pembahasan": "4 − 3 = 1."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Penyelesaian sistem persamaan 2x + y = 11 dan x − y = 1 adalah ...",
+      "opsi": {
+        "A": "x = 4, y = 3",
+        "B": "x = 3, y = 4",
+        "C": "x = 5, y = 1",
+        "D": "x = 4, y = 5",
+        "E": "x = 6, y = −1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlahkan: 3x = 12 → x = 4, y = 3."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Nilai tan 45° + sin 90° adalah ...",
+      "opsi": {
+        "A": "2",
+        "B": "1",
+        "C": "0",
+        "D": "√2",
+        "E": "1 + √3"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 + 1 = 2."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Jumlah 10 suku pertama deret 2 + 5 + 8 + ... adalah ...",
+      "opsi": {
+        "A": "155",
+        "B": "145",
+        "C": "165",
+        "D": "150",
+        "E": "160"
+      },
+      "jawaban": "A",
+      "pembahasan": "S₁₀ = 10/2 × (2 × 2 + 9 × 3) = 5 × 31 = 155."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Suku ke-6 barisan geometri 3, 6, 12, ... adalah ...",
+      "opsi": {
+        "A": "96",
+        "B": "48",
+        "C": "192",
+        "D": "72",
+        "E": "64"
+      },
+      "jawaban": "A",
+      "pembahasan": "3 × 2⁵ = 96."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Himpunan penyelesaian x² − x − 6 < 0 adalah ...",
+      "opsi": {
+        "A": "−2 < x < 3",
+        "B": "x < −2 atau x > 3",
+        "C": "−3 < x < 2",
+        "D": "x < −3 atau x > 2",
+        "E": "2 < x < 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "(x − 3)(x + 2) < 0 → −2 < x < 3."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Luas permukaan kubus yang volumenya 64 cm³ adalah ...",
+      "opsi": {
+        "A": "96 cm²",
+        "B": "64 cm²",
+        "C": "16 cm²",
+        "D": "384 cm²",
+        "E": "48 cm²"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rusuk 4: 6 × 16 = 96."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Jika rata-rata 5 bilangan adalah 12 dan satu bilangan 20 dikeluarkan, rata-rata 4 bilangan sisanya adalah ...",
+      "opsi": {
+        "A": "10",
+        "B": "8",
+        "C": "11",
+        "D": "12",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "(60 − 20) : 4 = 10."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Jika matriks A = [[2, 1], [3, 4]], maka A × [[1], [2]] adalah ...",
+      "opsi": {
+        "A": "[[4], [11]]",
+        "B": "[[3], [7]]",
+        "C": "[[4], [10]]",
+        "D": "[[5], [11]]",
+        "E": "[[2], [8]]"
+      },
+      "jawaban": "A",
+      "pembahasan": "Baris 1: 2 + 2 = 4; baris 2: 3 + 8 = 11."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Gagasan utama teks tersebut adalah ...",
+      "opsi": {
+        "A": "transportasi umum yang andal lebih efektif mengatasi kemacetan daripada menambah jalan",
+        "B": "pembangunan jalan baru selalu menghilangkan kemacetan",
+        "C": "warga kota tidak mau berjalan kaki",
+        "D": "kemacetan hanya terjadi di kota besar",
+        "E": "trotoar lebih penting daripada angkutan umum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks membandingkan penambahan jalan (tidak efektif) dengan transportasi umum (efektif).",
+      "stimulus": "Kota-kota besar di Indonesia menghadapi masalah kemacetan yang makin parah. Pembangunan jalan baru sering dianggap sebagai jalan keluar. Namun, para perencana kota mengenal gejala yang disebut permintaan terinduksi: jalan baru yang lebih lebar justru mendorong lebih banyak orang memakai kendaraan pribadi sehingga dalam beberapa tahun kemacetan kembali seperti semula.\n\nSebaliknya, kota yang berhasil mengurangi kemacetan umumnya berinvestasi pada transportasi umum yang andal dan terhubung. Warga mau beralih dari kendaraan pribadi bila angkutan umum tepat waktu, nyaman, dan mudah dijangkau dari rumah. Trotoar yang aman juga penting karena setiap perjalanan dengan angkutan umum selalu diawali dan diakhiri dengan berjalan kaki.\n\nMengubah kebiasaan bepergian tentu membutuhkan waktu. Akan tetapi, tanpa perubahan arah kebijakan, pembangunan jalan hanya akan memindahkan kemacetan dari satu titik ke titik lain."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Yang dimaksud dengan \"permintaan terinduksi\" dalam teks adalah ...",
+      "opsi": {
+        "A": "jalan baru mendorong makin banyak orang berkendara sehingga macet kembali",
+        "B": "permintaan warga agar jalan diperlebar",
+        "C": "naiknya permintaan angkutan umum",
+        "D": "permintaan kendaraan listrik",
+        "E": "turunnya penggunaan kendaraan pribadi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dijelaskan pada paragraf pertama.",
+      "stimulus": "Kota-kota besar di Indonesia menghadapi masalah kemacetan yang makin parah. Pembangunan jalan baru sering dianggap sebagai jalan keluar. Namun, para perencana kota mengenal gejala yang disebut permintaan terinduksi: jalan baru yang lebih lebar justru mendorong lebih banyak orang memakai kendaraan pribadi sehingga dalam beberapa tahun kemacetan kembali seperti semula.\n\nSebaliknya, kota yang berhasil mengurangi kemacetan umumnya berinvestasi pada transportasi umum yang andal dan terhubung. Warga mau beralih dari kendaraan pribadi bila angkutan umum tepat waktu, nyaman, dan mudah dijangkau dari rumah. Trotoar yang aman juga penting karena setiap perjalanan dengan angkutan umum selalu diawali dan diakhiri dengan berjalan kaki.\n\nMengubah kebiasaan bepergian tentu membutuhkan waktu. Akan tetapi, tanpa perubahan arah kebijakan, pembangunan jalan hanya akan memindahkan kemacetan dari satu titik ke titik lain."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Mengapa trotoar yang aman disebut penting dalam teks?",
+      "opsi": {
+        "A": "setiap perjalanan dengan angkutan umum diawali dan diakhiri dengan berjalan kaki",
+        "B": "trotoar dapat dipakai untuk parkir",
+        "C": "trotoar mengurangi polusi",
+        "D": "pejalan kaki membayar pajak",
+        "E": "trotoar lebih murah daripada jalan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf kedua, kalimat terakhir.",
+      "stimulus": "Kota-kota besar di Indonesia menghadapi masalah kemacetan yang makin parah. Pembangunan jalan baru sering dianggap sebagai jalan keluar. Namun, para perencana kota mengenal gejala yang disebut permintaan terinduksi: jalan baru yang lebih lebar justru mendorong lebih banyak orang memakai kendaraan pribadi sehingga dalam beberapa tahun kemacetan kembali seperti semula.\n\nSebaliknya, kota yang berhasil mengurangi kemacetan umumnya berinvestasi pada transportasi umum yang andal dan terhubung. Warga mau beralih dari kendaraan pribadi bila angkutan umum tepat waktu, nyaman, dan mudah dijangkau dari rumah. Trotoar yang aman juga penting karena setiap perjalanan dengan angkutan umum selalu diawali dan diakhiri dengan berjalan kaki.\n\nMengubah kebiasaan bepergian tentu membutuhkan waktu. Akan tetapi, tanpa perubahan arah kebijakan, pembangunan jalan hanya akan memindahkan kemacetan dari satu titik ke titik lain."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang TIDAK sesuai dengan isi teks adalah ...",
+      "opsi": {
+        "A": "warga akan beralih ke angkutan umum meskipun layanannya tidak tepat waktu",
+        "B": "kebiasaan bepergian butuh waktu untuk berubah",
+        "C": "jalan baru dapat memindahkan kemacetan",
+        "D": "angkutan umum perlu nyaman dan mudah dijangkau",
+        "E": "perencana kota mengenal gejala permintaan terinduksi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menyatakan warga mau beralih bila angkutan umum tepat waktu.",
+      "stimulus": "Kota-kota besar di Indonesia menghadapi masalah kemacetan yang makin parah. Pembangunan jalan baru sering dianggap sebagai jalan keluar. Namun, para perencana kota mengenal gejala yang disebut permintaan terinduksi: jalan baru yang lebih lebar justru mendorong lebih banyak orang memakai kendaraan pribadi sehingga dalam beberapa tahun kemacetan kembali seperti semula.\n\nSebaliknya, kota yang berhasil mengurangi kemacetan umumnya berinvestasi pada transportasi umum yang andal dan terhubung. Warga mau beralih dari kendaraan pribadi bila angkutan umum tepat waktu, nyaman, dan mudah dijangkau dari rumah. Trotoar yang aman juga penting karena setiap perjalanan dengan angkutan umum selalu diawali dan diakhiri dengan berjalan kaki.\n\nMengubah kebiasaan bepergian tentu membutuhkan waktu. Akan tetapi, tanpa perubahan arah kebijakan, pembangunan jalan hanya akan memindahkan kemacetan dari satu titik ke titik lain."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Simpulan yang paling tepat dari teks adalah ...",
+      "opsi": {
+        "A": "arah kebijakan transportasi perlu bergeser dari menambah jalan ke memperbaiki angkutan umum",
+        "B": "kemacetan tidak mungkin diatasi",
+        "C": "kendaraan pribadi harus dilarang",
+        "D": "semua kota sudah berhasil mengatasi kemacetan",
+        "E": "jalan baru harus dibangun lebih cepat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf terakhir menegaskan perlunya perubahan arah kebijakan.",
+      "stimulus": "Kota-kota besar di Indonesia menghadapi masalah kemacetan yang makin parah. Pembangunan jalan baru sering dianggap sebagai jalan keluar. Namun, para perencana kota mengenal gejala yang disebut permintaan terinduksi: jalan baru yang lebih lebar justru mendorong lebih banyak orang memakai kendaraan pribadi sehingga dalam beberapa tahun kemacetan kembali seperti semula.\n\nSebaliknya, kota yang berhasil mengurangi kemacetan umumnya berinvestasi pada transportasi umum yang andal dan terhubung. Warga mau beralih dari kendaraan pribadi bila angkutan umum tepat waktu, nyaman, dan mudah dijangkau dari rumah. Trotoar yang aman juga penting karena setiap perjalanan dengan angkutan umum selalu diawali dan diakhiri dengan berjalan kaki.\n\nMengubah kebiasaan bepergian tentu membutuhkan waktu. Akan tetapi, tanpa perubahan arah kebijakan, pembangunan jalan hanya akan memindahkan kemacetan dari satu titik ke titik lain."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Informasi yang sesuai dengan teks adalah ...",
+      "opsi": {
+        "A": "sekitar sepertiga bahan pangan bergantung pada penyerbukan hewan",
+        "B": "lebah hanya berguna untuk menghasilkan madu",
+        "C": "populasi lebah meningkat di berbagai negara",
+        "D": "pestisida meningkatkan jumlah lebah",
+        "E": "penyerbukan terjadi tanpa bantuan hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama, kalimat terakhir.",
+      "stimulus": "Lebah memiliki peran yang jauh lebih besar daripada sekadar menghasilkan madu. Saat mengisap nektar, lebah membawa serbuk sari dari satu bunga ke bunga lain sehingga terjadi penyerbukan. Sekitar sepertiga bahan pangan yang kita konsumsi, seperti buah-buahan dan sayuran, bergantung pada penyerbukan oleh hewan, terutama lebah.\n\nDalam beberapa dekade terakhir, populasi lebah di berbagai negara menurun. Penyebabnya beragam: hilangnya habitat, penggunaan pestisida tertentu, penyakit, dan perubahan iklim. Penurunan ini mengkhawatirkan karena dapat mengurangi hasil panen dan menaikkan harga pangan.\n\nUpaya sederhana dapat membantu, misalnya menanam tanaman berbunga di pekarangan dan mengurangi penggunaan pestisida. Beberapa petani bahkan memelihara koloni lebah di dekat kebun mereka dan mendapati hasil panen buahnya meningkat."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Kata \"habitat\" dalam teks bermakna ...",
+      "opsi": {
+        "A": "tempat hidup alami",
+        "B": "makanan",
+        "C": "sarang buatan",
+        "D": "musuh alami",
+        "E": "kebiasaan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Habitat = tempat tinggal khas makhluk hidup.",
+      "stimulus": "Lebah memiliki peran yang jauh lebih besar daripada sekadar menghasilkan madu. Saat mengisap nektar, lebah membawa serbuk sari dari satu bunga ke bunga lain sehingga terjadi penyerbukan. Sekitar sepertiga bahan pangan yang kita konsumsi, seperti buah-buahan dan sayuran, bergantung pada penyerbukan oleh hewan, terutama lebah.\n\nDalam beberapa dekade terakhir, populasi lebah di berbagai negara menurun. Penyebabnya beragam: hilangnya habitat, penggunaan pestisida tertentu, penyakit, dan perubahan iklim. Penurunan ini mengkhawatirkan karena dapat mengurangi hasil panen dan menaikkan harga pangan.\n\nUpaya sederhana dapat membantu, misalnya menanam tanaman berbunga di pekarangan dan mengurangi penggunaan pestisida. Beberapa petani bahkan memelihara koloni lebah di dekat kebun mereka dan mendapati hasil panen buahnya meningkat."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Mengapa penurunan populasi lebah dianggap mengkhawatirkan?",
+      "opsi": {
+        "A": "dapat mengurangi hasil panen dan menaikkan harga pangan",
+        "B": "madu menjadi lebih manis",
+        "C": "bunga tidak lagi berwarna",
+        "D": "petani tidak bisa memakai pestisida",
+        "E": "iklim menjadi lebih dingin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf kedua, kalimat terakhir.",
+      "stimulus": "Lebah memiliki peran yang jauh lebih besar daripada sekadar menghasilkan madu. Saat mengisap nektar, lebah membawa serbuk sari dari satu bunga ke bunga lain sehingga terjadi penyerbukan. Sekitar sepertiga bahan pangan yang kita konsumsi, seperti buah-buahan dan sayuran, bergantung pada penyerbukan oleh hewan, terutama lebah.\n\nDalam beberapa dekade terakhir, populasi lebah di berbagai negara menurun. Penyebabnya beragam: hilangnya habitat, penggunaan pestisida tertentu, penyakit, dan perubahan iklim. Penurunan ini mengkhawatirkan karena dapat mengurangi hasil panen dan menaikkan harga pangan.\n\nUpaya sederhana dapat membantu, misalnya menanam tanaman berbunga di pekarangan dan mengurangi penggunaan pestisida. Beberapa petani bahkan memelihara koloni lebah di dekat kebun mereka dan mendapati hasil panen buahnya meningkat."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pengalaman petani yang memelihara koloni lebah berfungsi sebagai ...",
+      "opsi": {
+        "A": "bukti bahwa lebah membantu meningkatkan hasil panen",
+        "B": "contoh penyebab penurunan lebah",
+        "C": "bantahan terhadap pentingnya lebah",
+        "D": "definisi penyerbukan",
+        "E": "alasan menggunakan pestisida"
+      },
+      "jawaban": "A",
+      "pembahasan": "Contoh itu mendukung peran lebah dalam penyerbukan.",
+      "stimulus": "Lebah memiliki peran yang jauh lebih besar daripada sekadar menghasilkan madu. Saat mengisap nektar, lebah membawa serbuk sari dari satu bunga ke bunga lain sehingga terjadi penyerbukan. Sekitar sepertiga bahan pangan yang kita konsumsi, seperti buah-buahan dan sayuran, bergantung pada penyerbukan oleh hewan, terutama lebah.\n\nDalam beberapa dekade terakhir, populasi lebah di berbagai negara menurun. Penyebabnya beragam: hilangnya habitat, penggunaan pestisida tertentu, penyakit, dan perubahan iklim. Penurunan ini mengkhawatirkan karena dapat mengurangi hasil panen dan menaikkan harga pangan.\n\nUpaya sederhana dapat membantu, misalnya menanam tanaman berbunga di pekarangan dan mengurangi penggunaan pestisida. Beberapa petani bahkan memelihara koloni lebah di dekat kebun mereka dan mendapati hasil panen buahnya meningkat."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pola pengembangan teks tersebut adalah ...",
+      "opsi": {
+        "A": "peran – masalah – upaya penyelesaian",
+        "B": "kronologis dari masa lalu ke masa kini",
+        "C": "perbandingan dua jenis hewan",
+        "D": "definisi – klasifikasi – contoh",
+        "E": "sebab tunggal – akibat tunggal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 1 peran lebah, paragraf 2 masalah, paragraf 3 upaya.",
+      "stimulus": "Lebah memiliki peran yang jauh lebih besar daripada sekadar menghasilkan madu. Saat mengisap nektar, lebah membawa serbuk sari dari satu bunga ke bunga lain sehingga terjadi penyerbukan. Sekitar sepertiga bahan pangan yang kita konsumsi, seperti buah-buahan dan sayuran, bergantung pada penyerbukan oleh hewan, terutama lebah.\n\nDalam beberapa dekade terakhir, populasi lebah di berbagai negara menurun. Penyebabnya beragam: hilangnya habitat, penggunaan pestisida tertentu, penyakit, dan perubahan iklim. Penurunan ini mengkhawatirkan karena dapat mengurangi hasil panen dan menaikkan harga pangan.\n\nUpaya sederhana dapat membantu, misalnya menanam tanaman berbunga di pekarangan dan mengurangi penggunaan pestisida. Beberapa petani bahkan memelihara koloni lebah di dekat kebun mereka dan mendapati hasil panen buahnya meningkat."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Perasaan Rani di awal cerita adalah ...",
+      "opsi": {
+        "A": "gugup",
+        "B": "marah",
+        "C": "sedih",
+        "D": "bangga",
+        "E": "bosan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tangan gemetar dan bicara terbata-bata menunjukkan gugup.",
+      "stimulus": "Rani berdiri di depan kelas dengan kertas di tangan yang sedikit gemetar. Ia sudah berlatih pidato itu puluhan kali di depan cermin, tetapi kini tiga puluh pasang mata menatapnya. Kalimat pertama keluar dengan terbata-bata. Beberapa teman menunduk, menahan tawa.\n\nRani menarik napas panjang. Ia teringat pesan gurunya: \"Bicaralah kepada satu orang, bukan kepada semua orang.\" Ia mencari wajah Sari, sahabatnya, yang tersenyum dari bangku belakang. Perlahan suaranya menjadi tenang. Ketika pidatonya selesai, kelas bertepuk tangan. Rani kembali ke tempat duduknya dengan pipi merah, tetapi kali ini bukan karena malu."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Kata \"terbata-bata\" dalam cerita bermakna ...",
+      "opsi": {
+        "A": "tersendat-sendat",
+        "B": "sangat lancar",
+        "C": "berteriak",
+        "D": "berbisik",
+        "E": "tergesa-gesa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Terbata-bata = tersendat-sendat, tidak lancar.",
+      "stimulus": "Rani berdiri di depan kelas dengan kertas di tangan yang sedikit gemetar. Ia sudah berlatih pidato itu puluhan kali di depan cermin, tetapi kini tiga puluh pasang mata menatapnya. Kalimat pertama keluar dengan terbata-bata. Beberapa teman menunduk, menahan tawa.\n\nRani menarik napas panjang. Ia teringat pesan gurunya: \"Bicaralah kepada satu orang, bukan kepada semua orang.\" Ia mencari wajah Sari, sahabatnya, yang tersenyum dari bangku belakang. Perlahan suaranya menjadi tenang. Ketika pidatonya selesai, kelas bertepuk tangan. Rani kembali ke tempat duduknya dengan pipi merah, tetapi kali ini bukan karena malu."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Hal yang membuat Rani menjadi tenang adalah ...",
+      "opsi": {
+        "A": "menerapkan pesan gurunya dengan berbicara seolah kepada satu orang",
+        "B": "teman-temannya berhenti menatap",
+        "C": "ia membaca kertas lebih cepat",
+        "D": "gurunya menggantikannya",
+        "E": "ia pindah ke bangku belakang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ia mengingat pesan guru dan mencari wajah Sari.",
+      "stimulus": "Rani berdiri di depan kelas dengan kertas di tangan yang sedikit gemetar. Ia sudah berlatih pidato itu puluhan kali di depan cermin, tetapi kini tiga puluh pasang mata menatapnya. Kalimat pertama keluar dengan terbata-bata. Beberapa teman menunduk, menahan tawa.\n\nRani menarik napas panjang. Ia teringat pesan gurunya: \"Bicaralah kepada satu orang, bukan kepada semua orang.\" Ia mencari wajah Sari, sahabatnya, yang tersenyum dari bangku belakang. Perlahan suaranya menjadi tenang. Ketika pidatonya selesai, kelas bertepuk tangan. Rani kembali ke tempat duduknya dengan pipi merah, tetapi kali ini bukan karena malu."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Makna kalimat \"pipi merah, tetapi kali ini bukan karena malu\" adalah ...",
+      "opsi": {
+        "A": "Rani merasa senang dan bangga",
+        "B": "Rani sedang sakit",
+        "C": "Rani marah kepada teman-temannya",
+        "D": "Rani masih malu",
+        "E": "Rani kepanasan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pipi merah karena rasa senang/bangga setelah berhasil.",
+      "stimulus": "Rani berdiri di depan kelas dengan kertas di tangan yang sedikit gemetar. Ia sudah berlatih pidato itu puluhan kali di depan cermin, tetapi kini tiga puluh pasang mata menatapnya. Kalimat pertama keluar dengan terbata-bata. Beberapa teman menunduk, menahan tawa.\n\nRani menarik napas panjang. Ia teringat pesan gurunya: \"Bicaralah kepada satu orang, bukan kepada semua orang.\" Ia mencari wajah Sari, sahabatnya, yang tersenyum dari bangku belakang. Perlahan suaranya menjadi tenang. Ketika pidatonya selesai, kelas bertepuk tangan. Rani kembali ke tempat duduknya dengan pipi merah, tetapi kali ini bukan karena malu."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Amanat yang paling sesuai dengan cerita adalah ...",
+      "opsi": {
+        "A": "kegugupan dapat diatasi dengan strategi yang tepat dan dukungan orang terdekat",
+        "B": "jangan pernah berpidato di depan kelas",
+        "C": "teman yang menertawakan harus dihukum",
+        "D": "berlatih di depan cermin tidak bermanfaat",
+        "E": "pidato harus dihafal kata per kata"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rani berhasil berkat pesan guru dan senyum sahabatnya.",
+      "stimulus": "Rani berdiri di depan kelas dengan kertas di tangan yang sedikit gemetar. Ia sudah berlatih pidato itu puluhan kali di depan cermin, tetapi kini tiga puluh pasang mata menatapnya. Kalimat pertama keluar dengan terbata-bata. Beberapa teman menunduk, menahan tawa.\n\nRani menarik napas panjang. Ia teringat pesan gurunya: \"Bicaralah kepada satu orang, bukan kepada semua orang.\" Ia mencari wajah Sari, sahabatnya, yang tersenyum dari bangku belakang. Perlahan suaranya menjadi tenang. Ketika pidatonya selesai, kelas bertepuk tangan. Rani kembali ke tempat duduknya dengan pipi merah, tetapi kali ini bukan karena malu."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Gagasan utama teks tersebut adalah ...",
+      "opsi": {
+        "A": "multitasking untuk tugas yang membutuhkan konsentrasi justru kurang efektif",
+        "B": "otak mampu mengerjakan dua tugas sekaligus tanpa kesulitan",
+        "C": "berjalan sambil mengobrol berbahaya",
+        "D": "menulis laporan tidak membutuhkan konsentrasi",
+        "E": "penelitian psikologi selalu bertentangan dengan pendapat umum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks membantah anggapan bahwa multitasking mempercepat pekerjaan.",
+      "stimulus": "Banyak orang mengira bahwa multitasking, yaitu mengerjakan beberapa tugas sekaligus, membuat pekerjaan lebih cepat selesai. Penelitian psikologi menunjukkan hal sebaliknya. Otak sebenarnya tidak mengerjakan dua tugas yang membutuhkan perhatian secara bersamaan, melainkan berpindah dengan cepat dari satu tugas ke tugas lain. Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.\n\nPengecualian berlaku untuk kegiatan yang sudah otomatis, seperti berjalan sambil mengobrol. Namun, untuk tugas yang membutuhkan konsentrasi, seperti belajar atau menulis laporan, mengerjakan satu tugas dalam satu waktu terbukti lebih efektif."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Menurut teks, yang sebenarnya terjadi di otak saat multitasking adalah ...",
+      "opsi": {
+        "A": "otak berpindah dengan cepat dari satu tugas ke tugas lain",
+        "B": "otak mengerjakan semua tugas bersamaan",
+        "C": "otak berhenti bekerja",
+        "D": "otak memilih tugas termudah saja",
+        "E": "otak menghapus tugas lama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama, kalimat ketiga.",
+      "stimulus": "Banyak orang mengira bahwa multitasking, yaitu mengerjakan beberapa tugas sekaligus, membuat pekerjaan lebih cepat selesai. Penelitian psikologi menunjukkan hal sebaliknya. Otak sebenarnya tidak mengerjakan dua tugas yang membutuhkan perhatian secara bersamaan, melainkan berpindah dengan cepat dari satu tugas ke tugas lain. Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.\n\nPengecualian berlaku untuk kegiatan yang sudah otomatis, seperti berjalan sambil mengobrol. Namun, untuk tugas yang membutuhkan konsentrasi, seperti belajar atau menulis laporan, mengerjakan satu tugas dalam satu waktu terbukti lebih efektif."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Contoh \"berjalan sambil mengobrol\" digunakan penulis untuk ...",
+      "opsi": {
+        "A": "menunjukkan pengecualian pada kegiatan yang sudah otomatis",
+        "B": "membuktikan bahwa multitasking selalu buruk",
+        "C": "menunjukkan kegiatan yang memerlukan konsentrasi",
+        "D": "menjelaskan penyebab kesalahan",
+        "E": "menolak hasil penelitian"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat pertama paragraf kedua menyebutnya pengecualian.",
+      "stimulus": "Banyak orang mengira bahwa multitasking, yaitu mengerjakan beberapa tugas sekaligus, membuat pekerjaan lebih cepat selesai. Penelitian psikologi menunjukkan hal sebaliknya. Otak sebenarnya tidak mengerjakan dua tugas yang membutuhkan perhatian secara bersamaan, melainkan berpindah dengan cepat dari satu tugas ke tugas lain. Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.\n\nPengecualian berlaku untuk kegiatan yang sudah otomatis, seperti berjalan sambil mengobrol. Namun, untuk tugas yang membutuhkan konsentrasi, seperti belajar atau menulis laporan, mengerjakan satu tugas dalam satu waktu terbukti lebih efektif."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Saran yang paling sesuai dengan isi teks bagi pelajar adalah ...",
+      "opsi": {
+        "A": "menyelesaikan satu tugas belajar sebelum beralih ke tugas lain",
+        "B": "belajar sambil menonton film agar cepat selesai",
+        "C": "mengerjakan semua PR bersamaan",
+        "D": "belajar hanya saat berjalan",
+        "E": "menghindari menulis laporan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Untuk tugas yang butuh konsentrasi, satu tugas dalam satu waktu lebih efektif.",
+      "stimulus": "Banyak orang mengira bahwa multitasking, yaitu mengerjakan beberapa tugas sekaligus, membuat pekerjaan lebih cepat selesai. Penelitian psikologi menunjukkan hal sebaliknya. Otak sebenarnya tidak mengerjakan dua tugas yang membutuhkan perhatian secara bersamaan, melainkan berpindah dengan cepat dari satu tugas ke tugas lain. Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.\n\nPengecualian berlaku untuk kegiatan yang sudah otomatis, seperti berjalan sambil mengobrol. Namun, untuk tugas yang membutuhkan konsentrasi, seperti belajar atau menulis laporan, mengerjakan satu tugas dalam satu waktu terbukti lebih efektif."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang dapat disimpulkan dari teks adalah ...",
+      "opsi": {
+        "A": "makin sering berpindah tugas, makin besar peluang terjadi kesalahan",
+        "B": "kegiatan otomatis tidak dapat dilakukan bersamaan",
+        "C": "semua orang mampu multitasking dengan baik",
+        "D": "otak tidak memerlukan waktu untuk berpindah tugas",
+        "E": "menulis laporan adalah kegiatan otomatis"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.",
+      "stimulus": "Banyak orang mengira bahwa multitasking, yaitu mengerjakan beberapa tugas sekaligus, membuat pekerjaan lebih cepat selesai. Penelitian psikologi menunjukkan hal sebaliknya. Otak sebenarnya tidak mengerjakan dua tugas yang membutuhkan perhatian secara bersamaan, melainkan berpindah dengan cepat dari satu tugas ke tugas lain. Setiap perpindahan memakan waktu dan meningkatkan kemungkinan kesalahan.\n\nPengecualian berlaku untuk kegiatan yang sudah otomatis, seperti berjalan sambil mengobrol. Namun, untuk tugas yang membutuhkan konsentrasi, seperti belajar atau menulis laporan, mengerjakan satu tugas dalam satu waktu terbukti lebih efektif."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Hari dengan jumlah pengunjung total paling sedikit adalah ...",
+      "opsi": {
+        "A": "Jumat",
+        "B": "Senin",
+        "C": "Selasa",
+        "D": "Rabu",
+        "E": "Kamis"
+      },
+      "jawaban": "A",
+      "pembahasan": "Total: Senin 72, Selasa 77, Rabu 83, Kamis 83, Jumat 47. Paling sedikit Jumat.",
+      "stimulus": "Tabel: Jumlah pengunjung perpustakaan sekolah per hari dalam satu minggu (data rekaan untuk latihan)\n| Hari | Kelas X | Kelas XI | Kelas XII |\n| Senin | 24 | 18 | 30 |\n| Selasa | 20 | 22 | 35 |\n| Rabu | 28 | 15 | 40 |\n| Kamis | 18 | 20 | 45 |\n| Jumat | 10 | 12 | 25 |\n\nPengelola perpustakaan berencana menambah jam buka pada hari dengan jumlah pengunjung terbanyak. Pengelola juga menduga bahwa kelas XII sering berkunjung karena sedang mempersiapkan ujian akhir."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Rata-rata pengunjung kelas XII per hari adalah ...",
+      "opsi": {
+        "A": "35",
+        "B": "30",
+        "C": "40",
+        "D": "175",
+        "E": "33"
+      },
+      "jawaban": "A",
+      "pembahasan": "(30 + 35 + 40 + 45 + 25) : 5 = 175 : 5 = 35.",
+      "stimulus": "Tabel: Jumlah pengunjung perpustakaan sekolah per hari dalam satu minggu (data rekaan untuk latihan)\n| Hari | Kelas X | Kelas XI | Kelas XII |\n| Senin | 24 | 18 | 30 |\n| Selasa | 20 | 22 | 35 |\n| Rabu | 28 | 15 | 40 |\n| Kamis | 18 | 20 | 45 |\n| Jumat | 10 | 12 | 25 |\n\nPengelola perpustakaan berencana menambah jam buka pada hari dengan jumlah pengunjung terbanyak. Pengelola juga menduga bahwa kelas XII sering berkunjung karena sedang mempersiapkan ujian akhir."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Pernyataan yang sesuai dengan data adalah ...",
+      "opsi": {
+        "A": "pengunjung kelas XII lebih banyak daripada kelas X setiap hari",
+        "B": "kelas XI selalu paling sedikit setiap hari",
+        "C": "jumlah pengunjung kelas X naik setiap hari",
+        "D": "pengunjung hari Jumat paling banyak",
+        "E": "kelas X paling banyak berkunjung pada hari Senin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap hari kelas XII > kelas X (30 > 24, 35 > 20, 40 > 28, 45 > 18, 25 > 10).",
+      "stimulus": "Tabel: Jumlah pengunjung perpustakaan sekolah per hari dalam satu minggu (data rekaan untuk latihan)\n| Hari | Kelas X | Kelas XI | Kelas XII |\n| Senin | 24 | 18 | 30 |\n| Selasa | 20 | 22 | 35 |\n| Rabu | 28 | 15 | 40 |\n| Kamis | 18 | 20 | 45 |\n| Jumat | 10 | 12 | 25 |\n\nPengelola perpustakaan berencana menambah jam buka pada hari dengan jumlah pengunjung terbanyak. Pengelola juga menduga bahwa kelas XII sering berkunjung karena sedang mempersiapkan ujian akhir."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Data yang paling mendukung dugaan pengelola tentang kelas XII adalah ...",
+      "opsi": {
+        "A": "kelas XII menjadi pengunjung terbanyak pada setiap hari",
+        "B": "kelas X paling banyak berkunjung pada hari Rabu",
+        "C": "pengunjung hari Jumat paling sedikit",
+        "D": "kelas XI berkunjung 22 kali pada hari Selasa",
+        "E": "jumlah pengunjung kelas X dan XI hampir sama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dugaan bahwa kelas XII sering berkunjung didukung oleh jumlah kunjungannya yang selalu tertinggi (meskipun alasan \"persiapan ujian\" belum dibuktikan tabel).",
+      "stimulus": "Tabel: Jumlah pengunjung perpustakaan sekolah per hari dalam satu minggu (data rekaan untuk latihan)\n| Hari | Kelas X | Kelas XI | Kelas XII |\n| Senin | 24 | 18 | 30 |\n| Selasa | 20 | 22 | 35 |\n| Rabu | 28 | 15 | 40 |\n| Kamis | 18 | 20 | 45 |\n| Jumat | 10 | 12 | 25 |\n\nPengelola perpustakaan berencana menambah jam buka pada hari dengan jumlah pengunjung terbanyak. Pengelola juga menduga bahwa kelas XII sering berkunjung karena sedang mempersiapkan ujian akhir."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang TIDAK dapat dibuktikan oleh tabel adalah ...",
+      "opsi": {
+        "A": "kelas XII berkunjung karena mempersiapkan ujian akhir",
+        "B": "kelas XII berkunjung paling banyak pada hari Kamis",
+        "C": "kunjungan hari Jumat paling sedikit",
+        "D": "kelas X berkunjung 100 kali dalam seminggu",
+        "E": "kelas XI paling sedikit pada hari Rabu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tabel hanya menunjukkan jumlah, bukan alasan berkunjung.",
+      "stimulus": "Tabel: Jumlah pengunjung perpustakaan sekolah per hari dalam satu minggu (data rekaan untuk latihan)\n| Hari | Kelas X | Kelas XI | Kelas XII |\n| Senin | 24 | 18 | 30 |\n| Selasa | 20 | 22 | 35 |\n| Rabu | 28 | 15 | 40 |\n| Kamis | 18 | 20 | 45 |\n| Jumat | 10 | 12 | 25 |\n\nPengelola perpustakaan berencana menambah jam buka pada hari dengan jumlah pengunjung terbanyak. Pengelola juga menduga bahwa kelas XII sering berkunjung karena sedang mempersiapkan ujian akhir."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Gagasan utama teks tersebut adalah ...",
+      "opsi": {
+        "A": "merantau dalam tradisi Minangkabau membentuk kemandirian sekaligus memperkuat ikatan dengan kampung",
+        "B": "perantau Minangkabau melupakan kampung halamannya",
+        "C": "pepatah Minangkabau sulit dipahami",
+        "D": "hanya anak perempuan yang merantau",
+        "E": "masjid dibangun oleh pemerintah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 1 membahas merantau sebagai pendewasaan; paragraf 2 ikatan dengan kampung.",
+      "stimulus": "Dalam tradisi Minangkabau, merantau dipandang sebagai bagian penting dari proses pendewasaan. Anak laki-laki didorong meninggalkan kampung untuk mencari ilmu dan pengalaman. Pepatah \"karatau madang di hulu, babuah babungo balun\" menggambarkan bahwa merantau dilakukan karena di kampung belum ada yang dapat dikerjakan.\n\nMerantau tidak berarti memutus hubungan. Para perantau tetap mengirim bantuan untuk pembangunan kampung, seperti masjid, sekolah, dan jalan. Dengan cara ini, tradisi merantau tidak hanya membentuk kemandirian pribadi, tetapi juga memperkuat ikatan sosial antara perantau dan kampung halamannya."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Menurut teks, tujuan anak laki-laki merantau adalah ...",
+      "opsi": {
+        "A": "mencari ilmu dan pengalaman",
+        "B": "menghindari kewajiban adat",
+        "C": "berlibur",
+        "D": "mencari pasangan hidup",
+        "E": "memutus hubungan keluarga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama, kalimat kedua.",
+      "stimulus": "Dalam tradisi Minangkabau, merantau dipandang sebagai bagian penting dari proses pendewasaan. Anak laki-laki didorong meninggalkan kampung untuk mencari ilmu dan pengalaman. Pepatah \"karatau madang di hulu, babuah babungo balun\" menggambarkan bahwa merantau dilakukan karena di kampung belum ada yang dapat dikerjakan.\n\nMerantau tidak berarti memutus hubungan. Para perantau tetap mengirim bantuan untuk pembangunan kampung, seperti masjid, sekolah, dan jalan. Dengan cara ini, tradisi merantau tidak hanya membentuk kemandirian pribadi, tetapi juga memperkuat ikatan sosial antara perantau dan kampung halamannya."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Pepatah dalam teks digunakan penulis untuk ...",
+      "opsi": {
+        "A": "menjelaskan alasan merantau menurut pandangan tradisional",
+        "B": "menunjukkan cara bertani",
+        "C": "mengkritik perantau",
+        "D": "menjelaskan arti masjid",
+        "E": "menggambarkan keindahan kampung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pepatah itu menggambarkan bahwa merantau dilakukan karena belum ada yang dapat dikerjakan di kampung.",
+      "stimulus": "Dalam tradisi Minangkabau, merantau dipandang sebagai bagian penting dari proses pendewasaan. Anak laki-laki didorong meninggalkan kampung untuk mencari ilmu dan pengalaman. Pepatah \"karatau madang di hulu, babuah babungo balun\" menggambarkan bahwa merantau dilakukan karena di kampung belum ada yang dapat dikerjakan.\n\nMerantau tidak berarti memutus hubungan. Para perantau tetap mengirim bantuan untuk pembangunan kampung, seperti masjid, sekolah, dan jalan. Dengan cara ini, tradisi merantau tidak hanya membentuk kemandirian pribadi, tetapi juga memperkuat ikatan sosial antara perantau dan kampung halamannya."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Bukti bahwa merantau tidak memutus hubungan dengan kampung adalah ...",
+      "opsi": {
+        "A": "perantau mengirim bantuan untuk pembangunan masjid, sekolah, dan jalan",
+        "B": "perantau tinggal di kota besar",
+        "C": "anak laki-laki didorong meninggalkan kampung",
+        "D": "merantau dianggap proses pendewasaan",
+        "E": "pepatah tentang pohon madang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf kedua.",
+      "stimulus": "Dalam tradisi Minangkabau, merantau dipandang sebagai bagian penting dari proses pendewasaan. Anak laki-laki didorong meninggalkan kampung untuk mencari ilmu dan pengalaman. Pepatah \"karatau madang di hulu, babuah babungo balun\" menggambarkan bahwa merantau dilakukan karena di kampung belum ada yang dapat dikerjakan.\n\nMerantau tidak berarti memutus hubungan. Para perantau tetap mengirim bantuan untuk pembangunan kampung, seperti masjid, sekolah, dan jalan. Dengan cara ini, tradisi merantau tidak hanya membentuk kemandirian pribadi, tetapi juga memperkuat ikatan sosial antara perantau dan kampung halamannya."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "tradisi merantau memiliki manfaat bagi individu dan masyarakat kampung",
+        "B": "merantau merugikan pembangunan kampung",
+        "C": "merantau hanya bermanfaat bagi perantau",
+        "D": "tradisi merantau sudah ditinggalkan",
+        "E": "setiap perantau pasti kaya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat terakhir: membentuk kemandirian pribadi dan memperkuat ikatan sosial.",
+      "stimulus": "Dalam tradisi Minangkabau, merantau dipandang sebagai bagian penting dari proses pendewasaan. Anak laki-laki didorong meninggalkan kampung untuk mencari ilmu dan pengalaman. Pepatah \"karatau madang di hulu, babuah babungo balun\" menggambarkan bahwa merantau dilakukan karena di kampung belum ada yang dapat dikerjakan.\n\nMerantau tidak berarti memutus hubungan. Para perantau tetap mengirim bantuan untuk pembangunan kampung, seperti masjid, sekolah, dan jalan. Dengan cara ini, tradisi merantau tidak hanya membentuk kemandirian pribadi, tetapi juga memperkuat ikatan sosial antara perantau dan kampung halamannya."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the passage mainly about?",
+      "opsi": {
+        "A": "facts about Komodo dragons and the threats they face",
+        "B": "the history of Indonesian islands",
+        "C": "how to hunt with venom",
+        "D": "tourism in eastern Indonesia",
+        "E": "why lizards are fast"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage covers size, venom, and conservation.",
+      "stimulus": "The Komodo dragon, found only on a few islands in eastern Indonesia, is the largest living lizard in the world. Adults can grow up to three meters long and weigh more than 70 kilograms. Despite their size, Komodo dragons are surprisingly fast over short distances.\n\nFor many years, scientists believed that bacteria in the dragon's mouth caused the deaths of its prey. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting and lowers blood pressure, causing the prey to weaken quickly.\n\nToday, Komodo dragons are listed as endangered. Rising sea levels may shrink their habitat in the coming decades. Conservation efforts focus on protecting their island homes and on limiting the impact of tourism."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "According to the passage, how does Komodo venom affect prey?",
+      "opsi": {
+        "A": "it stops blood from clotting and lowers blood pressure",
+        "B": "it causes infection through bacteria",
+        "C": "it makes prey run faster",
+        "D": "it paralyzes prey instantly",
+        "E": "it increases blood pressure"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "The Komodo dragon, found only on a few islands in eastern Indonesia, is the largest living lizard in the world. Adults can grow up to three meters long and weigh more than 70 kilograms. Despite their size, Komodo dragons are surprisingly fast over short distances.\n\nFor many years, scientists believed that bacteria in the dragon's mouth caused the deaths of its prey. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting and lowers blood pressure, causing the prey to weaken quickly.\n\nToday, Komodo dragons are listed as endangered. Rising sea levels may shrink their habitat in the coming decades. Conservation efforts focus on protecting their island homes and on limiting the impact of tourism."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"prey\" in paragraph 2 refers to ...",
+      "opsi": {
+        "A": "animals that are hunted",
+        "B": "scientists",
+        "C": "tourists",
+        "D": "bacteria",
+        "E": "islands"
+      },
+      "jawaban": "A",
+      "pembahasan": "Prey = animals hunted by a predator.",
+      "stimulus": "The Komodo dragon, found only on a few islands in eastern Indonesia, is the largest living lizard in the world. Adults can grow up to three meters long and weigh more than 70 kilograms. Despite their size, Komodo dragons are surprisingly fast over short distances.\n\nFor many years, scientists believed that bacteria in the dragon's mouth caused the deaths of its prey. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting and lowers blood pressure, causing the prey to weaken quickly.\n\nToday, Komodo dragons are listed as endangered. Rising sea levels may shrink their habitat in the coming decades. Conservation efforts focus on protecting their island homes and on limiting the impact of tourism."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "What did earlier scientists believe about Komodo dragons?",
+      "opsi": {
+        "A": "bacteria in their mouths killed their prey",
+        "B": "they had venom in their tails",
+        "C": "they were the smallest lizards",
+        "D": "they could not run",
+        "E": "they lived on many continents"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2, sentence 1.",
+      "stimulus": "The Komodo dragon, found only on a few islands in eastern Indonesia, is the largest living lizard in the world. Adults can grow up to three meters long and weigh more than 70 kilograms. Despite their size, Komodo dragons are surprisingly fast over short distances.\n\nFor many years, scientists believed that bacteria in the dragon's mouth caused the deaths of its prey. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting and lowers blood pressure, causing the prey to weaken quickly.\n\nToday, Komodo dragons are listed as endangered. Rising sea levels may shrink their habitat in the coming decades. Conservation efforts focus on protecting their island homes and on limiting the impact of tourism."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "It can be inferred from the last paragraph that ...",
+      "opsi": {
+        "A": "climate change may threaten Komodo dragons",
+        "B": "tourism has no effect on Komodo dragons",
+        "C": "Komodo dragons are no longer endangered",
+        "D": "sea levels are falling",
+        "E": "Komodo dragons will move to other countries"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rising sea levels (a climate-change effect) may shrink their habitat.",
+      "stimulus": "The Komodo dragon, found only on a few islands in eastern Indonesia, is the largest living lizard in the world. Adults can grow up to three meters long and weigh more than 70 kilograms. Despite their size, Komodo dragons are surprisingly fast over short distances.\n\nFor many years, scientists believed that bacteria in the dragon's mouth caused the deaths of its prey. More recent research, however, found that Komodo dragons have venom glands in their lower jaw. The venom prevents blood from clotting and lowers blood pressure, causing the prey to weaken quickly.\n\nToday, Komodo dragons are listed as endangered. Rising sea levels may shrink their habitat in the coming decades. Conservation efforts focus on protecting their island homes and on limiting the impact of tourism."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is a repair café?",
+      "opsi": {
+        "A": "a community event where volunteers help fix broken items for free",
+        "B": "a shop that sells new appliances",
+        "C": "a factory that makes spare parts",
+        "D": "a café that serves food to repair workers",
+        "E": "a government office"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1, sentence 1.",
+      "stimulus": "Many cities around the world now host \"repair cafés,\" community events where volunteers help people fix broken items for free. Visitors bring toasters, bicycles, clothes, and even laptops. Instead of throwing these items away, they learn how to repair them with the help of skilled volunteers.\n\nThe movement began in the Netherlands in 2009 and has since spread to thousands of locations. Supporters say repair cafés reduce waste and save money. They also bring neighbors together, as people chat while waiting for their items to be fixed.\n\nCritics point out that many modern products are designed to be difficult to repair, with glued parts and special screws. For this reason, some governments are considering \"right to repair\" laws that would require manufacturers to make spare parts and repair manuals available."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "Where did the repair café movement begin?",
+      "opsi": {
+        "A": "in the Netherlands",
+        "B": "in the United States",
+        "C": "in Indonesia",
+        "D": "in Japan",
+        "E": "in Germany"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "Many cities around the world now host \"repair cafés,\" community events where volunteers help people fix broken items for free. Visitors bring toasters, bicycles, clothes, and even laptops. Instead of throwing these items away, they learn how to repair them with the help of skilled volunteers.\n\nThe movement began in the Netherlands in 2009 and has since spread to thousands of locations. Supporters say repair cafés reduce waste and save money. They also bring neighbors together, as people chat while waiting for their items to be fixed.\n\nCritics point out that many modern products are designed to be difficult to repair, with glued parts and special screws. For this reason, some governments are considering \"right to repair\" laws that would require manufacturers to make spare parts and repair manuals available."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"skilled\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "expert",
+        "B": "paid",
+        "C": "young",
+        "D": "tired",
+        "E": "friendly"
+      },
+      "jawaban": "A",
+      "pembahasan": "Skilled = having expertise.",
+      "stimulus": "Many cities around the world now host \"repair cafés,\" community events where volunteers help people fix broken items for free. Visitors bring toasters, bicycles, clothes, and even laptops. Instead of throwing these items away, they learn how to repair them with the help of skilled volunteers.\n\nThe movement began in the Netherlands in 2009 and has since spread to thousands of locations. Supporters say repair cafés reduce waste and save money. They also bring neighbors together, as people chat while waiting for their items to be fixed.\n\nCritics point out that many modern products are designed to be difficult to repair, with glued parts and special screws. For this reason, some governments are considering \"right to repair\" laws that would require manufacturers to make spare parts and repair manuals available."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "Why do some critics say repairing is difficult?",
+      "opsi": {
+        "A": "many products are designed with glued parts and special screws",
+        "B": "volunteers are not available",
+        "C": "repair cafés are too expensive",
+        "D": "people prefer new items",
+        "E": "laws ban repairing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 3, sentence 1.",
+      "stimulus": "Many cities around the world now host \"repair cafés,\" community events where volunteers help people fix broken items for free. Visitors bring toasters, bicycles, clothes, and even laptops. Instead of throwing these items away, they learn how to repair them with the help of skilled volunteers.\n\nThe movement began in the Netherlands in 2009 and has since spread to thousands of locations. Supporters say repair cafés reduce waste and save money. They also bring neighbors together, as people chat while waiting for their items to be fixed.\n\nCritics point out that many modern products are designed to be difficult to repair, with glued parts and special screws. For this reason, some governments are considering \"right to repair\" laws that would require manufacturers to make spare parts and repair manuals available."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "What would \"right to repair\" laws require?",
+      "opsi": {
+        "A": "manufacturers to provide spare parts and repair manuals",
+        "B": "consumers to repair their own items",
+        "C": "repair cafés to charge fees",
+        "D": "factories to stop production",
+        "E": "volunteers to get licenses"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 3, last sentence.",
+      "stimulus": "Many cities around the world now host \"repair cafés,\" community events where volunteers help people fix broken items for free. Visitors bring toasters, bicycles, clothes, and even laptops. Instead of throwing these items away, they learn how to repair them with the help of skilled volunteers.\n\nThe movement began in the Netherlands in 2009 and has since spread to thousands of locations. Supporters say repair cafés reduce waste and save money. They also bring neighbors together, as people chat while waiting for their items to be fixed.\n\nCritics point out that many modern products are designed to be difficult to repair, with glued parts and special screws. For this reason, some governments are considering \"right to repair\" laws that would require manufacturers to make spare parts and repair manuals available."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the purpose of the text?",
+      "opsi": {
+        "A": "to inform students about a science fair",
+        "B": "to report the winners of a competition",
+        "C": "to teach chemistry",
+        "D": "to sell laboratory equipment",
+        "E": "to invite parents to a meeting"
+      },
+      "jawaban": "A",
+      "pembahasan": "It is an announcement inviting students to join.",
+      "stimulus": "ANNOUNCEMENT\nSchool Science Fair 2027\n\nAll tenth- and eleventh-grade students are invited to join the annual Science Fair on Saturday, 13 March 2027, in the school hall. Projects may be done individually or in teams of up to three students.\n\nRegistration closes on 20 February. Each team must submit a one-page proposal describing the research question, method, and materials. Projects using dangerous chemicals or live animals will not be accepted.\n\nThe three best projects will represent the school at the provincial competition in May. For more information, contact Mr. Hendra in the science laboratory."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "Who can participate in the Science Fair?",
+      "opsi": {
+        "A": "tenth- and eleventh-grade students",
+        "B": "all students including twelfth grade",
+        "C": "teachers only",
+        "D": "students from other schools",
+        "E": "only individual students"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "ANNOUNCEMENT\nSchool Science Fair 2027\n\nAll tenth- and eleventh-grade students are invited to join the annual Science Fair on Saturday, 13 March 2027, in the school hall. Projects may be done individually or in teams of up to three students.\n\nRegistration closes on 20 February. Each team must submit a one-page proposal describing the research question, method, and materials. Projects using dangerous chemicals or live animals will not be accepted.\n\nThe three best projects will represent the school at the provincial competition in May. For more information, contact Mr. Hendra in the science laboratory."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "What must each team submit before the deadline?",
+      "opsi": {
+        "A": "a one-page proposal",
+        "B": "a finished project",
+        "C": "a registration fee",
+        "D": "a list of chemicals",
+        "E": "a video presentation"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "ANNOUNCEMENT\nSchool Science Fair 2027\n\nAll tenth- and eleventh-grade students are invited to join the annual Science Fair on Saturday, 13 March 2027, in the school hall. Projects may be done individually or in teams of up to three students.\n\nRegistration closes on 20 February. Each team must submit a one-page proposal describing the research question, method, and materials. Projects using dangerous chemicals or live animals will not be accepted.\n\nThe three best projects will represent the school at the provincial competition in May. For more information, contact Mr. Hendra in the science laboratory."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "Which project would NOT be accepted?",
+      "opsi": {
+        "A": "a project testing the reaction of live fish to noise",
+        "B": "a project on solar-powered fans",
+        "C": "a project measuring plant growth under different lights",
+        "D": "a project on water filters made from sand",
+        "E": "a project on paper bridges"
+      },
+      "jawaban": "A",
+      "pembahasan": "Projects using live animals are not accepted.",
+      "stimulus": "ANNOUNCEMENT\nSchool Science Fair 2027\n\nAll tenth- and eleventh-grade students are invited to join the annual Science Fair on Saturday, 13 March 2027, in the school hall. Projects may be done individually or in teams of up to three students.\n\nRegistration closes on 20 February. Each team must submit a one-page proposal describing the research question, method, and materials. Projects using dangerous chemicals or live animals will not be accepted.\n\nThe three best projects will represent the school at the provincial competition in May. For more information, contact Mr. Hendra in the science laboratory."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that the best projects ...",
+      "opsi": {
+        "A": "will compete again at a higher level",
+        "B": "will receive money from Mr. Hendra",
+        "C": "must be done by teams of three",
+        "D": "will be displayed in May at school",
+        "E": "were chosen before registration"
+      },
+      "jawaban": "A",
+      "pembahasan": "They will represent the school at the provincial competition.",
+      "stimulus": "ANNOUNCEMENT\nSchool Science Fair 2027\n\nAll tenth- and eleventh-grade students are invited to join the annual Science Fair on Saturday, 13 March 2027, in the school hall. Projects may be done individually or in teams of up to three students.\n\nRegistration closes on 20 February. Each team must submit a one-page proposal describing the research question, method, and materials. Projects using dangerous chemicals or live animals will not be accepted.\n\nThe three best projects will represent the school at the provincial competition in May. For more information, contact Mr. Hendra in the science laboratory."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the main idea of the passage?",
+      "opsi": {
+        "A": "later school start times may benefit teenagers despite some challenges",
+        "B": "teenagers sleep too much",
+        "C": "schools should close earlier",
+        "D": "car accidents are caused by parents",
+        "E": "puberty has no effect on sleep"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage presents reasons, benefits, and challenges of later start times.",
+      "stimulus": "Sleep researchers have found that teenagers' biological clocks shift during puberty, making them naturally inclined to fall asleep and wake up later. However, most schools start early in the morning. As a result, many teenagers are chronically sleep-deprived.\n\nSeveral school districts in other countries have experimented with later start times. Studies of these districts reported that students slept longer, attended class more regularly, and in some cases achieved better grades. Car accidents involving teenage drivers also decreased.\n\nLater start times are not without challenges. They can affect parents' work schedules, school bus routes, and after-school activities. Still, many health organizations now recommend that secondary schools start no earlier than 8:30 a.m."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "Why are many teenagers sleep-deprived, according to the passage?",
+      "opsi": {
+        "A": "their biological clocks shift later but school starts early",
+        "B": "they use phones all night",
+        "C": "they have too much homework",
+        "D": "they take long naps",
+        "E": "they drive at night"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "Sleep researchers have found that teenagers' biological clocks shift during puberty, making them naturally inclined to fall asleep and wake up later. However, most schools start early in the morning. As a result, many teenagers are chronically sleep-deprived.\n\nSeveral school districts in other countries have experimented with later start times. Studies of these districts reported that students slept longer, attended class more regularly, and in some cases achieved better grades. Car accidents involving teenage drivers also decreased.\n\nLater start times are not without challenges. They can affect parents' work schedules, school bus routes, and after-school activities. Still, many health organizations now recommend that secondary schools start no earlier than 8:30 a.m."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"chronically\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "continually",
+        "B": "rarely",
+        "C": "suddenly",
+        "D": "slightly",
+        "E": "happily"
+      },
+      "jawaban": "A",
+      "pembahasan": "Chronically = persistently, over a long time.",
+      "stimulus": "Sleep researchers have found that teenagers' biological clocks shift during puberty, making them naturally inclined to fall asleep and wake up later. However, most schools start early in the morning. As a result, many teenagers are chronically sleep-deprived.\n\nSeveral school districts in other countries have experimented with later start times. Studies of these districts reported that students slept longer, attended class more regularly, and in some cases achieved better grades. Car accidents involving teenage drivers also decreased.\n\nLater start times are not without challenges. They can affect parents' work schedules, school bus routes, and after-school activities. Still, many health organizations now recommend that secondary schools start no earlier than 8:30 a.m."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "Which benefit of later start times is NOT mentioned?",
+      "opsi": {
+        "A": "students ate healthier breakfasts",
+        "B": "students slept longer",
+        "C": "attendance improved",
+        "D": "car accidents decreased",
+        "E": "some grades improved"
+      },
+      "jawaban": "A",
+      "pembahasan": "Breakfast is not mentioned.",
+      "stimulus": "Sleep researchers have found that teenagers' biological clocks shift during puberty, making them naturally inclined to fall asleep and wake up later. However, most schools start early in the morning. As a result, many teenagers are chronically sleep-deprived.\n\nSeveral school districts in other countries have experimented with later start times. Studies of these districts reported that students slept longer, attended class more regularly, and in some cases achieved better grades. Car accidents involving teenage drivers also decreased.\n\nLater start times are not without challenges. They can affect parents' work schedules, school bus routes, and after-school activities. Still, many health organizations now recommend that secondary schools start no earlier than 8:30 a.m."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "The author's attitude toward later start times is best described as ...",
+      "opsi": {
+        "A": "generally supportive but aware of difficulties",
+        "B": "strongly opposed",
+        "C": "completely neutral with no evidence",
+        "D": "humorous",
+        "E": "confused"
+      },
+      "jawaban": "A",
+      "pembahasan": "The author presents benefits, admits challenges, then cites health recommendations.",
+      "stimulus": "Sleep researchers have found that teenagers' biological clocks shift during puberty, making them naturally inclined to fall asleep and wake up later. However, most schools start early in the morning. As a result, many teenagers are chronically sleep-deprived.\n\nSeveral school districts in other countries have experimented with later start times. Studies of these districts reported that students slept longer, attended class more regularly, and in some cases achieved better grades. Car accidents involving teenage drivers also decreased.\n\nLater start times are not without challenges. They can affect parents' work schedules, school bus routes, and after-school activities. Still, many health organizations now recommend that secondary schools start no earlier than 8:30 a.m."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Seseorang berbelanja Rp240.000. Total yang harus dibayar adalah ...",
+      "opsi": {
+        "A": "Rp207.000",
+        "B": "Rp192.000",
+        "C": "Rp255.000",
+        "D": "Rp240.000",
+        "E": "Rp225.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Diskon: 240.000 × 0,8 = 192.000; belum mencapai 250.000 sehingga + 15.000 = 207.000.",
+      "stimulus": "Sebuah toko daring memberikan promo: diskon 20% untuk pembelian minimal Rp200.000, lalu ongkos kirim Rp15.000 per pesanan, tetapi gratis ongkos kirim bila total setelah diskon mencapai Rp250.000 atau lebih."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Seseorang berbelanja Rp190.000. Total yang harus dibayar adalah ...",
+      "opsi": {
+        "A": "Rp205.000",
+        "B": "Rp167.000",
+        "C": "Rp152.000",
+        "D": "Rp190.000",
+        "E": "Rp175.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Belum memenuhi minimal diskon: 190.000 + 15.000 = 205.000.",
+      "stimulus": "Sebuah toko daring memberikan promo: diskon 20% untuk pembelian minimal Rp200.000, lalu ongkos kirim Rp15.000 per pesanan, tetapi gratis ongkos kirim bila total setelah diskon mencapai Rp250.000 atau lebih."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Belanja minimal (sebelum diskon) agar mendapat gratis ongkos kirim adalah ...",
+      "opsi": {
+        "A": "Rp312.500",
+        "B": "Rp250.000",
+        "C": "Rp300.000",
+        "D": "Rp265.000",
+        "E": "Rp320.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,8x ≥ 250.000 → x ≥ 312.500.",
+      "stimulus": "Sebuah toko daring memberikan promo: diskon 20% untuk pembelian minimal Rp200.000, lalu ongkos kirim Rp15.000 per pesanan, tetapi gratis ongkos kirim bila total setelah diskon mencapai Rp250.000 atau lebih."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Ani berbelanja Rp310.000, sedangkan Budi Rp315.000. Selisih yang mereka bayar adalah ...",
+      "opsi": {
+        "A": "Rp11.000",
+        "B": "Rp5.000",
+        "C": "Rp4.000",
+        "D": "Rp19.000",
+        "E": "Rp15.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ani: 248.000 + 15.000 = 263.000. Budi: 252.000 (gratis ongkir). Selisih 11.000; Ani justru membayar lebih banyak.",
+      "stimulus": "Sebuah toko daring memberikan promo: diskon 20% untuk pembelian minimal Rp200.000, lalu ongkos kirim Rp15.000 per pesanan, tetapi gratis ongkos kirim bila total setelah diskon mencapai Rp250.000 atau lebih."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Belanja Rp200.000 dibandingkan Rp199.000, manakah pernyataan yang benar?",
+      "opsi": {
+        "A": "belanja Rp200.000 membayar Rp39.000 lebih sedikit",
+        "B": "belanja Rp199.000 membayar lebih sedikit",
+        "C": "keduanya membayar sama",
+        "D": "belanja Rp200.000 membayar Rp1.000 lebih banyak",
+        "E": "belanja Rp200.000 membayar Rp40.000 lebih sedikit"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rp200.000 → 160.000 + 15.000 = 175.000. Rp199.000 → 199.000 + 15.000 = 214.000. Selisih 39.000.",
+      "stimulus": "Sebuah toko daring memberikan promo: diskon 20% untuk pembelian minimal Rp200.000, lalu ongkos kirim Rp15.000 per pesanan, tetapi gratis ongkos kirim bila total setelah diskon mencapai Rp250.000 atau lebih."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Luas lapangan seluruhnya adalah ...",
+      "opsi": {
+        "A": "1.000 m²",
+        "B": "130 m²",
+        "C": "900 m²",
+        "D": "650 m²",
+        "E": "1.300 m²"
+      },
+      "jawaban": "A",
+      "pembahasan": "40 × 25 = 1.000 m².",
+      "stimulus": "Sebuah lapangan berbentuk persegi panjang berukuran 40 m × 25 m. Di sekeliling bagian dalam lapangan dibuat lintasan lari selebar 2 m. Biaya pengecatan lintasan Rp30.000 per m²."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Ukuran bagian dalam lapangan (tanpa lintasan) adalah ...",
+      "opsi": {
+        "A": "36 m × 21 m",
+        "B": "38 m × 23 m",
+        "C": "40 m × 21 m",
+        "D": "36 m × 25 m",
+        "E": "42 m × 27 m"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap sisi berkurang 2 × 2 m: 36 × 21.",
+      "stimulus": "Sebuah lapangan berbentuk persegi panjang berukuran 40 m × 25 m. Di sekeliling bagian dalam lapangan dibuat lintasan lari selebar 2 m. Biaya pengecatan lintasan Rp30.000 per m²."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Luas lintasan lari adalah ...",
+      "opsi": {
+        "A": "244 m²",
+        "B": "260 m²",
+        "C": "224 m²",
+        "D": "756 m²",
+        "E": "130 m²"
+      },
+      "jawaban": "A",
+      "pembahasan": "1.000 − 36 × 21 = 1.000 − 756 = 244 m².",
+      "stimulus": "Sebuah lapangan berbentuk persegi panjang berukuran 40 m × 25 m. Di sekeliling bagian dalam lapangan dibuat lintasan lari selebar 2 m. Biaya pengecatan lintasan Rp30.000 per m²."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Biaya pengecatan seluruh lintasan adalah ...",
+      "opsi": {
+        "A": "Rp7.320.000",
+        "B": "Rp7.800.000",
+        "C": "Rp6.720.000",
+        "D": "Rp22.680.000",
+        "E": "Rp3.900.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "244 × 30.000 = 7.320.000.",
+      "stimulus": "Sebuah lapangan berbentuk persegi panjang berukuran 40 m × 25 m. Di sekeliling bagian dalam lapangan dibuat lintasan lari selebar 2 m. Biaya pengecatan lintasan Rp30.000 per m²."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Seorang siswa berlari mengelilingi tepi luar lapangan 5 putaran. Jarak yang ditempuhnya adalah ...",
+      "opsi": {
+        "A": "650 m",
+        "B": "130 m",
+        "C": "600 m",
+        "D": "1.000 m",
+        "E": "570 m"
+      },
+      "jawaban": "A",
+      "pembahasan": "Keliling 2 × (40 + 25) = 130 m; 5 putaran = 650 m.",
+      "stimulus": "Sebuah lapangan berbentuk persegi panjang berukuran 40 m × 25 m. Di sekeliling bagian dalam lapangan dibuat lintasan lari selebar 2 m. Biaya pengecatan lintasan Rp30.000 per m²."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Banyak pengguna pada bulan ke-2 adalah ...",
+      "opsi": {
+        "A": "3.000",
+        "B": "2.500",
+        "C": "4.000",
+        "D": "2.050",
+        "E": "3.500"
+      },
+      "jawaban": "A",
+      "pembahasan": "2.000 × 1,5 = 3.000.",
+      "stimulus": "Pertumbuhan pengguna sebuah aplikasi belajar: bulan ke-1 sebanyak 2.000 pengguna, dan setiap bulan jumlahnya bertambah 50% dari bulan sebelumnya."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Banyak pengguna pada bulan ke-4 adalah ...",
+      "opsi": {
+        "A": "6.750",
+        "B": "4.500",
+        "C": "6.000",
+        "D": "10.125",
+        "E": "5.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "2.000 × 1,5³ = 6.750.",
+      "stimulus": "Pertumbuhan pengguna sebuah aplikasi belajar: bulan ke-1 sebanyak 2.000 pengguna, dan setiap bulan jumlahnya bertambah 50% dari bulan sebelumnya."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Model yang tepat untuk banyak pengguna pada bulan ke-n adalah ...",
+      "opsi": {
+        "A": "2.000 × 1,5ⁿ⁻¹",
+        "B": "2.000 + 1.000n",
+        "C": "2.000 × 1,5ⁿ",
+        "D": "2.000 × 0,5ⁿ⁻¹",
+        "E": "3.000n"
+      },
+      "jawaban": "A",
+      "pembahasan": "Barisan geometri dengan suku pertama 2.000 dan rasio 1,5.",
+      "stimulus": "Pertumbuhan pengguna sebuah aplikasi belajar: bulan ke-1 sebanyak 2.000 pengguna, dan setiap bulan jumlahnya bertambah 50% dari bulan sebelumnya."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Pada bulan ke berapa pengguna pertama kali melebihi 10.000?",
+      "opsi": {
+        "A": "bulan ke-5",
+        "B": "bulan ke-4",
+        "C": "bulan ke-6",
+        "D": "bulan ke-7",
+        "E": "bulan ke-3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bulan ke-4: 6.750; bulan ke-5: 10.125 > 10.000.",
+      "stimulus": "Pertumbuhan pengguna sebuah aplikasi belajar: bulan ke-1 sebanyak 2.000 pengguna, dan setiap bulan jumlahnya bertambah 50% dari bulan sebelumnya."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Jika pertumbuhan berubah menjadi tetap 1.000 pengguna per bulan mulai bulan ke-2, selisih pengguna pada bulan ke-4 dibandingkan model semula adalah ...",
+      "opsi": {
+        "A": "1.750",
+        "B": "1.000",
+        "C": "2.000",
+        "D": "750",
+        "E": "3.750"
+      },
+      "jawaban": "A",
+      "pembahasan": "Model baru: 2.000, 3.000, 4.000, 5.000. Model semula bulan ke-4: 6.750. Selisih 1.750.",
+      "stimulus": "Pertumbuhan pengguna sebuah aplikasi belajar: bulan ke-1 sebanyak 2.000 pengguna, dan setiap bulan jumlahnya bertambah 50% dari bulan sebelumnya."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Rata-rata nilai Kenzie saat ini adalah ...",
+      "opsi": {
+        "A": "82",
+        "B": "83",
+        "C": "81",
+        "D": "84",
+        "E": "80"
+      },
+      "jawaban": "A",
+      "pembahasan": "(84 + 78 + 80 + 86 + 82) : 5 = 410 : 5 = 82.",
+      "stimulus": "Rapor Kenzie semester ini: Matematika 84, Fisika 78, Kimia 80, Biologi 86, Bahasa Inggris 82. Syarat beasiswa: rata-rata kelima mapel minimal 83 dan tidak ada nilai di bawah 78."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Apakah Kenzie saat ini memenuhi syarat beasiswa?",
+      "opsi": {
+        "A": "tidak, rata-ratanya kurang dari 83",
+        "B": "ya, semua syarat terpenuhi",
+        "C": "tidak, ada nilai di bawah 78",
+        "D": "ya, karena nilai Biologi tertinggi",
+        "E": "tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rata-rata 82 < 83, padahal tidak ada nilai di bawah 78.",
+      "stimulus": "Rapor Kenzie semester ini: Matematika 84, Fisika 78, Kimia 80, Biologi 86, Bahasa Inggris 82. Syarat beasiswa: rata-rata kelima mapel minimal 83 dan tidak ada nilai di bawah 78."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Total nilai minimal yang dibutuhkan agar rata-rata mencapai 83 adalah ...",
+      "opsi": {
+        "A": "415",
+        "B": "410",
+        "C": "420",
+        "D": "405",
+        "E": "83"
+      },
+      "jawaban": "A",
+      "pembahasan": "83 × 5 = 415.",
+      "stimulus": "Rapor Kenzie semester ini: Matematika 84, Fisika 78, Kimia 80, Biologi 86, Bahasa Inggris 82. Syarat beasiswa: rata-rata kelima mapel minimal 83 dan tidak ada nilai di bawah 78."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Jika remedial hanya boleh pada satu mapel, kenaikan nilai minimal mapel itu agar syarat terpenuhi adalah ...",
+      "opsi": {
+        "A": "5 poin",
+        "B": "1 poin",
+        "C": "3 poin",
+        "D": "10 poin",
+        "E": "4 poin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kekurangan 415 − 410 = 5 poin pada satu mapel.",
+      "stimulus": "Rapor Kenzie semester ini: Matematika 84, Fisika 78, Kimia 80, Biologi 86, Bahasa Inggris 82. Syarat beasiswa: rata-rata kelima mapel minimal 83 dan tidak ada nilai di bawah 78."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Jika nilai Fisika turun menjadi 77 dan nilai lain naik sehingga rata-rata 84, apakah Kenzie memenuhi syarat?",
+      "opsi": {
+        "A": "tidak, karena ada nilai di bawah 78",
+        "B": "ya, karena rata-rata di atas 83",
+        "C": "ya, karena hanya satu nilai rendah",
+        "D": "tidak, karena rata-rata kurang",
+        "E": "tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Syarat kedua gagal: Fisika 77 < 78.",
+      "stimulus": "Rapor Kenzie semester ini: Matematika 84, Fisika 78, Kimia 80, Biologi 86, Bahasa Inggris 82. Syarat beasiswa: rata-rata kelima mapel minimal 83 dan tidak ada nilai di bawah 78."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
