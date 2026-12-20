@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Tes Akademik Polri — Paket 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "polri-akademik-02",
+  "label": "Paket 2",
+  "judul": "Simulasi Tes Akademik Polri — Paket 2",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "ikon": "👮",
+  "warna": "biru",
+  "waktuMenit": 90,
+  "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+  "sorotan": [
+    "Pengetahuan Umum",
+    "Wawasan Kebangsaan",
+    "Penalaran Numerik",
+    "Bahasa Inggris"
+  ],
+  "jumlahSoal": 100
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Cakupan materi dari pengumuman dan pemberitaan seleksi Polri; soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "polri-akademik-02",
+  "judul": "Simulasi Tes Akademik Polri — Paket 2",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "waktuMenit": 90,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "keteranganMulai": [
+    "Materi mengikuti cakupan tes akademik Polri: pengetahuan umum (termasuk seputar Polri), wawasan kebangsaan, penalaran numerik, dan bahasa Inggris.",
+    "Soal 1–25 Pengetahuan Umum, 26–50 Wawasan Kebangsaan, 51–75 Penalaran Numerik, 76–100 Bahasa Inggris. Nilai tiap materi tampil di hasil.",
+    "Polri tidak mempublikasikan jumlah soal dan waktu resmi per materi, dan rinciannya bisa berbeda antar-panitia daerah. Komposisi 4 × 25 soal dalam 90 menit di sini adalah simulasi latihan.",
+    "Pada seleksi Akpol 2026, bobot TPA dan bahasa Inggris masing-masing 30% dari nilai akhir. Bahasa Inggris jangan dianggap remeh."
+  ],
+  "soal": [
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Kepolisian Daerah (Polda) di tingkat provinsi dipimpin oleh seorang ...",
+      "opsi": {
+        "A": "Kapolda",
+        "B": "Kapolres",
+        "C": "Kapolsek",
+        "D": "Kapolri",
+        "E": "Pangdam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polda dipimpin Kapolda. Kapolres memimpin Polres (kabupaten/kota), Kapolsek memimpin Polsek (kecamatan). Pangdam adalah pimpinan Kodam (TNI AD)."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Satuan kepolisian yang berada di tingkat kecamatan disebut ...",
+      "opsi": {
+        "A": "Polsek",
+        "B": "Polres",
+        "C": "Polda",
+        "D": "Mabes Polri",
+        "E": "Koramil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Polsek (Kepolisian Sektor) berada di tingkat kecamatan. Koramil adalah satuan TNI AD."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Pedoman kerja anggota Polri yang berisi empat janji dalam melaksanakan tugas disebut ...",
+      "opsi": {
+        "A": "Catur Prasetya",
+        "B": "Tribrata",
+        "C": "Sapta Marga",
+        "D": "Sumpah Prajurit",
+        "E": "Panca Darma"
+      },
+      "jawaban": "A",
+      "pembahasan": "Catur Prasetya adalah pedoman kerja Polri; Tribrata pedoman hidup Polri; Sapta Marga dan Sumpah Prajurit milik TNI."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Pangkat terendah golongan perwira tinggi di Polri adalah ...",
+      "opsi": {
+        "A": "Brigadir Jenderal Polisi",
+        "B": "Komisaris Besar Polisi",
+        "C": "Inspektur Jenderal Polisi",
+        "D": "Ajun Komisaris Besar Polisi",
+        "E": "Komisaris Jenderal Polisi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perwira tinggi Polri: Brigjen Pol, Irjen Pol, Komjen Pol, Jenderal Pol. Kombes Pol adalah perwira menengah tertinggi."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Pangkat terendah golongan bintara di Polri adalah ...",
+      "opsi": {
+        "A": "Brigadir Polisi Dua (Bripda)",
+        "B": "Bhayangkara Dua (Bharada)",
+        "C": "Inspektur Polisi Dua (Ipda)",
+        "D": "Brigadir Polisi (Brigpol)",
+        "E": "Ajun Inspektur Polisi Dua (Aipda)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bintara Polri dimulai dari Bripda. Bharada adalah tamtama; Ipda adalah perwira pertama."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Buku Pemilik Kendaraan Bermotor (BPKB) diterbitkan oleh ...",
+      "opsi": {
+        "A": "Polri",
+        "B": "Kementerian Perhubungan",
+        "C": "Dinas Pendapatan Daerah",
+        "D": "Jasa Raharja",
+        "E": "Kementerian Dalam Negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "BPKB diterbitkan Polri melalui unit registrasi dan identifikasi kendaraan bermotor."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Ibu kota Provinsi Papua Barat Daya adalah ...",
+      "opsi": {
+        "A": "Sorong",
+        "B": "Manokwari",
+        "C": "Jayapura",
+        "D": "Nabire",
+        "E": "Merauke"
+      },
+      "jawaban": "A",
+      "pembahasan": "Papua Barat Daya (dibentuk 2022) beribu kota di Sorong. Manokwari ibu kota Papua Barat, Nabire ibu kota Papua Tengah, Merauke ibu kota Papua Selatan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Sungai terpanjang di Indonesia adalah ...",
+      "opsi": {
+        "A": "Kapuas",
+        "B": "Mahakam",
+        "C": "Musi",
+        "D": "Bengawan Solo",
+        "E": "Barito"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sungai Kapuas di Kalimantan Barat (±1.143 km) adalah sungai terpanjang di Indonesia."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Letusan gunung api pada tahun 1815 yang berdampak pada iklim dunia terjadi di Gunung ...",
+      "opsi": {
+        "A": "Tambora",
+        "B": "Krakatau",
+        "C": "Merapi",
+        "D": "Kelud",
+        "E": "Agung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Letusan Tambora (Sumbawa, NTB) tahun 1815 menyebabkan \"tahun tanpa musim panas\" 1816. Krakatau meletus besar tahun 1883."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Ibu Kota Nusantara (IKN) terletak di Provinsi ...",
+      "opsi": {
+        "A": "Kalimantan Timur",
+        "B": "Kalimantan Selatan",
+        "C": "Kalimantan Tengah",
+        "D": "Kalimantan Barat",
+        "E": "Kalimantan Utara"
+      },
+      "jawaban": "A",
+      "pembahasan": "IKN berada di Kabupaten Penajam Paser Utara dan Kutai Kartanegara, Kalimantan Timur."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Pahlawan nasional perempuan dari Aceh yang memimpin perlawanan setelah suaminya, Teuku Umar, gugur adalah ...",
+      "opsi": {
+        "A": "Cut Nyak Dien",
+        "B": "R.A. Kartini",
+        "C": "Dewi Sartika",
+        "D": "Martha Christina Tiahahu",
+        "E": "Nyi Ageng Serang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Cut Nyak Dien melanjutkan perang melawan Belanda setelah Teuku Umar gugur pada 1899."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Organisasi Budi Utomo, yang hari berdirinya diperingati sebagai Hari Kebangkitan Nasional, berdiri pada ...",
+      "opsi": {
+        "A": "20 Mei 1908",
+        "B": "28 Oktober 1928",
+        "C": "2 Mei 1889",
+        "D": "10 November 1945",
+        "E": "1 Juni 1945"
+      },
+      "jawaban": "A",
+      "pembahasan": "Budi Utomo berdiri 20 Mei 1908."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Kota tempat Pertempuran 10 November 1945 yang diperingati sebagai Hari Pahlawan adalah ...",
+      "opsi": {
+        "A": "Surabaya",
+        "B": "Bandung",
+        "C": "Semarang",
+        "D": "Ambarawa",
+        "E": "Medan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pertempuran 10 November terjadi di Surabaya."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Markas besar Perserikatan Bangsa-Bangsa (PBB) berada di kota ...",
+      "opsi": {
+        "A": "New York",
+        "B": "Jenewa",
+        "C": "Paris",
+        "D": "Den Haag",
+        "E": "Washington, D.C."
+      },
+      "jawaban": "A",
+      "pembahasan": "Markas besar PBB di New York; Jenewa dan Wina menjadi kantor PBB lainnya; Den Haag tempat Mahkamah Internasional."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Benua terluas di dunia adalah ...",
+      "opsi": {
+        "A": "Asia",
+        "B": "Afrika",
+        "C": "Amerika",
+        "D": "Eropa",
+        "E": "Australia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Asia adalah benua terluas (±44 juta km²)."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Satuan SI untuk energi adalah ...",
+      "opsi": {
+        "A": "joule",
+        "B": "watt",
+        "C": "newton",
+        "D": "pascal",
+        "E": "kalori"
+      },
+      "jawaban": "A",
+      "pembahasan": "Joule adalah satuan energi; watt untuk daya, newton untuk gaya, pascal untuk tekanan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Gas yang paling banyak terdapat di atmosfer bumi adalah ...",
+      "opsi": {
+        "A": "nitrogen",
+        "B": "oksigen",
+        "C": "karbon dioksida",
+        "D": "argon",
+        "E": "hidrogen"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nitrogen sekitar 78%, oksigen sekitar 21%."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Organ tubuh yang menghasilkan hormon insulin adalah ...",
+      "opsi": {
+        "A": "pankreas",
+        "B": "hati",
+        "C": "ginjal",
+        "D": "lambung",
+        "E": "limpa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Insulin dihasilkan sel beta pada pulau Langerhans di pankreas."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Lembaga negara yang memeriksa pengelolaan dan tanggung jawab keuangan negara adalah ...",
+      "opsi": {
+        "A": "Badan Pemeriksa Keuangan (BPK)",
+        "B": "Bank Indonesia",
+        "C": "Otoritas Jasa Keuangan (OJK)",
+        "D": "Kementerian Keuangan",
+        "E": "Komisi Yudisial"
+      },
+      "jawaban": "A",
+      "pembahasan": "BPK diatur dalam Pasal 23E UUD 1945."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Mata uang resmi negara Malaysia adalah ...",
+      "opsi": {
+        "A": "ringgit",
+        "B": "dolar",
+        "C": "baht",
+        "D": "peso",
+        "E": "rupee"
+      },
+      "jawaban": "A",
+      "pembahasan": "Malaysia memakai ringgit; Thailand baht; Filipina peso."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Candi Buddha terbesar di dunia yang terletak di Magelang, Jawa Tengah, adalah ...",
+      "opsi": {
+        "A": "Borobudur",
+        "B": "Prambanan",
+        "C": "Mendut",
+        "D": "Muara Takus",
+        "E": "Penataran"
+      },
+      "jawaban": "A",
+      "pembahasan": "Borobudur adalah candi Buddha terbesar di dunia. Prambanan adalah candi Hindu."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Sinyal \"darurat\" internasional yang dipakai kapal dan pesawat melalui radio suara adalah ...",
+      "opsi": {
+        "A": "Mayday",
+        "B": "Roger",
+        "C": "Over",
+        "D": "Copy",
+        "E": "Affirmative"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mayday diucapkan tiga kali sebagai panggilan darurat. Roger dan copy berarti pesan diterima."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Peristiwa yang menjadi latar penetapan Hari Lalu Lintas Bhayangkara setiap 22 September adalah ...",
+      "opsi": {
+        "A": "pembentukan Korps Lalu Lintas Polri pada 22 September 1955",
+        "B": "diterbitkannya UU Lalu Lintas pertama",
+        "C": "pembukaan jalan tol pertama",
+        "D": "pengenalan SIM elektronik",
+        "E": "peresmian rambu lalu lintas nasional"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hari Lalu Lintas Bhayangkara diperingati setiap 22 September, merujuk pada pembentukan Polisi Lalu Lintas pada 22 September 1955."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Undang-undang yang mengatur lalu lintas dan angkutan jalan di Indonesia adalah ...",
+      "opsi": {
+        "A": "UU Nomor 22 Tahun 2009",
+        "B": "UU Nomor 2 Tahun 2002",
+        "C": "UU Nomor 34 Tahun 2004",
+        "D": "UU Nomor 11 Tahun 2008",
+        "E": "UU Nomor 3 Tahun 2022"
+      },
+      "jawaban": "A",
+      "pembahasan": "UU 22/2009 tentang LLAJ. UU 2/2002 tentang Polri, UU 34/2004 tentang TNI, UU 11/2008 tentang ITE, UU 3/2022 tentang IKN."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Seorang pengendara sepeda motor di bawah umur yang belum memiliki SIM melanggar aturan karena usia minimal untuk SIM C adalah ...",
+      "opsi": {
+        "A": "17 tahun",
+        "B": "16 tahun",
+        "C": "18 tahun",
+        "D": "15 tahun",
+        "E": "21 tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 81 UU 22/2009: usia minimal 17 tahun untuk SIM A, C, dan D."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Rumusan tujuan negara Indonesia tercantum dalam Pembukaan UUD 1945 alinea ...",
+      "opsi": {
+        "A": "keempat",
+        "B": "pertama",
+        "C": "kedua",
+        "D": "ketiga",
+        "E": "kelima"
+      },
+      "jawaban": "A",
+      "pembahasan": "Alinea keempat memuat tujuan negara dan dasar negara Pancasila."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Lambang sila keempat Pancasila adalah ...",
+      "opsi": {
+        "A": "kepala banteng",
+        "B": "pohon beringin",
+        "C": "rantai emas",
+        "D": "padi dan kapas",
+        "E": "bintang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila 1 bintang, sila 2 rantai, sila 3 pohon beringin, sila 4 kepala banteng, sila 5 padi dan kapas."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "1 ayat (2)",
+        "B": "1 ayat (3)",
+        "C": "2 ayat (1)",
+        "D": "3 ayat (1)",
+        "E": "27 ayat (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 1 ayat (2). Ayat (3) tentang negara hukum."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Pasal 27 ayat (1) UUD 1945 menyatakan bahwa segala warga negara bersamaan kedudukannya di dalam ...",
+      "opsi": {
+        "A": "hukum dan pemerintahan",
+        "B": "agama dan kepercayaan",
+        "C": "ekonomi dan sosial",
+        "D": "pendidikan dan kebudayaan",
+        "E": "pertahanan dan keamanan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 27 ayat (1): bersamaan kedudukannya di dalam hukum dan pemerintahan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Jaminan kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut agamanya tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "29 ayat (2)",
+        "B": "28 ayat (1)",
+        "C": "31 ayat (1)",
+        "D": "30 ayat (1)",
+        "E": "33 ayat (3)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 29 ayat (2)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
+      "opsi": {
+        "A": "33 ayat (3)",
+        "B": "33 ayat (1)",
+        "C": "34 ayat (1)",
+        "D": "31 ayat (2)",
+        "E": "23 ayat (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 33 ayat (3)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Menurut Pasal 30 ayat (3) UUD 1945, Tentara Nasional Indonesia terdiri atas ...",
+      "opsi": {
+        "A": "Angkatan Darat, Angkatan Laut, dan Angkatan Udara",
+        "B": "Angkatan Darat, Angkatan Laut, dan Kepolisian",
+        "C": "Angkatan Darat dan rakyat",
+        "D": "Kepolisian dan rakyat semesta",
+        "E": "Angkatan Darat, Angkatan Udara, dan Brimob"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 30 ayat (3). Polri diatur terpisah dalam ayat (4)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar adalah ...",
+      "opsi": {
+        "A": "MPR",
+        "B": "DPR",
+        "C": "Presiden",
+        "D": "Mahkamah Konstitusi",
+        "E": "DPD"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 3 ayat (1) UUD 1945."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Menurut Pasal 7 UUD 1945, presiden dan wakil presiden memegang jabatan selama ...",
+      "opsi": {
+        "A": "lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan",
+        "B": "lima tahun dan dapat dipilih kembali tanpa batas",
+        "C": "empat tahun dan dapat dipilih kembali dua kali",
+        "D": "tujuh tahun tanpa dapat dipilih kembali",
+        "E": "lima tahun dan dapat dipilih kembali dua kali"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bunyi Pasal 7 hasil amandemen pertama."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Pancasila sebagai ideologi terbuka berarti ...",
+      "opsi": {
+        "A": "nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai zaman",
+        "B": "nilai dasarnya dapat diganti sesuai kebutuhan",
+        "C": "Pancasila terbuka untuk digantikan ideologi lain",
+        "D": "Pancasila hanya berlaku bagi kelompok tertentu",
+        "E": "Pancasila tidak memiliki nilai dasar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ideologi terbuka: nilai dasar tetap, nilai instrumental dan praksis dapat menyesuaikan perkembangan zaman."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Rumusan sila pertama dalam Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\" dan disahkan pada ...",
+      "opsi": {
+        "A": "18 Agustus 1945",
+        "B": "22 Juni 1945",
+        "C": "1 Juni 1945",
+        "D": "17 Agustus 1945",
+        "E": "29 Mei 1945"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perubahan disahkan dalam sidang PPKI 18 Agustus 1945. Piagam Jakarta disusun 22 Juni 1945."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Hak asasi yang tidak dapat dikurangi dalam keadaan apa pun menurut Pasal 28I ayat (1) UUD 1945, antara lain ...",
+      "opsi": {
+        "A": "hak untuk hidup",
+        "B": "hak untuk berdagang",
+        "C": "hak untuk mendirikan partai",
+        "D": "hak untuk memilih pekerjaan",
+        "E": "hak untuk bepergian ke luar negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 28I ayat (1) menyebut antara lain hak untuk hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Integrasi nasional adalah ...",
+      "opsi": {
+        "A": "penyatuan berbagai kelompok sosial dan budaya ke dalam satu kesatuan bangsa",
+        "B": "pemisahan daerah dari pemerintah pusat",
+        "C": "penyeragaman budaya seluruh daerah",
+        "D": "penghapusan bahasa daerah",
+        "E": "pemindahan penduduk ke pulau lain"
+      },
+      "jawaban": "A",
+      "pembahasan": "Integrasi bukan penyeragaman, melainkan penyatuan dalam keberagaman."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Berikut yang termasuk ancaman militer terhadap kedaulatan negara adalah ...",
+      "opsi": {
+        "A": "agresi bersenjata oleh negara lain",
+        "B": "peredaran narkoba",
+        "C": "penyebaran hoaks",
+        "D": "krisis ekonomi",
+        "E": "bencana alam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ancaman militer memakai kekuatan bersenjata terorganisasi; yang lain termasuk ancaman nonmiliter."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Ikrar Sumpah Pemuda dibacakan pada penutupan ...",
+      "opsi": {
+        "A": "Kongres Pemuda II tahun 1928",
+        "B": "Kongres Pemuda I tahun 1926",
+        "C": "sidang BPUPKI",
+        "D": "sidang PPKI",
+        "E": "Konferensi Meja Bundar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sumpah Pemuda diikrarkan pada Kongres Pemuda II, 28 Oktober 1928."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Sikap yang sesuai dengan sila ketiga Pancasila adalah ...",
+      "opsi": {
+        "A": "menempatkan persatuan dan kepentingan bangsa di atas kepentingan pribadi atau golongan",
+        "B": "memaksakan pendapat dalam musyawarah",
+        "C": "membeda-bedakan teman berdasarkan suku",
+        "D": "hanya bergaul dengan teman satu daerah",
+        "E": "mengutamakan kepentingan kelompok sendiri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila ketiga: Persatuan Indonesia."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Pengambilan keputusan melalui musyawarah untuk mencapai mufakat merupakan pengamalan sila ...",
+      "opsi": {
+        "A": "keempat",
+        "B": "pertama",
+        "C": "kedua",
+        "D": "ketiga",
+        "E": "kelima"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Contoh pengamalan sila kelima Pancasila adalah ...",
+      "opsi": {
+        "A": "menghormati hak orang lain dan tidak bergaya hidup mewah",
+        "B": "beribadah tepat waktu",
+        "C": "memakai produk dalam negeri karena cinta tanah air",
+        "D": "memilih ketua kelas dengan voting",
+        "E": "menolong korban bencana tanpa membedakan agama"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sila kelima menekankan keadilan sosial: menghormati hak orang lain dan menghindari pemborosan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Lembaga yang berwenang memutus perselisihan tentang hasil pemilihan umum adalah ...",
+      "opsi": {
+        "A": "Mahkamah Konstitusi",
+        "B": "Mahkamah Agung",
+        "C": "Komisi Pemilihan Umum",
+        "D": "Badan Pengawas Pemilu",
+        "E": "DPR"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 24C ayat (1) UUD 1945."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Bendera Pusaka Sang Merah Putih yang dikibarkan pada 17 Agustus 1945 dijahit oleh ...",
+      "opsi": {
+        "A": "Fatmawati",
+        "B": "S.K. Trimurti",
+        "C": "R.A. Kartini",
+        "D": "Dewi Sartika",
+        "E": "Rasuna Said"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bendera Pusaka dijahit oleh Ibu Fatmawati."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan undang-undang atau kebijakan pemerintah yang diduga bertentangan dengan peraturan disebut hak ...",
+      "opsi": {
+        "A": "angket",
+        "B": "interpelasi",
+        "C": "menyatakan pendapat",
+        "D": "budget",
+        "E": "imunitas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hak angket = hak penyelidikan. Interpelasi = hak meminta keterangan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Prinsip politik luar negeri Indonesia ditegaskan Mohammad Hatta dalam pidato \"Mendayung di Antara Dua Karang\" tahun 1948. Prinsip itu adalah ...",
+      "opsi": {
+        "A": "bebas aktif",
+        "B": "nonblok pasif",
+        "C": "netral mutlak",
+        "D": "pro-Barat",
+        "E": "pro-Timur"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pidato Hatta 2 September 1948 melahirkan prinsip bebas aktif."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Semangat kebangsaan yang mendahulukan kepentingan bangsa dan rela berkorban untuk negara disebut ...",
+      "opsi": {
+        "A": "patriotisme",
+        "B": "chauvinisme",
+        "C": "primordialisme",
+        "D": "etnosentrisme",
+        "E": "individualisme"
+      },
+      "jawaban": "A",
+      "pembahasan": "Patriotisme = rela berkorban demi bangsa. Chauvinisme = cinta bangsa berlebihan yang merendahkan bangsa lain."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Seorang anggota Polri mendapati kerabatnya sendiri melanggar lalu lintas di pos yang ia jaga. Sikap yang paling sesuai dengan nilai Pancasila dan kode etik adalah ...",
+      "opsi": {
+        "A": "menindak sesuai prosedur seperti pelanggar lain",
+        "B": "membiarkannya pergi karena keluarga",
+        "C": "menegur tanpa tindakan agar tidak malu",
+        "D": "meminta rekan lain yang menindak supaya tidak terlibat sama sekali, lalu pergi",
+        "E": "menyuruhnya membayar langsung kepadanya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kesamaan kedudukan di depan hukum (Pasal 27) dan profesionalisme menuntut perlakuan yang sama tanpa pilih kasih."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Di media sosial beredar pesan bernada SARA yang memancing permusuhan antarwarga. Tindakan yang paling tepat sebagai warga negara adalah ...",
+      "opsi": {
+        "A": "tidak menyebarkannya, memeriksa kebenarannya, dan melaporkannya melalui kanal resmi",
+        "B": "membagikannya agar orang lain waspada",
+        "C": "membalas dengan komentar yang lebih keras",
+        "D": "mengabaikan saja tanpa melakukan apa pun",
+        "E": "menambahkan pendapat pribadi lalu menyebarkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Menjaga persatuan: memutus penyebaran, verifikasi, dan melapor."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 4, 7, 13, 25, 49, ... adalah",
+      "opsi": {
+        "A": "97",
+        "B": "98",
+        "C": "73",
+        "D": "96",
+        "E": "81"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku × 2 − 1: 49 × 2 − 1 = 97."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 1, 3, 6, 10, 15, ... adalah",
+      "opsi": {
+        "A": "21",
+        "B": "20",
+        "C": "22",
+        "D": "18",
+        "E": "25"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih 2, 3, 4, 5, berikutnya +6: 21."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 100, 95, 85, 70, 50, ... adalah",
+      "opsi": {
+        "A": "25",
+        "B": "30",
+        "C": "20",
+        "D": "35",
+        "E": "45"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih −5, −10, −15, −20, berikutnya −25: 25."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 2, 4, 12, 48, ... adalah",
+      "opsi": {
+        "A": "240",
+        "B": "96",
+        "C": "192",
+        "D": "144",
+        "E": "288"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dikali 2, 3, 4, berikutnya × 5: 240."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Bilangan berikutnya dari deret 3, 5, 9, 15, 23, ... adalah",
+      "opsi": {
+        "A": "33",
+        "B": "31",
+        "C": "35",
+        "D": "29",
+        "E": "32"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih 2, 4, 6, 8, berikutnya +10: 33."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Bilangan berikutnya dari deret 6, 11, 9, 14, 12, ... adalah",
+      "opsi": {
+        "A": "17",
+        "B": "10",
+        "C": "15",
+        "D": "19",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola +5, −2 bergantian: 12 + 5 = 17."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "40% dari 350 adalah ...",
+      "opsi": {
+        "A": "140",
+        "B": "120",
+        "C": "150",
+        "D": "175",
+        "E": "210"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,4 × 350 = 140."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Hasil dari 1,25 × 0,8 adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "0,1",
+        "C": "10",
+        "D": "1,05",
+        "E": "0,9"
+      },
+      "jawaban": "A",
+      "pembahasan": "1,25 × 0,8 = 1."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Hasil dari 5/6 − 1/4 adalah ...",
+      "opsi": {
+        "A": "7/12",
+        "B": "4/10",
+        "C": "1/2",
+        "D": "2/3",
+        "E": "5/12"
+      },
+      "jawaban": "A",
+      "pembahasan": "10/12 − 3/12 = 7/12."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Harga sepasang sepatu dinas Rp150.000 naik 12%. Harga barunya adalah ...",
+      "opsi": {
+        "A": "Rp168.000",
+        "B": "Rp162.000",
+        "C": "Rp180.000",
+        "D": "Rp165.000",
+        "E": "Rp132.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "150.000 × 1,12 = 168.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Sebuah bus menempuh jarak 210 km dalam 3 jam 30 menit. Kecepatan rata-ratanya adalah ...",
+      "opsi": {
+        "A": "60 km/jam",
+        "B": "70 km/jam",
+        "C": "65 km/jam",
+        "D": "55 km/jam",
+        "E": "75 km/jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "210 : 3,5 = 60 km/jam."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Rata-rata nilai 8 siswa adalah 75. Jika seorang siswa dengan nilai 61 keluar, rata-rata 7 siswa sisanya adalah ...",
+      "opsi": {
+        "A": "77",
+        "B": "76",
+        "C": "78",
+        "D": "74",
+        "E": "75"
+      },
+      "jawaban": "A",
+      "pembahasan": "(8 × 75 − 61) : 7 = 539 : 7 = 77."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Perbandingan uang Adi dan Budi 2 : 5. Selisih uang mereka Rp45.000. Jumlah uang mereka adalah ...",
+      "opsi": {
+        "A": "Rp105.000",
+        "B": "Rp90.000",
+        "C": "Rp75.000",
+        "D": "Rp120.000",
+        "E": "Rp135.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih 3 bagian = 45.000 → 1 bagian 15.000; jumlah 7 bagian = 105.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Sebuah pekerjaan dapat diselesaikan 9 orang dalam 12 hari. Jika dikerjakan 12 orang, pekerjaan itu selesai dalam ...",
+      "opsi": {
+        "A": "9 hari",
+        "B": "16 hari",
+        "C": "8 hari",
+        "D": "10 hari",
+        "E": "15 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "9 × 12 = 108 hari-orang; 108 : 12 = 9 hari."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Jika 3x − 2y = 4 dan x + y = 8, nilai 2x + y adalah ...",
+      "opsi": {
+        "A": "12",
+        "B": "10",
+        "C": "14",
+        "D": "16",
+        "E": "8"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dari x + y = 8: y = 8 − x → 3x − 16 + 2x = 4 → x = 4, y = 4. Jadi 2x + y = 12."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Nilai dari 4³ − 2⁴ adalah ...",
+      "opsi": {
+        "A": "48",
+        "B": "56",
+        "C": "8",
+        "D": "60",
+        "E": "32"
+      },
+      "jawaban": "A",
+      "pembahasan": "64 − 16 = 48."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Nilai dari √225 − √49 adalah ...",
+      "opsi": {
+        "A": "8",
+        "B": "12",
+        "C": "22",
+        "D": "6",
+        "E": "13"
+      },
+      "jawaban": "A",
+      "pembahasan": "15 − 7 = 8."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Luas taman berbentuk lingkaran dengan jari-jari 14 m (π = 22/7) adalah ...",
+      "opsi": {
+        "A": "616 m²",
+        "B": "88 m²",
+        "C": "308 m²",
+        "D": "1.232 m²",
+        "E": "196 m²"
+      },
+      "jawaban": "A",
+      "pembahasan": "22/7 × 14 × 14 = 616."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Piket malam dimulai pukul 22.50 dan berlangsung 3 jam 25 menit. Piket berakhir pukul ...",
+      "opsi": {
+        "A": "02.15",
+        "B": "01.15",
+        "C": "02.25",
+        "D": "01.75",
+        "E": "03.15"
+      },
+      "jawaban": "A",
+      "pembahasan": "22.50 + 3.25 = 25.75 → 26.15 → pukul 02.15."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Uang Rp3.000.000 ditabung dengan bunga tunggal 8% per tahun. Besar bunga setelah 9 bulan adalah ...",
+      "opsi": {
+        "A": "Rp180.000",
+        "B": "Rp240.000",
+        "C": "Rp160.000",
+        "D": "Rp216.000",
+        "E": "Rp200.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "3.000.000 × 8% × 9/12 = 180.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Dari 60 personel, 3/5 mengikuti pelatihan menembak. Banyak personel yang tidak mengikuti pelatihan adalah ...",
+      "opsi": {
+        "A": "24",
+        "B": "36",
+        "C": "20",
+        "D": "30",
+        "E": "40"
+      },
+      "jawaban": "A",
+      "pembahasan": "60 − 36 = 24."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Harga 5 buku Rp42.500. Harga 8 buku yang sama adalah ...",
+      "opsi": {
+        "A": "Rp68.000",
+        "B": "Rp64.000",
+        "C": "Rp72.000",
+        "D": "Rp85.000",
+        "E": "Rp66.500"
+      },
+      "jawaban": "A",
+      "pembahasan": "42.500 : 5 = 8.500; × 8 = 68.000."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Dari 10 kartu bernomor 1 sampai 10 diambil satu kartu secara acak. Peluang terambil kartu bernomor kelipatan 3 adalah ...",
+      "opsi": {
+        "A": "3/10",
+        "B": "1/3",
+        "C": "1/5",
+        "D": "2/5",
+        "E": "1/10"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelipatan 3: 3, 6, 9 → 3/10."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Kota A dan B berjarak 300 km. Pukul 08.00 mobil dari A melaju ke B dengan 70 km/jam dan mobil dari B melaju ke A dengan 80 km/jam. Kedua mobil berpapasan pukul ...",
+      "opsi": {
+        "A": "10.00",
+        "B": "09.30",
+        "C": "10.30",
+        "D": "11.00",
+        "E": "09.45"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kecepatan gabungan 150 km/jam; 300 : 150 = 2 jam → 10.00."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Sebuah barang dijual Rp84.000 dengan keuntungan 20%. Harga belinya adalah ...",
+      "opsi": {
+        "A": "Rp70.000",
+        "B": "Rp67.200",
+        "C": "Rp64.000",
+        "D": "Rp72.000",
+        "E": "Rp100.800"
+      },
+      "jawaban": "A",
+      "pembahasan": "Harga jual = 120% harga beli → 84.000 : 1,2 = 70.000."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "She ___ to work by bus every day.",
+      "opsi": {
+        "A": "goes",
+        "B": "go",
+        "C": "going",
+        "D": "gone",
+        "E": "is go"
+      },
+      "jawaban": "A",
+      "pembahasan": "Simple present, subjek orang ketiga tunggal: goes."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "While I ___ dinner, the phone rang.",
+      "opsi": {
+        "A": "was cooking",
+        "B": "cooked",
+        "C": "am cooking",
+        "D": "cook",
+        "E": "have cooked"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past continuous untuk kegiatan yang sedang berlangsung ketika kejadian lain terjadi."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "If it rains tomorrow, we ___ the ceremony indoors.",
+      "opsi": {
+        "A": "will hold",
+        "B": "would hold",
+        "C": "held",
+        "D": "had held",
+        "E": "hold"
+      },
+      "jawaban": "A",
+      "pembahasan": "Conditional tipe 1: If + present, will + V1."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The new police station ___ next year.",
+      "opsi": {
+        "A": "will be built",
+        "B": "will build",
+        "C": "is building",
+        "D": "built",
+        "E": "has built"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasif bentuk future: will be + V3."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "He has been working here ___ five years.",
+      "opsi": {
+        "A": "for",
+        "B": "since",
+        "C": "during",
+        "D": "in",
+        "E": "at"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"For\" + rentang waktu."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Either the captain or the officers ___ responsible for the mistake.",
+      "opsi": {
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "has",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Either…or: kata kerja mengikuti subjek terdekat (officers, jamak)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "This is the house ___ the suspect was arrested.",
+      "opsi": {
+        "A": "where",
+        "B": "which",
+        "C": "who",
+        "D": "whose",
+        "E": "when"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata ganti relatif untuk tempat: where."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "I am interested ___ joining the police force.",
+      "opsi": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "for",
+        "E": "with"
+      },
+      "jawaban": "A",
+      "pembahasan": "Interested in + V-ing."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "This is ___ book I have ever read.",
+      "opsi": {
+        "A": "the most interesting",
+        "B": "more interesting",
+        "C": "the more interesting",
+        "D": "most interesting",
+        "E": "interestinger"
+      },
+      "jawaban": "A",
+      "pembahasan": "Superlatif kata sifat panjang: the most + adj."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "When I arrived, the briefing ___ already started.",
+      "opsi": {
+        "A": "had",
+        "B": "has",
+        "C": "have",
+        "D": "was",
+        "E": "is"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past perfect: had + V3 untuk kejadian yang lebih dulu di masa lampau."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Do you know what time ___?",
+      "opsi": {
+        "A": "the training starts",
+        "B": "does the training start",
+        "C": "starts the training",
+        "D": "the training does start",
+        "E": "is the training start"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pertanyaan tidak langsung (embedded question) memakai susunan kalimat berita: subject + verb."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The officer asked me ___ my driving licence.",
+      "opsi": {
+        "A": "to show",
+        "B": "show",
+        "C": "showing",
+        "D": "showed",
+        "E": "to showing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ask someone + to infinitive."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The word \"brave\" is closest in meaning to ...",
+      "opsi": {
+        "A": "courageous",
+        "B": "afraid",
+        "C": "lazy",
+        "D": "careless",
+        "E": "polite"
+      },
+      "jawaban": "A",
+      "pembahasan": "Brave = berani = courageous."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "The opposite of \"guilty\" is ...",
+      "opsi": {
+        "A": "innocent",
+        "B": "wrong",
+        "C": "angry",
+        "D": "sorry",
+        "E": "responsible"
+      },
+      "jawaban": "A",
+      "pembahasan": "Guilty (bersalah) ↔ innocent (tidak bersalah)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "\"The officer arrested the suspect.\" The word \"arrested\" means ...",
+      "opsi": {
+        "A": "menangkap",
+        "B": "menolong",
+        "C": "melepaskan",
+        "D": "menanyai",
+        "E": "mengikuti"
+      },
+      "jawaban": "A",
+      "pembahasan": "Arrest = menangkap."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The police set up a ___ to check drivers' documents.",
+      "opsi": {
+        "A": "checkpoint",
+        "B": "checklist",
+        "C": "checkout",
+        "D": "check-in",
+        "E": "checkmate"
+      },
+      "jawaban": "A",
+      "pembahasan": "Checkpoint = pos pemeriksaan."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"reluctant\" is closest in meaning to ...",
+      "opsi": {
+        "A": "unwilling",
+        "B": "eager",
+        "C": "ready",
+        "D": "happy",
+        "E": "able"
+      },
+      "jawaban": "A",
+      "pembahasan": "Reluctant = enggan."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"prevent\" means ...",
+      "opsi": {
+        "A": "to stop something from happening",
+        "B": "to make something happen",
+        "C": "to repeat something",
+        "D": "to report something",
+        "E": "to forget something"
+      },
+      "jawaban": "A",
+      "pembahasan": "Prevent = mencegah."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the main idea of the text?",
+      "opsi": {
+        "A": "How to protect yourself from online fraud",
+        "B": "How banks send OTP codes",
+        "C": "The history of online shopping",
+        "D": "Why couriers deliver packages late",
+        "E": "How to become a police investigator"
+      },
+      "jawaban": "A",
+      "pembahasan": "Seluruh teks membahas modus penipuan daring dan cara melindungi diri.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "mudah",
+      "teks": "According to the text, criminals often pretend to be ...",
+      "opsi": {
+        "A": "bank staff, couriers, or relatives",
+        "B": "police officers only",
+        "C": "teachers and students",
+        "D": "government ministers",
+        "E": "doctors and nurses"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 1, kalimat kedua.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "What rule do the police advise the public to follow?",
+      "opsi": {
+        "A": "Never share an OTP with anyone",
+        "B": "Always click links from couriers",
+        "C": "Transfer money quickly when asked",
+        "D": "Share the OTP only with bank staff",
+        "E": "Reply to every message"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2: never share an OTP with anyone, including people who claim to work for a bank.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"urgently\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "immediately",
+        "B": "slowly",
+        "C": "carefully",
+        "D": "secretly",
+        "E": "rarely"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urgently = segera, mendesak.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "What should people do if a message creates panic?",
+      "opsi": {
+        "A": "Stop and check through official channels",
+        "B": "Transfer the money first",
+        "C": "Forward it to friends",
+        "D": "Delete their bank account",
+        "E": "Call the sender back immediately"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 2, kalimat terakhir.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Why should victims report fraud as soon as possible?",
+      "opsi": {
+        "A": "Investigators can trace and possibly block the money sooner",
+        "B": "The bank will give them a new phone",
+        "C": "The criminals will return the money themselves",
+        "D": "Reports are only accepted on the same day",
+        "E": "The OTP will expire"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 3: laporan cepat memudahkan pelacakan dan pemblokiran rekening.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "It can be inferred from the text that a message asking for an OTP and claiming to be from a bank is ...",
+      "opsi": {
+        "A": "most likely a fraud",
+        "B": "always safe to answer",
+        "C": "a normal bank procedure",
+        "D": "sent by the police",
+        "E": "a delivery notice"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Real banks never ask for this code,\" jadi pesan seperti itu hampir pasti penipuan.",
+      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
