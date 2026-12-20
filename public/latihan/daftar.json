@@ -457,6 +457,24 @@
     "path": "/latihan/toefl-itp-utuh-01.html"
   },
   {
+    "id": "toefl-itp-utuh-02",
+    "judul": "Simulasi TOEFL ITP Lengkap — Paket 2",
+    "kategori": "Simulasi TOEFL ITP",
+    "deskripsi": "Simulasi utuh TOEFL ITP Level 1: 3 section berurutan, 140 soal dalam 115 menit, waktu terpisah per section seperti tes asli.",
+    "ikon": "🗣️",
+    "warna": "ungu",
+    "jumlahSoal": 140,
+    "waktuMenit": 115,
+    "untuk": "Persiapan seleksi & beasiswa",
+    "label": "Paket 2 · Lengkap 3 section",
+    "sorotan": [
+      "140 soal · 115 menit",
+      "Waktu per section",
+      "Audio sekali putar"
+    ],
+    "path": "/latihan/toefl-itp-utuh-02.html"
+  },
+  {
     "id": "toefl-listening-01",
     "judul": "Simulasi TOEFL ITP: Listening Comprehension — Part 1",
     "kategori": "Simulasi TOEFL ITP",
