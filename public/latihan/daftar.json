@@ -191,13 +191,13 @@
     "id": "unhan-tpa-01",
     "judul": "Simulasi Tes Masuk Unhan — Paket 1",
     "kategori": "Seleksi Unhan",
-    "deskripsi": "80 soal dalam 90 menit: TPA model OTO Bappenas (verbal, numerik, penalaran) dan bahasa Inggris, sistem CAT.",
+    "deskripsi": "80 soal dalam 90 menit: TPA model OTO Bappenas (verbal, numerik, penalaran) dan bahasa Inggris, sistem CAT. Catatan: sejak 2026 tes tertulis Unhan memakai TKD (TWK/TIU/TKP, format SKD); latih juga dengan Try Out SKD.",
     "ikon": "🛡️",
     "warna": "hijau",
     "jumlahSoal": 80,
     "waktuMenit": 90,
     "untuk": "Calon mahasiswa S1 Universitas Pertahanan",
-    "label": "TPA & Bahasa Inggris · Paket 1",
+    "label": "Format 2025 · TPA + Bahasa Inggris",
     "sorotan": [
       "TPA Verbal",
       "TPA Numerik",
@@ -418,5 +418,24 @@
       "Nilai + ambang batas"
     ],
     "path": "/latihan/skd-02.html"
+  },
+  {
+    "id": "skd-03",
+    "judul": "Try Out SKD Kedinasan — Paket 3",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit. Format yang sama dipakai TKD Unhan 2026 (CAT BKN), jadi paket ini juga latihan Unhan.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "untuk": "Calon peserta sekolah kedinasan & Unhan",
+    "label": "Paket 3",
+    "sorotan": [
+      "TWK 30 soal",
+      "TIU 35 soal",
+      "TKP 45 soal",
+      "Nilai + ambang batas"
+    ],
+    "path": "/latihan/skd-03.html"
   }
 ]
