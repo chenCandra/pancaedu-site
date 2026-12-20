@@ -100,6 +100,7 @@ for (const nama of semuaFile) {
     ...(meta.untuk ? { untuk: meta.untuk } : {}),
     ...(meta.satuanSoal ? { satuanSoal: meta.satuanSoal } : {}),
     ...(meta.label ? { label: meta.label } : {}),
+    ...(meta.jenisPaket ? { jenisPaket: meta.jenisPaket } : {}),
     ...(Array.isArray(meta.sorotan) ? { sorotan: meta.sorotan } : {}),
     path: `/latihan/${slug}.html`,
   });

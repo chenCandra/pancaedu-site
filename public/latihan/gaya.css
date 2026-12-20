@@ -599,3 +599,11 @@ html { scroll-behavior: smooth; }
 .grafik-kecermatan.rapat .grafik-kolom small { font-size: 0.5625rem; }
 .kotak-ulang.kotak-info { background: var(--biru-lembut); }
 .kotak-ulang.kotak-info strong { color: var(--biru); }
+.paket-sesi { margin-top: 0.75rem; border-top: 1px dashed var(--garis, #e3e0f0); padding-top: 0.6rem; }
+.paket-sesi summary { cursor: pointer; font-weight: 700; font-size: 0.875rem; color: var(--tinta-lembut); padding: 0.35rem 0; }
+.paket-sesi summary small { font-weight: 400; color: var(--tinta-faint); margin-left: 0.35rem; }
+.paket-sesi .paket-list { margin-top: 0.5rem; }
+/* Opsi gambar yang butuh detail (kubus): 3 per baris di HP, 5 di layar lebar */
+.opsi-list-gambar.opsi-besar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opsi-list-gambar.opsi-besar .opsi-gambar svg { max-width: 7rem; }
+@media (min-width: 720px) { .opsi-list-gambar.opsi-besar { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
