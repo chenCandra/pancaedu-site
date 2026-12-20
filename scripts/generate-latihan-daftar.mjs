@@ -99,6 +99,7 @@ for (const nama of semuaFile) {
     waktuMenit: meta.waktuMenit ?? 0,
     ...(meta.untuk ? { untuk: meta.untuk } : {}),
     ...(meta.satuanSoal ? { satuanSoal: meta.satuanSoal } : {}),
+    ...(meta.label ? { label: meta.label } : {}),
     ...(Array.isArray(meta.sorotan) ? { sorotan: meta.sorotan } : {}),
     path: `/latihan/${slug}.html`,
   });
