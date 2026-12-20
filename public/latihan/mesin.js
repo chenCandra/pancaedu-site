@@ -409,7 +409,7 @@
         '<div class="kontainer"><div class="mulai-kartu kartu">' +
         '<span class="kategori-badge">Bagian ' + (k + 1) + ' dari ' + state.bagian.length + '</span>' +
         '<h1>' + escapeHtml(b.nama) + '</h1>' +
-        '<div class="info-baris"><span>📝 ' + (b.akhir - b.mulai) + ' soal</span><span>⏱️ ' + b.menit + ' menit</span>' + (b.hafalan ? '<span>🧠 + hafalan ' + Math.round((b.hafalan.detik || 180) / 60) + ' menit</span>' : '') + '</div>' +
+        '<div class="info-baris"><span>📝 ' + (b.akhir - b.mulai) + ' soal</span><span>⏱️ ' + String(b.menit).replace('.', ',') + ' menit</span>' + (b.hafalan ? '<span>🧠 + hafalan ' + Math.round((b.hafalan.detik || 180) / 60) + ' menit</span>' : '') + '</div>' +
         (b.petunjuk ? '<div class="contoh-kecermatan"><p>' + escapeHtml(b.petunjuk) + '</p></div>' : '') +
         '<p class="petunjuk-tipe">Waktu bagian ini mulai berjalan saat tombol ditekan. Setelah pindah bagian, kamu tidak bisa kembali ke bagian sebelumnya.</p>' +
         '<button type="button" class="tombol tombol-besar" id="btn-mulai-bagian">▶️ Mulai Bagian ' + (k + 1) + '</button>' +

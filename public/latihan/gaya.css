@@ -607,3 +607,6 @@ html { scroll-behavior: smooth; }
 .opsi-list-gambar.opsi-besar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .opsi-list-gambar.opsi-besar .opsi-gambar svg { max-width: 7rem; }
 @media (min-width: 720px) { .opsi-list-gambar.opsi-besar { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* Baris baru dalam teks soal (mis. pernyataan (1) dan (2) pada soal kecukupan data) */
+.soal-teks { white-space: pre-line; }
