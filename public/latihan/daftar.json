@@ -59,6 +59,24 @@
     "path": "/latihan/psikotes-kecermatan-01.html"
   },
   {
+    "id": "psikotes-sikap-kerja-01",
+    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 1",
+    "kategori": "Psikotes",
+    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "ikon": "🧭",
+    "warna": "oranye",
+    "jumlahSoal": 40,
+    "waktuMenit": 30,
+    "untuk": "Calon taruna, TNI, Polri & kedinasan",
+    "label": "Sikap Kerja & Kepribadian · Part 1",
+    "sorotan": [
+      "Nilai bertingkat 1–5",
+      "8 aspek sikap",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-sikap-kerja-01.html"
+  },
+  {
     "id": "paskibra-00",
     "judul": "Paskibra — Latihan 1",
     "kategori": "Seleksi Paskibra",

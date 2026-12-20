@@ -577,22 +577,29 @@
 
       var total = state.soalAcak.length;
       var benar = 0;
-      var perTopik = {}; // { topik: { benar, total } }
+      var totalPoin = 0;
+      var perTopik = {}; // { topik: { benar, total, poin } }
 
+      // Soal bertipe skor (gaya TKP / sikap kerja) dinilai bertingkat:
+      // poin = skor/5, jadi pilihan terbaik = 1 dan pilihan lain tetap dapat bagian.
       state.soalAcak.forEach(function (soal, i) {
         var topik = soal.topik || 'Umum';
-        if (!perTopik[topik]) perTopik[topik] = { benar: 0, total: 0 };
+        if (!perTopik[topik]) perTopik[topik] = { benar: 0, total: 0, poin: 0 };
         perTopik[topik].total++;
-        if (jawabanBenar(soal, state.jawabanUser[i])) {
+        var tepat = jawabanBenar(soal, state.jawabanUser[i]);
+        var poin = soal.skor ? skorSoal(soal, state.jawabanUser[i]) / 5 : (tepat ? 1 : 0);
+        totalPoin += poin;
+        perTopik[topik].poin += poin;
+        if (tepat) {
           benar++;
           perTopik[topik].benar++;
         }
       });
 
-      var nilai = Math.round((benar / total) * 100);
+      var nilai = Math.round((totalPoin / total) * 100);
       var topikRingkas = Object.keys(perTopik).map(function (t) {
         var d = perTopik[t];
-        return { topik: t, benar: d.benar, total: d.total, persen: Math.round((d.benar / d.total) * 100) };
+        return { topik: t, benar: d.benar, total: d.total, persen: Math.round((d.poin / d.total) * 100) };
       });
       topikRingkas.sort(function (a, b) { return a.persen - b.persen; });
       var topikUlang = topikRingkas.filter(function (t) { return t.persen < AMBANG_PERLU_ULANG; });
@@ -688,6 +695,8 @@
     }
 
     function renderHasil() {
+      // Paket bernilai bertingkat (semua soal pakai skor 1–5): "salah" kurang tepat.
+      var bertingkat = !modeSkd && dataLatihan.soal.every(function (s) { return !!s.skor; });
       var h = state.hasil;
       var topikHtml = h.topikRingkas.map(function (t) {
         var kls = kelasNilai(t.persen);
@@ -720,8 +729,8 @@
         '<div class="hasil-nilai-angka">' + h.nilai + '</div>' +
         '<div class="hasil-nilai-label">Nilai kamu di &ldquo;' + escapeHtml(dataLatihan.judul) + '&rdquo;</div>' +
         '<div class="hasil-ringkas">' +
-        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--benar)">' + h.benar + '</div><div class="label">Benar</div></div>' +
-        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--salah)">' + (h.total - h.benar) + '</div><div class="label">Salah</div></div>' +
+        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--benar)">' + h.benar + '</div><div class="label">' + (bertingkat ? 'Pilihan terbaik' : 'Benar') + '</div></div>' +
+        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--salah)">' + (h.total - h.benar) + '</div><div class="label">' + (bertingkat ? 'Pilihan lain' : 'Salah') + '</div></div>' +
         '<div class="hasil-ringkas-item"><div class="angka">' + h.total + '</div><div class="label">Total Soal</div></div>' +
         '</div>' +
         '</div>' +
