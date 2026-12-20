@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi OSN-K Fisika SMA — Paket 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "label": "OSN-K Fisika · Paket 2",
+  "id": "osn-fisika-02",
+  "judul": "Simulasi OSN-K Fisika SMA — Paket 2",
+  "kategori": "Olimpiade Sains (OSN)",
+  "deskripsi": "Simulasi OSN Fisika tingkat kabupaten/kota: 20 soal isian singkat berupa angka dalam 120 menit, fokus mekanika seperti OSN-K terbaru.",
+  "ikon": "🏅",
+  "warna": "ungu",
+  "waktuMenit": 120,
+  "untuk": "Siswa SMA calon peserta OSN-K Fisika",
+  "sorotan": [
+    "20 isian singkat",
+    "Jawaban angka",
+    "Mekanika",
+    "Bobot 2–3 poin"
+  ],
+  "jumlahSoal": 20
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format: OSN-K Fisika SMA 2026 dilaporkan 20 soal isian singkat, 120 menit (19 Juni 2026, 07.30-09.30 WIB).
+    // Pola bobot 2 / 2,5 / 3 poin dan "salah = 0" mengikuti OSN-K 2025; aturan penilaian 2026 tidak dipublikasikan.
+    // Cakupan: mekanika (kinematika, dinamika, energi, momentum, rotasi, osilasi, gravitasi, statika, fluida) + matematika pendukung.
+    // Soal disusun sendiri; setiap kunci dihitung ulang dengan skrip sebelum dimasukkan.
+    window.DATA_LATIHAN = {
+  "id": "osn-fisika-02",
+  "judul": "Simulasi OSN-K Fisika SMA — Paket 2",
+  "kategori": "Olimpiade Sains (OSN)",
+  "deskripsi": "Simulasi OSN Fisika tingkat kabupaten/kota: 20 soal isian singkat berupa angka dalam 120 menit, fokus mekanika seperti OSN-K terbaru.",
+  "waktuMenit": 120,
+  "acakSoal": false,
+  "formatSoal": "Isian singkat (angka)",
+  "keteranganMulai": [
+    "Simulasi OSN-K (tingkat kabupaten/kota) Fisika SMA: 20 soal isian singkat, 120 menit, sesuai format yang dilaporkan untuk OSN-K 2026. Aturan resmi lengkap 2026 tidak dipublikasikan, jadi paket ini adalah simulasi.",
+    "Jawab dengan ANGKA saja, dibulatkan 1 angka di belakang koma (contoh: 4,7). Satuan sudah tertulis di samping kotak jawaban, jadi jangan ditulis.",
+    "Bobot soal naik sesuai tingkat kesulitan: no. 1–7 = 2 poin, no. 8–14 = 2,5 poin, no. 15–20 = 3 poin. Jawaban salah atau kosong = 0 (tidak dikurangi).",
+    "Kamu boleh melompat ke soal mana saja lewat nomor di atas. Jawaban dianggap benar bila selisihnya dari kunci paling banyak 0,1 (atau 1% untuk angka besar).",
+    "Gunakan g = 9,8 m/s² kecuali disebutkan lain. Siapkan kertas coretan dan kalkulator non-digital/kalkulator biasa (bukan HP), seperti aturan OSN-K."
+  ],
+  "soal": [
+    {
+      "tipe": "isian",
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Mobil A mulai bergerak dari keadaan diam dengan percepatan tetap 2,0 m/s² tepat ketika mobil B yang melaju tetap 15 m/s menyalipnya pada jalur sejajar. Jarak yang ditempuh mobil A hingga menyusul kembali mobil B adalah ... m.",
+      "satuan": "m",
+      "jawaban": 225.0,
+      "pembahasan": "Kisi-kisi: Mekanika › GLB & GLBB · Penerapan. Menyusul saat ½·2·t² = 15t → t = 15 s. Jarak = 15 · 15 = 225 m.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Sebuah batu jatuh bebas dari atap gedung. Batu melewati sebuah jendela setinggi 1,5 m dalam waktu 0,10 s. Jarak dari atap ke tepi atas jendela adalah ... m.",
+      "satuan": "m",
+      "jawaban": 10.7,
+      "pembahasan": "Kisi-kisi: Mekanika › Gerak jatuh bebas · Penalaran. Di tepi atas jendela kelajuan v: 1,5 = 0,1v + ½·9,8·0,01 → v = 14,51 m/s. Jarak dari atap h = v²/(2g) = 210,5/19,6 ≈ 10,7 m.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Sebuah bola dilempar mendatar dengan kelajuan 8,0 m/s dari atap gedung setinggi 19,6 m. Abaikan hambatan udara. Besar kecepatan bola sesaat sebelum menyentuh tanah adalah ... m/s.",
+      "satuan": "m/s",
+      "jawaban": 21.2,
+      "pembahasan": "Kisi-kisi: Mekanika › Gerak parabola · Penerapan. v_y = √(2gh) = √(2·9,8·19,6) = 19,6 m/s, v_x = 8,0 m/s. v = √(8² + 19,6²) = √448,2 ≈ 21,2 m/s.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Matematika Fisika",
+      "tingkat": "mudah",
+      "teks": "Dua gaya sebidang, masing-masing 6,0 N dan 8,0 N, bekerja pada satu titik dan membentuk sudut 60° satu sama lain. Besar resultan kedua gaya adalah ... N.",
+      "satuan": "N",
+      "jawaban": 12.2,
+      "pembahasan": "Kisi-kisi: Matematika pendukung › Penjumlahan vektor · Penerapan. R = √(F₁² + F₂² + 2F₁F₂ cos 60°) = √(36 + 64 + 48) = √148 ≈ 12,2 N.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Sebuah roda mulai berputar dari diam dengan percepatan sudut tetap 4,0 rad/s². Banyak putaran yang ditempuh roda selama 5,0 s pertama adalah ... putaran.",
+      "satuan": "putaran",
+      "jawaban": 8.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Gerak melingkar berubah beraturan · Penerapan. θ = ½αt² = ½·4·25 = 50 rad. Jumlah putaran = 50/(2π) ≈ 7,96 ≈ 8,0 putaran.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Balok P (4,0 kg) dan balok Q (2,0 kg) diletakkan bersentuhan di lantai mendatar. Gaya mendatar 30 N mendorong balok P sehingga kedua balok bergerak bersama. Koefisien gesek kinetis kedua balok dengan lantai sama, yaitu 0,10. Besar gaya kontak antara P dan Q adalah ... N.",
+      "satuan": "N",
+      "jawaban": 10.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Hukum Newton sistem benda · Penalaran. a = (30 − 0,1·6·9,8)/6 = 4,02 m/s². Untuk Q: F_kontak − 0,1·2·9,8 = 2·4,02 → F_kontak = 10,0 N. Catatan: bila μ kedua balok sama, gaya kontak = F·m_Q/(m_P+m_Q), tidak bergantung pada μ.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Seorang siswa bermassa 50 kg berdiri di atas timbangan di dalam lift. Lift sedang bergerak ke atas sambil diperlambat 1,8 m/s². Angka yang ditunjukkan timbangan (gaya normal) adalah ... N.",
+      "satuan": "N",
+      "jawaban": 400.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Hukum Newton (lift) · Penerapan. Bergerak naik tetapi diperlambat berarti percepatan ke bawah. N = m(g − a) = 50(9,8 − 1,8) = 400 N.",
+      "bobot": 2
+    },
+    {
+      "tipe": "isian",
+      "topik": "Usaha & Energi",
+      "tingkat": "sedang",
+      "teks": "Sebuah motor listrik mengangkat beban 200 kg setinggi 15 m dengan kelajuan tetap dalam waktu 20 s. Efisiensi motor 75%. Daya listrik yang diterima motor adalah ... W.",
+      "satuan": "W",
+      "jawaban": 1960.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Daya dan efisiensi · Penerapan. Daya keluaran = mgh/t = 200·9,8·15/20 = 1470 W. Daya masukan = 1470/0,75 = 1960 W.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Momentum & Tumbukan",
+      "tingkat": "sedang",
+      "teks": "Bola kasti 0,15 kg datang dengan kelajuan 20 m/s, lalu dipukul sehingga berbalik arah dengan kelajuan 30 m/s. Bola bersentuhan dengan pemukul selama 0,010 s. Besar gaya rata-rata pemukul pada bola adalah ... N.",
+      "satuan": "N",
+      "jawaban": 750.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Impuls dan momentum · Penerapan. Arah berbalik, jadi Δv = 30 − (−20) = 50 m/s. F = mΔv/Δt = 0,15·50/0,010 = 750 N.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Momentum & Tumbukan",
+      "tingkat": "sedang",
+      "teks": "Sebuah truk 3000 kg melaju ke timur 10 m/s dan bertabrakan di persimpangan dengan mobil 1000 kg yang melaju ke utara 20 m/s. Setelah tabrakan keduanya menempel. Kelajuan gabungan sesaat setelah tabrakan adalah ... m/s.",
+      "satuan": "m/s",
+      "jawaban": 9.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Tumbukan dua dimensi · Penerapan. p_x = 30 000 kg·m/s, p_y = 20 000 kg·m/s. |p| = √(30 000² + 20 000²) ≈ 36 056. v = 36 056/4000 ≈ 9,0 m/s.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Sebuah bandul kerucut terdiri atas beban kecil pada tali sepanjang 1,0 m. Beban berputar pada lingkaran mendatar sehingga tali membentuk sudut 30° terhadap vertikal. Periode putaran beban adalah ... s.",
+      "satuan": "s",
+      "jawaban": 1.9,
+      "pembahasan": "Kisi-kisi: Mekanika › Gerak melingkar (bandul kerucut) · Penalaran. T cos θ = mg, T sin θ = mω²L sin θ → ω² = g/(L cos θ). Periode = 2π√(L cos θ/g) = 2π√(0,866/9,8) ≈ 1,87 ≈ 1,9 s.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Usaha & Energi",
+      "tingkat": "sedang",
+      "teks": "Sebuah kelereng kecil meluncur tanpa gesekan dari ketinggian h, lalu memasuki lintasan lingkaran vertikal (loop) berjari-jari 50 cm yang dasarnya berada di permukaan acuan. Ketinggian h minimum agar kelereng tetap menempel di lintasan pada titik tertinggi loop adalah ... cm. (Anggap kelereng sebagai benda titik yang tidak menggelinding.)",
+      "satuan": "cm",
+      "jawaban": 125.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Energi + gerak melingkar vertikal · Penalaran. Syarat di puncak: v² ≥ gR. Energi: gh = g·2R + ½gR → h = 2,5R = 2,5·50 = 125 cm.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Rotasi & Benda Tegar",
+      "tingkat": "sedang",
+      "teks": "Sebuah batang homogen sepanjang 1,2 m dapat berputar bebas pada poros di salah satu ujungnya. Batang ditahan mendatar, lalu dilepas. Kecepatan sudut batang saat melewati posisi vertikal adalah ... rad/s.",
+      "satuan": "rad/s",
+      "jawaban": 4.9,
+      "pembahasan": "Kisi-kisi: Mekanika › Energi rotasi (momen inersia batang) · Penerapan. Pusat massa turun L/2: mg(L/2) = ½(⅓mL²)ω². ω = √(3g/L) = √(3·9,8/1,2) = √24,5 ≈ 4,9 rad/s (5,0 juga diterima).",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Rotasi & Benda Tegar",
+      "tingkat": "sedang",
+      "teks": "Seorang penari es berputar dengan 2,0 putaran per sekon dengan momen inersia 4,0 kg·m². Ia lalu merapatkan lengannya sehingga momen inersianya menjadi 1,6 kg·m². Gesekan diabaikan. Frekuensi putarannya sekarang adalah ... putaran/s.",
+      "satuan": "putaran/s",
+      "jawaban": 5.0,
+      "pembahasan": "Kisi-kisi: Mekanika › Kekekalan momentum sudut · Penerapan. I₁f₁ = I₂f₂ → f₂ = 4,0·2,0/1,6 = 5,0 putaran/s.",
+      "bobot": 2.5
+    },
+    {
+      "tipe": "isian",
+      "topik": "Fluida",
+      "tingkat": "sulit",
+      "teks": "Sebuah balok kayu (massa jenis 900 kg/m³) setinggi 10 cm mengapung tegak di air (1000 kg/m³). Kemudian minyak (800 kg/m³) dituangkan perlahan di atas air hingga permukaan atas balok tepat rata dengan permukaan minyak. Tinggi bagian balok yang berada di dalam air adalah ... cm.",
+      "satuan": "cm",
+      "jawaban": 5.0,
+      "pembahasan": "Kisi-kisi: Fluida statis › Hukum Archimedes (dua fluida) · Penalaran. Misal x = tinggi di air. Berat = gaya apung: 900·10 = 1000·x + 800·(10 − x) → 9000 = 8000 + 200x → x = 5,0 cm.",
+      "bobot": 3
+    },
+    {
+      "tipe": "isian",
+      "topik": "Gravitasi",
+      "tingkat": "sulit",
+      "teks": "Satelit geostasioner mengorbit bumi secara melingkar dengan periode 24 jam. Ambil jari-jari bumi 6400 km dan g di permukaan 9,8 m/s². Ketinggian satelit dari permukaan bumi adalah ... ribu km.",
+      "satuan": "ribu km",
+      "jawaban": 35.9,
+      "pembahasan": "Kisi-kisi: Gravitasi › Hukum Kepler III / orbit melingkar · Penalaran. GM = gR² ≈ 4,01×10¹⁴ m³/s². r³ = GM·T²/(4π²) dengan T = 86 400 s → r ≈ 4,23×10⁷ m. Ketinggian = r − R ≈ 42 340 − 6400 ≈ 35 900 km = 35,9 ribu km.",
+      "bobot": 3
+    },
+    {
+      "tipe": "isian",
+      "topik": "Osilasi",
+      "tingkat": "sulit",
+      "teks": "Dua pegas dengan konstanta 200 N/m dan 300 N/m disusun seri, lalu digantungi beban 0,60 kg. Frekuensi getaran vertikal sistem adalah ... Hz.",
+      "satuan": "Hz",
+      "jawaban": 2.3,
+      "pembahasan": "Kisi-kisi: Osilasi › Susunan pegas · Penerapan. Seri: 1/k = 1/200 + 1/300 → k = 120 N/m. f = (1/2π)√(k/m) = (1/2π)√(200) ≈ 2,25 Hz ≈ 2,3 Hz (2,2 juga diterima).",
+      "bobot": 3
+    },
+    {
+      "tipe": "isian",
+      "topik": "Usaha & Energi",
+      "tingkat": "sulit",
+      "teks": "Sebuah balok 2,0 kg dilepas dari diam di puncak bidang miring sepanjang 4,0 m dengan kemiringan 30°. Koefisien gesek kinetis balok dengan bidang miring maupun lantai mendatar di bawahnya 0,25. Jarak yang ditempuh balok di lantai mendatar sampai berhenti adalah ... m.",
+      "satuan": "m",
+      "jawaban": 4.5,
+      "pembahasan": "Kisi-kisi: Mekanika › Usaha oleh gaya gesek · Penalaran. Di dasar: v² = 2·L·g(sin 30° − μ cos 30°) = 8·9,8·(0,5 − 0,2165) ≈ 22,2 m²/s². Di lantai: d = v²/(2μg) = 22,2/4,9 ≈ 4,5 m.",
+      "bobot": 3
+    },
+    {
+      "tipe": "isian",
+      "topik": "Rotasi & Benda Tegar",
+      "tingkat": "sulit",
+      "teks": "Sebuah yoyo berbentuk silinder pejal dililit tali tipis. Ujung atas tali dipegang diam, lalu yoyo dilepas sehingga turun sambil berputar dan tali terurai tanpa slip. Percepatan pusat massa yoyo adalah ... m/s².",
+      "satuan": "m/s²",
+      "jawaban": 6.5,
+      "pembahasan": "Kisi-kisi: Mekanika › Dinamika rotasi · Penalaran. mg − T = ma dan TR = (½mR²)(a/R) → T = ½ma. mg = 1,5ma → a = 2g/3 = 6,53 ≈ 6,5 m/s².",
+      "bobot": 3
+    },
+    {
+      "tipe": "isian",
+      "topik": "Matematika Fisika",
+      "tingkat": "sulit",
+      "teks": "Sebuah benda 2,0 kg mula-mula diam di x = 0 pada lantai licin. Benda dikenai gaya mendatar F(x) = 6x² newton (x dalam meter) searah sumbu x. Kelajuan benda saat berada di x = 2,0 m adalah ... m/s.",
+      "satuan": "m/s",
+      "jawaban": 4.0,
+      "pembahasan": "Kisi-kisi: Matematika pendukung (integral) › Usaha gaya tidak konstan · Penalaran. W = ∫₀² 6x² dx = 2x³ |₀² = 16 J = ½·2·v² → v = 4,0 m/s.",
+      "bobot": 3
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

@@ -610,3 +610,15 @@ html { scroll-behavior: smooth; }
 
 /* Baris baru dalam teks soal (mis. pernyataan (1) dan (2) pada soal kecukupan data) */
 .soal-teks { white-space: pre-line; }
+
+/* Soal isian singkat (angka), gaya OSN-K */
+.isian-baris { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.isian-input {
+  font: 700 1.25rem var(--font-teks); color: var(--tinta);
+  width: min(100%, 14rem); padding: 0.7rem 0.9rem;
+  border: 2px solid var(--garis); border-radius: var(--radius-kecil); background: #fff;
+}
+.isian-input:focus { outline: none; border-color: var(--biru); box-shadow: 0 0 0 4px var(--biru-lembut); }
+.isian-satuan { font-weight: 700; color: var(--tinta-lembut); }
+.isian-cek { min-height: 1.2em; margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--salah); }
+.hasil-poin { margin: 0.35rem 0 0; font-weight: 700; color: var(--tinta-lembut); }
