@@ -125,3 +125,10 @@ Tambahkan field `audio` pada soal:
 - Browser tanpa dukungan suara akan menampilkan naskah sebagai gantinya.
 - Naskah lengkap tampil di halaman pembahasan.
 - Wajib `acakSoal: false` agar urutan Part A/B/C terjaga.
+
+## Soal gambar (psikotes figural)
+
+- `gambar`: string SVG yang tampil di bawah teks soal (data sendiri, tidak di-escape -- jangan isi dari sumber luar).
+- `opsiGambar: true`: setiap nilai `opsi` berupa string SVG; opsi tampil sebagai kisi 5 gambar.
+- Soal psikotes-gambar-01 dibangkitkan dari spesifikasi aturan (bentuk, warna, panah, titik, posisi, ukuran),
+  sehingga kunci dapat diperiksa dari aturannya.

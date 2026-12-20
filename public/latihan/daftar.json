@@ -1,5 +1,24 @@
 [
   {
+    "id": "psikotes-gambar-01",
+    "judul": "Psikotes Tes Gambar (Figural) — Part 1",
+    "kategori": "Psikotes",
+    "deskripsi": "30 soal gambar dalam 20 menit: deret gambar, matriks 3×3, klasifikasi (cari yang berbeda), dan analogi gambar.",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 30,
+    "waktuMenit": 20,
+    "untuk": "Calon taruna, TNI & Polri",
+    "label": "Tes Gambar (Figural) · Part 1",
+    "sorotan": [
+      "Deret gambar",
+      "Matriks 3×3",
+      "Cari yang berbeda",
+      "Analogi gambar"
+    ],
+    "path": "/latihan/psikotes-gambar-01.html"
+  },
+  {
     "id": "psikotes-kecerdasan-01",
     "judul": "Psikotes: Tes Kecerdasan — Part 1",
     "kategori": "Psikotes",
