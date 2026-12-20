@@ -19,6 +19,24 @@
     "path": "/latihan/psikotes-gambar-01.html"
   },
   {
+    "id": "psikotes-ist-lengkap-01",
+    "judul": "Simulasi Tes Kecerdasan (gaya IST) Lengkap — Paket 1",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi utuh 9 subtes gaya IST: 176 soal dengan waktu per subtes seperti tes asli (±72 menit termasuk 3 menit hafalan).",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 176,
+    "waktuMenit": 72,
+    "untuk": "Calon taruna, TNI, Polri & kedinasan",
+    "label": "Paket 1 · IST Lengkap 9 subtes",
+    "sorotan": [
+      "176 soal · 9 subtes",
+      "Waktu per subtes",
+      "Kubus & merakit bentuk"
+    ],
+    "path": "/latihan/psikotes-ist-lengkap-01.html"
+  },
+  {
     "id": "psikotes-kecerdasan-01",
     "judul": "Psikotes: Tes Kecerdasan — Part 1",
     "kategori": "Psikotes",
@@ -28,7 +46,8 @@
     "jumlahSoal": 48,
     "waktuMenit": 25,
     "untuk": "Calon taruna, TNI & Polri",
-    "label": "Tes Kecerdasan · Part 1",
+    "label": "IST per sesi · SE, WA, AN, GE, RA, ZR (48 soal)",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Melengkapi kalimat",
       "Analogi",
@@ -48,7 +67,8 @@
     "jumlahSoal": 30,
     "waktuMenit": 10,
     "untuk": "Calon taruna, TNI & Polri",
-    "label": "Tes Kecerdasan · Part 2 (Bentuk & Daya Ingat)",
+    "label": "IST per sesi · FA & ME (30 soal)",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Hafalan 3 menit",
       "Merakit bentuk",
