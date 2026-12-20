@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Fisika — Part 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "label": "Fisika · Part 2",
+  "id": "tka-fisika-02",
+  "judul": "Simulasi TKA SMA Fisika — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 60,
+  "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+  "sorotan": [
+    "Kinematika",
+    "Dinamika",
+    "Fluida",
+    "Gelombang",
+    "Kalor & Termodinamika",
+    "Kelistrikan"
+  ],
+  "jumlahSoal": 25
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format: TKA SMA mapel pilihan (25 soal, 60 menit; Kepmendikdasmen 56/2026).
+    // Cakupan: kisi-kisi TKA Fisika Pusmendik (kinematika, dinamika, fluida, gelombang, kalor & termodinamika, kelistrikan).
+    // Part 2: konsep setara paket simulasi TKA Fisika resmi, redaksi, konteks, dan angka disusun ulang; gambar SVG sendiri.
+    window.DATA_LATIHAN = {
+  "id": "tka-fisika-02",
+  "judul": "Simulasi TKA SMA Fisika — Part 2",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+  "waktuMenit": 60,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & Benar/Salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA mata pelajaran pilihan Fisika: 25 soal, 60 menit.",
+    "Ada 3 bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan Benar/Salah atau Sesuai/Tidak sesuai per pernyataan.",
+    "Soal pilihan ganda kompleks dan Benar/Salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Cakupan sesuai kisi-kisi TKA Fisika: kinematika, dinamika, fluida, gelombang (bunyi & cahaya), kalor & termodinamika, serta kelistrikan.",
+    "Gunakan g = 10 m/s² kecuali disebutkan lain. Siapkan kertas coretan."
+  ],
+  "soal": [
+    {
+      "topik": "Fluida",
+      "tingkat": "mudah",
+      "teks": "Alat berikut yang bekerja berdasarkan prinsip fisika yang sama dengan sistem rem tersebut adalah ...",
+      "opsi": {
+        "A": "kapal selam yang mengatur kedalaman dengan mengisi dan mengosongkan tangki pemberat",
+        "B": "dongkrak hidrolik yang digunakan montir untuk mengangkat mobil",
+        "C": "sayap pesawat yang menghasilkan gaya angkat saat pesawat melaju",
+        "D": "penyemprot obat nyamuk yang mengeluarkan cairan saat pompanya ditekan cepat",
+        "E": "hidrometer yang digunakan untuk mengukur massa jenis cairan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kisi-kisi: Fluida › Hukum Pascal · Level 1 Pemahaman. Rem hidrolik bekerja dengan Hukum Pascal: tekanan dari piston kecil (tuas rem) diteruskan sama besar oleh minyak rem di ruang tertutup ke piston besar, sehingga gayanya diperbesar. Dongkrak hidrolik memakai prinsip yang sama. Kapal selam dan hidrometer memakai Hukum Archimedes; sayap pesawat dan penyemprot nyamuk memakai Hukum Bernoulli.",
+      "opsiTetap": true,
+      "stimulus": "Ketika tuas rem cakram sepeda motor ditekan dengan gaya kecil, minyak rem di dalam selang mendorong piston pada kaliper sehingga kampas rem menjepit piringan cakram dengan gaya yang jauh lebih besar."
+    },
+    {
+      "topik": "Fluida",
+      "tingkat": "sedang",
+      "teks": "Jika massa jenis air danau 1.000 kg/m³, percepatan gravitasi 10 m/s², dan tekanan udara di permukaan danau 1,0 × 10⁵ Pa, kedalaman penyelam saat itu adalah ...",
+      "opsi": {
+        "A": "1,5 m",
+        "B": "10 m",
+        "C": "15 m",
+        "D": "25 m",
+        "E": "150 m"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Fluida › Tekanan hidrostatik · Level 2 Penerapan. Tekanan total = P₀ + ρgh. Tekanan hidrostatik = 2,5 × 10⁵ − 1,0 × 10⁵ = 1,5 × 10⁵ Pa. h = 1,5 × 10⁵ / (1.000 × 10) = 15 m.",
+      "jebakan": "25 m adalah hasil jika tekanan atmosfer tidak dikurangkan.",
+      "opsiTetap": true,
+      "stimulus": "Seorang penyelam memakai jam selam yang dapat menampilkan tekanan total di sekitarnya. Saat menyelam di sebuah danau air tawar, jam tersebut menunjukkan angka 2,5 × 10⁵ Pa."
+    },
+    {
+      "topik": "Fluida",
+      "tingkat": "sedang",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 175\" width=\"620\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><path d=\"M60,120 Q120,60 300,95 Q380,110 420,118 Q300,128 60,120 Z\" fill=\"#90a4ae\" stroke=\"#333\"/><path d=\"M20,70 Q150,30 460,85\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><path d=\"M20,80 Q150,40 460,91\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><path d=\"M20,90 Q150,50 460,97\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><path d=\"M20,135 L460,135\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><path d=\"M20,145 L460,145\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><path d=\"M20,155 L460,155\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"470\" y=\"95\" fill=\"#1565c0\" font-weight=\"bold\">v atas = 250 m/s</text><text x=\"470\" y=\"150\" fill=\"#c62828\" font-weight=\"bold\">v bawah = 200 m/s</text><line x1=\"230\" y1=\"100\" x2=\"230\" y2=\"30\" stroke=\"#2e7d32\" stroke-width=\"3\" marker-end=\"url(#ah)\"/><text x=\"238\" y=\"40\" fill=\"#2e7d32\" font-weight=\"bold\">gaya angkat</text></svg>",
+      "teks": "Besar gaya angkat yang dihasilkan kedua sayap pada saat itu adalah ...",
+      "opsi": {
+        "A": "5,0 × 10⁴ N",
+        "B": "1,125 × 10⁴ N",
+        "C": "2,25 × 10⁵ N",
+        "D": "4,5 × 10⁵ N",
+        "E": "9,0 × 10⁵ N"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kisi-kisi: Fluida › Hukum Bernoulli (fluida dinamis) · Level 2 Penerapan. Udara di atas sayap lebih cepat sehingga tekanannya lebih kecil. ΔP = ½ρ(v_atas² − v_bawah²) = ½ × 1,0 × (62.500 − 40.000) = 11.250 Pa. F = ΔP × A = 11.250 × 40 = 4,5 × 10⁵ N.",
+      "jebakan": "9,0 × 10⁵ N muncul jika faktor ½ dilupakan. 5,0 × 10⁴ N muncul jika memakai (v_atas − v_bawah)². 1,125 × 10⁴ adalah ΔP (Pa), belum dikali luas.",
+      "opsiTetap": true,
+      "stimulus": "Sebuah pesawat kecil melaju di landasan pacu menjelang lepas landas. Pada saat tertentu, kelajuan udara di permukaan atas sayap 250 m/s dan di permukaan bawah sayap 200 m/s. Luas total kedua sayap 40 m² dan massa jenis udara 1,0 kg/m³."
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "teks": "Tentukan Sesuai atau Tidak sesuai untuk setiap penjelasan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Keras-lemahnya suara terjadi karena gelombang bunyi dari kedua pengeras suara saling bersuperposisi (berinterferensi).",
+          "benar": true
+        },
+        {
+          "teks": "Di tempat yang terdengar lemah, gelombang dari kedua pengeras suara tiba dengan fase yang berlawanan.",
+          "benar": true
+        },
+        {
+          "teks": "Suara terdengar lemah karena frekuensi bunyi berubah menjadi lebih kecil ketika Dimas berjalan.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Gelombang › Bunyi (superposisi dan interferensi) · Level 3 Penalaran. Dua sumber koheren menghasilkan pola interferensi: di titik dengan beda lintasan kelipatan panjang gelombang terjadi penguatan (sefase), di titik dengan beda lintasan setengah panjang gelombang terjadi pelemahan (berlawanan fase). Kuat-lemah bunyi ditentukan amplitudo hasil superposisi, bukan perubahan frekuensi; kelajuan berjalan Dimas terlalu kecil untuk mengubah frekuensi secara berarti.",
+      "stimulus": "Di sebuah aula, dua pengeras suara yang terhubung ke penguat yang sama memutar nada dengan frekuensi tetap. Saat Dimas berjalan perlahan menyusuri aula, ia mendengar suara yang terdengar keras di satu tempat, lalu melemah di tempat lain, kemudian keras lagi."
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "sedang",
+      "teks": "Jika cepat rambat bunyi di udara 340 m/s dan pengaruh angin diabaikan, frekuensi klakson yang didengar petugas adalah ...",
+      "opsi": {
+        "A": "640 Hz",
+        "B": "680 Hz",
+        "C": "720 Hz",
+        "D": "765 Hz",
+        "E": "800 Hz"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kisi-kisi: Gelombang › Bunyi (efek Doppler) · Level 2 Penerapan. Sumber menjauhi pendengar diam: f_p = f_s × v / (v + v_s) = 720 × 340 / (340 + 20) = 720 × 340/360 = 680 Hz. Frekuensi yang didengar lebih rendah karena sumber menjauh.",
+      "jebakan": "765 Hz adalah hasil jika tanda v_s dibalik (seolah-olah kereta mendekat).",
+      "opsiTetap": true,
+      "stimulus": "Sebuah kereta api membunyikan klakson dengan frekuensi 720 Hz sambil bergerak menjauhi stasiun dengan kecepatan 20 m/s. Seorang petugas berdiri diam di peron stasiun."
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "label": [
+        "Benar",
+        "Salah"
+      ],
+      "teks": "Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Kakek Rudi memerlukan kacamata berlensa negatif (cekung).",
+          "benar": false
+        },
+        {
+          "teks": "Kekuatan lensa yang tepat agar ia dapat membaca pada jarak 25 cm adalah sekitar +2,67 dioptri.",
+          "benar": true
+        },
+        {
+          "teks": "Jika ia memakai kacamata +1 dioptri, ia dapat membaca dengan jelas bila koran diletakkan sekitar 43 cm dari mata.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Gelombang › Cahaya (lensa dan alat optik: mata) · Level 3 Penalaran. Titik dekat 75 cm (lebih jauh dari 25 cm) berarti rabun dekat, ditolong lensa positif (cembung), jadi pernyataan 1 salah. P = 100/25 − 100/75 = 4 − 1,33 = +2,67 D (benar). Dengan P = +1 D, benda harus diletakkan sehingga bayangannya jatuh di titik dekat (s′ = −75 cm): 1/s = 1/100 + 1/75 → s ≈ 42,9 cm ≈ 43 cm (benar).",
+      "stimulus": "Kakek Rudi hanya dapat membaca koran dengan jelas jika koran diletakkan paling dekat 75 cm dari matanya. Ia ingin dapat membaca pada jarak baca normal 25 cm."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "stimulus": "Wacana — Uji Coba Bus Listrik\nDinas perhubungan sebuah kota menguji dua bus listrik baru pada lintasan lurus yang sepi. Bus P berangkat dari keadaan diam, sedangkan bus Q sudah melaju ketika pencatatan dimulai. Keduanya bergerak searah dari garis start yang sama pada t = 0.\nGrafik berikut menunjukkan kecepatan kedua bus terhadap waktu yang direkam sensor selama 12 sekon pertama.",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><line x1=\"103\" y1=\"222\" x2=\"103\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"151\" y1=\"222\" x2=\"151\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"199\" y1=\"222\" x2=\"199\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"247\" y1=\"222\" x2=\"247\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"295\" y1=\"222\" x2=\"295\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"343\" y1=\"222\" x2=\"343\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"391\" y1=\"222\" x2=\"391\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"194\" x2=\"391\" y2=\"194\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"166\" x2=\"391\" y2=\"166\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"138\" x2=\"391\" y2=\"138\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"110\" x2=\"391\" y2=\"110\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"82\" x2=\"391\" y2=\"82\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"54\" x2=\"391\" y2=\"54\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"222\" x2=\"55\" y2=\"26\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><line x1=\"55\" y1=\"222\" x2=\"415\" y2=\"222\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"55\" y=\"20\" text-anchor=\"middle\" font-weight=\"bold\">v (m/s)</text><text x=\"419\" y=\"226\" font-weight=\"bold\">t (s)</text><text x=\"49\" y=\"226\" text-anchor=\"end\" font-size=\"11\">0</text><text x=\"49\" y=\"198\" text-anchor=\"end\" font-size=\"11\">4</text><text x=\"49\" y=\"170\" text-anchor=\"end\" font-size=\"11\">8</text><text x=\"49\" y=\"142\" text-anchor=\"end\" font-size=\"11\">12</text><text x=\"49\" y=\"114\" text-anchor=\"end\" font-size=\"11\">16</text><text x=\"49\" y=\"86\" text-anchor=\"end\" font-size=\"11\">20</text><text x=\"49\" y=\"58\" text-anchor=\"end\" font-size=\"11\">24</text><text x=\"103\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">2</text><text x=\"151\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">4</text><text x=\"199\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">6</text><text x=\"247\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">8</text><text x=\"295\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">10</text><text x=\"343\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">12</text><text x=\"391\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">14</text><polyline points=\"55,222 103,194 151,166 199,138 247,110 295,82 343,54\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"222\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"103\" cy=\"194\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"151\" cy=\"166\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"199\" cy=\"138\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"247\" cy=\"110\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"295\" cy=\"82\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"343\" cy=\"54\" r=\"3\" fill=\"#1565c0\"/><polyline points=\"55,180 103,173 151,166 199,159 247,152 295,145 343,138\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"180\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"103\" cy=\"173\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"151\" cy=\"166\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"199\" cy=\"159\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"247\" cy=\"152\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"295\" cy=\"145\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"343\" cy=\"138\" r=\"3\" fill=\"#ef6c00\"/><line x1=\"295\" y1=\"187\" x2=\"319\" y2=\"187\" stroke=\"#1565c0\" stroke-width=\"3\" /><text x=\"325\" y=\"191\" font-size=\"12\">Bus P</text><line x1=\"295\" y1=\"208\" x2=\"319\" y2=\"208\" stroke=\"#ef6c00\" stroke-width=\"3\" /><text x=\"325\" y=\"212\" font-size=\"12\">Bus Q</text></svg>",
+      "teks": "Berdasarkan grafik, pernyataan yang benar tentang gerak kedua bus adalah ...",
+      "opsi": {
+        "A": "Pada t = 4 s, kecepatan bus P sama dengan kecepatan bus Q.",
+        "B": "Percepatan bus Q adalah 1 m/s².",
+        "C": "Bus P bergerak dengan kecepatan tetap 2 m/s.",
+        "D": "Pada t = 12 s, selisih kecepatan kedua bus adalah 6 m/s.",
+        "E": "Bus Q mula-mula dalam keadaan diam."
+      },
+      "jawaban": "A",
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak lurus berubah beraturan (grafik v–t) · Level 2 Penerapan. Dari grafik: bus P berangkat dari 0 dan mencapai 24 m/s pada t = 12 s, jadi a_P = 2 m/s² (GLBB, bukan kecepatan tetap). Bus Q mulai dari 6 m/s dan mencapai 12 m/s pada t = 12 s, jadi a_Q = 0,5 m/s². Kedua garis berpotongan saat 2t = 6 + 0,5t → t = 4 s (v = 8 m/s). Pada t = 12 s selisih kecepatannya 24 − 12 = 12 m/s.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sulit",
+      "stimulus": "Wacana — Uji Coba Bus Listrik\nDinas perhubungan sebuah kota menguji dua bus listrik baru pada lintasan lurus yang sepi. Bus P berangkat dari keadaan diam, sedangkan bus Q sudah melaju ketika pencatatan dimulai. Keduanya bergerak searah dari garis start yang sama pada t = 0.\nGrafik berikut menunjukkan kecepatan kedua bus terhadap waktu yang direkam sensor selama 12 sekon pertama.",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><line x1=\"103\" y1=\"222\" x2=\"103\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"151\" y1=\"222\" x2=\"151\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"199\" y1=\"222\" x2=\"199\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"247\" y1=\"222\" x2=\"247\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"295\" y1=\"222\" x2=\"295\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"343\" y1=\"222\" x2=\"343\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"391\" y1=\"222\" x2=\"391\" y2=\"40\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"194\" x2=\"391\" y2=\"194\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"166\" x2=\"391\" y2=\"166\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"138\" x2=\"391\" y2=\"138\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"110\" x2=\"391\" y2=\"110\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"82\" x2=\"391\" y2=\"82\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"54\" x2=\"391\" y2=\"54\" stroke=\"#e3e3e3\" stroke-width=\"1\" /><line x1=\"55\" y1=\"222\" x2=\"55\" y2=\"26\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><line x1=\"55\" y1=\"222\" x2=\"415\" y2=\"222\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"55\" y=\"20\" text-anchor=\"middle\" font-weight=\"bold\">v (m/s)</text><text x=\"419\" y=\"226\" font-weight=\"bold\">t (s)</text><text x=\"49\" y=\"226\" text-anchor=\"end\" font-size=\"11\">0</text><text x=\"49\" y=\"198\" text-anchor=\"end\" font-size=\"11\">4</text><text x=\"49\" y=\"170\" text-anchor=\"end\" font-size=\"11\">8</text><text x=\"49\" y=\"142\" text-anchor=\"end\" font-size=\"11\">12</text><text x=\"49\" y=\"114\" text-anchor=\"end\" font-size=\"11\">16</text><text x=\"49\" y=\"86\" text-anchor=\"end\" font-size=\"11\">20</text><text x=\"49\" y=\"58\" text-anchor=\"end\" font-size=\"11\">24</text><text x=\"103\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">2</text><text x=\"151\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">4</text><text x=\"199\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">6</text><text x=\"247\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">8</text><text x=\"295\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">10</text><text x=\"343\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">12</text><text x=\"391\" y=\"237\" text-anchor=\"middle\" font-size=\"11\">14</text><polyline points=\"55,222 103,194 151,166 199,138 247,110 295,82 343,54\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"222\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"103\" cy=\"194\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"151\" cy=\"166\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"199\" cy=\"138\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"247\" cy=\"110\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"295\" cy=\"82\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"343\" cy=\"54\" r=\"3\" fill=\"#1565c0\"/><polyline points=\"55,180 103,173 151,166 199,159 247,152 295,145 343,138\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"180\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"103\" cy=\"173\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"151\" cy=\"166\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"199\" cy=\"159\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"247\" cy=\"152\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"295\" cy=\"145\" r=\"3\" fill=\"#ef6c00\"/><circle cx=\"343\" cy=\"138\" r=\"3\" fill=\"#ef6c00\"/><line x1=\"295\" y1=\"187\" x2=\"319\" y2=\"187\" stroke=\"#1565c0\" stroke-width=\"3\" /><text x=\"325\" y=\"191\" font-size=\"12\">Bus P</text><line x1=\"295\" y1=\"208\" x2=\"319\" y2=\"208\" stroke=\"#ef6c00\" stroke-width=\"3\" /><text x=\"325\" y=\"212\" font-size=\"12\">Bus Q</text></svg>",
+      "teks": "Berapakah selisih jarak tempuh bus P dan bus Q setelah bergerak selama 12 sekon?",
+      "opsi": {
+        "A": "12 m",
+        "B": "24 m",
+        "C": "36 m",
+        "D": "108 m",
+        "E": "144 m"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak lurus (luas di bawah grafik v–t) · Level 2 Penerapan. Jarak = luas di bawah grafik. Bus P: segitiga ½ × 12 × 24 = 144 m. Bus Q: trapesium ½ × (6 + 12) × 12 = 108 m. Selisih = 144 − 108 = 36 m (bus P di depan).",
+      "jebakan": "108 m dan 144 m adalah jarak masing-masing bus, bukan selisihnya.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "label": [
+        "Benar",
+        "Salah"
+      ],
+      "stimulus": "Dalam praktikum pengukuran, sekelompok murid mengukur diameter sebuah tabung reaksi sebanyak lima kali menggunakan jangka sorong dengan ketelitian 0,01 cm. Hasilnya sebagai berikut.\n\nPengukuran ke- | Diameter (cm)\n1 | 2,45\n2 | 2,46\n3 | 2,44\n4 | 2,45\n5 | 2,60\nRata-rata | 2,48",
+      "teks": "Bagaimana hasil pengukuran tersebut jika ditinjau dari ketelitian alat ukur dan aturan angka penting? Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Nilai rata-rata sebaiknya dituliskan 2,480 cm agar terlihat lebih teliti.",
+          "benar": false
+        },
+        {
+          "teks": "Pengukuran ke-5 menunjukkan ketidaksesuaian dengan pola hasil pengukuran lainnya.",
+          "benar": true
+        },
+        {
+          "teks": "Jika pengukuran ke-5 diabaikan karena dianggap kesalahan, rata-rata diameter menjadi 2,45 cm.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Kinematika › Pengukuran (jangka sorong, angka penting) · Level 3 Penalaran. Ketelitian jangka sorong 0,01 cm, jadi hasil hanya boleh dilaporkan sampai dua angka di belakang koma; menulis 2,480 cm memberi kesan ketelitian palsu (pernyataan 1 salah). Data ke-5 (2,60 cm) jauh dari data lain yang berkisar 2,44–2,46 cm (pernyataan 2 benar). Tanpa data ke-5: (2,45 + 2,46 + 2,44 + 2,45)/4 = 9,80/4 = 2,45 cm (pernyataan 3 benar)."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Jika g = 10 m/s² dan hambatan udara diabaikan, kedua benda akan berpapasan pada ketinggian ... dari tanah.",
+      "opsi": {
+        "A": "20 m",
+        "B": "30 m",
+        "C": "40 m",
+        "D": "45 m",
+        "E": "50 m"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak vertikal (jatuh bebas & vertikal ke atas) · Level 2 Penerapan. Kantong: y₁ = 60 − 5t². Bola: y₂ = 30t − 5t². Berpapasan saat y₁ = y₂ → 60 = 30t → t = 2 s. Ketinggian = 60 − 5 × 4 = 40 m.",
+      "trik": "Karena keduanya dipercepat sama oleh gravitasi, waktu berpapasan = jarak awal / kecepatan relatif = 60/30 = 2 s.",
+      "opsiTetap": true,
+      "stimulus": "Dari puncak menara pengamat setinggi 60 m, seorang petugas menjatuhkan sebuah kantong pasir tanpa kecepatan awal. Pada saat yang sama, temannya di tanah tepat di bawah menara melempar sebuah bola vertikal ke atas dengan kecepatan awal 30 m/s."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Besar percepatan sentripetal yang dialami penumpang tersebut adalah ...",
+      "opsi": {
+        "A": "π/20 m/s²",
+        "B": "π/2 m/s²",
+        "C": "π²/40 m/s²",
+        "D": "π²/4 m/s²",
+        "E": "10π² m/s²"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak melingkar beraturan · Level 2 Penerapan. ω = 2π/T = 2π/40 = π/20 rad/s. a_s = ω²r = (π/20)² × 10 = π²/400 × 10 = π²/40 m/s².",
+      "jebakan": "π/20 adalah kecepatan sudut (rad/s) dan π/2 adalah kelajuan linear (m/s), bukan percepatan sentripetal.",
+      "opsiTetap": true,
+      "stimulus": "Sebuah bianglala di pasar malam memiliki jari-jari 10 m dan berputar beraturan. Seorang penumpang mencatat bahwa kabinnya kembali ke posisi paling bawah setiap 40 sekon."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Jika g = 10 m/s², sin 37° = 0,6, cos 37° = 0,8, dan hambatan udara diabaikan, jarak mendatar titik jatuhnya air dari nosel adalah ...",
+      "opsi": {
+        "A": "4,8 m",
+        "B": "6,0 m",
+        "C": "7,2 m",
+        "D": "9,6 m",
+        "E": "10,0 m"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak parabola · Level 2 Penerapan. v₀x = 10 × 0,8 = 8 m/s, v₀y = 10 × 0,6 = 6 m/s. Waktu di udara t = 2v₀y/g = 1,2 s. Jarak mendatar x = v₀x × t = 8 × 1,2 = 9,6 m (atau R = v₀² sin 2θ / g = 100 × 0,96/10).",
+      "jebakan": "4,8 m adalah jarak saat air mencapai titik tertinggi (setengah waktu terbang).",
+      "opsiTetap": true,
+      "stimulus": "Sebuah air mancur di taman kota menyemburkan air dari nosel yang terletak rata dengan permukaan kolam. Air keluar dengan kecepatan 10 m/s membentuk sudut 37° terhadap permukaan kolam."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "opsiTetap": true,
+      "teks": "Gaya tarik manakah yang membuat lemari yang semula diam TETAP diam? Pilih semua jawaban yang benar.",
+      "opsi": {
+        "A": "80 N",
+        "B": "110 N",
+        "C": "135 N",
+        "D": "145 N",
+        "E": "170 N"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum Newton dan gaya gesek · Level 2 Penerapan. N = mg = 400 N. Gaya gesek statis maksimum f_s,maks = 0,35 × 400 = 140 N. Selama gaya tarik ≤ 140 N, gaya gesek statis menyesuaikan diri sama besar dengan gaya tarik sehingga lemari tetap diam: 80 N, 110 N, dan 135 N. Gaya 145 N dan 170 N melampaui 140 N sehingga lemari bergerak.",
+      "jebakan": "Batas gesek kinetis (0,25 × 400 = 100 N) bukan syarat mulai bergerak; jika memakainya, 110 N dan 135 N salah dianggap membuat lemari bergerak.",
+      "stimulus": "Andi mencoba menggeser lemari kayu bermassa 40 kg di lantai keramik dengan menariknya menggunakan tali mendatar. Koefisien gesek statis antara lemari dan lantai 0,35, sedangkan koefisien gesek kinetisnya 0,25. Percepatan gravitasi 10 m/s²."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "mudah",
+      "teks": "Peristiwa berikut yang dijelaskan dengan prinsip fisika yang sama adalah ...",
+      "opsi": {
+        "A": "debu pada karpet terlepas ketika karpet dipukul-pukul",
+        "B": "perahu terdorong mundur ketika penumpangnya melompat ke dermaga",
+        "C": "roket melesat ke atas karena gas panas disemburkan ke bawah",
+        "D": "mobil lebih cepat berhenti di jalan beraspal kasar daripada di jalan licin",
+        "E": "buah kelapa jatuh makin cepat saat mendekati tanah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum I Newton (kelembaman) · Level 1 Pemahaman. Tubuh Raka cenderung mempertahankan keadaan diamnya saat bus tiba-tiba bergerak (Hukum I Newton, kelembaman). Debu pada karpet juga cenderung tetap diam ketika karpet tiba-tiba bergerak karena dipukul, sehingga terlepas. Perahu dan roket adalah Hukum III Newton, jalan kasar berkaitan dengan gaya gesek, dan kelapa jatuh dipercepat gravitasi (Hukum II).",
+      "opsiTetap": true,
+      "stimulus": "Raka berdiri di dalam bus kota tanpa berpegangan. Ketika bus yang semula diam tiba-tiba melaju, tubuh Raka terdorong ke belakang."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 150\" width=\"440\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"420\" height=\"60\" rx=\"6\" fill=\"#e8f5e9\" stroke=\"#2e7d32\"/><text x=\"20\" y=\"26\" font-size=\"12\" font-weight=\"bold\">Sebelum tumbukan</text><circle cx=\"150\" cy=\"50\" r=\"12\" fill=\"#42a5f5\"/><text x=\"150\" y=\"75\" text-anchor=\"middle\" font-size=\"11\">A (20 g)</text><line x1=\"165\" y1=\"50\" x2=\"215\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"190\" y=\"42\" text-anchor=\"middle\" font-size=\"11\">4 m/s</text><circle cx=\"300\" cy=\"50\" r=\"15\" fill=\"#ef5350\"/><text x=\"300\" y=\"75\" text-anchor=\"middle\" font-size=\"11\">B (40 g) diam</text><rect x=\"10\" y=\"80\" width=\"420\" height=\"60\" rx=\"6\" fill=\"#e8f5e9\" stroke=\"#2e7d32\"/><text x=\"20\" y=\"96\" font-size=\"12\" font-weight=\"bold\">Sesudah tumbukan</text><circle cx=\"230\" cy=\"120\" r=\"12\" fill=\"#42a5f5\"/><line x1=\"215\" y1=\"120\" x2=\"170\" y2=\"120\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"192\" y=\"112\" text-anchor=\"middle\" font-size=\"11\">1 m/s</text><text x=\"230\" y=\"145\" text-anchor=\"middle\" font-size=\"11\">A</text><circle cx=\"320\" cy=\"120\" r=\"15\" fill=\"#ef5350\"/><text x=\"320\" y=\"145\" text-anchor=\"middle\" font-size=\"11\">B: v = ?</text></svg>",
+      "teks": "Besar dan arah kecepatan kelereng B sesaat setelah tumbukan adalah ...",
+      "opsi": {
+        "A": "1,5 m/s ke kanan",
+        "B": "1,5 m/s ke kiri",
+        "C": "2,0 m/s ke kanan",
+        "D": "2,5 m/s ke kiri",
+        "E": "2,5 m/s ke kanan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum kekekalan momentum · Level 2 Penerapan. Ambil ke kanan positif. m_A v_A + m_B v_B = m_A v_A′ + m_B v_B′ → 20(4) + 0 = 20(−1) + 40 v_B′ → 80 + 20 = 40 v_B′ → v_B′ = 2,5 m/s (positif, ke kanan).",
+      "jebakan": "1,5 m/s muncul jika arah pantulan A tidak diberi tanda negatif.",
+      "opsiTetap": true,
+      "stimulus": "Dua kelereng bergerak pada lantai licin. Kelereng A bermassa 20 g bergerak ke kanan dengan kecepatan 4 m/s dan menumbuk kelereng B bermassa 40 g yang sedang diam. Setelah tumbukan, kelereng A memantul ke kiri dengan kecepatan 1 m/s."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 170\" width=\"460\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><polygon points=\"60,95 80,80 100,95 100,115 80,130 60,115\" fill=\"#9e9e9e\" stroke=\"#333\"/><circle cx=\"80\" cy=\"105\" r=\"4\" fill=\"#000\"/><rect x=\"80\" y=\"99\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#455a64\"/><line x1=\"80\" y1=\"140\" x2=\"360\" y2=\"140\" stroke=\"#333\" stroke-width=\"1\" marker-end=\"url(#ah)\" marker-start=\"url(#ah)\"/><text x=\"220\" y=\"158\" text-anchor=\"middle\" font-weight=\"bold\">30 cm</text><line x1=\"360\" y1=\"105\" x2=\"282.0577136594005\" y2=\"60.00000000000001\" stroke=\"#d32f2f\" stroke-width=\"3\" marker-end=\"url(#ah)\"/><path d=\"M330,105 A30,30 0 0 1 334,90\" fill=\"none\" stroke=\"#333\"/><text x=\"330\" y=\"55\" fill=\"#d32f2f\" font-weight=\"bold\">F = 50 N</text><text x=\"305\" y=\"92\" font-size=\"12\">30°</text></svg>",
+      "teks": "Besar momen gaya yang dihasilkan terhadap baut adalah ...",
+      "opsi": {
+        "A": "1,5 N·m",
+        "B": "7,5 N·m",
+        "C": "13 N·m",
+        "D": "15 N·m",
+        "E": "750 N·m"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kisi-kisi: Dinamika › Dinamika rotasi (momen gaya) · Level 2 Penerapan. τ = F × r × sin θ, dengan θ sudut antara gaya dan lengan. τ = 50 × 0,30 × sin 30° = 15 × 0,5 = 7,5 N·m.",
+      "jebakan": "15 N·m muncul jika sudut diabaikan, 13 N·m jika memakai cos 30°.",
+      "opsiTetap": true,
+      "stimulus": "Seorang montir mengendurkan baut roda mobil menggunakan kunci roda sepanjang 30 cm. Ia menarik ujung kunci dengan gaya 50 N yang membentuk sudut 30° terhadap batang kunci, seperti pada gambar."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "label": [
+        "Benar",
+        "Salah"
+      ],
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 220\" width=\"540\" font-family=\"sans-serif\" font-size=\"13\"><defs><radialGradient id=\"gb\" cx=\"35%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fff\"/><stop offset=\"1\" stop-color=\"#607d8b\"/></radialGradient></defs><path d=\"M40,60 L40,190 L210,190 Z\" fill=\"#9e9e9e\" stroke=\"#555\"/><circle cx=\"62\" cy=\"40\" r=\"20\" fill=\"url(#gb)\" stroke=\"#555\"/><line x1=\"28\" y1=\"60\" x2=\"28\" y2=\"190\" stroke=\"#333\" stroke-width=\"1\" /><text x=\"14\" y=\"130\" >h</text><text x=\"135\" y=\"210\" text-anchor=\"middle\" font-size=\"12\">Benda P (bola pejal)</text><path d=\"M300,60 L300,190 L470,190 Z\" fill=\"#9e9e9e\" stroke=\"#555\"/><rect x=\"302\" y=\"20\" width=\"40\" height=\"40\" rx=\"3\" fill=\"#a1662f\" stroke=\"#5d4037\"/><ellipse cx=\"322\" cy=\"40\" rx=\"6\" ry=\"18\" fill=\"#c58a4f\" stroke=\"#5d4037\"/><line x1=\"288\" y1=\"60\" x2=\"288\" y2=\"190\" stroke=\"#333\" stroke-width=\"1\" /><text x=\"274\" y=\"130\" >h</text><text x=\"395\" y=\"210\" text-anchor=\"middle\" font-size=\"12\">Benda Q (silinder pejal)</text></svg>",
+      "teks": "Tentukan Benar atau Salah untuk setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Benda P tiba di dasar bidang miring lebih dahulu daripada benda Q.",
+          "benar": true
+        },
+        {
+          "teks": "Energi kinetik total kedua benda di dasar bidang miring sama besar.",
+          "benar": true
+        },
+        {
+          "teks": "Energi kinetik rotasi benda P di dasar bidang miring lebih besar daripada benda Q.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Dinamika › Dinamika rotasi (momen inersia, menggelinding) · Level 3 Penalaran. Dengan I = k mR²: a = g sin θ/(1 + k). k_P = 2/5 < k_Q = 1/2, jadi P lebih cepat tiba (benar). Tanpa tergelincir tidak ada energi hilang, sehingga EK total = mgh untuk keduanya (benar). Bagian rotasi = k/(1 + k) × mgh: P = 2/7 mgh ≈ 0,29 mgh, Q = 1/3 mgh ≈ 0,33 mgh, jadi EK rotasi P lebih kecil (salah).",
+      "stimulus": "Dalam lomba sains, dua benda dengan massa dan jari-jari yang sama dilepaskan dari puncak dua bidang miring yang identik dengan ketinggian h. Benda P berbentuk bola pejal (I = 2/5 mR²) dan benda Q berbentuk silinder pejal (I = 1/2 mR²). Keduanya menggelinding tanpa tergelincir."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ],
+      "teks": "Tentukan Sesuai atau Tidak sesuai untuk setiap tindakan pencegahan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Menyentuh dinding tembok atau benda yang terhubung ke tanah sebelum memegang gagang pintu.",
+          "benar": true
+        },
+        {
+          "teks": "Menurunkan kelembapan udara di dalam ruangan agar udara semakin kering.",
+          "benar": false
+        },
+        {
+          "teks": "Menyentuhkan kunci logam yang digenggam ke gagang pintu terlebih dahulu.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Kelistrikan › Listrik statis (muatan dan gaya Coulomb) · Level 3 Penalaran. Gesekan jaket wol dan karpet membuat tubuh bermuatan listrik statis. Muatan itu dapat dibuang perlahan ke tanah melalui dinding (sesuai). Udara kering justru membuat muatan lebih sulit bocor ke udara, jadi menurunkan kelembapan memperbesar risiko (tidak sesuai). Kunci logam yang digenggam membuat loncatan muatan terjadi di ujung kunci, bukan di kulit jari (sesuai).",
+      "stimulus": "Di ruang kelas ber-AC yang udaranya kering, Sinta melepas jaket wolnya lalu berjalan di atas karpet. Ketika ia menyentuh gagang pintu logam, ia merasakan sengatan kecil disertai bunyi \"tek\". Sinta ingin menghindari sengatan tersebut."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "sulit",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 220\" width=\"460\" font-family=\"sans-serif\" font-size=\"13\"><polyline points=\"60,50 380,50 380,190 60,190 60,50\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\"/><rect x=\"125\" y=\"42\" width=\"50\" height=\"16\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"150\" y=\"36\" text-anchor=\"middle\" font-weight=\"bold\">6 Ω</text><rect x=\"265\" y=\"42\" width=\"50\" height=\"16\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"290\" y=\"36\" text-anchor=\"middle\" font-weight=\"bold\">4 Ω</text><rect x=\"135\" y=\"182\" width=\"50\" height=\"16\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-weight=\"bold\">2 Ω</text><circle cx=\"220\" cy=\"50\" r=\"4\" fill=\"#000\"/><text x=\"220\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"300\" cy=\"190\" r=\"4\" fill=\"#000\"/><text x=\"300\" y=\"210\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"48\" y=\"106\" width=\"24\" height=\"28\" fill=\"#fff\" stroke=\"none\"/><line x1=\"46\" y1=\"115\" x2=\"74\" y2=\"115\" stroke=\"#333\" stroke-width=\"2.5\" /><line x1=\"53\" y1=\"125\" x2=\"67\" y2=\"125\" stroke=\"#333\" stroke-width=\"4\" /><text x=\"42\" y=\"118\" text-anchor=\"end\" font-size=\"12\">+</text><text x=\"36\" y=\"138\" text-anchor=\"end\" font-weight=\"bold\">12 V</text><rect x=\"368\" y=\"106\" width=\"24\" height=\"28\" fill=\"#fff\" stroke=\"none\"/><line x1=\"366\" y1=\"115\" x2=\"394\" y2=\"115\" stroke=\"#333\" stroke-width=\"2.5\" /><line x1=\"373\" y1=\"125\" x2=\"387\" y2=\"125\" stroke=\"#333\" stroke-width=\"4\" /><text x=\"362\" y=\"118\" text-anchor=\"end\" font-size=\"12\">+</text><text x=\"402\" y=\"138\" text-anchor=\"start\" font-weight=\"bold\">6 V</text></svg>",
+      "teks": "Jika voltmeter dipasang antara titik A dan B, besar beda potensial yang terbaca adalah ...",
+      "opsi": {
+        "A": "1,0 V",
+        "B": "2,0 V",
+        "C": "6,0 V",
+        "D": "8,0 V",
+        "E": "12,0 V"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kisi-kisi: Kelistrikan › Rangkaian arus searah (Hukum Kirchhoff) · Level 3 Penalaran. Kedua baterai saling berlawanan, jadi ΣE = 12 − 6 = 6 V. Hambatan total = 6 + 4 + 2 = 12 Ω, sehingga I = 6/12 = 0,5 A (searah jarum jam, didorong baterai 12 V). Dari A ke B melalui sisi kanan: turun 0,5 × 4 = 2 V pada resistor 4 Ω, lalu turun 6 V melewati baterai 6 V dari kutub + ke −. V_AB = 2 + 6 = 8 V. Cek lewat sisi kiri: dari B turun 1 V (2 Ω), naik 12 V, turun 3 V (6 Ω) → V_A − V_B = 8 V.",
+      "jebakan": "2,0 V hanya menghitung tegangan pada resistor 4 Ω dan melupakan baterai 6 V yang dilewati.",
+      "opsiTetap": true,
+      "stimulus": "Pada percobaan di laboratorium, seorang murid menyusun rangkaian satu loop yang terdiri atas tiga resistor dan dua baterai ideal (tanpa hambatan dalam) seperti pada gambar."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "sulit",
+      "stimulus": "Pengelola sebuah asrama mencatat pemakaian listrik harian sebagai berikut.\n\nPeralatan | Daya | Lama pemakaian per hari\nAC | 1,5 kW | 8 jam\nPompa air | 0,5 kW | 4 jam\nLampu (total) | 0,4 kW | 10 jam\nMesin cuci | 0,6 kW | 2 jam\n\nData tambahan:\n• Tarif listrik Rp1.500 per kWh\n• Anggaran listrik maksimal Rp720.000 per bulan\n• Asrama beroperasi 30 hari per bulan",
+      "teks": "Berdasarkan data tersebut, strategi manakah yang dapat membuat biaya listrik asrama tidak melebihi anggaran?",
+      "opsi": {
+        "A": "Mengurangi pemakaian AC menjadi 6 jam per hari.",
+        "B": "Mengurangi pemakaian AC menjadi 6 jam per hari dan lampu menjadi 8 jam per hari.",
+        "C": "Mengurangi pemakaian pompa air menjadi 2 jam per hari dan mesin cuci menjadi 1 jam per hari.",
+        "D": "Mengurangi pemakaian lampu menjadi 6 jam per hari dan pompa air menjadi 3 jam per hari.",
+        "E": "Mengurangi pemakaian lampu menjadi 8 jam per hari dan mesin cuci menjadi 0 jam per hari."
+      },
+      "jawaban": "B",
+      "pembahasan": "Kisi-kisi: Kelistrikan › Rangkaian arus searah (energi dan daya listrik) · Level 3 Penalaran. Energi harian sekarang = 12 + 2 + 4 + 1,2 = 19,2 kWh; sebulan 576 kWh = Rp864.000 (melebihi anggaran). Anggaran Rp720.000 setara 480 kWh/bulan = 16 kWh/hari, jadi harus hemat minimal 3,2 kWh/hari. Penghematan per hari: A = 3,0; B = 3,0 + 0,8 = 3,8; C = 1,0 + 0,6 = 1,6; D = 1,6 + 0,5 = 2,1; E = 0,8 + 1,2 = 2,0 kWh. Hanya B yang mencapai 3,2 kWh.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "teks": "Kalor jenis logam tersebut adalah ...",
+      "opsi": {
+        "A": "225 J/kg°C",
+        "B": "414 J/kg°C",
+        "C": "450 J/kg°C",
+        "D": "900 J/kg°C",
+        "E": "1.050 J/kg°C"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Kalor dan Termodinamika › Kalor dan perpindahannya (asas Black) · Level 2 Penerapan. Kalor diterima air = 0,5 × 4.200 × (26 − 20) = 12.600 J. Kalor dilepas logam = 0,4 × c × (96 − 26) = 28c. Asas Black: 28c = 12.600 → c = 450 J/kg°C.",
+      "jebakan": "414 J/kg°C muncul jika perubahan suhu logam dihitung 96 − 20 = 76°C. Suhu logam turun sampai suhu akhir campuran (26°C), bukan sampai suhu awal air.",
+      "opsiTetap": true,
+      "stimulus": "Untuk menentukan kalor jenis sebuah logam, siswa memanaskan balok logam bermassa 400 g hingga bersuhu 96°C, lalu memasukkannya ke dalam kalorimeter berisi 500 g air bersuhu 20°C. Setelah setimbang, suhu campuran menjadi 26°C. Kalor jenis air 4.200 J/kg°C, dan kalor yang diserap kalorimeter serta yang hilang ke lingkungan diabaikan."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "mudah",
+      "teks": "Peristiwa yang memiliki mekanisme perpindahan kalor yang sama dengan angin darat adalah ...",
+      "opsi": {
+        "A": "asap dan udara panas dari api unggun bergerak naik ke atas",
+        "B": "sendok logam di dalam gelas teh panas ikut menjadi panas",
+        "C": "panas Matahari sampai ke permukaan Bumi melalui ruang hampa",
+        "D": "telapak kaki terasa dingin saat menginjak lantai keramik",
+        "E": "tubuh terasa hangat saat berjemur di bawah sinar Matahari pagi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kisi-kisi: Kalor dan Termodinamika › Kalor dan perpindahannya (konveksi) · Level 1 Pemahaman. Angin darat adalah konveksi: kalor berpindah bersama aliran udara. Udara panas di atas api unggun yang naik juga konveksi. Sendok dan lantai keramik adalah konduksi; panas Matahari dan berjemur adalah radiasi.",
+      "opsiTetap": true,
+      "stimulus": "Pada malam hari, daratan melepaskan kalor lebih cepat daripada lautan sehingga udara di atas laut lebih hangat dan bergerak naik. Udara yang lebih dingin dari daratan kemudian mengalir ke arah laut dan terjadilah angin darat yang dimanfaatkan nelayan untuk berangkat melaut."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "mudah",
+      "stimulus": "Siswa menyelidiki gas di dalam tabung tertutup bervolume tetap. Tabung dipanaskan perlahan dan tekanan gas dicatat pada beberapa suhu.\n\nNo. | Suhu T (K) | Tekanan P (kPa)\n1 | 280 | 140\n2 | 300 | 150\n3 | 320 | 160\n4 | 350 | 175\n5 | 400 | 200",
+      "teks": "Berdasarkan data tersebut, kesimpulan yang paling tepat mengenai hubungan tekanan dan suhu gas adalah ...",
+      "opsi": {
+        "A": "Tekanan gas berbanding terbalik dengan suhu mutlaknya.",
+        "B": "Tekanan gas sebanding dengan suhu mutlaknya.",
+        "C": "Kenaikan suhu gas tidak memengaruhi tekanan gas.",
+        "D": "Tekanan gas bertambah 10 kPa untuk setiap kenaikan suhu 1 K.",
+        "E": "Tekanan gas berubah tanpa pola tertentu terhadap suhu."
+      },
+      "jawaban": "B",
+      "pembahasan": "Kisi-kisi: Kalor dan Termodinamika › Gas ideal (Hukum Gay-Lussac / Boyle–Gay Lussac) · Level 2 Penerapan. Perbandingan P/T pada semua baris sama: 140/280 = 150/300 = 160/320 = 175/350 = 200/400 = 0,5 kPa/K. Jadi pada volume tetap, tekanan sebanding dengan suhu mutlak. Kenaikan 1 K menaikkan tekanan 0,5 kPa, bukan 10 kPa.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" width=\"420\" font-family=\"sans-serif\" font-size=\"13\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"context-stroke\"/></marker></defs><line x1=\"50\" y1=\"210\" x2=\"50\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"40\" y=\"15\" text-anchor=\"end\" font-weight=\"bold\">P</text><line x1=\"50\" y1=\"210\" x2=\"330\" y2=\"210\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"335\" y=\"214\" font-weight=\"bold\">V</text><path d=\"M80,40 Q130,85 210,95\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.5\"/><path d=\"M210,95 Q240,150 280,185\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M280,185 Q180,175 110,150\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.5\"/><path d=\"M110,150 Q90,100 80,40\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"215\" y=\"88\" fill=\"#c62828\" font-weight=\"bold\">T₁ = 750 K</text><text x=\"285\" y=\"200\" fill=\"#1565c0\" font-weight=\"bold\">T₂ = 300 K</text><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"75\" stroke=\"#c62828\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"158\" y=\"40\" fill=\"#c62828\">Q_in</text><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"205\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ah)\"/><text x=\"178\" y=\"200\" fill=\"#1565c0\">Q_out</text><text x=\"150\" y=\"128\" font-weight=\"bold\">W</text></svg>",
+      "teks": "Suhu reservoir tinggi harus dinaikkan menjadi ...",
+      "opsi": {
+        "A": "800 K",
+        "B": "875 K",
+        "C": "1.000 K",
+        "D": "1.050 K",
+        "E": "2.500 K"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kisi-kisi: Kalor dan Termodinamika › Mesin kalor (siklus Carnot) · Level 2 Penerapan. Efisiensi awal η = 1 − 300/750 = 0,6 = 60%. Untuk η = 70%: 1 − 300/T₁ = 0,7 → 300/T₁ = 0,3 → T₁ = 1.000 K.",
+      "jebakan": "875 K muncul jika suhu dinaikkan sebanding dengan efisiensi (750 × 70/60). Efisiensi Carnot tidak sebanding lurus dengan T₁.",
+      "opsiTetap": true,
+      "stimulus": "Sebuah mesin kalor ideal bekerja menurut siklus Carnot di antara reservoir bersuhu 750 K dan 300 K, seperti pada gambar. Insinyur ingin menaikkan efisiensi mesin menjadi 70% tanpa mengubah suhu reservoir rendah."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "opsiTetap": true,
+      "teks": "Manakah usulan yang membantu mengurangi emisi gas rumah kaca? Pilih semua jawaban yang benar.",
+      "opsi": {
+        "A": "Membakar sampah plastik dan daun kering di halaman sekolah setiap Jumat.",
+        "B": "Menanam pohon peneduh di sekitar lapangan sekolah.",
+        "C": "Mengajak siswa yang rumahnya dekat untuk bersepeda atau berjalan kaki ke sekolah.",
+        "D": "Membiarkan lampu kelas menyala sepanjang hari agar ruangan selalu terang.",
+        "E": "Mengolah sampah organik kantin menjadi kompos."
+      },
+      "jawaban": [
+        "B",
+        "C",
+        "E"
+      ],
+      "pembahasan": "Kisi-kisi: Kalor dan Termodinamika › Pemanasan global (efek rumah kaca) · Level 2 Penerapan. Pohon menyerap CO₂ (B). Bersepeda/berjalan kaki mengurangi pembakaran bahan bakar (C). Pengomposan yang dikelola mengurangi metana dari sampah organik yang membusuk sembarangan (E). Membakar sampah melepaskan CO₂ dan zat lain (A), dan lampu yang menyala sia-sia menambah pemakaian listrik dari pembangkit berbahan bakar fosil (D).",
+      "stimulus": "OSIS sebuah sekolah menyusun program \"Sekolah Rendah Emisi\". Beberapa usulan kegiatan diajukan oleh siswa."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
