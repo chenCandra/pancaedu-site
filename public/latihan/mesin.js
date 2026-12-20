@@ -118,7 +118,14 @@
   //                 pernyataan: [{ teks: "...", benar: true }, ...] dan
   //                 opsional label: ["Benar", "Salah"] -- benar jika semua
   //                 pernyataan dinilai tepat
+  // "isian"       : isian singkat berupa angka (gaya OSN-K): tanpa opsi;
+  //                 jawaban: 12.5 (angka), satuan: "m/s" (opsional),
+  //                 toleransi: selisih mutlak yang masih dianggap benar
+  //                 (default: terbesar dari 0,1 dan 1% kunci, karena jawaban
+  //                 dibulatkan 1 angka di belakang koma). Peserta boleh
+  //                 menulis koma atau titik desimal.
   // Field opsional lain:
+  //   bobot    : poin soal (default 1); nilai akhir = poin didapat / poin total
   //   stimulus : teks bacaan/data yang ditampilkan di atas soal (soal grup)
   //   Di teks soal/stimulus, tulis {A|kata} untuk bagian bergaris bawah
   //   berlabel A (dipakai soal Written Expression TOEFL).
@@ -143,8 +150,23 @@
     return soal.stimulus ? '<div class="stimulus">' + teksSoalHtml(soal.stimulus) + '</div>' : '';
   }
 
+  // Ubah teks isian ("4,7", " -12.5 ") jadi angka; NaN jika bukan angka.
+  function angkaIsian(teks) {
+    var t = String(teks === undefined || teks === null ? '' : teks).replace(/\s+/g, '').replace(',', '.');
+    if (!/^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(t)) return NaN;
+    return Number(t);
+  }
+  function toleransiIsian(soal) {
+    if (typeof soal.toleransi === 'number') return soal.toleransi;
+    return Math.max(0.1, Math.abs(soal.jawaban) * 0.01) + 1e-9;
+  }
+  function angkaTampil(x) {
+    return String(x).replace('.', ',');
+  }
+
   function sudahDijawab(soal, j) {
     if (j === undefined || j === null) return false;
+    if (soal.tipe === 'isian') return !isNaN(angkaIsian(j));
     if (soal.tipe === 'benar-salah') return Object.keys(j).length > 0;
     if (soal.tipe === 'majemuk') return j.length > 0;
     return true;
@@ -152,6 +174,10 @@
 
   function jawabanBenar(soal, j) {
     if (!sudahDijawab(soal, j)) return false;
+    if (soal.tipe === 'isian') {
+      var v = angkaIsian(j);
+      return !isNaN(v) && Math.abs(v - soal.jawaban) <= toleransiIsian(soal);
+    }
     if (soal.tipe === 'benar-salah') {
       return soal.pernyataan.every(function (p, k) { return j[k] === p.benar; });
     }
@@ -346,7 +372,7 @@
         urutanSoal = dataLatihan.acakSoal === false ? dataLatihan.soal.slice() : kocokArray(dataLatihan.soal);
       }
       state.soalAcak = urutanSoal.map(function (s) {
-        if (s.tipe === 'benar-salah') return s;
+        if (s.tipe === 'benar-salah' || s.tipe === 'isian') return s;
         var majemuk = s.tipe === 'majemuk';
         var hurufAsli = ['A', 'B', 'C', 'D', 'E'].filter(function (h) {
           return s.opsi[h] !== undefined && s.opsi[h] !== null && s.opsi[h] !== '';
@@ -515,6 +541,13 @@
                 return '<td><button type="button" class="bs-pilih' + (jBs[k] === v ? ' terpilih' : '') + '" data-bs="' + k + '" data-nilai="' + (v ? '1' : '0') + '" aria-label="' + escapeHtml(v ? label[0] : label[1]) + '">' + (jBs[k] === v ? '●' : '○') + '</button></td>';
               }).join('') + '</tr>';
           }).join('') + '</tbody></table>';
+      } else if (soal.tipe === 'isian') {
+        petunjukTipe = 'Tulis jawaban berupa angka saja (pakai koma untuk desimal, tanpa satuan).';
+        opsiHtml = '<div class="isian-baris">' +
+          '<input type="text" inputmode="decimal" autocomplete="off" class="isian-input" id="input-isian" aria-label="Jawaban soal ' + (i + 1) + '" placeholder="Jawabanmu" maxlength="20" value="' + escapeHtml(hurufDijawab || '') + '">' +
+          (soal.satuan ? '<span class="isian-satuan">' + escapeHtml(soal.satuan) + '</span>' : '') +
+          '</div>' +
+          '<p class="isian-cek" id="isian-cek" aria-live="polite"></p>';
       } else {
         var majemuk = soal.tipe === 'majemuk';
         if (majemuk) petunjukTipe = 'Pilih SEMUA jawaban yang benar (bisa lebih dari satu).';
@@ -582,6 +615,25 @@
           }
         });
       });
+      var elIsian = document.getElementById('input-isian');
+      if (elIsian) {
+        var perbaruiIsian = function () {
+          var nilaiIsian = elIsian.value;
+          if (nilaiIsian.trim() === '') delete state.jawabanUser[i]; else state.jawabanUser[i] = nilaiIsian;
+          var cek = document.getElementById('isian-cek');
+          if (cek) cek.textContent = nilaiIsian.trim() !== '' && isNaN(angkaIsian(nilaiIsian)) ? 'Isi dengan angka saja, contoh: 4,7 atau -12' : '';
+          var tombolNav = elApp.querySelector('[data-goto="' + i + '"]');
+          if (tombolNav) tombolNav.classList.toggle('terjawab', sudahDijawab(soal, state.jawabanUser[i]));
+        };
+        elIsian.addEventListener('input', perbaruiIsian);
+        elIsian.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            if (state.idxSekarang < navAkhir - 1) { state.idxSekarang++; renderSoal(); }
+          }
+        });
+        perbaruiIsian();
+      }
       elApp.querySelectorAll('[data-bs]').forEach(function (el) {
         el.addEventListener('click', function () {
           var obj = {};
@@ -662,6 +714,8 @@
       var total = state.soalAcak.length;
       var benar = 0;
       var totalPoin = 0;
+      var totalBobot = 0;
+      var pakaiBobot = state.soalAcak.some(function (s) { return typeof s.bobot === 'number'; });
       var perTopik = {}; // { topik: { benar, total, poin } }
 
       // Soal bertipe skor (gaya TKP / sikap kerja) dinilai bertingkat:
@@ -672,7 +726,9 @@
         perTopik[topik].total++;
         var tepat = jawabanBenar(soal, state.jawabanUser[i]);
         var poin = soal.skor ? skorSoal(soal, state.jawabanUser[i]) / 5 : (tepat ? 1 : 0);
-        totalPoin += poin;
+        var bobot = typeof soal.bobot === 'number' ? soal.bobot : 1;
+        totalPoin += poin * bobot;
+        totalBobot += bobot;
         perTopik[topik].poin += poin;
         if (tepat) {
           benar++;
@@ -680,7 +736,7 @@
         }
       });
 
-      var nilai = Math.round((totalPoin / total) * 100);
+      var nilai = Math.round((totalPoin / totalBobot) * 100);
       var topikRingkas = Object.keys(perTopik).map(function (t) {
         var d = perTopik[t];
         return { topik: t, benar: d.benar, total: d.total, persen: Math.round((d.poin / d.total) * 100) };
@@ -689,7 +745,7 @@
       var topikUlang = topikRingkas.filter(function (t) { return t.persen < AMBANG_PERLU_ULANG; });
 
       state.hasil = {
-        nilai: nilai, benar: benar, total: total, topikRingkas: topikRingkas, topikUlang: topikUlang, habisWaktu: !!habisWaktu,
+        nilai: nilai, benar: benar, total: total, poin: pakaiBobot ? totalPoin : null, poinMaks: pakaiBobot ? totalBobot : null, topikRingkas: topikRingkas, topikUlang: topikUlang, habisWaktu: !!habisWaktu,
       };
 
       if (modeSkd) {
@@ -812,6 +868,7 @@
         '<div class="hasil-nilai-wrap"' + (h.skd ? ' hidden' : '') + '>' +
         '<div class="hasil-nilai-angka">' + h.nilai + '</div>' +
         '<div class="hasil-nilai-label">Nilai kamu di &ldquo;' + escapeHtml(dataLatihan.judul) + '&rdquo;</div>' +
+        (h.poin !== null && h.poin !== undefined ? '<p class="hasil-poin">Skor ' + escapeHtml(angkaTampil(Math.round(h.poin * 10) / 10)) + ' dari ' + escapeHtml(angkaTampil(h.poinMaks)) + ' poin</p>' : '') +
         '<div class="hasil-ringkas">' +
         '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--benar)">' + h.benar + '</div><div class="label">' + (bertingkat ? 'Pilihan terbaik' : 'Benar') + '</div></div>' +
         '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--salah)">' + (h.total - h.benar) + '</div><div class="label">' + (bertingkat ? 'Pilihan lain' : 'Salah') + '</div></div>' +
@@ -872,7 +929,12 @@
         if (filter === 'salah' && benar) return '';
         var majemuk = soal.tipe === 'majemuk';
         var opsiHtml;
-        if (soal.tipe === 'benar-salah') {
+        if (soal.tipe === 'isian') {
+          var sat = soal.satuan ? ' ' + escapeHtml(soal.satuan) : '';
+          var adaJawab = sudahDijawab(soal, hurufUser);
+          opsiHtml = '<div class="pembahasan-opsi jawaban-benar">Kunci: ' + escapeHtml(angkaTampil(soal.jawaban)) + sat + ' ✓</div>' +
+            (adaJawab ? '<div class="pembahasan-opsi' + (benar ? ' jawaban-benar' : ' jawaban-salah-dipilih') + '">Jawabanmu: ' + escapeHtml(String(hurufUser).trim()) + sat + (benar ? ' ✓' : ' ✗') + '</div>' : '');
+        } else if (soal.tipe === 'benar-salah') {
           var lbl = soal.label || ['Benar', 'Salah'];
           var jb = hurufUser || {};
           opsiHtml = '<table class="tabel-bs tabel-bs-bahas"><thead><tr><th>Pernyataan</th><th>Kunci</th><th>Jawabanmu</th></tr></thead><tbody>' +
@@ -896,6 +958,7 @@
         }).join('');
         var status = benar ? 'Benar' : (sudahDijawab(soal, hurufUser) ? 'Salah' : 'Tidak Dijawab');
         if (soal.skor) status = hurufUser ? ('Skor ' + soal.skor[hurufUser] + '/5') : 'Tidak Dijawab (0)';
+        if (typeof soal.bobot === 'number') status += ' · ' + angkaTampil(soal.bobot) + ' poin';
 
         var blokTambahan = '';
         if (soal.audio) blokTambahan += '<details class="audio-naskah-review"><summary>📜 Naskah audio</summary><div class="audio-naskah">' + naskahHtml(soal.audio) + '</div></details>';

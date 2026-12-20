@@ -97,6 +97,13 @@ Selain pilihan ganda biasa, `mesin.js` mendukung (lihat contoh di
 - `tipe: "majemuk"` -- pilihan ganda kompleks: `jawaban: ["A", "C"]`.
   Benar hanya jika semua pilihan tepat. Tambahkan `opsiTetap: true` kalau
   pembahasan menyebut huruf opsi.
+- `tipe: "isian"` -- isian singkat berupa angka (gaya OSN-K, contoh
+  `osn-fisika-01.html`): tanpa `opsi`, `jawaban: 12.5` (angka),
+  opsional `satuan: "m/s"` (tampil di samping kotak jawaban) dan
+  `toleransi` (selisih yang masih benar; default terbesar dari 0,1 dan 1%
+  kunci). Peserta boleh menulis koma atau titik desimal.
+- `bobot: 2.5` -- poin soal (default 1). Bila ada soal berbobot, nilai
+  akhir = poin didapat / poin total, dan layar hasil menampilkan skor poin.
 - `tipe: "benar-salah"` -- tanpa `opsi`, tetapi
   `pernyataan: [{ teks: "...", benar: true }, ...]` dan opsional
   `label: ["Sesuai", "Tidak sesuai"]`.
