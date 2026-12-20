@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Seleksi PKN STAN: TPA + TBI — Paket 2 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "stan-tpa-tbi-02",
+  "label": "Paket 2 · TPA + TBI",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 2",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "ikon": "🏛️",
+  "warna": "hijau",
+  "waktuMenit": 150,
+  "untuk": "Calon mahasiswa PKN STAN",
+  "sorotan": [
+    "TPA 90 soal · 90 menit",
+    "TBI 50 soal · 60 menit",
+    "Waktu per bagian"
+  ],
+  "jumlahSoal": 140
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // undefined
+    window.DATA_LATIHAN = {
+  "id": "stan-tpa-tbi-02",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 2",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "waktuMenit": 150,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "bagian": [
+    {
+      "nama": "TPA · Tes Potensi Akademik",
+      "jumlah": 90,
+      "menit": 90,
+      "petunjuk": "Soal 1–30 verbal (sinonim, antonim, analogi, bacaan), 31–60 numerik (deret, aritmetika, soal cerita), 61–90 logika. Tanpa kalkulator."
+    },
+    {
+      "nama": "TBI · Tes Bahasa Inggris",
+      "jumlah": 50,
+      "menit": 60,
+      "petunjuk": "Structure (20), vocabulary (10), dan reading (2 bacaan × 10 soal)."
+    }
+  ],
+  "keteranganMulai": [
+    "Seleksi PKN STAN: SKD (CAT BKN, latih dengan Try Out SKD), lalu Seleksi Lanjutan I berisi TPA, TBI, psikotes, serta tes kesehatan dan kebugaran.",
+    "PKN STAN tidak memublikasikan jumlah soal dan waktu resmi TPA/TBI. Paket ini memakai susunan yang paling sering dilaporkan: TPA ±90 menit dan TBI ±60 menit. Ini simulasi.",
+    "Setiap bagian punya waktu sendiri; bagian yang sudah lewat tidak bisa dibuka lagi. Siapkan 2,5 jam tanpa gangguan.",
+    "Pada beberapa tahun, jawaban salah diberi nilai negatif. Di sini salah dan kosong sama-sama 0, jadi tetap biasakan menjawab hanya bila yakin."
+  ],
+  "soal": [
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata PREDIKSI adalah ...",
+      "opsi": {
+        "A": "ramalan",
+        "B": "kesimpulan",
+        "C": "kenyataan",
+        "D": "rencana",
+        "E": "keputusan"
+      },
+      "jawaban": "A",
+      "pembahasan": "PREDIKSI berarti ramalan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata RESTITUSI adalah ...",
+      "opsi": {
+        "A": "pengembalian (kelebihan pembayaran)",
+        "B": "penagihan",
+        "C": "potongan",
+        "D": "denda",
+        "E": "pembukuan"
+      },
+      "jawaban": "A",
+      "pembahasan": "RESTITUSI berarti pengembalian (kelebihan pembayaran)."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata OTONOMI adalah ...",
+      "opsi": {
+        "A": "pemerintahan sendiri",
+        "B": "ketergantungan",
+        "C": "kekuasaan pusat",
+        "D": "kemerdekaan negara",
+        "E": "pemisahan"
+      },
+      "jawaban": "A",
+      "pembahasan": "OTONOMI berarti pemerintahan sendiri."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata KREDIBEL adalah ...",
+      "opsi": {
+        "A": "dapat dipercaya",
+        "B": "dapat dipinjam",
+        "C": "terkenal",
+        "D": "kaya",
+        "E": "berwenang"
+      },
+      "jawaban": "A",
+      "pembahasan": "KREDIBEL berarti dapat dipercaya."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata ESTIMASI adalah ...",
+      "opsi": {
+        "A": "perkiraan",
+        "B": "kepastian",
+        "C": "penilaian akhir",
+        "D": "perhitungan pajak",
+        "E": "anggaran"
+      },
+      "jawaban": "A",
+      "pembahasan": "ESTIMASI berarti perkiraan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata LIKUID adalah ...",
+      "opsi": {
+        "A": "mudah dicairkan",
+        "B": "berbentuk cair",
+        "C": "beku",
+        "D": "bangkrut",
+        "E": "berutang"
+      },
+      "jawaban": "A",
+      "pembahasan": "LIKUID berarti mudah dicairkan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sulit",
+      "teks": "Sinonim kata PROTOTIPE adalah ...",
+      "opsi": {
+        "A": "model awal",
+        "B": "salinan",
+        "C": "produk akhir",
+        "D": "gambar",
+        "E": "cetakan massal"
+      },
+      "jawaban": "A",
+      "pembahasan": "PROTOTIPE berarti model awal."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sulit",
+      "teks": "Sinonim kata DISPARITAS adalah ...",
+      "opsi": {
+        "A": "kesenjangan",
+        "B": "persamaan",
+        "C": "pemerataan",
+        "D": "perubahan",
+        "E": "kemajuan"
+      },
+      "jawaban": "A",
+      "pembahasan": "DISPARITAS berarti kesenjangan."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata MAKSIMAL adalah ...",
+      "opsi": {
+        "A": "minimal",
+        "B": "optimal",
+        "C": "normal",
+        "D": "total",
+        "E": "formal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata maksimal adalah minimal."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata ORISINAL adalah ...",
+      "opsi": {
+        "A": "tiruan",
+        "B": "asli",
+        "C": "kuno",
+        "D": "unik",
+        "E": "baru"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata orisinal adalah tiruan."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata KREDIT adalah ...",
+      "opsi": {
+        "A": "debit",
+        "B": "utang",
+        "C": "pinjaman",
+        "D": "tunai",
+        "E": "saldo"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata kredit adalah debit."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata VERTIKAL adalah ...",
+      "opsi": {
+        "A": "horizontal",
+        "B": "tegak",
+        "C": "diagonal",
+        "D": "miring",
+        "E": "lurus"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata vertikal adalah horizontal."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata HETEROGEN adalah ...",
+      "opsi": {
+        "A": "homogen",
+        "B": "beragam",
+        "C": "campuran",
+        "D": "majemuk",
+        "E": "plural"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata heterogen adalah homogen."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata PROAKTIF adalah ...",
+      "opsi": {
+        "A": "reaktif",
+        "B": "aktif",
+        "C": "progresif",
+        "D": "responsif",
+        "E": "kreatif"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata proaktif adalah reaktif."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata IMPLISIT adalah ...",
+      "opsi": {
+        "A": "eksplisit",
+        "B": "tersirat",
+        "C": "samar",
+        "D": "terselubung",
+        "E": "rahasia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata implisit adalah eksplisit."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata SUBJEKTIF adalah ...",
+      "opsi": {
+        "A": "objektif",
+        "B": "pribadi",
+        "C": "emosional",
+        "D": "relatif",
+        "E": "adil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata subjektif adalah objektif."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "BANK : UANG = LUMBUNG : ...",
+      "opsi": {
+        "A": "padi",
+        "B": "petani",
+        "C": "sawah",
+        "D": "desa",
+        "E": "karung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bank tempat menyimpan uang; lumbung tempat menyimpan padi."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "TERMOMETER : SUHU = SPEEDOMETER : ...",
+      "opsi": {
+        "A": "kecepatan",
+        "B": "jarak",
+        "C": "bensin",
+        "D": "mobil",
+        "E": "waktu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Alat ukur : besaran yang diukur."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "PENULIS : NASKAH = ARSITEK : ...",
+      "opsi": {
+        "A": "rancangan bangunan",
+        "B": "gedung",
+        "C": "semen",
+        "D": "tukang",
+        "E": "kantor"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis menghasilkan naskah; arsitek menghasilkan rancangan bangunan."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "KERING : HUJAN = GELAP : ...",
+      "opsi": {
+        "A": "lampu",
+        "B": "malam",
+        "C": "hitam",
+        "D": "bayangan",
+        "E": "mendung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hujan menghilangkan kering; lampu menghilangkan gelap."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "UNDANG-UNDANG : DPR = PERATURAN DAERAH : ...",
+      "opsi": {
+        "A": "DPRD",
+        "B": "gubernur saja",
+        "C": "MPR",
+        "D": "DPD",
+        "E": "menteri"
+      },
+      "jawaban": "A",
+      "pembahasan": "UU dibentuk DPR (bersama Presiden); Perda dibentuk DPRD bersama kepala daerah."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "MENTEGA : SUSU = GULA : ...",
+      "opsi": {
+        "A": "tebu",
+        "B": "manis",
+        "C": "kopi",
+        "D": "semut",
+        "E": "kristal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mentega dibuat dari susu; gula dibuat dari tebu."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "ANGGARAN : BELANJA = RENCANA : ...",
+      "opsi": {
+        "A": "tindakan",
+        "B": "tujuan",
+        "C": "kegagalan",
+        "D": "rapat",
+        "E": "kertas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Anggaran menjadi dasar belanja; rencana menjadi dasar tindakan."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Tujuan utama pajak karbon menurut bacaan adalah ...",
+      "opsi": {
+        "A": "mendorong peralihan ke energi yang lebih bersih",
+        "B": "menambah penerimaan negara semata",
+        "C": "menurunkan harga energi",
+        "D": "menghapus bahan bakar fosil seketika",
+        "E": "membantu produsen bahan bakar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat kedua: bukan semata penerimaan, melainkan mendorong energi bersih.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Frasa \"sinyal harga\" dalam bacaan bermakna ...",
+      "opsi": {
+        "A": "harga yang menunjukkan bahwa polusi memiliki biaya",
+        "B": "iklan tentang harga",
+        "C": "tanda diskon",
+        "D": "harga tetap dari pemerintah",
+        "E": "harga di pasar gelap"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pajak membuat polusi \"terlihat\" sebagai biaya.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Risiko pajak karbon yang disebut dalam bacaan adalah ...",
+      "opsi": {
+        "A": "rumah tangga miskin terbebani kenaikan harga energi",
+        "B": "penerimaan negara turun",
+        "C": "emisi meningkat",
+        "D": "transportasi umum menjadi mahal",
+        "E": "produsen bangkrut"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat keempat.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Cara sebagian negara mengatasi risiko tersebut adalah ...",
+      "opsi": {
+        "A": "mengembalikan hasil pajak kepada masyarakat",
+        "B": "menghapus pajak karbon",
+        "C": "menaikkan harga BBM lagi",
+        "D": "melarang kendaraan pribadi",
+        "E": "mengurangi transportasi umum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat terakhir.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang sesuai dengan bacaan adalah ...",
+      "opsi": {
+        "A": "pajak karbon membuat bahan bakar fosil relatif lebih mahal",
+        "B": "pajak karbon dipungut atas oksigen",
+        "C": "pajak karbon hanya membebani produsen",
+        "D": "pajak karbon tidak memerlukan kompensasi",
+        "E": "pajak karbon menurunkan harga energi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat ketiga.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Kata \"kompensasi\" dalam bacaan paling dekat maknanya dengan ...",
+      "opsi": {
+        "A": "imbalan pengganti",
+        "B": "hukuman",
+        "C": "pajak tambahan",
+        "D": "pinjaman",
+        "E": "potongan harga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kompensasi = ganti rugi/imbalan pengganti.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Judul yang paling tepat untuk bacaan adalah ...",
+      "opsi": {
+        "A": "Pajak Karbon: Tujuan dan Tantangannya",
+        "B": "Sejarah Bahan Bakar Fosil",
+        "C": "Cara Menghitung Pajak Penghasilan",
+        "D": "Subsidi BBM di Indonesia",
+        "E": "Polusi Udara di Kota Besar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bacaan membahas tujuan dan tantangan pajak karbon.",
+      "stimulus": "Pajak karbon adalah pungutan atas emisi karbon dioksida dari kegiatan ekonomi. Tujuannya bukan semata menambah penerimaan negara, melainkan mendorong produsen dan konsumen beralih ke energi yang lebih bersih. Dengan membuat bahan bakar fosil relatif lebih mahal, pajak ini memberi sinyal harga bahwa polusi memiliki biaya sosial. Namun, kebijakan ini perlu dirancang hati-hati: tanpa kompensasi, rumah tangga miskin dapat terbebani kenaikan harga energi. Karena itu, sebagian negara mengembalikan hasil pajak karbon kepada masyarakat dalam bentuk bantuan tunai atau subsidi transportasi umum."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "4, 9, 14, 19, 24, ...",
+      "opsi": {
+        "A": "29",
+        "B": "28",
+        "C": "30",
+        "D": "27",
+        "E": "34"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selalu +5."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "1, 3, 9, 27, ...",
+      "opsi": {
+        "A": "81",
+        "B": "54",
+        "C": "36",
+        "D": "72",
+        "E": "90"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selalu ×3."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "100, 91, 83, 76, 70, ...",
+      "opsi": {
+        "A": "65",
+        "B": "64",
+        "C": "66",
+        "D": "63",
+        "E": "61"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih −9, −8, −7, −6, lalu −5."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "2, 6, 12, 20, 30, ...",
+      "opsi": {
+        "A": "42",
+        "B": "40",
+        "C": "36",
+        "D": "44",
+        "E": "38"
+      },
+      "jawaban": "A",
+      "pembahasan": "n × (n + 1): 1×2, 2×3, …, 6×7 = 42."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "5, 10, 8, 16, 14, 28, ...",
+      "opsi": {
+        "A": "26",
+        "B": "56",
+        "C": "30",
+        "D": "24",
+        "E": "22"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola ×2, −2 bergantian."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "1, 8, 27, 64, ...",
+      "opsi": {
+        "A": "125",
+        "B": "100",
+        "C": "81",
+        "D": "216",
+        "E": "128"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bilangan pangkat tiga: 5³ = 125."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "3, 7, 15, 31, ...",
+      "opsi": {
+        "A": "63",
+        "B": "62",
+        "C": "47",
+        "D": "64",
+        "E": "59"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku ×2 + 1."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "2, 5, 11, 23, 47, ...",
+      "opsi": {
+        "A": "95",
+        "B": "94",
+        "C": "93",
+        "D": "96",
+        "E": "71"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku ×2 + 1: 47 × 2 + 1 = 95."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "A, C, F, J, O, ...",
+      "opsi": {
+        "A": "U",
+        "B": "T",
+        "C": "V",
+        "D": "S",
+        "E": "P"
+      },
+      "jawaban": "A",
+      "pembahasan": "Loncatan +2, +3, +4, +5, lalu +6: O (15) + 6 = U (21)."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "12, 15, 13, 16, 14, 17, ...",
+      "opsi": {
+        "A": "15",
+        "B": "18",
+        "C": "16",
+        "D": "19",
+        "E": "13"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola +3, −2 bergantian."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "0,125 × 96 = ...",
+      "opsi": {
+        "A": "12",
+        "B": "8",
+        "C": "16",
+        "D": "1,2",
+        "E": "120"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,125 = 1/8; 96 : 8 = 12."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "15% dari 360 − 10% dari 240 = ...",
+      "opsi": {
+        "A": "30",
+        "B": "24",
+        "C": "54",
+        "D": "36",
+        "E": "20"
+      },
+      "jawaban": "A",
+      "pembahasan": "54 − 24 = 30."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "2/3 : 4/9 = ...",
+      "opsi": {
+        "A": "1,5",
+        "B": "0,67",
+        "C": "8/27",
+        "D": "2",
+        "E": "1,25"
+      },
+      "jawaban": "A",
+      "pembahasan": "2/3 × 9/4 = 18/12 = 1,5."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "√2.025 = ...",
+      "opsi": {
+        "A": "45",
+        "B": "35",
+        "C": "55",
+        "D": "405",
+        "E": "43"
+      },
+      "jawaban": "A",
+      "pembahasan": "45 × 45 = 2.025."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "48 × 125 = ...",
+      "opsi": {
+        "A": "6.000",
+        "B": "5.000",
+        "C": "6.250",
+        "D": "4.800",
+        "E": "6.500"
+      },
+      "jawaban": "A",
+      "pembahasan": "48 × 125 = 48 × 1.000 : 8 = 6.000."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika 4(x − 3) = 2x + 6, maka x = ...",
+      "opsi": {
+        "A": "9",
+        "B": "3",
+        "C": "6",
+        "D": "12",
+        "E": "4"
+      },
+      "jawaban": "A",
+      "pembahasan": "4x − 12 = 2x + 6 → 2x = 18 → x = 9."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "1,2 × 10⁻² × 5 × 10³ = ...",
+      "opsi": {
+        "A": "60",
+        "B": "6",
+        "C": "600",
+        "D": "0,6",
+        "E": "6.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "1,2 × 5 × 10 = 60."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "(25² − 15²) : 10 = ...",
+      "opsi": {
+        "A": "40",
+        "B": "30",
+        "C": "20",
+        "D": "50",
+        "E": "4"
+      },
+      "jawaban": "A",
+      "pembahasan": "(25 + 15)(25 − 15) : 10 = 40 × 10 : 10 = 40."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika p = 2/5 dan q = 0,3, nilai p + q adalah ...",
+      "opsi": {
+        "A": "0,7",
+        "B": "0,5",
+        "C": "0,8",
+        "D": "0,65",
+        "E": "0,9"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,4 + 0,3 = 0,7."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Nilai x yang memenuhi x/4 + x/6 = 10 adalah ...",
+      "opsi": {
+        "A": "24",
+        "B": "20",
+        "C": "30",
+        "D": "40",
+        "E": "12"
+      },
+      "jawaban": "A",
+      "pembahasan": "(3x + 2x)/12 = 10 → 5x = 120 → x = 24."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Sebuah tim terdiri atas 8 orang menyelesaikan proyek dalam 18 hari. Jika ingin selesai dalam 12 hari, jumlah orang yang dibutuhkan adalah ...",
+      "opsi": {
+        "A": "12 orang",
+        "B": "10 orang",
+        "C": "14 orang",
+        "D": "16 orang",
+        "E": "11 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "8 × 18 = 144 orang-hari; 144 : 12 = 12 orang."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Gaji Rp6.000.000 dipotong pajak 5% dan iuran 2%. Gaji bersih adalah ...",
+      "opsi": {
+        "A": "Rp5.580.000",
+        "B": "Rp5.700.000",
+        "C": "Rp5.880.000",
+        "D": "Rp5.400.000",
+        "E": "Rp5.600.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan 7% = 420.000; 6.000.000 − 420.000 = 5.580.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Sebuah barang dibeli Rp80.000 dan dijual rugi 15%. Harga jualnya adalah ...",
+      "opsi": {
+        "A": "Rp68.000",
+        "B": "Rp65.000",
+        "C": "Rp72.000",
+        "D": "Rp92.000",
+        "E": "Rp70.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "85% × 80.000 = 68.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Jarak dua kota 240 km. Motor berangkat 07.00 dengan 40 km/jam, mobil berangkat 08.00 dari kota yang sama dengan 60 km/jam. Mobil menyusul motor pukul ...",
+      "opsi": {
+        "A": "10.00",
+        "B": "09.30",
+        "C": "10.30",
+        "D": "11.00",
+        "E": "09.00"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pukul 08.00 motor unggul 40 km; selisih kecepatan 20 km/jam → 2 jam → 10.00."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Dari 120 pegawai, 3/8 bekerja di bidang pajak dan 1/4 di bidang anggaran. Sisanya bekerja di bidang umum, yaitu ...",
+      "opsi": {
+        "A": "45 orang",
+        "B": "30 orang",
+        "C": "40 orang",
+        "D": "50 orang",
+        "E": "35 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 − 3/8 − 1/4 = 3/8; 3/8 × 120 = 45."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Harga 3 buku dan 2 pena Rp41.000; harga 1 buku dan 2 pena Rp19.000. Harga 1 buku adalah ...",
+      "opsi": {
+        "A": "Rp11.000",
+        "B": "Rp9.000",
+        "C": "Rp12.000",
+        "D": "Rp10.000",
+        "E": "Rp4.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kurangkan: 2 buku = 22.000 → 1 buku = 11.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Modal Rp10.000.000 disimpan dengan bunga majemuk 10% per tahun. Setelah 2 tahun, modal menjadi ...",
+      "opsi": {
+        "A": "Rp12.100.000",
+        "B": "Rp12.000.000",
+        "C": "Rp11.000.000",
+        "D": "Rp12.200.000",
+        "E": "Rp12.010.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "10.000.000 × 1,1² = 12.100.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Skala peta 1 : 500.000. Dua kota berjarak 35 km. Jarak pada peta adalah ...",
+      "opsi": {
+        "A": "7 cm",
+        "B": "70 cm",
+        "C": "0,7 cm",
+        "D": "17,5 cm",
+        "E": "3,5 cm"
+      },
+      "jawaban": "A",
+      "pembahasan": "3.500.000 cm : 500.000 = 7 cm."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Rata-rata gaji 5 pegawai Rp7 juta. Jika gaji seorang manajer ikut dihitung, rata-rata menjadi Rp8 juta. Gaji manajer adalah ...",
+      "opsi": {
+        "A": "Rp13 juta",
+        "B": "Rp8 juta",
+        "C": "Rp15 juta",
+        "D": "Rp12 juta",
+        "E": "Rp10 juta"
+      },
+      "jawaban": "A",
+      "pembahasan": "6 × 8 − 5 × 7 = 48 − 35 = 13 juta."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Peluang terambil kartu As dari satu set kartu remi (52 kartu) adalah ...",
+      "opsi": {
+        "A": "1/13",
+        "B": "1/52",
+        "C": "1/4",
+        "D": "4/13",
+        "E": "1/26"
+      },
+      "jawaban": "A",
+      "pembahasan": "4 As dari 52 kartu = 4/52 = 1/13."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua wajib pajak memiliki NPWP. Toni tidak memiliki NPWP. Simpulan ...",
+      "opsi": {
+        "A": "Toni bukan wajib pajak",
+        "B": "Toni wajib pajak",
+        "C": "Toni mungkin wajib pajak",
+        "D": "Toni akan membuat NPWP",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Sebagian pegawai adalah lulusan STAN. Semua lulusan STAN pandai akuntansi. Simpulan ...",
+      "opsi": {
+        "A": "Sebagian pegawai pandai akuntansi",
+        "B": "Semua pegawai pandai akuntansi",
+        "C": "Semua yang pandai akuntansi lulusan STAN",
+        "D": "Tidak ada pegawai pandai akuntansi",
+        "E": "Sebagian lulusan STAN bukan pegawai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pegawai lulusan STAN pasti pandai akuntansi."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika listrik padam, sistem cadangan menyala. Sistem cadangan tidak menyala. Simpulan ...",
+      "opsi": {
+        "A": "Listrik tidak padam",
+        "B": "Listrik padam",
+        "C": "Sistem rusak",
+        "D": "Genset habis",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Beberapa laporan belum diperiksa\" adalah ...",
+      "opsi": {
+        "A": "Semua laporan sudah diperiksa",
+        "B": "Semua laporan belum diperiksa",
+        "C": "Beberapa laporan sudah diperiksa",
+        "D": "Tidak ada laporan",
+        "E": "Laporan tidak perlu diperiksa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"ada yang tidak\" adalah \"semua\"."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Pernyataan yang setara dengan \"Jika rajin, maka sukses\" adalah ...",
+      "opsi": {
+        "A": "Tidak rajin atau sukses",
+        "B": "Rajin dan tidak sukses",
+        "C": "Jika sukses, maka rajin",
+        "D": "Jika tidak rajin, maka tidak sukses",
+        "E": "Rajin atau tidak sukses"
+      },
+      "jawaban": "A",
+      "pembahasan": "p → q setara ~p ∨ q."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Jika anggaran cair, kegiatan dilaksanakan\" adalah ...",
+      "opsi": {
+        "A": "Anggaran cair dan kegiatan tidak dilaksanakan",
+        "B": "Anggaran tidak cair dan kegiatan dilaksanakan",
+        "C": "Jika anggaran tidak cair, kegiatan tidak dilaksanakan",
+        "D": "Anggaran tidak cair atau kegiatan dilaksanakan",
+        "E": "Kegiatan dilaksanakan tanpa anggaran"
+      },
+      "jawaban": "A",
+      "pembahasan": "~(p → q) = p ∧ ~q."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Hanya peserta yang lolos SKD yang mengikuti TPA. Maya tidak lolos SKD. Simpulan ...",
+      "opsi": {
+        "A": "Maya tidak mengikuti TPA",
+        "B": "Maya mengikuti TPA",
+        "C": "Maya mungkin mengikuti TPA",
+        "D": "Maya lolos TPA",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "TPA → lolos SKD; tidak lolos SKD → tidak TPA."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika suku bunga naik, kredit turun. Jika kredit turun, investasi turun. Investasi tidak turun. Simpulan ...",
+      "opsi": {
+        "A": "Suku bunga tidak naik",
+        "B": "Suku bunga naik",
+        "C": "Kredit turun",
+        "D": "Kredit naik pasti",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rantai: bunga naik → investasi turun; investasi tidak turun → bunga tidak naik."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua petugas loket memakai seragam. Sebagian pemakai seragam adalah satpam. Simpulan yang PASTI benar ...",
+      "opsi": {
+        "A": "Tidak dapat dipastikan ada petugas loket yang satpam",
+        "B": "Sebagian petugas loket satpam",
+        "C": "Semua satpam petugas loket",
+        "D": "Tidak ada satpam yang berseragam",
+        "E": "Semua pemakai seragam petugas loket"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tidak ada hubungan pasti antara petugas loket dan satpam."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Dina selalu membawa payung jika hujan. Hari ini Dina membawa payung. Simpulan ...",
+      "opsi": {
+        "A": "Belum tentu hari ini hujan",
+        "B": "Hari ini pasti hujan",
+        "C": "Hari ini tidak hujan",
+        "D": "Dina lupa",
+        "E": "Payung rusak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Membawa payung tidak membuktikan hujan (kekeliruan menegaskan konsekuen)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Lima mobil dinas diparkir berjajar, posisi 1 sampai 5 dari kiri. Mobil merah di ujung kiri. Mobil biru di posisi tengah. Mobil hitam tepat di sebelah kanan mobil putih. Mobil abu-abu tidak di ujung kanan. Mobil di posisi ke-2 adalah ...",
+      "opsi": {
+        "A": "abu-abu",
+        "B": "putih",
+        "C": "hitam",
+        "D": "biru",
+        "E": "merah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Merah di 1 dan biru di 3, tersisa posisi 2, 4, 5. Putih–hitam harus berdampingan (putih di kiri), satu-satunya pasangan yang mungkin adalah 4–5. Jadi abu-abu di posisi 2 (dan memang tidak di ujung kanan)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Empat pegawai (K, L, M, N) duduk dalam satu baris, posisi 1 sampai 4 dari kiri. L di ujung kanan. K tidak di ujung. M tepat di sebelah kiri K. N tidak duduk bersebelahan dengan L. Posisi N adalah ...",
+      "opsi": {
+        "A": "ke-1",
+        "B": "ke-2",
+        "C": "ke-3",
+        "D": "ke-4",
+        "E": "tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "L di 4, K di 2 atau 3. Jika K di 2, M di 1 dan N di 3, padahal N tidak boleh bersebelahan dengan L, jadi gugur. Maka K di 3, M di 2, N di 1."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Nilai kinerja: P lebih tinggi dari Q, R lebih rendah dari S, Q lebih tinggi dari S. Urutan dari tertinggi adalah ...",
+      "opsi": {
+        "A": "P, Q, S, R",
+        "B": "P, S, Q, R",
+        "C": "Q, P, S, R",
+        "D": "P, Q, R, S",
+        "E": "S, R, Q, P"
+      },
+      "jawaban": "A",
+      "pembahasan": "P > Q > S > R."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika semua X adalah Y dan tidak ada Y yang Z, maka ...",
+      "opsi": {
+        "A": "tidak ada X yang Z",
+        "B": "semua Z adalah X",
+        "C": "sebagian X adalah Z",
+        "D": "semua Y adalah X",
+        "E": "sebagian Z adalah X"
+      },
+      "jawaban": "A",
+      "pembahasan": "X ⊂ Y dan Y terpisah dari Z, maka X terpisah dari Z."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Kode: SATU = 4, DUA = 3, TIGA = 4. Maka EMPAT = ...",
+      "opsi": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "3",
+        "E": "7"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kode menghitung jumlah huruf."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika 3 ♦ 4 = 25 dan 5 ♦ 12 = 169, maka 6 ♦ 8 = ...",
+      "opsi": {
+        "A": "100",
+        "B": "64",
+        "C": "48",
+        "D": "14",
+        "E": "196"
+      },
+      "jawaban": "A",
+      "pembahasan": "a ♦ b = a² + b²: 36 + 64 = 100."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: harga bahan baku naik tajam. Akibat yang paling mungkin bagi produsen ...",
+      "opsi": {
+        "A": "biaya produksi meningkat",
+        "B": "laba pasti naik",
+        "C": "pegawai bertambah",
+        "D": "pajak dihapus",
+        "E": "ekspor dilarang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kenaikan bahan baku langsung menaikkan biaya produksi."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Pernyataan berikut yang merupakan opini adalah ...",
+      "opsi": {
+        "A": "Pelayanan pajak daring adalah cara paling nyaman bagi semua orang",
+        "B": "SPT tahunan orang pribadi dilaporkan paling lambat akhir Maret",
+        "C": "NPWP terdiri atas angka",
+        "D": "PPN dikenakan atas penyerahan barang kena pajak",
+        "E": "Direktorat Jenderal Pajak berada di bawah Kementerian Keuangan"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Paling nyaman bagi semua orang\" adalah penilaian, bukan fakta."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika hari kerja, maka kantor pelayanan buka. Hari ini kantor pelayanan tutup. Simpulan ...",
+      "opsi": {
+        "A": "Hari ini bukan hari kerja",
+        "B": "Hari ini hari kerja",
+        "C": "Hari ini hari Minggu",
+        "D": "Kantor pelayanan bangkrut",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens: kantor tidak buka → bukan hari kerja. (Belum tentu hari Minggu; bisa hari libur nasional.)"
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Arah: Rumah A 3 km di utara kantor. Rumah B 4 km di timur kantor. Jarak terdekat A ke B adalah ...",
+      "opsi": {
+        "A": "5 km",
+        "B": "7 km",
+        "C": "1 km",
+        "D": "6 km",
+        "E": "12 km"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pythagoras: √(3² + 4²) = 5 km."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jam menunjukkan pukul 03.00. Sudut terkecil antara jarum jam dan menit adalah ...",
+      "opsi": {
+        "A": "90°",
+        "B": "60°",
+        "C": "120°",
+        "D": "45°",
+        "E": "30°"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap angka 30°; 3 angka = 90°."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: musim kemarau panjang. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "produksi padi menurun",
+        "B": "banjir meluas",
+        "C": "harga beras turun",
+        "D": "curah hujan naik",
+        "E": "sungai meluap"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kekeringan menurunkan produksi pertanian."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua anggota tim audit teliti. Beni tidak teliti. Simpulan ...",
+      "opsi": {
+        "A": "Beni bukan anggota tim audit",
+        "B": "Beni anggota tim audit",
+        "C": "Beni mungkin anggota tim audit",
+        "D": "Beni ketua tim",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika x ganjil, maka x² ganjil. Diketahui x² = 36. Simpulan ...",
+      "opsi": {
+        "A": "x bukan bilangan ganjil",
+        "B": "x ganjil",
+        "C": "x = −6 saja",
+        "D": "x prima",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "36 genap → x tidak ganjil (kontraposisi)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Dalam antrean, Rudi berada di urutan ke-7 dari depan dan ke-12 dari belakang. Jumlah orang dalam antrean adalah ...",
+      "opsi": {
+        "A": "18",
+        "B": "19",
+        "C": "17",
+        "D": "20",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "7 + 12 − 1 = 18."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika hari ini Rabu, 100 hari lagi adalah hari ...",
+      "opsi": {
+        "A": "Jumat",
+        "B": "Kamis",
+        "C": "Sabtu",
+        "D": "Rabu",
+        "E": "Selasa"
+      },
+      "jawaban": "A",
+      "pembahasan": "100 = 14 × 7 + 2; Rabu + 2 = Jumat."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebuah kubus dicat seluruh sisinya lalu dipotong menjadi 27 kubus kecil sama besar. Banyak kubus kecil yang tidak terkena cat adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "0",
+        "C": "6",
+        "D": "8",
+        "E": "12"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hanya kubus di tengah-tengah yang tidak terkena cat."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua bilangan kelipatan 6 adalah kelipatan 3. 27 kelipatan 3. Simpulan ...",
+      "opsi": {
+        "A": "27 belum tentu kelipatan 6",
+        "B": "27 kelipatan 6",
+        "C": "27 bukan kelipatan 3",
+        "D": "27 kelipatan 9 saja",
+        "E": "Tidak ada simpulan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Menegaskan konsekuen tidak sah; nyatanya 27 bukan kelipatan 6."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Empat orang berjabat tangan masing-masing satu kali dengan setiap orang lain. Banyak jabat tangan adalah ...",
+      "opsi": {
+        "A": "6",
+        "B": "4",
+        "C": "8",
+        "D": "12",
+        "E": "16"
+      },
+      "jawaban": "A",
+      "pembahasan": "C(4,2) = 6."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: pemerintah memberi insentif pajak untuk kendaraan listrik. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "penjualan kendaraan listrik meningkat",
+        "B": "harga bensin turun",
+        "C": "kendaraan listrik dilarang",
+        "D": "pajak semua kendaraan naik",
+        "E": "pabrik mobil tutup"
+      },
+      "jawaban": "A",
+      "pembahasan": "Insentif menurunkan harga efektif sehingga permintaan naik."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The new regulation ___ into effect last January.",
+      "opsi": {
+        "A": "came",
+        "B": "comes",
+        "C": "has come",
+        "D": "coming",
+        "E": "come"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past simple with \"last January\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "If I had known about the seminar, I ___ it.",
+      "opsi": {
+        "A": "would have attended",
+        "B": "will attend",
+        "C": "would attend",
+        "D": "attended",
+        "E": "had attended"
+      },
+      "jawaban": "A",
+      "pembahasan": "Third conditional: would have + V3."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "Either the director or his assistants ___ going to the meeting.",
+      "opsi": {
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "has",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Either…or: the verb agrees with the nearer subject (assistants, plural)."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The staff have been waiting ___ two hours.",
+      "opsi": {
+        "A": "for",
+        "B": "since",
+        "C": "during",
+        "D": "at",
+        "E": "from"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"For\" + length of time."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The committee recommended that the budget ___ revised.",
+      "opsi": {
+        "A": "be",
+        "B": "is",
+        "C": "was",
+        "D": "will be",
+        "E": "being"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjunctive after \"recommend that\": base form."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "___ he was tired, he finished the report.",
+      "opsi": {
+        "A": "Although",
+        "B": "Despite",
+        "C": "Because of",
+        "D": "In spite",
+        "E": "However"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Although\" + clause."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The city ___ I was born is near the coast.",
+      "opsi": {
+        "A": "where",
+        "B": "which",
+        "C": "who",
+        "D": "whose",
+        "E": "what"
+      },
+      "jawaban": "A",
+      "pembahasan": "Relative adverb for place: where."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "This year's revenue is ___ highest in the last decade.",
+      "opsi": {
+        "A": "the",
+        "B": "a",
+        "C": "an",
+        "D": "more",
+        "E": "most"
+      },
+      "jawaban": "A",
+      "pembahasan": "Superlative takes \"the\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "By the time the auditor arrived, the staff ___ all the files.",
+      "opsi": {
+        "A": "had prepared",
+        "B": "prepare",
+        "C": "have prepared",
+        "D": "will prepare",
+        "E": "preparing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past perfect for the earlier of two past actions."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The manager made the staff ___ the report again.",
+      "opsi": {
+        "A": "write",
+        "B": "to write",
+        "C": "writing",
+        "D": "written",
+        "E": "wrote"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Make someone do\" (bare infinitive)."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "Rarely ___ such a large budget surplus.",
+      "opsi": {
+        "A": "has the country seen",
+        "B": "the country has seen",
+        "C": "the country saw",
+        "D": "has seen the country",
+        "E": "seen the country has"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inversion after a negative adverb at the beginning."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "A number of officers ___ attending the training.",
+      "opsi": {
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "has",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"A number of\" + plural noun takes a plural verb."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "It is high time the government ___ the policy.",
+      "opsi": {
+        "A": "reviewed",
+        "B": "review",
+        "C": "reviews",
+        "D": "will review",
+        "E": "reviewing"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"It is high time + subject\" takes past form."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The building, ___ was built in 1920, is now a museum.",
+      "opsi": {
+        "A": "which",
+        "B": "who",
+        "C": "that",
+        "D": "what",
+        "E": "whom"
+      },
+      "jawaban": "A",
+      "pembahasan": "Non-defining relative clause for a thing: which (not \"that\")."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Neither of the proposals ___ accepted.",
+      "opsi": {
+        "A": "was",
+        "B": "were",
+        "C": "are",
+        "D": "have been",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Neither of\" takes a singular verb in formal English."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The flight was delayed ___ bad weather.",
+      "opsi": {
+        "A": "because of",
+        "B": "because",
+        "C": "although",
+        "D": "so",
+        "E": "since"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Because of\" + noun phrase."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "She is used to ___ late for urgent tasks.",
+      "opsi": {
+        "A": "working",
+        "B": "work",
+        "C": "worked",
+        "D": "works",
+        "E": "be worked"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Be used to\" + gerund."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "No sooner had the meeting ended ___ the alarm rang.",
+      "opsi": {
+        "A": "than",
+        "B": "when",
+        "C": "then",
+        "D": "that",
+        "E": "as"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"No sooner … than\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The data ___ by the team last week were accurate.",
+      "opsi": {
+        "A": "collected",
+        "B": "collecting",
+        "C": "were collected",
+        "D": "collects",
+        "E": "to collect"
+      },
+      "jawaban": "A",
+      "pembahasan": "Reduced passive relative clause: (which were) collected."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The director demanded that the report ___ on his desk by noon.",
+      "opsi": {
+        "A": "be",
+        "B": "is",
+        "C": "was",
+        "D": "will be",
+        "E": "being"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjunctive after \"demand that\"."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"expenditure\" is closest in meaning to ...",
+      "opsi": {
+        "A": "spending",
+        "B": "income",
+        "C": "saving",
+        "D": "profit",
+        "E": "investment"
+      },
+      "jawaban": "A",
+      "pembahasan": "Expenditure = money spent."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"enforce\" is closest in meaning to ...",
+      "opsi": {
+        "A": "make people obey",
+        "B": "forget",
+        "C": "weaken",
+        "D": "ignore",
+        "E": "invent"
+      },
+      "jawaban": "A",
+      "pembahasan": "Enforce a rule = make sure it is obeyed."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"surplus\" means ...",
+      "opsi": {
+        "A": "an amount more than needed",
+        "B": "a shortage",
+        "C": "a debt",
+        "D": "a tax refund",
+        "E": "a loss"
+      },
+      "jawaban": "A",
+      "pembahasan": "Surplus = excess."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The opposite of \"deficit\" is ...",
+      "opsi": {
+        "A": "surplus",
+        "B": "shortage",
+        "C": "debt",
+        "D": "loss",
+        "E": "cost"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deficit ↔ surplus."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"reliable\" is closest in meaning to ...",
+      "opsi": {
+        "A": "dependable",
+        "B": "expensive",
+        "C": "old",
+        "D": "flexible",
+        "E": "quick"
+      },
+      "jawaban": "A",
+      "pembahasan": "Reliable = can be trusted."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"allocate\" is closest in meaning to ...",
+      "opsi": {
+        "A": "distribute for a purpose",
+        "B": "collect",
+        "C": "borrow",
+        "D": "hide",
+        "E": "reduce"
+      },
+      "jawaban": "A",
+      "pembahasan": "Allocate = assign resources for a purpose."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"Inflation\" refers to ...",
+      "opsi": {
+        "A": "a general rise in prices",
+        "B": "a fall in taxes",
+        "C": "an increase in exports",
+        "D": "a growth in population",
+        "E": "a bank loan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inflation = general increase in price levels."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"mandatory\" is closest in meaning to ...",
+      "opsi": {
+        "A": "compulsory",
+        "B": "optional",
+        "C": "temporary",
+        "D": "informal",
+        "E": "rare"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mandatory = required."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"evaluate\" is closest in meaning to ...",
+      "opsi": {
+        "A": "assess",
+        "B": "avoid",
+        "C": "announce",
+        "D": "arrange",
+        "E": "accept"
+      },
+      "jawaban": "A",
+      "pembahasan": "Evaluate = assess."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"To implement\" a plan means to ...",
+      "opsi": {
+        "A": "put it into action",
+        "B": "cancel it",
+        "C": "write it",
+        "D": "criticize it",
+        "E": "delay it"
+      },
+      "jawaban": "A",
+      "pembahasan": "Implement = carry out."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What is the passage mainly about?",
+      "opsi": {
+        "A": "challenges and support for MSMEs in Indonesia",
+        "B": "how banks make profits",
+        "C": "the history of Indonesian trade",
+        "D": "why large companies dominate the economy",
+        "E": "the risks of digital payments"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage discusses MSMEs, their problems, and solutions.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Why do many MSMEs have difficulty getting bank loans?",
+      "opsi": {
+        "A": "they lack records showing they can repay",
+        "B": "banks do not lend to small firms by law",
+        "C": "interest rates are zero",
+        "D": "they have too many employees",
+        "E": "they are located in cities"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 3.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"informally\" is closest in meaning to ...",
+      "opsi": {
+        "A": "without official registration",
+        "B": "in a friendly way",
+        "C": "very successfully",
+        "D": "only online",
+        "E": "with government help"
+      },
+      "jawaban": "A",
+      "pembahasan": "Context: without licenses or bookkeeping.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What has the government done to help?",
+      "opsi": {
+        "A": "simplified online registration and offered bookkeeping training",
+        "B": "given every business free money",
+        "C": "closed informal businesses",
+        "D": "raised taxes on MSMEs",
+        "E": "banned cash payments"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 4.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "According to some economists, digital payment tools help because ...",
+      "opsi": {
+        "A": "every transaction leaves a record",
+        "B": "they are free of tax",
+        "C": "they replace banks",
+        "D": "they increase prices",
+        "E": "they need no internet"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 5.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"this\" in \"This limits their access\" refers to ...",
+      "opsi": {
+        "A": "operating informally",
+        "B": "the workforce",
+        "C": "bank loans",
+        "D": "the government",
+        "E": "digital payments"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"This\" refers to operating without licenses or bookkeeping.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Which statement is NOT mentioned in the passage?",
+      "opsi": {
+        "A": "MSMEs pay lower tax rates than large companies",
+        "B": "MSMEs employ most of the workforce",
+        "C": "Registration can be done online",
+        "D": "Rural owners may lack internet access",
+        "E": "Lenders require records"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tax rates are not discussed.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"uneven\" in the last sentence is closest in meaning to ...",
+      "opsi": {
+        "A": "not the same everywhere",
+        "B": "very fast",
+        "C": "complete",
+        "D": "decreasing",
+        "E": "illegal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Adoption differs between areas.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that rural MSME owners ...",
+      "opsi": {
+        "A": "may benefit less from digital tools for now",
+        "B": "refuse all government help",
+        "C": "have more loans than urban owners",
+        "D": "do not need records",
+        "E": "all use digital payments"
+      },
+      "jawaban": "A",
+      "pembahasan": "They lack internet or familiarity, so the benefit is limited.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The author's purpose is mainly to ...",
+      "opsi": {
+        "A": "explain a problem and possible solutions",
+        "B": "advertise a bank",
+        "C": "criticize economists",
+        "D": "tell a personal story",
+        "E": "compare two countries"
+      },
+      "jawaban": "A",
+      "pembahasan": "The text describes the problem and responses.",
+      "stimulus": "Micro, small, and medium enterprises (MSMEs) make up the vast majority of businesses in Indonesia and employ most of the workforce. Many of them, however, still operate informally, without business licenses or bookkeeping. This limits their access to bank loans, because lenders require records that show a business can repay. To address this, the government has simplified business registration through an online system and offers training in basic financial recording. Some economists argue that digital payment tools can also help, since every transaction leaves a record. Still, adoption is uneven: owners in rural areas often lack reliable internet access or are unfamiliar with digital tools."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What is the main idea of the passage?",
+      "opsi": {
+        "A": "sleep is important for memory, attention, and mood",
+        "B": "teenagers should not go to school",
+        "C": "caffeine improves memory",
+        "D": "screens are harmful in all situations",
+        "E": "memory cannot be improved"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage explains the functions of sleep and good habits.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "According to the passage, what does the brain do during sleep?",
+      "opsi": {
+        "A": "it organizes memories into long-term storage",
+        "B": "it stops working completely",
+        "C": "it forgets everything learned",
+        "D": "it produces caffeine",
+        "E": "it shifts the school schedule"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 2.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Students who sleep well after learning ...",
+      "opsi": {
+        "A": "remember more",
+        "B": "need more caffeine",
+        "C": "make more mistakes",
+        "D": "study less",
+        "E": "wake up later"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 3.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Why are teenagers especially at risk?",
+      "opsi": {
+        "A": "their sleep cycle shifts later but school starts early",
+        "B": "they do not need sleep",
+        "C": "they drink too much coffee",
+        "D": "they study too little",
+        "E": "they have no bedtime"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 5.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"consistent\" is closest in meaning to ...",
+      "opsi": {
+        "A": "regular",
+        "B": "early",
+        "C": "late",
+        "D": "short",
+        "E": "strict"
+      },
+      "jawaban": "A",
+      "pembahasan": "A consistent bedtime = the same time regularly.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Which is NOT recommended by experts in the passage?",
+      "opsi": {
+        "A": "taking a long nap after school",
+        "B": "keeping a consistent bedtime",
+        "C": "limiting screen use before sleep",
+        "D": "avoiding caffeine in the evening",
+        "E": "all of these are mentioned"
+      },
+      "jawaban": "A",
+      "pembahasan": "Napping is not mentioned. (Option E is wrong because naps are not mentioned.)",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"these\" in \"These habits are simple\" refers to ...",
+      "opsi": {
+        "A": "the experts' recommendations",
+        "B": "sleep problems",
+        "C": "students' memories",
+        "D": "teenagers",
+        "E": "school schedules"
+      },
+      "jawaban": "A",
+      "pembahasan": "Refers to bedtime, screen limit, avoiding caffeine.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that lack of sleep may cause students to ...",
+      "opsi": {
+        "A": "perform worse on tasks that need attention",
+        "B": "grow taller",
+        "C": "remember more",
+        "D": "feel calmer",
+        "E": "need less food"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lack of sleep affects attention and increases mistakes.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The last sentence suggests that many people ...",
+      "opsi": {
+        "A": "only change their habits after problems occur",
+        "B": "follow expert advice immediately",
+        "C": "think sleep is too complicated",
+        "D": "cannot fall asleep",
+        "E": "sleep too much"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"ignore them until problems appear\".",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The passage would most likely be found in ...",
+      "opsi": {
+        "A": "a health article",
+        "B": "a tax regulation",
+        "C": "a travel brochure",
+        "D": "a cookbook",
+        "E": "a business contract"
+      },
+      "jawaban": "A",
+      "pembahasan": "Topic and tone fit a health article.",
+      "stimulus": "Sleep is not simply a period of rest. During sleep, the brain organizes memories formed during the day, moving important information into long-term storage. Studies show that students who sleep well after learning remember more than those who stay up late. Lack of sleep also affects attention and mood, making people more likely to make mistakes. Teenagers are especially at risk, because their natural sleep cycle shifts later while school still starts early. Experts therefore recommend a consistent bedtime, limiting screen use before sleep, and avoiding caffeine in the evening. These habits are simple, yet many people ignore them until problems appear."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

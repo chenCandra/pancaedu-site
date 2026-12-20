@@ -170,6 +170,42 @@
     "path": "/latihan/paskibra-01.html"
   },
   {
+    "id": "stan-tpa-tbi-01",
+    "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 1",
+    "kategori": "Seleksi PKN STAN",
+    "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+    "ikon": "🏛️",
+    "warna": "hijau",
+    "jumlahSoal": 140,
+    "waktuMenit": 150,
+    "untuk": "Calon mahasiswa PKN STAN",
+    "label": "Paket 1 · TPA + TBI",
+    "sorotan": [
+      "TPA 90 soal · 90 menit",
+      "TBI 50 soal · 60 menit",
+      "Waktu per bagian"
+    ],
+    "path": "/latihan/stan-tpa-tbi-01.html"
+  },
+  {
+    "id": "stan-tpa-tbi-02",
+    "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 2",
+    "kategori": "Seleksi PKN STAN",
+    "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+    "ikon": "🏛️",
+    "warna": "hijau",
+    "jumlahSoal": 140,
+    "waktuMenit": 150,
+    "untuk": "Calon mahasiswa PKN STAN",
+    "label": "Paket 2 · TPA + TBI",
+    "sorotan": [
+      "TPA 90 soal · 90 menit",
+      "TBI 50 soal · 60 menit",
+      "Waktu per bagian"
+    ],
+    "path": "/latihan/stan-tpa-tbi-02.html"
+  },
+  {
     "id": "tni-mental-ideologi-01",
     "judul": "Simulasi Tes Mental Ideologi TNI — Paket 1",
     "kategori": "Seleksi TNI",
@@ -285,6 +321,27 @@
     "path": "/latihan/tka-fisika-01.html"
   },
   {
+    "id": "tka-fisika-02",
+    "judul": "Simulasi TKA SMA Fisika — Part 2",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 60,
+    "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+    "label": "Fisika · Part 2",
+    "sorotan": [
+      "Kinematika",
+      "Dinamika",
+      "Fluida",
+      "Gelombang",
+      "Kalor & Termodinamika",
+      "Kelistrikan"
+    ],
+    "path": "/latihan/tka-fisika-02.html"
+  },
+  {
     "id": "tka-matematika-01",
     "judul": "Simulasi TKA SMA Matematika — Part 1",
     "kategori": "Simulasi TKA SMA",
@@ -390,7 +447,7 @@
     "warna": "merah",
     "jumlahSoal": 110,
     "waktuMenit": 100,
-    "untuk": "Calon peserta sekolah kedinasan",
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
     "label": "Paket 1",
     "sorotan": [
       "TWK 30 soal",
@@ -409,7 +466,7 @@
     "warna": "merah",
     "jumlahSoal": 110,
     "waktuMenit": 100,
-    "untuk": "Calon peserta sekolah kedinasan",
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
     "label": "Paket 2",
     "sorotan": [
       "TWK 30 soal",
@@ -428,7 +485,7 @@
     "warna": "merah",
     "jumlahSoal": 110,
     "waktuMenit": 100,
-    "untuk": "Calon peserta sekolah kedinasan & Unhan",
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
     "label": "Paket 3",
     "sorotan": [
       "TWK 30 soal",
