@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psikotes: Tes Kecerdasan — Part 2 (Merakit Bentuk & Daya Ingat) — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "psikotes-kecerdasan-02",
+  "label": "Tes Kecerdasan · Part 2 (Bentuk & Daya Ingat)",
+  "judul": "Psikotes: Tes Kecerdasan — Part 2 (Merakit Bentuk & Daya Ingat)",
+  "kategori": "Psikotes",
+  "deskripsi": "Melengkapi Part 1 dengan dua subtes gaya IST: merakit bentuk (10 soal) dan daya ingat (20 soal). Ada 3 menit menghafal sebelum soal dimulai.",
+  "ikon": "🧠",
+  "warna": "oranye",
+  "waktuMenit": 10,
+  "untuk": "Calon taruna, TNI & Polri",
+  "sorotan": [
+    "Hafalan 3 menit",
+    "Merakit bentuk",
+    "Daya ingat"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // IST (Intelligenz Struktur Test) adalah alat tes psikologi berlisensi; soal di sini disusun sendiri dengan gaya subtesnya, bukan salinan soal IST.
+    window.DATA_LATIHAN = {
+  "id": "psikotes-kecerdasan-02",
+  "judul": "Psikotes: Tes Kecerdasan — Part 2 (Merakit Bentuk & Daya Ingat)",
+  "kategori": "Psikotes",
+  "deskripsi": "Melengkapi Part 1 dengan dua subtes gaya IST: merakit bentuk (10 soal) dan daya ingat (20 soal). Ada 3 menit menghafal sebelum soal dimulai.",
+  "waktuMenit": 10,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "hafalan": {
+    "judul": "Hafalkan dalam 3 menit",
+    "teks": "Hafalkan kata-kata berikut beserta kelompoknya.\n\nBUAH        : Delima, Rambutan, Sawo\nALAT MUSIK  : Gendang, Angklung, Kecapi\nKOTA        : Merauke, Bitung, Tarakan\nPROFESI     : Nelayan, Hakim, Pilot\nHEWAN       : Landak, Elang, Jerapah",
+    "detik": 180
+  },
+  "keteranganMulai": [
+    "Melengkapi Tes Kecerdasan Part 1 dengan dua subtes gaya IST yang belum ada: merakit bentuk dan daya ingat.",
+    "Setelah menekan Mulai, kamu punya 3 menit untuk menghafal 15 kata dalam 5 kelompok. Setelah itu bahan disembunyikan.",
+    "Soal 1–10: merakit bentuk (potongan boleh digeser dan diputar). Soal 11–30: daya ingat tentang kata yang tadi dihafal. Waktu soal 10 menit.",
+    "Subtes kubus (bayangan ruang) akan dibuat di paket Psikotes Ruang."
+  ],
+  "soal": [
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "mudah",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-22.0,0.0) rotate(0,-15.0,0.0)\"><path d=\"M-30.0,-30.0L0.0,-30.0L0.0,30.0L-30.0,30.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(22.0,0.0) rotate(90,15.0,0.0)\"><path d=\"M0.0,-30.0L30.0,-30.0L30.0,30.0L0.0,30.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-40.0,-20.0L40.0,-20.0L40.0,20.0L-40.0,20.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-36.0L26.0,0.0L0.0,36.0L-26.0,0.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun persegi. Ada dua persegi panjang berukuran sama yang panjangnya dua kali lebarnya; jika disejajarkan pada sisi panjangnya, terbentuk persegi."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "mudah",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-15.6,-15.6) rotate(0,-18.6,-18.6)\"><path d=\"M-32.0,0.0L-31.7,-4.2L-30.9,-8.3L-29.6,-12.2L-27.7,-16.0L-25.4,-19.5L-22.6,-22.6L-19.5,-25.4L-16.0,-27.7L-12.2,-29.6L-8.3,-30.9L-4.2,-31.7L0.0,-32.0L0.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(-16.4,14.6) rotate(30,-19.5,17.3)\"><path d=\"M0.0,32.0L-4.2,31.7L-8.3,30.9L-12.2,29.6L-16.0,27.7L-19.5,25.4L-22.6,22.6L-25.4,19.5L-27.7,16.0L-29.6,12.2L-30.9,8.3L-31.7,4.2L-32.0,0.0L-32.0,0.0L0.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(14.6,-16.4) rotate(-20,17.3,-19.5)\"><path d=\"M0.0,-32.0L4.2,-31.7L8.3,-30.9L12.2,-29.6L16.0,-27.7L19.5,-25.4L22.6,-22.6L25.4,-19.5L27.7,-16.0L29.6,-12.2L30.9,-8.3L31.7,-4.2L32.0,0.0L0.0,0.0L0.0,-32.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(14.6,16.4) rotate(60,17.3,19.5)\"><path d=\"M32.0,0.0L31.7,4.2L30.9,8.3L29.6,12.2L27.7,16.0L25.4,19.5L22.6,22.6L19.5,25.4L16.0,27.7L12.2,29.6L8.3,30.9L4.2,31.7L0.0,32.0L0.0,32.0L0.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-32.0L4.2,-31.7L8.3,-30.9L12.2,-29.6L16.0,-27.7L19.5,-25.4L22.6,-22.6L25.4,-19.5L27.7,-16.0L29.6,-12.2L30.9,-8.3L31.7,-4.2L32.0,0.0L31.7,4.2L30.9,8.3L29.6,12.2L27.7,16.0L25.4,19.5L22.6,22.6L19.5,25.4L16.0,27.7L12.2,29.6L8.3,30.9L4.2,31.7L0.0,32.0L-4.2,31.7L-8.3,30.9L-12.2,29.6L-16.0,27.7L-19.5,25.4L-22.6,22.6L-25.4,19.5L-27.7,16.0L-29.6,12.2L-30.9,8.3L-31.7,4.2L-32.0,0.0L-31.7,-4.2L-30.9,-8.3L-29.6,-12.2L-27.7,-16.0L-25.4,-19.5L-22.6,-22.6L-19.5,-25.4L-16.0,-27.7L-12.2,-29.6L-8.3,-30.9L-4.2,-31.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-34.0,12.0L-33.7,7.6L-32.8,3.2L-31.4,-1.0L-29.4,-5.0L-27.0,-8.7L-24.0,-12.0L-20.7,-15.0L-17.0,-17.4L-13.0,-19.4L-8.8,-20.8L-4.4,-21.7L-0.0,-22.0L4.4,-21.7L8.8,-20.8L13.0,-19.4L17.0,-17.4L20.7,-15.0L24.0,-12.0L27.0,-8.7L29.4,-5.0L31.4,-1.0L32.8,3.2L33.7,7.6L34.0,12.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-33.0L31.4,-10.2L19.4,26.7L-19.4,26.7L-31.4,-10.2Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun lingkaran. Ada empat potongan seperempat lingkaran yang sama; keempat sudut sikunya bertemu di tengah membentuk lingkaran penuh."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sedang",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-19.1,11.0) rotate(0,-10.4,6.0)\"><path d=\"M-0.0,24.0L-31.2,24.0L0.0,-30.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(20.5,-7.9) rotate(180,7.8,-3.0)\"><path d=\"M0.0,-30.0L31.2,24.0L-0.0,24.0L0.0,-30.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-24.0,-22.0L40.0,-22.0L24.0,22.0L-40.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-36.0L26.0,0.0L0.0,36.0L-26.0,0.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun segitiga. Dua segitiga siku-siku yang sama, jika sisi tegaknya dipertemukan, membentuk segitiga sama sisi."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sedang",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-0.0,-22.0) rotate(0,-0.0,-13.9)\"><path d=\"M32.0,0.0L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(-11.0,19.1) rotate(180,-6.4,11.1)\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-32.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-33.0L31.4,-10.2L19.4,26.7L-19.4,26.7L-31.4,-10.2Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-40.0,-20.0L40.0,-20.0L40.0,20.0L-40.0,20.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-32.0L4.2,-31.7L8.3,-30.9L12.2,-29.6L16.0,-27.7L19.5,-25.4L22.6,-22.6L25.4,-19.5L27.7,-16.0L29.6,-12.2L30.9,-8.3L31.7,-4.2L32.0,0.0L31.7,4.2L30.9,8.3L29.6,12.2L27.7,16.0L25.4,19.5L22.6,22.6L19.5,25.4L16.0,27.7L12.2,29.6L8.3,30.9L4.2,31.7L0.0,32.0L-4.2,31.7L-8.3,30.9L-12.2,29.6L-16.0,27.7L-19.5,25.4L-22.6,22.6L-25.4,19.5L-27.7,16.0L-29.6,12.2L-30.9,8.3L-31.7,4.2L-32.0,0.0L-31.7,-4.2L-30.9,-8.3L-29.6,-12.2L-27.7,-16.0L-25.4,-19.5L-22.6,-22.6L-19.5,-25.4L-16.0,-27.7L-12.2,-29.6L-8.3,-30.9L-4.2,-31.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun segi enam. Dua trapesium yang sama, jika sisi panjangnya dipertemukan, membentuk segi enam beraturan."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sedang",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-19.9,-9.4) rotate(0,-18.4,-8.7)\"><path d=\"M-34.0,12.0L-33.7,7.6L-32.8,3.2L-31.4,-1.0L-29.4,-5.0L-27.0,-8.7L-24.0,-12.0L-20.7,-15.0L-17.0,-17.4L-13.0,-19.4L-8.8,-20.8L-4.4,-21.7L-0.0,-22.0L0.0,-22.0L0.0,12.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(20.5,-8.0) rotate(40,19.7,-7.7)\"><path d=\"M0.0,-22.0L4.4,-21.7L8.8,-20.8L13.0,-19.4L17.0,-17.4L20.7,-15.0L24.0,-12.0L27.0,-8.7L29.4,-5.0L31.4,-1.0L32.8,3.2L33.7,7.6L34.0,12.0L0.0,12.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-34.0,12.0L-33.7,7.6L-32.8,3.2L-31.4,-1.0L-29.4,-5.0L-27.0,-8.7L-24.0,-12.0L-20.7,-15.0L-17.0,-17.4L-13.0,-19.4L-8.8,-20.8L-4.4,-21.7L-0.0,-22.0L4.4,-21.7L8.8,-20.8L13.0,-19.4L17.0,-17.4L20.7,-15.0L24.0,-12.0L27.0,-8.7L29.4,-5.0L31.4,-1.0L32.8,3.2L33.7,7.6L34.0,12.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-32.0L4.2,-31.7L8.3,-30.9L12.2,-29.6L16.0,-27.7L19.5,-25.4L22.6,-22.6L25.4,-19.5L27.7,-16.0L29.6,-12.2L30.9,-8.3L31.7,-4.2L32.0,0.0L31.7,4.2L30.9,8.3L29.6,12.2L27.7,16.0L25.4,19.5L22.6,22.6L19.5,25.4L16.0,27.7L12.2,29.6L8.3,30.9L4.2,31.7L0.0,32.0L-4.2,31.7L-8.3,30.9L-12.2,29.6L-16.0,27.7L-19.5,25.4L-22.6,22.6L-25.4,19.5L-27.7,16.0L-29.6,12.2L-30.9,8.3L-31.7,4.2L-32.0,0.0L-31.7,-4.2L-30.9,-8.3L-29.6,-12.2L-27.7,-16.0L-25.4,-19.5L-22.6,-22.6L-19.5,-25.4L-16.0,-27.7L-12.2,-29.6L-8.3,-30.9L-4.2,-31.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun setengah lingkaran. Dua potongan seperempat lingkaran yang disusun berdampingan dengan sisi lurus di bawah membentuk setengah lingkaran."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sulit",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-21.2,6.0) rotate(0,-26.0,7.3)\"><path d=\"M-20.0,-22.0L-20.0,22.0L-38.0,22.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0.0,0.0) rotate(0,0.0,0.0)\"><path d=\"M-20.0,-22.0L20.0,-22.0L20.0,22.0L-20.0,22.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(21.2,6.0) rotate(0,26.0,7.3)\"><path d=\"M20.0,-22.0L38.0,22.0L20.0,22.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-40.0,-20.0L40.0,-20.0L40.0,20.0L-40.0,20.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-24.0,-22.0L40.0,-22.0L24.0,22.0L-40.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun trapesium. Bagian tengah berupa persegi panjang dan dua segitiga siku-siku di kiri-kanan; susunan ini adalah trapesium sama kaki."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sulit",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-12.9,-17.8) rotate(0,-8.7,-12.0)\"><path d=\"M0.0,-36.0L0.0,0.0L-26.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(-12.9,17.8) rotate(90,-8.7,12.0)\"><path d=\"M0.0,0.0L0.0,36.0L-26.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(12.9,-17.8) rotate(180,8.7,-12.0)\"><path d=\"M0.0,-36.0L26.0,0.0L0.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(12.9,17.8) rotate(270,8.7,12.0)\"><path d=\"M26.0,0.0L0.0,36.0L0.0,0.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-36.0L26.0,0.0L0.0,36.0L-26.0,0.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-24.0,-22.0L40.0,-22.0L24.0,22.0L-40.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun belah ketupat. Empat segitiga siku-siku yang sama; jika sudut sikunya dipertemukan di tengah, terbentuk belah ketupat (bukan persegi, karena kedua diagonalnya tidak sama panjang)."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sulit",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-22.0,0.0) rotate(0,-20.0,0.0)\"><path d=\"M-40.0,-20.0L20.0,-20.0L-20.0,20.0L-40.0,20.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(22.0,0.0) rotate(180,20.0,0.0)\"><path d=\"M20.0,-20.0L40.0,-20.0L40.0,20.0L-20.0,20.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-40.0,-20.0L40.0,-20.0L40.0,20.0L-40.0,20.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-24.0,-22.0L40.0,-22.0L24.0,22.0L-40.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-30.0L31.2,24.0L-31.2,24.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun persegi panjang. Dua segitiga siku-siku yang sama dengan sisi tegak tidak sama panjang; jika sisi miringnya dipertemukan, terbentuk persegi panjang."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sulit",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(-22.0,0.0) rotate(0,-8.0,0.0)\"><path d=\"M-24.0,-22.0L16.0,-22.0L16.0,22.0L-40.0,22.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(22.0,0.0) rotate(0,24.0,0.0)\"><path d=\"M16.0,-22.0L40.0,-22.0L24.0,22.0L16.0,22.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-24.0,-22.0L40.0,-22.0L24.0,22.0L-40.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-40.0,-20.0L40.0,-20.0L40.0,20.0L-40.0,20.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-36.0L26.0,0.0L0.0,36.0L-26.0,0.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun jajar genjang. Satu trapesium siku-siku dan satu segitiga siku-siku; jika segitiga dipindah ke sisi kanan, terbentuk jajar genjang dengan sisi miring sejajar."
+    },
+    {
+      "topik": "Merakit Bentuk",
+      "tingkat": "sedang",
+      "teks": "Potongan-potongan di bawah ini (boleh digeser dan diputar, tidak boleh dibalik) jika disusun akan membentuk bangun ...",
+      "gambar": "<svg viewBox=\"-80 -70 160 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:15rem\"><g transform=\"translate(0.0,-22.0) rotate(0,0.0,-8.3)\"><path d=\"M0.0,-33.0L31.4,-10.2L26.1,6.0L-26.1,6.0L-31.4,-10.2Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0.0,22.0) rotate(180,0.0,16.3)\"><path d=\"M26.1,6.0L19.4,26.7L-19.4,26.7L-26.1,6.0Z\" fill=\"#dbe7ff\" stroke=\"#1f2a44\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-33.0L31.4,-10.2L19.4,26.7L-19.4,26.7L-31.4,-10.2Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "B": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M32.0,0.0L16.0,27.7L-16.0,27.7L-32.0,0.0L-16.0,-27.7L16.0,-27.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "C": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-20.0,-22.0L20.0,-22.0L38.0,22.0L-38.0,22.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "D": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M-30.0,-30.0L30.0,-30.0L30.0,30.0L-30.0,30.0Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+        "E": "<svg viewBox=\"-45 -45 90 90\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><path d=\"M0.0,-32.0L4.2,-31.7L8.3,-30.9L12.2,-29.6L16.0,-27.7L19.5,-25.4L22.6,-22.6L25.4,-19.5L27.7,-16.0L29.6,-12.2L30.9,-8.3L31.7,-4.2L32.0,0.0L31.7,4.2L30.9,8.3L29.6,12.2L27.7,16.0L25.4,19.5L22.6,22.6L19.5,25.4L16.0,27.7L12.2,29.6L8.3,30.9L4.2,31.7L0.0,32.0L-4.2,31.7L-8.3,30.9L-12.2,29.6L-16.0,27.7L-19.5,25.4L-22.6,22.6L-25.4,19.5L-27.7,16.0L-29.6,12.2L-30.9,8.3L-31.7,4.2L-32.0,0.0L-31.7,-4.2L-30.9,-8.3L-29.6,-12.2L-27.7,-16.0L-25.4,-19.5L-22.6,-22.6L-19.5,-25.4L-16.0,-27.7L-12.2,-29.6L-8.3,-30.9L-4.2,-31.7Z\" fill=\"#fff\" stroke=\"#1f2a44\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Potongan-potongan itu menyusun segi lima. Potongan atas berbentuk segi lima kecil berujung runcing (seperti atap) dan potongan bawah berupa trapesium; jika atap diletakkan di atas trapesium, terbentuk segi lima beraturan."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf K termasuk kelompok ...",
+      "opsi": {
+        "A": "Alat musik",
+        "B": "Buah",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan K adalah KECAPI, yang termasuk kelompok ALAT MUSIK. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Kecapi dari kelompok alat musik\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf B termasuk kelompok ...",
+      "opsi": {
+        "A": "Kota",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan B adalah BITUNG, yang termasuk kelompok KOTA. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Bitung dari kelompok kota\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf J termasuk kelompok ...",
+      "opsi": {
+        "A": "Hewan",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Profesi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan J adalah JERAPAH, yang termasuk kelompok HEWAN. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Jerapah dari kelompok hewan\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf D termasuk kelompok ...",
+      "opsi": {
+        "A": "Buah",
+        "B": "Alat musik",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan D adalah DELIMA, yang termasuk kelompok BUAH. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Delima dari kelompok buah\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf H termasuk kelompok ...",
+      "opsi": {
+        "A": "Profesi",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan H adalah HAKIM, yang termasuk kelompok PROFESI. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Hakim dari kelompok profesi\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf A termasuk kelompok ...",
+      "opsi": {
+        "A": "Alat musik",
+        "B": "Buah",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan A adalah ANGKLUNG, yang termasuk kelompok ALAT MUSIK. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Angklung dari kelompok alat musik\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf T termasuk kelompok ...",
+      "opsi": {
+        "A": "Kota",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan T adalah TARAKAN, yang termasuk kelompok KOTA. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Tarakan dari kelompok kota\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf L termasuk kelompok ...",
+      "opsi": {
+        "A": "Hewan",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Profesi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan L adalah LANDAK, yang termasuk kelompok HEWAN. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Landak dari kelompok hewan\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf S termasuk kelompok ...",
+      "opsi": {
+        "A": "Buah",
+        "B": "Alat musik",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan S adalah SAWO, yang termasuk kelompok BUAH. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Sawo dari kelompok buah\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf P termasuk kelompok ...",
+      "opsi": {
+        "A": "Profesi",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan P adalah PILOT, yang termasuk kelompok PROFESI. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Pilot dari kelompok profesi\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf G termasuk kelompok ...",
+      "opsi": {
+        "A": "Alat musik",
+        "B": "Buah",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan G adalah GENDANG, yang termasuk kelompok ALAT MUSIK. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Gendang dari kelompok alat musik\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf N termasuk kelompok ...",
+      "opsi": {
+        "A": "Profesi",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan N adalah NELAYAN, yang termasuk kelompok PROFESI. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Nelayan dari kelompok profesi\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf E termasuk kelompok ...",
+      "opsi": {
+        "A": "Hewan",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Kota",
+        "E": "Profesi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan E adalah ELANG, yang termasuk kelompok HEWAN. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Elang dari kelompok hewan\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf M termasuk kelompok ...",
+      "opsi": {
+        "A": "Kota",
+        "B": "Buah",
+        "C": "Alat musik",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan M adalah MERAUKE, yang termasuk kelompok KOTA. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Merauke dari kelompok kota\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang diawali huruf R termasuk kelompok ...",
+      "opsi": {
+        "A": "Buah",
+        "B": "Alat musik",
+        "C": "Kota",
+        "D": "Profesi",
+        "E": "Hewan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata berawalan R adalah RAMBUTAN, yang termasuk kelompok BUAH. Tips: hubungkan setiap kata dengan gambaran atau cerita pendek, misalnya \"Rambutan dari kelompok buah\"."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang termasuk kelompok PROFESI adalah ...",
+      "opsi": {
+        "A": "Pilot",
+        "B": "Sawo",
+        "C": "Bitung",
+        "D": "Kecapi",
+        "E": "Elang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelompok PROFESI: Nelayan, Hakim, Pilot. Pilihan lain berasal dari kelompok berbeda."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang termasuk kelompok KOTA adalah ...",
+      "opsi": {
+        "A": "Tarakan",
+        "B": "Landak",
+        "C": "Delima",
+        "D": "Hakim",
+        "E": "Gendang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelompok KOTA: Merauke, Bitung, Tarakan. Pilihan lain berasal dari kelompok berbeda."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang termasuk kelompok ALAT MUSIK adalah ...",
+      "opsi": {
+        "A": "Angklung",
+        "B": "Merauke",
+        "C": "Nelayan",
+        "D": "Jerapah",
+        "E": "Rambutan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelompok ALAT MUSIK: Gendang, Angklung, Kecapi. Pilihan lain berasal dari kelompok berbeda."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang termasuk kelompok HEWAN adalah ...",
+      "opsi": {
+        "A": "Elang",
+        "B": "Kecapi",
+        "C": "Pilot",
+        "D": "Sawo",
+        "E": "Bitung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelompok HEWAN: Landak, Elang, Jerapah. Pilihan lain berasal dari kelompok berbeda."
+    },
+    {
+      "topik": "Daya Ingat",
+      "tingkat": "sedang",
+      "teks": "Kata yang termasuk kelompok BUAH adalah ...",
+      "opsi": {
+        "A": "Rambutan",
+        "B": "Hakim",
+        "C": "Tarakan",
+        "D": "Gendang",
+        "E": "Landak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelompok BUAH: Delima, Rambutan, Sawo. Pilihan lain berasal dari kelompok berbeda."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

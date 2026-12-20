@@ -585,3 +585,17 @@ html { scroll-behavior: smooth; }
 .opsi-list-gambar .opsi-teks { width: 100%; }
 .opsi-gambar svg { width: 100%; max-width: 5rem; height: auto; display: block; margin: 0 auto; }
 .pembahasan-opsi .opsi-gambar { display: inline-block; width: 3.5rem; vertical-align: middle; }
+
+/* ---------- Tes Kraepelin / Pauli ---------- */
+.skd-grid.empat { grid-template-columns: repeat(2, 1fr); }
+.kr-lajur { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; margin: 0.75rem auto 1.25rem; }
+.kr-angka { font-family: var(--font-judul); font-size: 1.5rem; font-weight: 700; color: var(--tinta-faint); width: 3.2rem; text-align: center; line-height: 1.6; }
+.kr-angka.aktif { color: var(--tinta); background: var(--biru-lembut); border: 2px solid var(--biru); border-radius: var(--radius-kecil); font-size: 2rem; }
+.kr-angka.lewat { opacity: 0.35; }
+.kr-papan { grid-template-columns: repeat(5, 1fr); }
+.hafalan-teks { max-height: none; font-size: 1rem; }
+.grafik-kecermatan.rapat { gap: 2px; }
+.grafik-kecermatan.rapat .grafik-kolom { min-width: 0; }
+.grafik-kecermatan.rapat .grafik-kolom small { font-size: 0.5625rem; }
+.kotak-ulang.kotak-info { background: var(--biru-lembut); }
+.kotak-ulang.kotak-info strong { color: var(--biru); }
