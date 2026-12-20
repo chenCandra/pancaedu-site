@@ -95,6 +95,25 @@
     "path": "/latihan/paskibra-01.html"
   },
   {
+    "id": "polri-akademik-01",
+    "judul": "Simulasi Tes Akademik Polri — Paket 1",
+    "kategori": "Simulasi Akademik Polri",
+    "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+    "ikon": "👮",
+    "warna": "biru",
+    "jumlahSoal": 100,
+    "waktuMenit": 90,
+    "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+    "label": "Paket 1",
+    "sorotan": [
+      "Pengetahuan Umum",
+      "Wawasan Kebangsaan",
+      "Penalaran Numerik",
+      "Bahasa Inggris"
+    ],
+    "path": "/latihan/polri-akademik-01.html"
+  },
+  {
     "id": "tka-bahasa-indonesia-01",
     "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
     "kategori": "Simulasi TKA SMA",
