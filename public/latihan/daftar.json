@@ -264,6 +264,24 @@
     "path": "/latihan/tka-matematika-01.html"
   },
   {
+    "id": "toefl-itp-utuh-01",
+    "judul": "Simulasi TOEFL ITP Lengkap — Paket 1",
+    "kategori": "Simulasi TOEFL ITP",
+    "deskripsi": "Simulasi utuh TOEFL ITP Level 1: 3 section berurutan, 140 soal dalam 115 menit, waktu terpisah per section seperti tes asli.",
+    "ikon": "🗣️",
+    "warna": "ungu",
+    "jumlahSoal": 140,
+    "waktuMenit": 115,
+    "untuk": "Persiapan seleksi & beasiswa",
+    "label": "Paket 1 · Lengkap 3 section",
+    "sorotan": [
+      "140 soal · 115 menit",
+      "Waktu per section",
+      "Audio sekali putar"
+    ],
+    "path": "/latihan/toefl-itp-utuh-01.html"
+  },
+  {
     "id": "toefl-listening-01",
     "judul": "Simulasi TOEFL ITP: Listening Comprehension — Part 1",
     "kategori": "Simulasi TOEFL ITP",
@@ -273,7 +291,8 @@
     "jumlahSoal": 50,
     "waktuMenit": 35,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Listening Comprehension · Part 1",
+    "label": "Section 1 · Listening · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Part A 30 soal",
       "Part B 8 soal",
@@ -292,7 +311,8 @@
     "jumlahSoal": 50,
     "waktuMenit": 55,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Reading Comprehension · Part 1",
+    "label": "Section 3 · Reading · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "5 bacaan akademik",
       "Main idea & detail",
@@ -311,7 +331,8 @@
     "jumlahSoal": 40,
     "waktuMenit": 25,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Structure & Written Expression · Part 1",
+    "label": "Section 2 · Structure & Written Expression · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Structure 15 soal",
       "Written Expression 25 soal",

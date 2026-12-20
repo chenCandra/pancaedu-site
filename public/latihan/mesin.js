@@ -331,6 +331,17 @@
         URUTAN_SUBTES.forEach(function (st) {
           urutanSoal = urutanSoal.concat(kocokArray(dataLatihan.soal.filter(function (s) { return s.subtes === st; })));
         });
+      } else if (dataLatihan.bagian) {
+        // Tes bertahap: soal disusun per bagian (urutan bagian tetap), acak hanya di dalam bagian.
+        urutanSoal = [];
+        var awal = 0;
+        state.bagian = dataLatihan.bagian.map(function (b) {
+          var potong = dataLatihan.soal.slice(awal, awal + b.jumlah);
+          urutanSoal = urutanSoal.concat(dataLatihan.acakSoal === false || b.acak === false ? potong : kocokArray(potong));
+          var info = { nama: b.nama, menit: b.menit, petunjuk: b.petunjuk, hafalan: b.hafalan, mulai: awal, akhir: awal + b.jumlah };
+          awal += b.jumlah;
+          return info;
+        });
       } else {
         urutanSoal = dataLatihan.acakSoal === false ? dataLatihan.soal.slice() : kocokArray(dataLatihan.soal);
       }
@@ -372,7 +383,8 @@
       window.addEventListener('beforeunload', konfirmasiKeluar);
       // Tes daya ingat: tampilkan bahan hafalan dulu (dataLatihan.hafalan =
       // { judul, teks, detik }); bahan hilang saat soal dimulai.
-      if (dataLatihan.hafalan) renderHafalan(mulaiTimerSoal);
+      if (state.bagian) mulaiBagian(0);
+      else if (dataLatihan.hafalan) renderHafalan(dataLatihan.hafalan, mulaiTimerSoal);
       else mulaiTimerSoal();
     }
 
@@ -383,8 +395,46 @@
       state.timerId = setInterval(tikTimer, 500);
     }
 
-    function renderHafalan(lanjut) {
-      var hf = dataLatihan.hafalan;
+    // ---------- Tes bertahap (dataLatihan.bagian) ----------
+    // Setiap bagian punya waktu sendiri seperti tes asli (TOEFL ITP, IST):
+    // bagian yang sudah lewat tidak bisa dibuka lagi.
+    function bagianSekarang() { return state.bagian ? state.bagian[state.bagianIdx] : null; }
+
+    function mulaiBagian(k) {
+      clearInterval(state.timerId);
+      state.bagianIdx = k;
+      var b = state.bagian[k];
+      window.scrollTo(0, 0);
+      elApp.innerHTML =
+        '<div class="kontainer"><div class="mulai-kartu kartu">' +
+        '<span class="kategori-badge">Bagian ' + (k + 1) + ' dari ' + state.bagian.length + '</span>' +
+        '<h1>' + escapeHtml(b.nama) + '</h1>' +
+        '<div class="info-baris"><span>📝 ' + (b.akhir - b.mulai) + ' soal</span><span>⏱️ ' + b.menit + ' menit</span>' + (b.hafalan ? '<span>🧠 + hafalan ' + Math.round((b.hafalan.detik || 180) / 60) + ' menit</span>' : '') + '</div>' +
+        (b.petunjuk ? '<div class="contoh-kecermatan"><p>' + escapeHtml(b.petunjuk) + '</p></div>' : '') +
+        '<p class="petunjuk-tipe">Waktu bagian ini mulai berjalan saat tombol ditekan. Setelah pindah bagian, kamu tidak bisa kembali ke bagian sebelumnya.</p>' +
+        '<button type="button" class="tombol tombol-besar" id="btn-mulai-bagian">▶️ Mulai Bagian ' + (k + 1) + '</button>' +
+        '</div></div>';
+      document.getElementById('btn-mulai-bagian').addEventListener('click', function () {
+        if (b.hafalan) renderHafalan(b.hafalan, mulaiTimerBagian);
+        else mulaiTimerBagian();
+      });
+    }
+
+    function mulaiTimerBagian() {
+      var b = bagianSekarang();
+      state.idxSekarang = b.mulai;
+      state.waktuSisaDetik = b.menit * 60;
+      state.waktuAkhirMs = Date.now() + state.waktuSisaDetik * 1000;
+      renderSoal();
+      state.timerId = setInterval(tikTimer, 500);
+    }
+
+    function akhiriBagianAtauKuis(habisWaktu) {
+      if (state.bagian && state.bagianIdx < state.bagian.length - 1) mulaiBagian(state.bagianIdx + 1);
+      else selesaikanKuis(habisWaktu);
+    }
+
+    function renderHafalan(hf, lanjut) {
       var akhir = Date.now() + (hf.detik || 180) * 1000;
       elApp.innerHTML =
         '<div class="header-kuis"><div class="kontainer"><div class="header-kuis-baris">' +
@@ -418,7 +468,7 @@
       perbaruiTimerTampilan();
       if (state.waktuSisaDetik <= 0) {
         clearInterval(state.timerId);
-        selesaikanKuis(true);
+        akhiriBagianAtauKuis(true);
       }
     }
 
@@ -437,8 +487,10 @@
       var soal = state.soalAcak[i];
       var hurufDijawab = state.jawabanUser[i];
 
+      var bg = bagianSekarang();
+      var navMulai = bg ? bg.mulai : 0, navAkhir = bg ? bg.akhir : total;
       var navHtml = '';
-      for (var n = 0; n < total; n++) {
+      for (var n = navMulai; n < navAkhir; n++) {
         var kelas = 'nav-' + n;
         var cls = [];
         if (sudahDijawab(state.soalAcak[n], state.jawabanUser[n])) cls.push('terjawab');
@@ -488,7 +540,7 @@
         '<div class="kontainer">' +
         '<div class="nav-nomor">' + navHtml + '</div>' +
         '<div class="kartu">' +
-        '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
+        '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (bg ? ' &middot; ' + escapeHtml(bg.nama) : '') + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
         stimulusHtml(soal) +
         audioHtml(soal) +
         '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
@@ -497,11 +549,11 @@
         '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + '">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-ragu">' + (state.raguUser[i] ? '🚩 Batal Tandai' : '🚩 Tandai Ragu-ragu') + '</button>' +
-        '<button type="button" class="tombol-merah tombol" id="btn-selesai">✅ Selesai</button>' +
+        '<button type="button" class="tombol-merah tombol" id="btn-selesai">' + (bg && state.bagianIdx < state.bagian.length - 1 ? '⏭️ Selesai Bagian' : '✅ Selesai') + '</button>' +
         '</div>' +
         '<div class="baris-navigasi-soal">' +
-        '<button type="button" class="tombol-luar tombol" id="btn-prev"' + (i === 0 ? ' disabled' : '') + '>← Sebelumnya</button>' +
-        '<button type="button" class="tombol tombol-hijau" id="btn-next"' + (i === total - 1 ? ' disabled' : '') + '>Selanjutnya →</button>' +
+        '<button type="button" class="tombol-luar tombol" id="btn-prev"' + (i === navMulai ? ' disabled' : '') + '>← Sebelumnya</button>' +
+        '<button type="button" class="tombol tombol-hijau" id="btn-next"' + (i === navAkhir - 1 ? ' disabled' : '') + '>Selanjutnya →</button>' +
         '</div>' +
         '</div>' +
         '</div>' +
@@ -553,34 +605,37 @@
         renderSoal();
       });
       document.getElementById('btn-prev').addEventListener('click', function () {
-        if (state.idxSekarang > 0) { state.idxSekarang--; renderSoal(); }
+        if (state.idxSekarang > navMulai) { state.idxSekarang--; renderSoal(); }
       });
       document.getElementById('btn-next').addEventListener('click', function () {
-        if (state.idxSekarang < total - 1) { state.idxSekarang++; renderSoal(); }
+        if (state.idxSekarang < navAkhir - 1) { state.idxSekarang++; renderSoal(); }
       });
       document.getElementById('btn-selesai').addEventListener('click', bukaModalKonfirmasi);
       var elBatal = document.getElementById('btn-modal-batal');
       if (elBatal) elBatal.addEventListener('click', tutupModalKonfirmasi);
       var elYa = document.getElementById('btn-modal-ya');
-      if (elYa) elYa.addEventListener('click', function () { selesaikanKuis(false); });
+      if (elYa) elYa.addEventListener('click', function () { akhiriBagianAtauKuis(false); });
     }
 
     function modalKonfirmasiHtml() {
-      var total = state.soalAcak.length;
-      var terjawab = state.soalAcak.filter(function (s, k) { return sudahDijawab(s, state.jawabanUser[k]); }).length;
+      var bg = bagianSekarang();
+      var dariM = bg ? bg.mulai : 0, sampaiM = bg ? bg.akhir : state.soalAcak.length;
+      var total = sampaiM - dariM;
+      var terjawab = state.soalAcak.filter(function (s, k) { return k >= dariM && k < sampaiM && sudahDijawab(s, state.jawabanUser[k]); }).length;
       var belum = total - terjawab;
-      var raguJumlah = Object.keys(state.raguUser).filter(function (k) { return state.raguUser[k]; }).length;
+      var raguJumlah = Object.keys(state.raguUser).filter(function (k) { return state.raguUser[k] && k >= dariM && k < sampaiM; }).length;
+      var lanjutBagian = bg && state.bagianIdx < state.bagian.length - 1;
       return (
         '<div class="overlay-modal" id="modal-konfirmasi">' +
         '<div class="modal-kartu">' +
-        '<h2>Yakin sudah selesai?</h2>' +
+        '<h2>' + (lanjutBagian ? 'Selesai dengan bagian ini?' : 'Yakin sudah selesai?') + '</h2>' +
         '<p>Terjawab: <strong>' + terjawab + '</strong> dari ' + total + '.<br>' +
         (belum > 0 ? 'Masih ada <strong>' + belum + ' soal belum dijawab</strong>.<br>' : '') +
         (raguJumlah > 0 ? 'Ada <strong>' + raguJumlah + ' soal ditandai ragu-ragu</strong>.' : '') +
         '</p>' +
         '<div class="baris-tombol-modal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-modal-batal">Kembali Mengerjakan</button>' +
-        '<button type="button" class="tombol-merah tombol" id="btn-modal-ya">Ya, Selesai</button>' +
+        '<button type="button" class="tombol-merah tombol" id="btn-modal-ya">' + (lanjutBagian ? 'Ya, ke Bagian Berikutnya' : 'Ya, Selesai') + '</button>' +
         '</div>' +
         '</div>' +
         '</div>'
@@ -968,7 +1023,13 @@
       }
       html += '<div class="grid-jenis">';
       urutan.forEach(function (kat) {
-        var isi = grup[kat];
+        // Paket utama = simulasi utuh. Paket berjenis "sesi" hanya latihan satu
+        // bagian tes dan ditampilkan terpisah agar tidak dikira paket lengkap.
+        var semuaIsi = grup[kat];
+        var isiSesi = semuaIsi.filter(function (x) { return x.jenisPaket === 'sesi'; })
+          .sort(function (a, b) { return String(a.label || a.judul).localeCompare(String(b.label || b.judul), 'id'); });
+        var isi = semuaIsi.filter(function (x) { return x.jenisPaket !== 'sesi'; });
+        if (!isi.length) { isi = isiSesi; isiSesi = []; }
         var contoh = isi[0];
         var selesai = isi.filter(function (x) { return terakhir[x.id]; }).length;
         var persen = Math.round((selesai / isi.length) * 100);
@@ -987,6 +1048,8 @@
           '<small>' + selesai + ' dari ' + isi.length + ' paket sudah dikerjakan</small></div>' +
           '<div class="paket-list">' + isi.map(barisPaket).join('') + '</div>' +
           (isi.length > BATAS_TAMPIL ? '<button type="button" class="tombol-luar tombol paket-lebih" data-buka>Lihat semua ' + isi.length + ' paket ↓</button>' : '') +
+          (isiSesi.length ? '<details class="paket-sesi"><summary>🧩 Latihan per sesi (' + isiSesi.length + ') <small>bukan paket lengkap</small></summary>' +
+            '<div class="paket-list">' + isiSesi.map(function (x, k) { return barisPaket(x, k).replace(' data-lebih hidden', ''); }).join('') + '</div></details>' : '') +
           '</section>';
       });
       html += '</div>';
