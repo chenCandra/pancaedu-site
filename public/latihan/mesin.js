@@ -369,12 +369,41 @@
       state.idxSekarang = 0;
       state.jawabanUser = {};
       state.raguUser = {};
+      window.addEventListener('beforeunload', konfirmasiKeluar);
+      // Tes daya ingat: tampilkan bahan hafalan dulu (dataLatihan.hafalan =
+      // { judul, teks, detik }); bahan hilang saat soal dimulai.
+      if (dataLatihan.hafalan) renderHafalan(mulaiTimerSoal);
+      else mulaiTimerSoal();
+    }
+
+    function mulaiTimerSoal() {
       state.waktuSisaDetik = (dataLatihan.waktuMenit || 30) * 60;
       state.waktuAkhirMs = Date.now() + state.waktuSisaDetik * 1000;
-
       renderSoal();
       state.timerId = setInterval(tikTimer, 500);
-      window.addEventListener('beforeunload', konfirmasiKeluar);
+    }
+
+    function renderHafalan(lanjut) {
+      var hf = dataLatihan.hafalan;
+      var akhir = Date.now() + (hf.detik || 180) * 1000;
+      elApp.innerHTML =
+        '<div class="header-kuis"><div class="kontainer"><div class="header-kuis-baris">' +
+        '<strong>' + escapeHtml(hf.judul || 'Hafalkan bahan berikut') + '</strong>' +
+        '<span class="timer-kuis" id="timer-hafalan">⏱️ ' + formatWaktu(hf.detik || 180) + '</span>' +
+        '</div></div></div>' +
+        '<div class="kontainer"><div class="kartu">' +
+        '<p class="soal-nomor-label">Waktu menghafal</p>' +
+        '<div class="stimulus hafalan-teks">' + escapeHtml(hf.teks) + '</div>' +
+        '<p class="petunjuk-tipe">Saat waktu habis, bahan ini disembunyikan dan soal dimulai. Bahan tidak bisa dilihat lagi.</p>' +
+        '<button type="button" class="tombol tombol-besar" id="btn-hafalan-siap">Saya sudah hafal, mulai soal →</button>' +
+        '</div></div>';
+      var t = setInterval(function () {
+        var sisa = Math.max(0, Math.ceil((akhir - Date.now()) / 1000));
+        var el = document.getElementById('timer-hafalan');
+        if (el) el.textContent = '⏱️ ' + formatWaktu(sisa);
+        if (sisa <= 0) { clearInterval(t); lanjut(); }
+      }, 500);
+      document.getElementById('btn-hafalan-siap').addEventListener('click', function () { clearInterval(t); lanjut(); });
     }
 
     function konfirmasiKeluar(e) {
