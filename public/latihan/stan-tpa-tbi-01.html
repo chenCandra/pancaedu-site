@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Seleksi PKN STAN: TPA + TBI — Paket 1 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "stan-tpa-tbi-01",
+  "label": "Paket 1 · TPA + TBI",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 1",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "ikon": "🏛️",
+  "warna": "hijau",
+  "waktuMenit": 150,
+  "untuk": "Calon mahasiswa PKN STAN",
+  "sorotan": [
+    "TPA 90 soal · 90 menit",
+    "TBI 50 soal · 60 menit",
+    "Waktu per bagian"
+  ],
+  "jumlahSoal": 140
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // undefined
+    window.DATA_LATIHAN = {
+  "id": "stan-tpa-tbi-01",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 1",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "waktuMenit": 150,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "bagian": [
+    {
+      "nama": "TPA · Tes Potensi Akademik",
+      "jumlah": 90,
+      "menit": 90,
+      "petunjuk": "Soal 1–30 verbal (sinonim, antonim, analogi, bacaan), 31–60 numerik (deret, aritmetika, soal cerita), 61–90 logika. Tanpa kalkulator."
+    },
+    {
+      "nama": "TBI · Tes Bahasa Inggris",
+      "jumlah": 50,
+      "menit": 60,
+      "petunjuk": "Structure (20), vocabulary (10), dan reading (2 bacaan × 10 soal)."
+    }
+  ],
+  "keteranganMulai": [
+    "Seleksi PKN STAN: SKD (CAT BKN, latih dengan Try Out SKD), lalu Seleksi Lanjutan I berisi TPA, TBI, psikotes, serta tes kesehatan dan kebugaran.",
+    "PKN STAN tidak memublikasikan jumlah soal dan waktu resmi TPA/TBI. Paket ini memakai susunan yang paling sering dilaporkan: TPA ±90 menit dan TBI ±60 menit. Ini simulasi.",
+    "Setiap bagian punya waktu sendiri; bagian yang sudah lewat tidak bisa dibuka lagi. Siapkan 2,5 jam tanpa gangguan.",
+    "Pada beberapa tahun, jawaban salah diberi nilai negatif. Di sini salah dan kosong sama-sama 0, jadi tetap biasakan menjawab hanya bila yakin."
+  ],
+  "soal": [
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata ABSAH adalah ...",
+      "opsi": {
+        "A": "sah",
+        "B": "palsu",
+        "C": "resmi",
+        "D": "lengkap",
+        "E": "tetap"
+      },
+      "jawaban": "A",
+      "pembahasan": "ABSAH berarti sah."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata NIRLABA adalah ...",
+      "opsi": {
+        "A": "tidak mencari keuntungan",
+        "B": "merugi",
+        "C": "bebas pajak",
+        "D": "milik negara",
+        "E": "sukarela"
+      },
+      "jawaban": "A",
+      "pembahasan": "NIRLABA berarti tidak mencari keuntungan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata KONTRADIKSI adalah ...",
+      "opsi": {
+        "A": "pertentangan",
+        "B": "kesesuaian",
+        "C": "perjanjian",
+        "D": "perbandingan",
+        "E": "perselisihan fisik"
+      },
+      "jawaban": "A",
+      "pembahasan": "KONTRADIKSI berarti pertentangan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata DEFISIT adalah ...",
+      "opsi": {
+        "A": "kekurangan",
+        "B": "kelebihan",
+        "C": "utang",
+        "D": "kerugian usaha",
+        "E": "anggaran"
+      },
+      "jawaban": "A",
+      "pembahasan": "DEFISIT berarti kekurangan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata AUDIT adalah ...",
+      "opsi": {
+        "A": "pemeriksaan",
+        "B": "laporan",
+        "C": "penagihan",
+        "D": "pencatatan",
+        "E": "perhitungan"
+      },
+      "jawaban": "A",
+      "pembahasan": "AUDIT berarti pemeriksaan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata INSENTIF adalah ...",
+      "opsi": {
+        "A": "tambahan penghasilan sebagai pendorong",
+        "B": "gaji pokok",
+        "C": "potongan",
+        "D": "pajak",
+        "E": "pinjaman"
+      },
+      "jawaban": "A",
+      "pembahasan": "INSENTIF berarti tambahan penghasilan sebagai pendorong."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata KOLUSI adalah ...",
+      "opsi": {
+        "A": "persekongkolan",
+        "B": "kerja sama sah",
+        "C": "perdebatan",
+        "D": "pertemuan",
+        "E": "kesepakatan dagang"
+      },
+      "jawaban": "A",
+      "pembahasan": "KOLUSI berarti persekongkolan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata AKUNTABEL adalah ...",
+      "opsi": {
+        "A": "dapat dipertanggungjawabkan",
+        "B": "dapat dihitung",
+        "C": "terbuka untuk umum",
+        "D": "tercatat rapi",
+        "E": "berbiaya rendah"
+      },
+      "jawaban": "A",
+      "pembahasan": "AKUNTABEL berarti dapat dipertanggungjawabkan."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata SURPLUS adalah ...",
+      "opsi": {
+        "A": "defisit",
+        "B": "laba",
+        "C": "kelebihan",
+        "D": "untung",
+        "E": "stabil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata surplus adalah defisit."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata TRANSPARAN adalah ...",
+      "opsi": {
+        "A": "tertutup",
+        "B": "jernih",
+        "C": "jujur",
+        "D": "jelas",
+        "E": "terbuka"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata transparan adalah tertutup."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata EFISIEN adalah ...",
+      "opsi": {
+        "A": "boros",
+        "B": "cepat",
+        "C": "hemat",
+        "D": "tepat",
+        "E": "lambat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata efisien adalah boros."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata INFLASI adalah ...",
+      "opsi": {
+        "A": "deflasi",
+        "B": "devaluasi",
+        "C": "resesi",
+        "D": "stagnasi",
+        "E": "investasi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata inflasi adalah deflasi."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata KONKAF adalah ...",
+      "opsi": {
+        "A": "cembung",
+        "B": "cekung",
+        "C": "datar",
+        "D": "lurus",
+        "E": "bulat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata konkaf adalah cembung."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata APRIORI adalah ...",
+      "opsi": {
+        "A": "aposteriori",
+        "B": "prasangka",
+        "C": "dugaan",
+        "D": "teori",
+        "E": "hipotesis"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata apriori adalah aposteriori."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata SENTRALISASI adalah ...",
+      "opsi": {
+        "A": "desentralisasi",
+        "B": "otonomi",
+        "C": "pemusatan",
+        "D": "birokrasi",
+        "E": "demokrasi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata sentralisasi adalah desentralisasi."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata EKSPANSI adalah ...",
+      "opsi": {
+        "A": "kontraksi",
+        "B": "perluasan",
+        "C": "promosi",
+        "D": "investasi",
+        "E": "produksi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lawan kata ekspansi adalah kontraksi."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "GAJI : KARYAWAN = HONOR : ...",
+      "opsi": {
+        "A": "narasumber",
+        "B": "kantor",
+        "C": "bank",
+        "D": "atasan",
+        "E": "pajak"
+      },
+      "jawaban": "A",
+      "pembahasan": "Gaji adalah imbalan rutin bagi karyawan; honor adalah imbalan bagi narasumber/pekerja lepas."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "NERACA : KEUANGAN = PETA : ...",
+      "opsi": {
+        "A": "wilayah",
+        "B": "kompas",
+        "C": "kertas",
+        "D": "jalan",
+        "E": "atlas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Neraca menggambarkan keadaan keuangan; peta menggambarkan wilayah."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "TERDAKWA : HAKIM = PASIEN : ...",
+      "opsi": {
+        "A": "dokter",
+        "B": "obat",
+        "C": "rumah sakit",
+        "D": "perawat",
+        "E": "penyakit"
+      },
+      "jawaban": "A",
+      "pembahasan": "Terdakwa diperiksa dan diputus perkaranya oleh hakim; pasien diperiksa dan didiagnosis oleh dokter."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "ANGIN : LAYANG-LAYANG = AIR : ...",
+      "opsi": {
+        "A": "kincir air",
+        "B": "ikan",
+        "C": "kapal selam",
+        "D": "hujan",
+        "E": "sungai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Angin menggerakkan layang-layang; air menggerakkan kincir air."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "KAMUS : KATA = ATLAS : ...",
+      "opsi": {
+        "A": "peta",
+        "B": "negara",
+        "C": "dunia",
+        "D": "kota",
+        "E": "buku"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kamus berisi kumpulan kata; atlas berisi kumpulan peta."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "LAMBAT : SIPUT = CEPAT : ...",
+      "opsi": {
+        "A": "cheetah",
+        "B": "kuda",
+        "C": "mobil",
+        "D": "burung",
+        "E": "kereta"
+      },
+      "jawaban": "A",
+      "pembahasan": "Siput lambang kelambatan; cheetah hewan darat tercepat."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "BENANG : KAIN = BATU BATA : ...",
+      "opsi": {
+        "A": "tembok",
+        "B": "semen",
+        "C": "tanah liat",
+        "D": "rumah",
+        "E": "tukang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Benang dirangkai menjadi kain; batu bata disusun menjadi tembok."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Gagasan utama bacaan tersebut adalah ...",
+      "opsi": {
+        "A": "anggaran berbasis kinerja mengaitkan belanja dengan hasil yang terukur",
+        "B": "pelatihan guru harus ditambah",
+        "C": "instansi wajib menghabiskan pagu anggaran",
+        "D": "semua hasil anggaran mudah diukur",
+        "E": "indikator kinerja sebaiknya dihapus"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat pertama dan seluruh paragraf menjelaskan keterkaitan belanja dengan hasil.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Menurut bacaan, keberhasilan anggaran pelatihan guru dinilai dari ...",
+      "opsi": {
+        "A": "meningkatnya kompetensi guru",
+        "B": "banyaknya kegiatan pelatihan",
+        "C": "besarnya anggaran yang terserap",
+        "D": "jumlah peserta",
+        "E": "lamanya pelatihan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Disebutkan langsung: dari meningkatnya kompetensi, bukan jumlah kegiatan.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Kata \"pagu\" dalam bacaan paling dekat maknanya dengan ...",
+      "opsi": {
+        "A": "batas tertinggi anggaran",
+        "B": "laporan keuangan",
+        "C": "hasil kegiatan",
+        "D": "pajak daerah",
+        "E": "utang negara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pagu anggaran = batas tertinggi anggaran yang dialokasikan.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Kelemahan anggaran berbasis kinerja menurut bacaan adalah ...",
+      "opsi": {
+        "A": "tidak semua hasil mudah diukur dalam waktu singkat",
+        "B": "membuat instansi boros",
+        "C": "menghapus pengawasan",
+        "D": "mengurangi jumlah guru",
+        "E": "tidak memiliki indikator"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kalimat terakhir menyebutkan kelemahannya.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Simpulan yang TIDAK sesuai dengan bacaan adalah ...",
+      "opsi": {
+        "A": "instansi dinilai dari banyaknya pagu yang dihabiskan",
+        "B": "output dan outcome harus terukur",
+        "C": "indikator bisa dipilih yang mudah dicapai",
+        "D": "anggaran dikaitkan dengan hasil",
+        "E": "pelatihan guru adalah contoh penerapannya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bacaan justru menyatakan instansi tidak lagi sekadar menghabiskan pagu.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Sikap penulis terhadap anggaran berbasis kinerja adalah ...",
+      "opsi": {
+        "A": "mendukung tetapi menunjukkan kelemahannya",
+        "B": "menolak sepenuhnya",
+        "C": "tidak peduli",
+        "D": "memuji tanpa kritik",
+        "E": "mencurigai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penulis menjelaskan manfaat lalu menyebut kelemahan secara berimbang.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Istilah \"outcome\" dalam bacaan berarti ...",
+      "opsi": {
+        "A": "dampak dari kegiatan",
+        "B": "jumlah kegiatan",
+        "C": "biaya kegiatan",
+        "D": "laporan kegiatan",
+        "E": "peserta kegiatan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bacaan memadankan outcome dengan dampak.",
+      "stimulus": "Anggaran berbasis kinerja menghubungkan setiap rupiah yang dibelanjakan dengan hasil yang ingin dicapai. Dalam sistem ini, instansi tidak lagi sekadar menghabiskan pagu, tetapi harus menunjukkan keluaran (output) dan dampak (outcome) yang terukur. Misalnya, anggaran pelatihan guru dinilai dari meningkatnya kompetensi guru, bukan dari jumlah kegiatan yang terlaksana. Kelemahannya, tidak semua hasil mudah diukur dalam waktu singkat, sehingga instansi kadang memilih indikator yang mudah dicapai alih-alih yang paling bermakna."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "6, 13, 20, 27, 34, ...",
+      "opsi": {
+        "A": "41",
+        "B": "43",
+        "C": "39",
+        "D": "42",
+        "E": "82"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih tetap +7."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "4, 12, 36, 108, 324, ...",
+      "opsi": {
+        "A": "972",
+        "B": "974",
+        "C": "970",
+        "D": "973",
+        "E": "1.944"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dikali 3 setiap langkah."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "5, 6, 8, 11, 15, ...",
+      "opsi": {
+        "A": "20",
+        "B": "22",
+        "C": "18",
+        "D": "21",
+        "E": "40"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih bertambah: +1, +2, +3, +4, lalu +5."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "2, 3, 5, 7, 11, ...",
+      "opsi": {
+        "A": "13",
+        "B": "15",
+        "C": "11",
+        "D": "14",
+        "E": "26"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bilangan prima berurutan."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "29, 25, 33, 21, 37, ...",
+      "opsi": {
+        "A": "17",
+        "B": "19",
+        "C": "15",
+        "D": "18",
+        "E": "34"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola −4, +8, −12, +16, lalu −20."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "1, 4, 9, 16, 25, 36, ...",
+      "opsi": {
+        "A": "49",
+        "B": "51",
+        "C": "47",
+        "D": "50",
+        "E": "98"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bilangan kuadrat 1² sampai 7²."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "2, 3, 6, 7, 14, ...",
+      "opsi": {
+        "A": "15",
+        "B": "17",
+        "C": "13",
+        "D": "16",
+        "E": "30"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola +1, ×2 bergantian."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "1, 1, 2, 3, 5, 8, ...",
+      "opsi": {
+        "A": "13",
+        "B": "15",
+        "C": "11",
+        "D": "14",
+        "E": "26"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap suku = jumlah dua suku sebelumnya."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "81, 72, 64, 57, 51, ...",
+      "opsi": {
+        "A": "46",
+        "B": "48",
+        "C": "44",
+        "D": "47",
+        "E": "92"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih −9, −8, −7, −6, lalu −5."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "3, 6, 11, 18, 27, ...",
+      "opsi": {
+        "A": "38",
+        "B": "40",
+        "C": "36",
+        "D": "39",
+        "E": "76"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisih +3, +5, +7, +9, lalu +11 (bilangan ganjil)."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "3/5 + 0,25 × 4 = ...",
+      "opsi": {
+        "A": "1,6",
+        "B": "1,85",
+        "C": "2,6",
+        "D": "0,85",
+        "E": "1,4"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,25 × 4 = 1; 3/5 = 0,6; 0,6 + 1 = 1,6."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "12,5% × 640 = ...",
+      "opsi": {
+        "A": "80",
+        "B": "64",
+        "C": "75",
+        "D": "85",
+        "E": "96"
+      },
+      "jawaban": "A",
+      "pembahasan": "12,5% = 1/8; 640 : 8 = 80."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "(18 × 25) : 15 = ...",
+      "opsi": {
+        "A": "30",
+        "B": "25",
+        "C": "35",
+        "D": "45",
+        "E": "27"
+      },
+      "jawaban": "A",
+      "pembahasan": "18 × 25 = 450; 450 : 15 = 30."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "√1.444 = ...",
+      "opsi": {
+        "A": "38",
+        "B": "36",
+        "C": "42",
+        "D": "34",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "38 × 38 = 1.444."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "2⁵ + 3³ − 4² = ...",
+      "opsi": {
+        "A": "43",
+        "B": "41",
+        "C": "45",
+        "D": "59",
+        "E": "27"
+      },
+      "jawaban": "A",
+      "pembahasan": "32 + 27 − 16 = 43."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "0,48 : 0,012 = ...",
+      "opsi": {
+        "A": "40",
+        "B": "4",
+        "C": "400",
+        "D": "0,4",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "0,48 : 0,012 = 480 : 12 = 40."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "999 × 25 = ...",
+      "opsi": {
+        "A": "24.975",
+        "B": "24.995",
+        "C": "24.750",
+        "D": "25.025",
+        "E": "24.925"
+      },
+      "jawaban": "A",
+      "pembahasan": "1.000 × 25 − 25 = 24.975."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika 3x − 7 = 2x + 5, maka x = ...",
+      "opsi": {
+        "A": "12",
+        "B": "2",
+        "C": "-2",
+        "D": "10",
+        "E": "13"
+      },
+      "jawaban": "A",
+      "pembahasan": "3x − 2x = 5 + 7 → x = 12."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Rata-rata dari 64, 72, 80, 88 adalah ...",
+      "opsi": {
+        "A": "76",
+        "B": "74",
+        "C": "78",
+        "D": "80",
+        "E": "72"
+      },
+      "jawaban": "A",
+      "pembahasan": "(64 + 72 + 80 + 88) : 4 = 304 : 4 = 76."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika a = 4 dan b = −3, nilai a² − 2ab + b² = ...",
+      "opsi": {
+        "A": "49",
+        "B": "1",
+        "C": "25",
+        "D": "-23",
+        "E": "7"
+      },
+      "jawaban": "A",
+      "pembahasan": "a² − 2ab + b² = (a − b)² = 7² = 49."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Pegawai A menyelesaikan laporan dalam 6 jam, B dalam 12 jam. Jika bekerja bersama, laporan selesai dalam ...",
+      "opsi": {
+        "A": "4 jam",
+        "B": "9 jam",
+        "C": "3 jam",
+        "D": "6 jam",
+        "E": "5 jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "1/6 + 1/12 = 3/12 = 1/4 → 4 jam."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Harga barang setelah diskon 20% adalah Rp96.000. Harga sebelum diskon adalah ...",
+      "opsi": {
+        "A": "Rp120.000",
+        "B": "Rp115.200",
+        "C": "Rp116.000",
+        "D": "Rp125.000",
+        "E": "Rp100.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "80% × P = 96.000 → P = 120.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Tabungan Rp2.000.000 berbunga tunggal 6% per tahun. Bunga selama 9 bulan adalah ...",
+      "opsi": {
+        "A": "Rp90.000",
+        "B": "Rp120.000",
+        "C": "Rp108.000",
+        "D": "Rp60.000",
+        "E": "Rp180.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "6% × 2.000.000 × 9/12 = 90.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Pendapatan kantor naik dari Rp40 juta menjadi Rp46 juta. Persentase kenaikannya adalah ...",
+      "opsi": {
+        "A": "15%",
+        "B": "6%",
+        "C": "13%",
+        "D": "12%",
+        "E": "16%"
+      },
+      "jawaban": "A",
+      "pembahasan": "6/40 × 100% = 15%."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Perbandingan pegawai pria dan wanita 5 : 3. Jika pegawai wanita 36 orang, jumlah seluruh pegawai adalah ...",
+      "opsi": {
+        "A": "96 orang",
+        "B": "60 orang",
+        "C": "80 orang",
+        "D": "100 orang",
+        "E": "90 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 bagian = 12; total 8 bagian = 96."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Mobil menempuh 150 km dengan kecepatan 60 km/jam lalu 120 km dengan 80 km/jam. Kecepatan rata-rata seluruh perjalanan adalah ...",
+      "opsi": {
+        "A": "67,5 km/jam",
+        "B": "70 km/jam",
+        "C": "68 km/jam",
+        "D": "65 km/jam",
+        "E": "72 km/jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Waktu = 2,5 + 1,5 = 4 jam; 270 : 4 = 67,5 km/jam."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Seorang pedagang membeli 50 kg gula Rp14.000/kg dan menjual Rp15.400/kg. Persentase keuntungannya adalah ...",
+      "opsi": {
+        "A": "10%",
+        "B": "14%",
+        "C": "9%",
+        "D": "12%",
+        "E": "1,4%"
+      },
+      "jawaban": "A",
+      "pembahasan": "Untung 1.400 per kg; 1.400 : 14.000 = 10%."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Umur Ayah 4 kali umur anak. Lima tahun lagi, umur Ayah 3 kali umur anak. Umur anak sekarang adalah ...",
+      "opsi": {
+        "A": "10 tahun",
+        "B": "5 tahun",
+        "C": "8 tahun",
+        "D": "12 tahun",
+        "E": "15 tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "4a + 5 = 3(a + 5) → a = 10."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Sebuah kolam berbentuk balok 4 m × 3 m × 1,5 m. Volume airnya jika terisi penuh adalah ...",
+      "opsi": {
+        "A": "18.000 liter",
+        "B": "1.800 liter",
+        "C": "180 liter",
+        "D": "18 liter",
+        "E": "180.000 liter"
+      },
+      "jawaban": "A",
+      "pembahasan": "4 × 3 × 1,5 = 18 m³ = 18.000 liter."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Nilai rata-rata 30 siswa 72. Setelah 2 siswa keluar, rata-rata menjadi 73. Rata-rata nilai 2 siswa yang keluar adalah ...",
+      "opsi": {
+        "A": "58",
+        "B": "62",
+        "C": "65",
+        "D": "55",
+        "E": "71"
+      },
+      "jawaban": "A",
+      "pembahasan": "Total 2.160; sisa 28 × 73 = 2.044; dua siswa = 116, rata-rata 58."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua pegawai Kemenkeu wajib melaporkan harta kekayaan. Budi pegawai Kemenkeu. Simpulan ...",
+      "opsi": {
+        "A": "Budi wajib melaporkan harta kekayaan",
+        "B": "Budi tidak wajib melaporkan",
+        "C": "Budi mungkin wajib melaporkan",
+        "D": "Budi pejabat eselon",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus ponens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Tidak ada auditor yang ceroboh. Sebagian akuntan adalah auditor. Simpulan ...",
+      "opsi": {
+        "A": "Sebagian akuntan tidak ceroboh",
+        "B": "Semua akuntan tidak ceroboh",
+        "C": "Semua auditor adalah akuntan",
+        "D": "Sebagian akuntan ceroboh",
+        "E": "Tidak ada akuntan yang ceroboh"
+      },
+      "jawaban": "A",
+      "pembahasan": "Akuntan yang juga auditor pasti tidak ceroboh."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika target tercapai, pegawai mendapat bonus. Pegawai tidak mendapat bonus. Simpulan ...",
+      "opsi": {
+        "A": "Target tidak tercapai",
+        "B": "Target tercapai",
+        "C": "Mungkin target tercapai",
+        "D": "Bonus dihapus",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika harga naik, permintaan turun. Jika permintaan turun, produksi dikurangi. Simpulan ...",
+      "opsi": {
+        "A": "Jika harga naik, produksi dikurangi",
+        "B": "Jika produksi dikurangi, harga naik",
+        "C": "Jika harga turun, produksi naik",
+        "D": "Harga naik",
+        "E": "Produksi dikurangi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Silogisme hipotetis."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua peserta yang lulus TPA mengikuti TBI. Sebagian peserta TBI lulus tes kesehatan. Simpulan yang pasti benar ...",
+      "opsi": {
+        "A": "Tidak dapat dipastikan ada peserta lulus TPA yang lulus tes kesehatan",
+        "B": "Semua yang lulus TPA lulus tes kesehatan",
+        "C": "Sebagian yang lulus TPA lulus tes kesehatan",
+        "D": "Semua peserta TBI lulus TPA",
+        "E": "Tidak ada yang lulus tes kesehatan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Peserta TBI yang lulus kesehatan belum tentu termasuk yang lulus TPA; tidak ada simpulan pasti."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Pernyataan \"Jika lulus, Rina kuliah di STAN\" setara dengan ...",
+      "opsi": {
+        "A": "Jika Rina tidak kuliah di STAN, ia tidak lulus",
+        "B": "Jika Rina tidak lulus, ia tidak kuliah di STAN",
+        "C": "Jika Rina kuliah di STAN, ia lulus",
+        "D": "Rina lulus dan kuliah di STAN",
+        "E": "Rina tidak lulus atau tidak kuliah di STAN"
+      },
+      "jawaban": "A",
+      "pembahasan": "p → q setara dengan ~q → ~p (kontraposisi)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Semua pegawai hadir tepat waktu\" adalah ...",
+      "opsi": {
+        "A": "Ada pegawai yang tidak hadir tepat waktu",
+        "B": "Semua pegawai tidak hadir tepat waktu",
+        "C": "Tidak ada pegawai yang hadir",
+        "D": "Sebagian pegawai hadir tepat waktu",
+        "E": "Semua pegawai terlambat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"semua A adalah B\" adalah \"ada A yang bukan B\"."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Ani rajin dan Budi pintar\" adalah ...",
+      "opsi": {
+        "A": "Ani tidak rajin atau Budi tidak pintar",
+        "B": "Ani tidak rajin dan Budi tidak pintar",
+        "C": "Ani rajin atau Budi pintar",
+        "D": "Ani tidak rajin dan Budi pintar",
+        "E": "Jika Ani rajin, Budi pintar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hukum De Morgan: ~(p ∧ q) = ~p ∨ ~q."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika hari hujan, upacara dipindah ke aula. Upacara tidak dipindah ke aula. Simpulan ...",
+      "opsi": {
+        "A": "Hari tidak hujan",
+        "B": "Hari hujan",
+        "C": "Upacara dibatalkan",
+        "D": "Aula penuh",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Hanya pegawai yang lulus diklat yang boleh menjadi pengawas ujian. Dedi menjadi pengawas ujian. Simpulan ...",
+      "opsi": {
+        "A": "Dedi lulus diklat",
+        "B": "Dedi tidak lulus diklat",
+        "C": "Dedi mungkin lulus diklat",
+        "D": "Semua yang lulus diklat menjadi pengawas",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Hanya A yang boleh B\" berarti B → A."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Enam berkas P, Q, R, S, T, U disusun dari kiri. P di paling kiri. Q tepat di sebelah kanan T. R di posisi ke-4. S di paling kanan. U di sebelah kanan R. Di posisi ke-2 adalah ...",
+      "opsi": {
+        "A": "T",
+        "B": "Q",
+        "C": "U",
+        "D": "R",
+        "E": "S"
+      },
+      "jawaban": "A",
+      "pembahasan": "P(1), R(4), S(6), U(5). T-Q berdampingan di posisi 2–3, jadi T ke-2."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Pada soal yang sama, berkas di posisi ke-3 adalah ...",
+      "opsi": {
+        "A": "Q",
+        "B": "T",
+        "C": "R",
+        "D": "U",
+        "E": "P"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan: P, T, Q, R, U, S."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Lima pegawai lembur pada hari berbeda Senin–Jumat. Gita lembur Rabu. Hadi lembur sehari sebelum Indra. Joko tidak lembur Senin. Kiki lembur Jumat. Siapa yang lembur Senin?",
+      "opsi": {
+        "A": "Hadi",
+        "B": "Indra",
+        "C": "Joko",
+        "D": "Gita",
+        "E": "Kiki"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sisa Senin, Selasa, Kamis untuk Hadi, Indra, Joko. Hadi–Indra berurutan: Senin–Selasa (Kamis–Jumat bentrok dengan Kiki). Joko Kamis. Senin: Hadi."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Pada soal yang sama, Joko lembur pada hari ...",
+      "opsi": {
+        "A": "Kamis",
+        "B": "Selasa",
+        "C": "Senin",
+        "D": "Rabu",
+        "E": "Jumat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lihat pembahasan sebelumnya."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Nilai ujian: Wati lebih tinggi dari Yuni. Zaki lebih rendah dari Yuni tetapi lebih tinggi dari Xena. Vino tertinggi. Urutan ketiga tertinggi adalah ...",
+      "opsi": {
+        "A": "Yuni",
+        "B": "Wati",
+        "C": "Zaki",
+        "D": "Xena",
+        "E": "Vino"
+      },
+      "jawaban": "A",
+      "pembahasan": "Vino > Wati > Yuni > Zaki > Xena."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Kode rahasia: A = 1, B = 2, dan seterusnya. Kata \"PAJAK\" bernilai ...",
+      "opsi": {
+        "A": "39",
+        "B": "36",
+        "C": "40",
+        "D": "42",
+        "E": "38"
+      },
+      "jawaban": "A",
+      "pembahasan": "P16 + A1 + J10 + A1 + K11 = 39."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika KANTOR ditulis LBOUPS, maka PAJAK ditulis ...",
+      "opsi": {
+        "A": "QBKBL",
+        "B": "QBKBM",
+        "C": "OZIZJ",
+        "D": "QAKAL",
+        "E": "RCLCM"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap huruf digeser satu ke depan: P→Q, A→B, J→K, A→B, K→L."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Empat kota A, B, C, D. A di utara B. C di timur A. D di selatan B. Kota paling selatan adalah ...",
+      "opsi": {
+        "A": "D",
+        "B": "B",
+        "C": "A",
+        "D": "C",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan utara–selatan: A, B, D; C sejajar A. Paling selatan D."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: pemerintah menurunkan suku bunga acuan. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "bunga kredit cenderung turun sehingga pinjaman meningkat",
+        "B": "harga barang langsung turun",
+        "C": "tabungan masyarakat meningkat tajam",
+        "D": "pajak naik",
+        "E": "ekspor berhenti"
+      },
+      "jawaban": "A",
+      "pembahasan": "Suku bunga acuan turun mendorong bunga kredit turun dan pinjaman naik."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Pernyataan: \"Semua laporan yang terlambat dikenai teguran.\" Laporan Tono tidak dikenai teguran. Simpulan ...",
+      "opsi": {
+        "A": "Laporan Tono tidak terlambat",
+        "B": "Laporan Tono terlambat",
+        "C": "Tono tidak membuat laporan",
+        "D": "Tono ditegur",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kontraposisi: tidak ditegur → tidak terlambat."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Mana yang merupakan fakta, bukan opini?",
+      "opsi": {
+        "A": "APBN ditetapkan setiap tahun dengan undang-undang",
+        "B": "Kebijakan pajak tahun ini sangat memberatkan",
+        "C": "Pegawai pajak adalah pekerjaan terbaik",
+        "D": "Ekonomi pasti membaik tahun depan",
+        "E": "Laporan keuangan itu terlalu rumit"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 23 ayat (1) UUD: APBN ditetapkan setiap tahun dengan UU — dapat diverifikasi."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Andi lebih tua dari Bayu. Bayu lebih tua dari Cita. Dina lebih muda dari Cita. Pernyataan yang PASTI benar ...",
+      "opsi": {
+        "A": "Andi lebih tua dari Dina",
+        "B": "Bayu termuda",
+        "C": "Dina lebih tua dari Bayu",
+        "D": "Cita tertua",
+        "E": "Andi seumur Dina"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan: Andi > Bayu > Cita > Dina."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua bilangan genap habis dibagi 2. 51 tidak habis dibagi 2. Simpulan ...",
+      "opsi": {
+        "A": "51 bukan bilangan genap",
+        "B": "51 bilangan genap",
+        "C": "51 bilangan prima",
+        "D": "51 habis dibagi 3",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modus tollens. (51 = 3 × 17 bukan prima.)"
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika x > 5 maka y = 10. Diketahui y = 8. Simpulan ...",
+      "opsi": {
+        "A": "x ≤ 5",
+        "B": "x > 5",
+        "C": "x = 5",
+        "D": "x = 8",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "y ≠ 10, maka x > 5 salah, jadi x ≤ 5."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Dalam rapat duduk melingkar 5 orang. Rani di kanan Sari. Tika di kiri Sari. Umi tidak di sebelah Rani. Siapa di sebelah Umi selain Tika?",
+      "opsi": {
+        "A": "Vera",
+        "B": "Rani",
+        "C": "Sari",
+        "D": "Tika",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Melingkar: Tika–Sari–Rani berurutan. Dua kursi tersisa di antara Rani dan Tika: yang bersebelahan dengan Rani harus Vera, jadi Umi di sebelah Tika dan Vera."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Kebijakan: \"Pegawai yang cuti lebih dari 12 hari tidak mendapat tunjangan kinerja penuh.\" Lina cuti 14 hari. Simpulan ...",
+      "opsi": {
+        "A": "Lina tidak mendapat tunjangan kinerja penuh",
+        "B": "Lina tidak mendapat tunjangan",
+        "C": "Lina mendapat tunjangan penuh",
+        "D": "Lina dipecat",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Lina memenuhi syarat aturan: tunjangan tidak penuh (bukan tidak sama sekali)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: banyak pegawai bekerja dari rumah. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "kebutuhan rapat daring meningkat",
+        "B": "kantor ditutup permanen",
+        "C": "gaji pegawai turun",
+        "D": "pegawai tidak bekerja",
+        "E": "jumlah pegawai bertambah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kerja dari rumah meningkatkan pemakaian rapat daring."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua A adalah B. Semua B adalah C. Pernyataan yang PASTI benar ...",
+      "opsi": {
+        "A": "Semua A adalah C",
+        "B": "Semua C adalah A",
+        "C": "Semua C adalah B",
+        "D": "Sebagian C bukan B",
+        "E": "Tidak ada A yang C"
+      },
+      "jawaban": "A",
+      "pembahasan": "Silogisme kategorik berantai."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika rapat dimulai, pintu ditutup. Jika pintu ditutup, peserta terlambat tidak boleh masuk. Rapat dimulai. Simpulan ...",
+      "opsi": {
+        "A": "Peserta terlambat tidak boleh masuk",
+        "B": "Pintu terbuka",
+        "C": "Semua peserta hadir",
+        "D": "Rapat batal",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rantai implikasi lalu modus ponens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Kartu bernomor 1–9 diambil satu. Pernyataan yang PASTI benar tentang angka yang terambil ...",
+      "opsi": {
+        "A": "angka itu kurang dari 10",
+        "B": "angka itu genap",
+        "C": "angka itu prima",
+        "D": "angka itu lebih dari 5",
+        "E": "angka itu ganjil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Semua kartu bernomor 1–9, jadi pasti kurang dari 10."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The report ___ submitted before the deadline yesterday.",
+      "opsi": {
+        "A": "was",
+        "B": "is",
+        "C": "has been",
+        "D": "were",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past simple passive (yesterday): was submitted."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "If the budget ___ approved, the project would start next month.",
+      "opsi": {
+        "A": "were",
+        "B": "is",
+        "C": "will be",
+        "D": "has been",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Second conditional: If + past (were), would + V1."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "Neither the manager nor the employees ___ aware of the new regulation.",
+      "opsi": {
+        "A": "were",
+        "B": "was",
+        "C": "is",
+        "D": "has",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "Neither…nor: the verb agrees with the nearer subject (employees, plural)."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "She has worked at the tax office ___ 2019.",
+      "opsi": {
+        "A": "since",
+        "B": "for",
+        "C": "from",
+        "D": "during",
+        "E": "at"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Since\" + point in time."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The auditors insisted that every receipt ___ checked.",
+      "opsi": {
+        "A": "be",
+        "B": "is",
+        "C": "was",
+        "D": "were",
+        "E": "being"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjunctive after \"insist that\": base form (be)."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "___ the heavy traffic, the officer arrived on time.",
+      "opsi": {
+        "A": "Despite",
+        "B": "Although",
+        "C": "Because",
+        "D": "Even",
+        "E": "However"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Despite\" + noun phrase."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "This is the employee ___ proposal was accepted by the director.",
+      "opsi": {
+        "A": "whose",
+        "B": "who",
+        "C": "whom",
+        "D": "which",
+        "E": "that"
+      },
+      "jawaban": "A",
+      "pembahasan": "Possessive relative pronoun: whose."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The new system is ___ than the old one.",
+      "opsi": {
+        "A": "more efficient",
+        "B": "efficienter",
+        "C": "most efficient",
+        "D": "more efficienter",
+        "E": "efficient"
+      },
+      "jawaban": "A",
+      "pembahasan": "Comparative of a long adjective: more efficient."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "By the end of this year, the ministry ___ 500 new officers.",
+      "opsi": {
+        "A": "will have recruited",
+        "B": "recruits",
+        "C": "has recruited",
+        "D": "recruited",
+        "E": "will recruiting"
+      },
+      "jawaban": "A",
+      "pembahasan": "Future perfect with \"by the end of\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The documents need ___ before Friday.",
+      "opsi": {
+        "A": "to be signed",
+        "B": "signing them",
+        "C": "sign",
+        "D": "to sign",
+        "E": "signed"
+      },
+      "jawaban": "A",
+      "pembahasan": "Passive infinitive after \"need\": to be signed."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "Hardly ___ the meeting started when the power went out.",
+      "opsi": {
+        "A": "had",
+        "B": "has",
+        "C": "did",
+        "D": "was",
+        "E": "have"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inversion after \"Hardly\": had + subject + V3."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The number of taxpayers ___ increased significantly.",
+      "opsi": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were",
+        "E": "be"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"The number of\" is singular."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "I would rather you ___ the data again.",
+      "opsi": {
+        "A": "checked",
+        "B": "check",
+        "C": "will check",
+        "D": "checking",
+        "E": "to check"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Would rather + subject\" takes past form."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The officer, ___ had worked for ten years, was promoted.",
+      "opsi": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose",
+        "E": "what"
+      },
+      "jawaban": "A",
+      "pembahasan": "Non-defining relative clause for a person: who."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Each of the students ___ a laptop.",
+      "opsi": {
+        "A": "has",
+        "B": "have",
+        "C": "are having",
+        "D": "were",
+        "E": "having"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Each of\" takes a singular verb."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The meeting was postponed ___ the director was ill.",
+      "opsi": {
+        "A": "because",
+        "B": "because of",
+        "C": "due",
+        "D": "although",
+        "E": "despite"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Because\" + clause."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "We look forward to ___ from you soon.",
+      "opsi": {
+        "A": "hearing",
+        "B": "hear",
+        "C": "heard",
+        "D": "be heard",
+        "E": "have heard"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Look forward to\" + gerund."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Not only ___ the tax target, but they also exceeded it.",
+      "opsi": {
+        "A": "did they meet",
+        "B": "they met",
+        "C": "they did meet",
+        "D": "met they",
+        "E": "do they met"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inversion after \"Not only\" at the beginning."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The policy, ___ in 2024, aims to simplify tax reporting.",
+      "opsi": {
+        "A": "introduced",
+        "B": "introducing",
+        "C": "was introduced",
+        "D": "introduces",
+        "E": "to introduce"
+      },
+      "jawaban": "A",
+      "pembahasan": "Reduced passive relative clause: (which was) introduced."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "It is essential that every officer ___ the code of ethics.",
+      "opsi": {
+        "A": "follow",
+        "B": "follows",
+        "C": "followed",
+        "D": "is following",
+        "E": "will follow"
+      },
+      "jawaban": "A",
+      "pembahasan": "Subjunctive after \"It is essential that\"."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"revenue\" is closest in meaning to ...",
+      "opsi": {
+        "A": "income",
+        "B": "expense",
+        "C": "debt",
+        "D": "loss",
+        "E": "tax"
+      },
+      "jawaban": "A",
+      "pembahasan": "Revenue = income received."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"comply\" is closest in meaning to ...",
+      "opsi": {
+        "A": "obey",
+        "B": "complain",
+        "C": "compare",
+        "D": "complete",
+        "E": "compose"
+      },
+      "jawaban": "A",
+      "pembahasan": "Comply with = obey (a rule)."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"audit\" is closest in meaning to ...",
+      "opsi": {
+        "A": "official inspection",
+        "B": "payment",
+        "C": "report writing",
+        "D": "loan",
+        "E": "budget plan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Audit = an official inspection of accounts."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The opposite of \"increase\" is ...",
+      "opsi": {
+        "A": "decrease",
+        "B": "raise",
+        "C": "grow",
+        "D": "expand",
+        "E": "boost"
+      },
+      "jawaban": "A",
+      "pembahasan": "Increase ↔ decrease."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"deadline\" means ...",
+      "opsi": {
+        "A": "the latest time to finish something",
+        "B": "a dangerous line",
+        "C": "the start of a project",
+        "D": "a long delay",
+        "E": "a financial loss"
+      },
+      "jawaban": "A",
+      "pembahasan": "Deadline = time limit."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"transparent\" in governance means ...",
+      "opsi": {
+        "A": "open and easy to check",
+        "B": "invisible",
+        "C": "expensive",
+        "D": "complicated",
+        "E": "temporary"
+      },
+      "jawaban": "A",
+      "pembahasan": "Transparent governance is open to public scrutiny."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"Fiscal\" policy relates to ...",
+      "opsi": {
+        "A": "government spending and taxation",
+        "B": "interest rates set by banks",
+        "C": "foreign languages",
+        "D": "physical fitness",
+        "E": "school curriculum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Fiscal policy = government revenue and spending."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"accurate\" is closest in meaning to ...",
+      "opsi": {
+        "A": "correct",
+        "B": "quick",
+        "C": "careful",
+        "D": "expensive",
+        "E": "large"
+      },
+      "jawaban": "A",
+      "pembahasan": "Accurate = correct, free from error."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"efficient\" is closest in meaning to ...",
+      "opsi": {
+        "A": "productive without waste",
+        "B": "expensive",
+        "C": "slow but careful",
+        "D": "very large",
+        "E": "temporary"
+      },
+      "jawaban": "A",
+      "pembahasan": "Efficient = achieving results with minimal waste."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"To postpone\" means ...",
+      "opsi": {
+        "A": "to delay to a later time",
+        "B": "to cancel forever",
+        "C": "to start early",
+        "D": "to finish quickly",
+        "E": "to approve"
+      },
+      "jawaban": "A",
+      "pembahasan": "Postpone = put off until later."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What is the passage mainly about?",
+      "opsi": {
+        "A": "the introduction and early challenges of a new tax system",
+        "B": "how to pay taxes manually",
+        "C": "the history of taxation in Indonesia",
+        "D": "why taxes should be reduced",
+        "E": "the failure of digital systems"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage describes the system, its benefits, and early problems.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "According to the passage, what did the new system combine?",
+      "opsi": {
+        "A": "services previously handled by separate applications",
+        "B": "tax offices in different cities",
+        "C": "banks and tax offices",
+        "D": "old and new tax laws",
+        "E": "paper and digital forms"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 2: integrates many services previously handled separately.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"integrates\" is closest in meaning to ...",
+      "opsi": {
+        "A": "combines",
+        "B": "separates",
+        "C": "removes",
+        "D": "delays",
+        "E": "tests"
+      },
+      "jawaban": "A",
+      "pembahasan": "Integrate = combine into one.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "How did the government respond to the early problems?",
+      "opsi": {
+        "A": "by extending some deadlines and giving more guidance",
+        "B": "by stopping the system",
+        "C": "by fining users",
+        "D": "by returning to the old system",
+        "E": "by hiring foreign experts"
+      },
+      "jawaban": "A",
+      "pembahasan": "Stated in sentence 5.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that the experts believe the early problems are ...",
+      "opsi": {
+        "A": "normal for large digital changes",
+        "B": "a sign of total failure",
+        "C": "caused only by users",
+        "D": "impossible to solve",
+        "E": "unrelated to training"
+      },
+      "jawaban": "A",
+      "pembahasan": "Experts say such problems are common and long-term success depends on training.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "According to the experts, long-term success of the system depends mainly on ...",
+      "opsi": {
+        "A": "user training and continuous improvement",
+        "B": "faster computers only",
+        "C": "higher taxes",
+        "D": "fewer users",
+        "E": "shorter deadlines"
+      },
+      "jawaban": "A",
+      "pembahasan": "Last sentence of the passage.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Which statement is NOT mentioned in the passage?",
+      "opsi": {
+        "A": "The system reduced tax rates",
+        "B": "Some users reported slow access",
+        "C": "Integration may reduce errors",
+        "D": "Deadlines were extended",
+        "E": "The system covers registration and payment"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tax rates are never mentioned.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The author's attitude toward the system can best be described as ...",
+      "opsi": {
+        "A": "balanced",
+        "B": "strongly negative",
+        "C": "humorous",
+        "D": "indifferent",
+        "E": "angry"
+      },
+      "jawaban": "A",
+      "pembahasan": "Benefits and problems are both presented.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"modernize\" is closest in meaning to ...",
+      "opsi": {
+        "A": "update",
+        "B": "simplify",
+        "C": "close",
+        "D": "repeat",
+        "E": "tax"
+      },
+      "jawaban": "A",
+      "pembahasan": "Modernize = bring up to date.",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Who argued that integration reduces errors?",
+      "opsi": {
+        "A": "supporters",
+        "B": "users",
+        "C": "experts on climate",
+        "D": "the opposition",
+        "E": "banks"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 3: \"Supporters argue...\"",
+      "stimulus": "Indonesia began implementing a core tax administration system, often called Coretax, to modernize how taxpayers register, file returns, and make payments. The system integrates many services that were previously handled by separate applications. Supporters argue that integration reduces errors and allows the tax office to analyze data more effectively. However, the early months of implementation were challenging: some users reported slow access and confusion about new procedures. The government responded by extending certain deadlines and providing additional guidance. Experts note that large digital transformations commonly face early problems, and that long-term success depends on user training and continuous improvement."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What is the main topic of the passage?",
+      "opsi": {
+        "A": "the benefits and protection of mangrove forests",
+        "B": "how to farm shrimp",
+        "C": "the causes of storms",
+        "D": "fishing techniques",
+        "E": "tropical tourism"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage lists benefits, threats, and restoration.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "How do mangroves protect coastal villages?",
+      "opsi": {
+        "A": "their roots slow waves and trap sediment",
+        "B": "they block sunlight",
+        "C": "they produce fresh water",
+        "D": "they attract tourists",
+        "E": "they grow very tall"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 2.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"nurseries\" in the passage refers to places where ...",
+      "opsi": {
+        "A": "young fish grow",
+        "B": "trees are sold",
+        "C": "children study",
+        "D": "boats are repaired",
+        "E": "shrimp are farmed"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nurseries for fish species = places where young fish develop.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Why are mangroves important for climate change?",
+      "opsi": {
+        "A": "they store large amounts of carbon in their soil",
+        "B": "they cool the ocean",
+        "C": "they stop rainfall",
+        "D": "they absorb salt",
+        "E": "they reduce waves"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 4.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "According to the passage, mangroves have been cleared for ...",
+      "opsi": {
+        "A": "shrimp ponds and coastal development",
+        "B": "rice fields",
+        "C": "mining",
+        "D": "airports",
+        "E": "forest fires"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sentence 5.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Why do restoration programs involve local communities?",
+      "opsi": {
+        "A": "projects ignoring local needs often fail",
+        "B": "communities pay for the projects",
+        "C": "the government requires tourism",
+        "D": "mangroves grow only in villages",
+        "E": "experts are not available"
+      },
+      "jawaban": "A",
+      "pembahasan": "Last sentence.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The word \"tangled\" is closest in meaning to ...",
+      "opsi": {
+        "A": "twisted together",
+        "B": "straight",
+        "C": "broken",
+        "D": "dry",
+        "E": "short"
+      },
+      "jawaban": "A",
+      "pembahasan": "Tangled = twisted together in a confused mass.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Which of the following is NOT a benefit of mangroves mentioned?",
+      "opsi": {
+        "A": "providing timber for export",
+        "B": "reducing erosion",
+        "C": "supporting fisheries",
+        "D": "storing carbon",
+        "E": "protecting from storm surges"
+      },
+      "jawaban": "A",
+      "pembahasan": "Timber export is not mentioned.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that seedlings in failed projects ...",
+      "opsi": {
+        "A": "were not taken care of after planting",
+        "B": "were the wrong species",
+        "C": "grew too fast",
+        "D": "were eaten by fish",
+        "E": "were planted inland"
+      },
+      "jawaban": "A",
+      "pembahasan": "Projects fail \"when planted seedlings are not maintained\".",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "The passage would most likely appear in ...",
+      "opsi": {
+        "A": "an environmental magazine",
+        "B": "a cookbook",
+        "C": "a tax guide",
+        "D": "a novel",
+        "E": "a sports report"
+      },
+      "jawaban": "A",
+      "pembahasan": "Topic and tone fit environmental writing.",
+      "stimulus": "Mangrove forests grow along tropical coastlines where land meets the sea. Their tangled roots slow down waves and trap sediment, protecting coastal villages from erosion and storm surges. Mangroves also serve as nurseries for many fish species, supporting local fishing communities. In addition, they store large amounts of carbon in their soil, which makes them important in reducing climate change. Despite these benefits, mangroves have been cleared for shrimp ponds and coastal development. Restoration programs now involve local communities, because projects that ignore local needs often fail when planted seedlings are not maintained."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
