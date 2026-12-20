@@ -150,6 +150,24 @@
     "path": "/latihan/paskibra-01.html"
   },
   {
+    "id": "tni-mental-ideologi-01",
+    "judul": "Simulasi Tes Mental Ideologi TNI — Paket 1",
+    "kategori": "Seleksi TNI",
+    "deskripsi": "62 soal: 42 pengetahuan (Pancasila, UUD 1945, NKRI & bela negara, Bhinneka Tunggal Ika, sejarah & bahaya ideologi, ke-TNI-an) dan 20 soal sikap bernilai 1–5.",
+    "ikon": "🦅",
+    "warna": "hijau",
+    "jumlahSoal": 62,
+    "waktuMenit": 45,
+    "untuk": "Calon Akmil, Bintara & Tamtama TNI",
+    "label": "Mental Ideologi · Paket 1",
+    "sorotan": [
+      "42 pengetahuan + 20 sikap",
+      "Bahan wawancara",
+      "Pembahasan + dasar hukum"
+    ],
+    "path": "/latihan/tni-mental-ideologi-01.html"
+  },
+  {
     "id": "unhan-tpa-01",
     "judul": "Simulasi Tes Masuk Unhan — Paket 1",
     "kategori": "Seleksi Unhan",
