@@ -20,10 +20,12 @@
   'use strict';
 
   var U = window.LatihanKenzie && window.LatihanKenzie.util;
+  // Format yang umum dipakai: Kraepelin 50 lajur x 15 detik; Pauli 60 menit
+  // dengan aba-aba "garis" tiap 3 menit. Versi singkat untuk pemanasan saja.
   var MODE = {
-    singkat: { nama: 'Kraepelin singkat', kolom: 20, detik: 15, kontinu: false, ket: '20 kolom × 15 detik (± 5 menit)' },
-    penuh: { nama: 'Kraepelin penuh', kolom: 45, detik: 15, kontinu: false, ket: '45 kolom × 15 detik (± 11 menit)' },
-    pauli: { nama: 'Pauli latihan', kolom: 15, detik: 60, kontinu: true, ket: '1 lajur terus-menerus 15 menit, garis tiap 1 menit' },
+    standar: { nama: 'Kraepelin standar', kolom: 50, detik: 15, kontinu: false, ket: '50 lajur × 15 detik (± 12,5 menit), seperti tes asli' },
+    pauli: { nama: 'Pauli standar', kolom: 20, detik: 180, kontinu: true, ket: '60 menit terus-menerus, garis tiap 3 menit, seperti tes asli' },
+    singkat: { nama: 'Kraepelin singkat (pemanasan)', kolom: 20, detik: 15, kontinu: false, ket: '20 lajur × 15 detik (± 5 menit), bukan simulasi penuh' },
   };
 
   function angkaAcak() { return Math.floor(Math.random() * 10); }
@@ -54,7 +56,7 @@
         '<div class="bidang-nama"><label for="input-nama-mulai">Nama kamu</label>' +
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + esc(U.namaTersimpan()) + '" maxlength="60"></div>' +
         '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Tes</button>' +
-        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">Mulailah dengan Kraepelin singkat. Kalau sudah lancar, coba versi penuh untuk melatih stamina fokus.</p>' +
+        '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">Pilihan standar sama dengan tes asli. Kerjakan tanpa jeda agar terbiasa dengan waktu dan ketegangan sebenarnya; versi singkat hanya untuk pemanasan.</p>' +
         '</div></div>';
 
       document.getElementById('btn-mulai-kuis').addEventListener('click', function () {
@@ -102,7 +104,7 @@
 
     function renderKolom() {
       var sisa = Math.max(0, Math.ceil((st.akhirMs - Date.now()) / 1000));
-      var labelKolom = st.mode.kontinu ? 'Menit ' + (st.kolom + 1) + ' dari ' + st.mode.kolom : 'Kolom ' + (st.kolom + 1) + ' dari ' + st.mode.kolom;
+      var labelKolom = st.mode.kontinu ? 'Garis ' + (st.kolom + 1) + ' dari ' + st.mode.kolom + ' (tiap 3 menit)' : 'Kolom ' + (st.kolom + 1) + ' dari ' + st.mode.kolom;
       elApp.innerHTML =
         '<div class="header-kuis"><div class="kontainer"><div class="header-kuis-baris">' +
         '<strong>' + labelKolom + ' · ' + esc(st.mode.nama) + '</strong>' +
@@ -112,7 +114,7 @@
         '<p class="soal-nomor-label">Jumlahkan dua angka yang disorot, tekan angka satuannya</p>' +
         '<div class="kr-lajur" id="kr-lajur">' + lajurHtml() + '</div>' +
         '<div class="jawab-kecermatan kr-papan">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map(function (n) { return '<button type="button" data-angka="' + n + '">' + n + '</button>'; }).join('') + '</div>' +
-        '<p class="catatan-kecermatan">Dijawab di ' + (st.mode.kontinu ? 'menit' : 'kolom') + ' ini: <strong id="hitung-kolom">' + st.dataKolom.dijawab + '</strong></p>' +
+        '<p class="catatan-kecermatan">Dijawab di ' + (st.mode.kontinu ? 'segmen 3 menit' : 'lajur') + ' ini: <strong id="hitung-kolom">' + st.dataKolom.dijawab + '</strong></p>' +
         '</div></div>';
       elApp.querySelectorAll('[data-angka]').forEach(function (b) {
         b.addEventListener('click', function () { jawab(Number(b.getAttribute('data-angka'))); });
@@ -180,7 +182,7 @@
       var hankerTeks = miring > 0.15 ? 'naik' : (miring < -0.15 ? 'turun' : 'stabil');
       var ketelitian = totalJawab ? Math.round((totalBenar / totalJawab) * 100) : 0;
       var maksBar = Math.max.apply(null, per.concat([1]));
-      var satuan = st.mode.kontinu ? 'menit' : 'kolom';
+      var satuan = st.mode.kontinu ? 'segmen 3 menit' : 'lajur';
 
       U.tambahRiwayat({
         id: cfg.id, judul: cfg.judul + ' (' + st.mode.nama + ')', kategori: cfg.kategori,
@@ -213,7 +215,7 @@
         '<strong>Kecepatan</strong> naik dengan latihan rutin; hafalkan pasangan yang hasilnya 10 ke atas (8+7, 9+6, dst.) supaya refleks. ' +
         '<strong>Ketelitian</strong>: usahakan salah tetap sedikit, karena kesalahan banyak dinilai lebih buruk daripada sedikit lebih lambat. ' +
         '<strong>Keajegan</strong>: selisih kecil berarti kerjamu stabil. ' +
-        '<strong>Ketahanan</strong>: grafik yang turun di akhir menandakan stamina fokus perlu dilatih, misalnya dengan versi penuh. ' +
+        '<strong>Ketahanan</strong>: grafik yang turun di akhir menandakan stamina fokus perlu dilatih, misalnya dengan rutin mengerjakan versi standar dan Pauli. ' +
         'Panitia tidak mengumumkan batas nilai resmi, jadi bandingkan dengan latihanmu sebelumnya.</div>' +
         '<div class="baris-aksi-hasil">' +
         '<button type="button" class="tombol" id="btn-ulangi">🔁 Ulangi</button>' +

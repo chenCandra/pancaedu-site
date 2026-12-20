@@ -100,17 +100,17 @@
     "id": "psikotes-kraepelin-01",
     "judul": "Psikotes: Tes Kraepelin / Pauli — Part 1",
     "kategori": "Psikotes",
-    "deskripsi": "Tes penjumlahan angka berkolom yang mengukur kecepatan, ketelitian, keajegan, dan ketahanan kerja. Pilih Kraepelin singkat, Kraepelin penuh, atau Pauli.",
+    "deskripsi": "Tes koran seperti aslinya: Kraepelin 50 lajur × 15 detik atau Pauli 60 menit dengan garis tiap 3 menit. Hasil: kecepatan, ketelitian, keajegan, ketahanan.",
     "ikon": "➕",
     "warna": "oranye",
-    "jumlahSoal": 20,
-    "waktuMenit": 5,
+    "jumlahSoal": 50,
+    "waktuMenit": 13,
     "untuk": "Calon TNI, Polri & taruna",
-    "satuanSoal": "kolom",
-    "label": "Tes Kraepelin / Pauli · Part 1",
+    "satuanSoal": "lajur",
+    "label": "Kraepelin standar 50 lajur / Pauli 60 menit",
     "sorotan": [
-      "Kraepelin singkat & penuh",
-      "Pauli",
+      "Kraepelin 50 × 15 dtk",
+      "Pauli 60 menit",
       "Kecepatan · ketelitian · keajegan · ketahanan"
     ],
     "path": "/latihan/psikotes-kraepelin-01.html"
@@ -262,6 +262,27 @@
       "Data"
     ],
     "path": "/latihan/tka-bahasa-inggris-01.html"
+  },
+  {
+    "id": "tka-fisika-01",
+    "judul": "Simulasi TKA SMA Fisika — Part 1",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Format TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah, dengan pembahasan dan pemetaan kisi-kisi.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 60,
+    "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+    "label": "Fisika · Part 1",
+    "sorotan": [
+      "Kinematika",
+      "Dinamika",
+      "Fluida",
+      "Gelombang",
+      "Kalor & Termodinamika",
+      "Kelistrikan"
+    ],
+    "path": "/latihan/tka-fisika-01.html"
   },
   {
     "id": "tka-matematika-01",
