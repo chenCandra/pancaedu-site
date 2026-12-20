@@ -1023,7 +1023,13 @@
       }
       html += '<div class="grid-jenis">';
       urutan.forEach(function (kat) {
-        var isi = grup[kat];
+        // Paket utama = simulasi utuh. Paket berjenis "sesi" hanya latihan satu
+        // bagian tes dan ditampilkan terpisah agar tidak dikira paket lengkap.
+        var semuaIsi = grup[kat];
+        var isiSesi = semuaIsi.filter(function (x) { return x.jenisPaket === 'sesi'; })
+          .sort(function (a, b) { return String(a.label || a.judul).localeCompare(String(b.label || b.judul), 'id'); });
+        var isi = semuaIsi.filter(function (x) { return x.jenisPaket !== 'sesi'; });
+        if (!isi.length) { isi = isiSesi; isiSesi = []; }
         var contoh = isi[0];
         var selesai = isi.filter(function (x) { return terakhir[x.id]; }).length;
         var persen = Math.round((selesai / isi.length) * 100);
@@ -1042,6 +1048,8 @@
           '<small>' + selesai + ' dari ' + isi.length + ' paket sudah dikerjakan</small></div>' +
           '<div class="paket-list">' + isi.map(barisPaket).join('') + '</div>' +
           (isi.length > BATAS_TAMPIL ? '<button type="button" class="tombol-luar tombol paket-lebih" data-buka>Lihat semua ' + isi.length + ' paket ↓</button>' : '') +
+          (isiSesi.length ? '<details class="paket-sesi"><summary>🧩 Latihan per sesi (' + isiSesi.length + ') <small>bukan paket lengkap</small></summary>' +
+            '<div class="paket-list">' + isiSesi.map(function (x, k) { return barisPaket(x, k).replace(' data-lebih hidden', ''); }).join('') + '</div></details>' : '') +
           '</section>';
       });
       html += '</div>';

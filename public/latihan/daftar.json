@@ -273,7 +273,7 @@
     "jumlahSoal": 140,
     "waktuMenit": 115,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "TOEFL ITP Utuh · Paket 1 (140 soal)",
+    "label": "Paket 1 · Lengkap 3 section",
     "sorotan": [
       "140 soal · 115 menit",
       "Waktu per section",
@@ -291,7 +291,8 @@
     "jumlahSoal": 50,
     "waktuMenit": 35,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Listening Comprehension · Part 1",
+    "label": "Section 1 · Listening · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Part A 30 soal",
       "Part B 8 soal",
@@ -310,7 +311,8 @@
     "jumlahSoal": 50,
     "waktuMenit": 55,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Reading Comprehension · Part 1",
+    "label": "Section 3 · Reading · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "5 bacaan akademik",
       "Main idea & detail",
@@ -329,7 +331,8 @@
     "jumlahSoal": 40,
     "waktuMenit": 25,
     "untuk": "Persiapan seleksi & beasiswa",
-    "label": "Structure & Written Expression · Part 1",
+    "label": "Section 2 · Structure & Written Expression · Set 1",
+    "jenisPaket": "sesi",
     "sorotan": [
       "Structure 15 soal",
       "Written Expression 25 soal",
