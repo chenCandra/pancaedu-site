@@ -830,7 +830,31 @@
         '<div class="skd-status ' + (h.lulus ? 'lolos' : 'gagal') + '">' + (h.lulus ? '🎉 MEMENUHI AMBANG BATAS' : '❌ BELUM MEMENUHI AMBANG BATAS') + '</div>' +
         (kurang.length ? '<p style="color:var(--tinta-lembut);font-size:0.875rem;margin-top:0.5rem">' + escapeHtml(kurang.join(', ')) + '</p>' : '') +
         '</div>' +
-        '<div class="skd-grid">' + kartu + '</div>'
+        '<div class="skd-grid">' + kartu + '</div>' +
+        targetPeringkatHtml(h)
+      );
+    }
+
+    // Lolos ambang batas belum berarti lolos seleksi: peserta harus masuk peringkat
+    // 3x formasi. Skor yang dilaporkan lolos peringkat kedinasan berkisar 430-480.
+    var TARGET_PERINGKAT = { total: 430, TIU: 120 };
+    function targetPeringkatHtml(h) {
+      var tiu = 0;
+      h.subtesRingkas.forEach(function (x) { if (x.subtes === 'TIU') tiu = x.skor; });
+      var okTotal = h.nilai >= TARGET_PERINGKAT.total, okTiu = tiu >= TARGET_PERINGKAT.TIU;
+      var zona = !h.lulus ? 'Belum memenuhi ambang batas, jadi gugur sebelum peringkat.'
+        : h.nilai >= 460 ? 'Zona kompetitif, termasuk untuk sekolah favorit seperti PKN STAN.'
+        : h.nilai >= 430 ? 'Zona aman untuk banyak sekolah kedinasan. Untuk sekolah favorit, kejar 460+.'
+        : h.nilai >= 400 ? 'Zona tanggung: lolos ambang batas, tetapi sering kalah di peringkat.'
+        : 'Lolos ambang batas, tetapi skor ini biasanya belum cukup untuk masuk peringkat.';
+      return (
+        '<div class="skd-target" style="margin-top:1rem;padding:0.875rem 1rem;border:1px solid var(--garis, #d6dbe6);border-radius:12px;text-align:left">' +
+        '<div style="font-weight:700;margin-bottom:0.25rem">🎯 Target peringkat (lebih ketat dari ambang batas)</div>' +
+        '<div style="font-size:0.9rem">' + (okTotal ? '✓' : '✗') + ' Total ' + h.nilai + ' dari target ' + TARGET_PERINGKAT.total +
+        ' &nbsp;·&nbsp; ' + (okTiu ? '✓' : '✗') + ' TIU ' + tiu + ' dari target ' + TARGET_PERINGKAT.TIU + '</div>' +
+        '<div style="font-size:0.875rem;color:var(--tinta-lembut);margin-top:0.375rem">' + escapeHtml(zona) +
+        ' Seleksi asli memakai peringkat: hanya 3× jumlah kursi yang lanjut, dan skor peserta yang lolos biasanya 430–480.</div>' +
+        '</div>'
       );
     }
 
