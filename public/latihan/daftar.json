@@ -558,6 +558,25 @@
     "path": "/latihan/polri-akademik-03.html"
   },
   {
+    "id": "polri-akademik-04",
+    "judul": "Simulasi Tes Akademik Polri — Paket 4 (Tingkat Sulit)",
+    "kategori": "Simulasi Akademik Polri",
+    "deskripsi": "100 soal dalam 90 menit (4 × 25 soal), sistem CAT. Disusun mengikuti arah Akpol 2026 yang memakai soal akademik \"berstandar olimpiade\": penalaran kritis, soal angka bergaya olimpiade dasar, wawasan kebangsaan berbentuk kasus, dan bacaan bahasa Inggris tingkat lanjut.",
+    "ikon": "👮",
+    "warna": "biru",
+    "jumlahSoal": 100,
+    "waktuMenit": 90,
+    "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+    "label": "Paket 4 · Sulit",
+    "sorotan": [
+      "Tingkat sulit (arah Akpol 2026)",
+      "Penalaran kritis",
+      "Numerik gaya olimpiade",
+      "Reading tingkat lanjut"
+    ],
+    "path": "/latihan/polri-akademik-04.html"
+  },
+  {
     "id": "tka-bahasa-indonesia-01",
     "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
     "kategori": "Simulasi TKA SMA",

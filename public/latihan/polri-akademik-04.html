@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Tes Akademik Polri — Paket 4 (Tingkat Sulit) — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "polri-akademik-04",
+  "label": "Paket 4 · Sulit",
+  "judul": "Simulasi Tes Akademik Polri — Paket 4 (Tingkat Sulit)",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit (4 × 25 soal), sistem CAT. Disusun mengikuti arah Akpol 2026 yang memakai soal akademik \"berstandar olimpiade\": penalaran kritis, soal angka bergaya olimpiade dasar, wawasan kebangsaan berbentuk kasus, dan bacaan bahasa Inggris tingkat lanjut.",
+  "ikon": "👮",
+  "warna": "biru",
+  "waktuMenit": 90,
+  "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+  "sorotan": [
+    "Tingkat sulit (arah Akpol 2026)",
+    "Penalaran kritis",
+    "Numerik gaya olimpiade",
+    "Reading tingkat lanjut"
+  ],
+  "jumlahSoal": 100
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Cakupan materi dari pengumuman dan pemberitaan seleksi Polri; soal disusun sendiri, bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "polri-akademik-04",
+  "judul": "Simulasi Tes Akademik Polri — Paket 4 (Tingkat Sulit)",
+  "kategori": "Simulasi Akademik Polri",
+  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "waktuMenit": 90,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "keteranganMulai": [
+    "Materi mengikuti cakupan tes akademik Polri: pengetahuan umum (termasuk seputar Polri), wawasan kebangsaan, penalaran numerik, dan bahasa Inggris.",
+    "Soal 1–25 Pengetahuan Umum, 26–50 Wawasan Kebangsaan, 51–75 Penalaran Numerik, 76–100 Bahasa Inggris. Nilai tiap materi tampil di hasil.",
+    "Polri tidak mempublikasikan jumlah soal dan waktu resmi per materi, dan rinciannya bisa berbeda antar-panitia daerah. Komposisi 4 × 25 soal dalam 90 menit di sini adalah simulasi latihan.",
+    "Pada seleksi Akpol 2026, bobot TPA dan bahasa Inggris masing-masing 30% dari nilai akhir. Bahasa Inggris jangan dianggap remeh."
+  ],
+  "soal": [
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Menurut Pasal 13 UU Nomor 2 Tahun 2002, berikut yang BUKAN tugas pokok Polri adalah ...",
+      "opsi": {
+        "A": "Memelihara keamanan dan ketertiban masyarakat",
+        "B": "Mempertahankan kedaulatan wilayah negara dari ancaman militer",
+        "C": "Menegakkan hukum",
+        "D": "Memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat",
+        "E": "Memberikan pelayanan kepada masyarakat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Tiga tugas pokok Polri: memelihara kamtibmas, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan. Pertahanan dari ancaman militer adalah tugas TNI."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Menurut UU Nomor 2 Tahun 2002, kedudukan Polri dalam ketatanegaraan adalah ...",
+      "opsi": {
+        "A": "Berada di bawah Kementerian Dalam Negeri",
+        "B": "Berada di bawah Panglima TNI",
+        "C": "Berada di bawah Kementerian Pertahanan",
+        "D": "Berada di bawah Mahkamah Agung",
+        "E": "Berada di bawah Presiden"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pasal 8 ayat (1): Polri berada di bawah Presiden. Kapolri bertanggung jawab kepada Presiden."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Lembaga yang bertugas membantu Presiden menetapkan arah kebijakan Polri dan memberi pertimbangan dalam pengangkatan serta pemberhentian Kapolri adalah ...",
+      "opsi": {
+        "A": "Komisi Nasional HAM",
+        "B": "Ombudsman Republik Indonesia",
+        "C": "Komisi Kepolisian Nasional (Kompolnas)",
+        "D": "Divisi Profesi dan Pengamanan Polri",
+        "E": "Dewan Pertimbangan Presiden"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kompolnas dibentuk berdasarkan Pasal 37–39 UU 2/2002. Propam adalah unit internal Polri yang mengawasi disiplin anggota."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Kapolri diangkat dan diberhentikan oleh ...",
+      "opsi": {
+        "A": "Presiden dengan persetujuan DPR",
+        "B": "Presiden tanpa persetujuan lembaga lain",
+        "C": "DPR atas usul Kompolnas",
+        "D": "MPR atas usul Presiden",
+        "E": "Menteri Koordinator Polhukam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 11 ayat (1) UU 2/2002: Kapolri diangkat dan diberhentikan oleh Presiden dengan persetujuan DPR."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Proklamasi \"Polisi sebagai Polisi Republik Indonesia\" pada 21 Agustus 1945 di Surabaya dibacakan oleh ...",
+      "opsi": {
+        "A": "Raden Said Soekanto",
+        "B": "Hoegeng Iman Santoso",
+        "C": "Bung Tomo",
+        "D": "Inspektur Polisi Tingkat I Moehammad Jasin",
+        "E": "Jenderal Sudirman"
+      },
+      "jawaban": "D",
+      "pembahasan": "Moehammad Jasin, komandan Polisi Istimewa Surabaya, memproklamasikan polisi sebagai Polisi Republik Indonesia. Polisi Istimewa kemudian menjadi cikal bakal Brimob."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Polri resmi dipisahkan dari ABRI (sekarang TNI) pada tanggal ...",
+      "opsi": {
+        "A": "1 Juli 1946",
+        "B": "1 April 1999",
+        "C": "5 Oktober 1945",
+        "D": "17 Agustus 2000",
+        "E": "1 Januari 2002"
+      },
+      "jawaban": "B",
+      "pembahasan": "Instruksi Presiden Nomor 2 Tahun 1999 memisahkan Polri dari ABRI mulai 1 April 1999. Pemisahan itu kemudian dikukuhkan dengan TAP MPR VI dan VII/2000."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Es batu mengapung di permukaan air karena ...",
+      "opsi": {
+        "A": "Massa es lebih kecil daripada massa air di gelas",
+        "B": "Es mengandung udara dari kulkas",
+        "C": "Suhu es lebih rendah sehingga lebih ringan",
+        "D": "Air menolak benda padat ke atas",
+        "E": "Massa jenis es lebih kecil daripada massa jenis air"
+      },
+      "jawaban": "E",
+      "pembahasan": "Saat membeku, molekul air membentuk kisi yang renggang sehingga volumenya bertambah dan massa jenisnya turun (±0,92 g/cm³ dibanding 1 g/cm³)."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Botol plastik tertutup yang tertinggal di dalam mobil saat terik terlihat menggembung. Penjelasan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Plastik menyerap air dari udara",
+        "B": "Massa udara di dalam botol bertambah",
+        "C": "Suhu udara di dalam botol naik sehingga tekanan gasnya meningkat",
+        "D": "Tekanan udara di luar botol meningkat",
+        "E": "Cahaya matahari menambah jumlah molekul gas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pada volume yang hampir tetap, tekanan gas sebanding dengan suhu mutlaknya (hukum Gay-Lussac). Jumlah molekulnya tidak berubah."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Dokter tidak memberikan antibiotik kepada pasien flu biasa karena ...",
+      "opsi": {
+        "A": "Flu disebabkan oleh virus, sedangkan antibiotik bekerja melawan bakteri",
+        "B": "Antibiotik hanya untuk orang dewasa",
+        "C": "Flu disebabkan oleh jamur",
+        "D": "Antibiotik membuat demam semakin tinggi",
+        "E": "Flu dapat sembuh hanya dengan vaksin"
+      },
+      "jawaban": "A",
+      "pembahasan": "Antibiotik membunuh atau menghambat bakteri. Memakainya untuk infeksi virus tidak bermanfaat dan memicu resistansi antibiotik."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Seorang petugas melihat kilat, lalu 3 detik kemudian mendengar gunturnya. Jika cepat rambat bunyi di udara 340 m/s, jarak sambaran petir dari petugas sekitar ...",
+      "opsi": {
+        "A": "3 km",
+        "B": "340 m",
+        "C": "113 m",
+        "D": "1 km",
+        "E": "10 km"
+      },
+      "jawaban": "D",
+      "pembahasan": "Cahaya tiba hampir seketika, sehingga selisih waktu adalah waktu tempuh bunyi: 340 × 3 = 1.020 m ≈ 1 km."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Indonesia sering mengalami gempa bumi karena terletak pada pertemuan lempeng ...",
+      "opsi": {
+        "A": "Afrika, Eurasia, dan Pasifik",
+        "B": "Indo-Australia, Eurasia, dan Pasifik",
+        "C": "Amerika Utara, Pasifik, dan Eurasia",
+        "D": "Antartika, Indo-Australia, dan Afrika",
+        "E": "Filipina, Amerika Selatan, dan Eurasia"
+      },
+      "jawaban": "B",
+      "pembahasan": "Indonesia berada di pertemuan tiga lempeng besar: Indo-Australia, Eurasia, dan Pasifik. Di wilayah timur juga terdapat Lempeng Laut Filipina."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Sebuah pesawat berangkat dari Jakarta pukul 06.00 WIB menuju Jayapura dengan lama penerbangan 5 jam. Pesawat tiba di Jayapura pukul ... waktu setempat.",
+      "opsi": {
+        "A": "11.00 WIT",
+        "B": "12.00 WIT",
+        "C": "09.00 WIT",
+        "D": "14.00 WIT",
+        "E": "13.00 WIT"
+      },
+      "jawaban": "E",
+      "pembahasan": "Tiba pukul 11.00 WIB. Jayapura memakai WIT yang 2 jam lebih cepat dari WIB, sehingga waktu setempat 13.00 WIT."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Ketika inflasi naik tinggi, langkah kebijakan moneter yang biasanya diambil Bank Indonesia adalah ...",
+      "opsi": {
+        "A": "Menurunkan suku bunga acuan agar kredit meningkat",
+        "B": "Mencetak lebih banyak uang",
+        "C": "Menaikkan suku bunga acuan untuk mengurangi jumlah uang beredar",
+        "D": "Menaikkan tarif pajak penghasilan",
+        "E": "Menambah belanja pemerintah"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kebijakan moneter kontraktif (suku bunga naik) membuat orang menabung dan mengurangi kredit, sehingga permintaan dan harga mereda. Pajak dan belanja pemerintah adalah kebijakan fiskal, bukan wewenang BI."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Lembaga yang mengatur dan mengawasi seluruh kegiatan di sektor jasa keuangan, seperti perbankan, pasar modal, dan asuransi, adalah ...",
+      "opsi": {
+        "A": "Otoritas Jasa Keuangan (OJK)",
+        "B": "Badan Pemeriksa Keuangan (BPK)",
+        "C": "Lembaga Penjamin Simpanan (LPS)",
+        "D": "Kementerian Keuangan",
+        "E": "PPATK"
+      },
+      "jawaban": "A",
+      "pembahasan": "OJK mengawasi sektor jasa keuangan. BPK memeriksa keuangan negara, LPS menjamin simpanan nasabah, dan PPATK menganalisis transaksi mencurigakan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Pertolongan pertama yang paling tepat untuk korban kecelakaan yang mengalami pendarahan hebat di lengan adalah ...",
+      "opsi": {
+        "A": "Membersihkan luka dengan alkohol terlebih dahulu",
+        "B": "Memberi korban minum sebanyak mungkin",
+        "C": "Menaburkan kopi pada luka",
+        "D": "Menekan luka secara langsung dengan kain bersih dan meninggikan lengan",
+        "E": "Menunggu ambulans tanpa menyentuh luka"
+      },
+      "jawaban": "D",
+      "pembahasan": "Tekanan langsung adalah cara utama menghentikan pendarahan, dan meninggikan anggota tubuh membantu mengurangi aliran darah ke luka."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Undang-undang yang mengatur informasi dan transaksi elektronik (UU ITE) pertama kali ditetapkan sebagai ...",
+      "opsi": {
+        "A": "UU Nomor 2 Tahun 2002",
+        "B": "UU Nomor 11 Tahun 2008",
+        "C": "UU Nomor 27 Tahun 2022",
+        "D": "UU Nomor 35 Tahun 2009",
+        "E": "UU Nomor 40 Tahun 1999"
+      },
+      "jawaban": "B",
+      "pembahasan": "UU ITE adalah UU 11/2008, yang diubah dengan UU 19/2016 dan UU 1/2024. UU 27/2022 mengatur pelindungan data pribadi, dan UU 40/1999 mengatur pers."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Kitab Undang-Undang Hukum Pidana nasional (UU Nomor 1 Tahun 2023) yang menggantikan KUHP peninggalan Belanda mulai berlaku pada tahun ...",
+      "opsi": {
+        "A": "2023",
+        "B": "2024",
+        "C": "2025",
+        "D": "2027",
+        "E": "2026"
+      },
+      "jawaban": "E",
+      "pembahasan": "UU 1/2023 berlaku tiga tahun setelah diundangkan, yaitu mulai 2 Januari 2026."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "mudah",
+      "teks": "Lembaga pemerintah nonkementerian yang bertugas mencegah dan memberantas penyalahgunaan dan peredaran gelap narkotika adalah ...",
+      "opsi": {
+        "A": "Badan Pengawas Obat dan Makanan (BPOM)",
+        "B": "Kementerian Kesehatan",
+        "C": "Badan Narkotika Nasional (BNN)",
+        "D": "Badan Intelijen Negara (BIN)",
+        "E": "Bareskrim Polri"
+      },
+      "jawaban": "C",
+      "pembahasan": "BNN dibentuk berdasarkan UU 35/2009. BPOM mengawasi obat dan makanan. Bareskrim adalah satuan kerja Polri, bukan lembaga nonkementerian."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Pernyataan berikut yang merupakan FAKTA, bukan opini, adalah ...",
+      "opsi": {
+        "A": "Jumlah kecelakaan lalu lintas di kota itu tahun ini tercatat 312 kasus.",
+        "B": "Kebijakan ganjil-genap adalah solusi terbaik untuk kemacetan.",
+        "C": "Pengendara sepeda motor di kota itu sangat ceroboh.",
+        "D": "Seharusnya polisi menambah pos jaga di setiap simpang.",
+        "E": "Jalan tol baru itu pasti mengurangi kecelakaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Fakta dapat dibuktikan dengan data. Pilihan lain memuat penilaian (\"terbaik\", \"ceroboh\"), saran (\"seharusnya\"), atau dugaan (\"pasti\") yang termasuk opini."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Markas besar Organisasi Polisi Kriminal Internasional (Interpol) berada di kota ...",
+      "opsi": {
+        "A": "Jenewa, Swiss",
+        "B": "Den Haag, Belanda",
+        "C": "New York, Amerika Serikat",
+        "D": "Lyon, Prancis",
+        "E": "Brussel, Belgia"
+      },
+      "jawaban": "D",
+      "pembahasan": "Sekretariat Jenderal Interpol berada di Lyon, Prancis. Den Haag adalah lokasi Europol dan Mahkamah Internasional."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Berikut ini yang BUKAN anggota tetap Dewan Keamanan PBB adalah ...",
+      "opsi": {
+        "A": "Amerika Serikat",
+        "B": "Jerman",
+        "C": "Rusia",
+        "D": "Tiongkok",
+        "E": "Prancis"
+      },
+      "jawaban": "B",
+      "pembahasan": "Lima anggota tetap DK PBB: Amerika Serikat, Inggris, Prancis, Rusia, dan Tiongkok."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Penyebab utama meningkatnya efek rumah kaca dalam satu abad terakhir adalah ...",
+      "opsi": {
+        "A": "Lubang ozon yang memasukkan lebih banyak sinar matahari",
+        "B": "Letusan gunung berapi",
+        "C": "Bertambahnya jumlah hutan",
+        "D": "Perubahan jarak Bumi ke Matahari",
+        "E": "Pembakaran bahan bakar fosil yang meningkatkan kadar karbon dioksida"
+      },
+      "jawaban": "E",
+      "pembahasan": "Batu bara, minyak, dan gas menghasilkan CO₂ yang menahan panas di atmosfer. Lubang ozon adalah masalah lain yang berkaitan dengan sinar ultraviolet."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "Setelah Kota A memasang 500 CCTV, angka pencurian turun 30% dalam setahun. Wali kota menyimpulkan bahwa CCTV adalah penyebab turunnya pencurian. Pernyataan yang paling MELEMAHKAN kesimpulan itu adalah ...",
+      "opsi": {
+        "A": "Sebagian besar CCTV dipasang di pusat kota",
+        "B": "Biaya pemasangan CCTV sangat mahal",
+        "C": "Pada periode yang sama, kota-kota tetangga tanpa CCTV juga mengalami penurunan pencurian sekitar 30%",
+        "D": "Warga merasa lebih aman setelah CCTV dipasang",
+        "E": "Polisi memakai rekaman CCTV untuk mengungkap beberapa kasus"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jika kota tanpa CCTV mengalami penurunan yang sama, berarti ada faktor lain yang menurunkan pencurian. Pilihan D dan E justru cenderung mendukung kesimpulan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sulit",
+      "teks": "\"Polsek X paling efektif karena jumlah laporan kejahatan di wilayahnya paling sedikit.\" Asumsi tersembunyi dalam pernyataan itu adalah ...",
+      "opsi": {
+        "A": "Jumlah laporan mencerminkan jumlah kejahatan yang sebenarnya terjadi",
+        "B": "Polsek X memiliki anggota paling banyak",
+        "C": "Semua wilayah memiliki jumlah penduduk yang sama",
+        "D": "Kejahatan di wilayah lain sudah ditangani",
+        "E": "Warga di wilayah X jarang keluar rumah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kesimpulan itu hanya benar jika sedikitnya laporan berarti sedikitnya kejahatan. Bisa saja warga enggan melapor. Itulah asumsi yang tidak dinyatakan."
+    },
+    {
+      "topik": "Pengetahuan Umum",
+      "tingkat": "sedang",
+      "teks": "Pembangkit listrik yang memanfaatkan panas dari dalam bumi dan banyak dikembangkan di Indonesia, misalnya di Kamojang, adalah PLTP. Huruf \"P\" terakhir pada PLTP adalah ...",
+      "opsi": {
+        "A": "Pasang surut",
+        "B": "Pembakaran",
+        "C": "Partikel",
+        "D": "Panas bumi",
+        "E": "Pompa"
+      },
+      "jawaban": "D",
+      "pembahasan": "PLTP = Pembangkit Listrik Tenaga Panas bumi. Kamojang (Jawa Barat) adalah PLTP pertama di Indonesia."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Seorang penyidik menangkap tersangka pencurian yang videonya sudah viral. Warga mendesak agar tersangka langsung \"diberi pelajaran\". Sikap penyidik yang paling sesuai dengan sila kedua Pancasila adalah ...",
+      "opsi": {
+        "A": "Membiarkan warga melampiaskan kemarahan agar suasana mereda",
+        "B": "Melindungi tersangka dari kekerasan dan memprosesnya sesuai hukum dengan menghormati haknya",
+        "C": "Menahan tersangka tanpa batas waktu agar warga puas",
+        "D": "Memperlihatkan tersangka kepada warga sebagai efek jera",
+        "E": "Menyerahkan tersangka kepada tokoh masyarakat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Sila kedua menjunjung kemanusiaan yang adil dan beradab. Setiap tersangka tetap manusia yang dilindungi hukum dan berhak atas proses yang adil."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Asas yang menyatakan bahwa setiap orang wajib dianggap tidak bersalah sebelum ada putusan pengadilan yang berkekuatan hukum tetap disebut asas ...",
+      "opsi": {
+        "A": "legalitas",
+        "B": "oportunitas",
+        "C": "persamaan di depan hukum",
+        "D": "retroaktif",
+        "E": "praduga tak bersalah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Asas praduga tak bersalah tercantum dalam UU Kekuasaan Kehakiman dan penjelasan KUHAP. Asas legalitas berarti tidak ada pidana tanpa aturan yang lebih dahulu ada."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Menurut Pasal 30 ayat (4) UUD NRI 1945, Polri sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat bertugas ...",
+      "opsi": {
+        "A": "Mempertahankan, melindungi, dan memelihara keutuhan negara",
+        "B": "Menjaga kedaulatan wilayah udara dan laut",
+        "C": "Melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum",
+        "D": "Membantu TNI dalam operasi militer perang",
+        "E": "Menyusun peraturan tentang keamanan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pasal 30 ayat (4) menyebut tugas Polri: melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum. Pilihan B adalah tugas TNI menurut Pasal 30 ayat (3)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Dalam penggunaan kekuatan, polisi wajib menyesuaikan tingkat kekuatan yang dipakai dengan tingkat ancaman yang dihadapi. Prinsip ini disebut prinsip ...",
+      "opsi": {
+        "A": "Proporsionalitas",
+        "B": "Legalitas",
+        "C": "Nesesitas",
+        "D": "Preventif",
+        "E": "Akuntabilitas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Perkap 1/2009 memuat prinsip legalitas (sesuai hukum), nesesitas (memang perlu), proporsionalitas (seimbang dengan ancaman), preventif, dan masuk akal. Yang menekankan keseimbangan adalah proporsionalitas."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Hak setiap orang atas rasa aman dan perlindungan dari ancaman ketakutan dijamin dalam UUD NRI 1945 ...",
+      "opsi": {
+        "A": "Pasal 28A",
+        "B": "Pasal 28E ayat (3)",
+        "C": "Pasal 29 ayat (2)",
+        "D": "Pasal 28G ayat (1)",
+        "E": "Pasal 31 ayat (1)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pasal 28G ayat (1) menjamin perlindungan diri pribadi dan rasa aman. Pasal 28A tentang hak hidup, 28E(3) kebebasan berserikat, 29(2) kebebasan beragama, 31(1) hak pendidikan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Asas pemilihan umum di Indonesia menurut Pasal 22E ayat (1) UUD NRI 1945 adalah ...",
+      "opsi": {
+        "A": "Langsung, umum, bebas, terbuka, jujur, dan adil",
+        "B": "Langsung, umum, bebas, rahasia, jujur, dan adil",
+        "C": "Langsung, merata, bebas, rahasia, jujur, dan adil",
+        "D": "Bertingkat, umum, bebas, rahasia, jujur, dan adil",
+        "E": "Langsung, umum, terbatas, rahasia, jujur, dan adil"
+      },
+      "jawaban": "B",
+      "pembahasan": "Asas pemilu: luber dan jurdil (langsung, umum, bebas, rahasia, jujur, adil)."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Menjelang pemilu, seorang anggota Polri aktif diminta kerabatnya untuk ikut mencoblos di TPS. Menurut UU Nomor 2 Tahun 2002, anggota Polri ...",
+      "opsi": {
+        "A": "Boleh memilih asalkan tidak memakai seragam",
+        "B": "Wajib memilih sebagai warga negara yang baik",
+        "C": "Boleh memilih jika mendapat izin atasan",
+        "D": "Hanya boleh memilih dalam pemilihan presiden",
+        "E": "Tidak menggunakan hak memilih dan dipilih"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pasal 28 ayat (2) UU 2/2002: anggota Polri tidak menggunakan hak memilih dan dipilih. Ketentuan ini menjaga netralitas Polri dalam politik."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Dua kampung bertetangga kerap bentrok karena sengketa batas lahan. Pendekatan pemolisian masyarakat (polmas) yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Menempatkan pasukan secara permanen di perbatasan kampung",
+        "B": "Menangkap semua warga yang terlibat bentrok",
+        "C": "Memfasilitasi dialog para tokoh kedua kampung bersama pemerintah desa untuk mencari penyelesaian, sambil tetap menindak pelaku kekerasan",
+        "D": "Menyerahkan penyelesaian sepenuhnya kepada pengadilan",
+        "E": "Melarang warga kedua kampung saling berkunjung"
+      },
+      "jawaban": "C",
+      "pembahasan": "Polmas menempatkan polisi sebagai mitra warga untuk memecahkan akar masalah. Penegakan hukum tetap berjalan terhadap pelaku kekerasan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Menurut UU Nomor 12 Tahun 2011 (dan perubahannya), urutan peraturan berikut dari yang lebih tinggi adalah ...",
+      "opsi": {
+        "A": "UU/Perppu – Peraturan Pemerintah – Peraturan Presiden – Perda Provinsi",
+        "B": "Peraturan Pemerintah – UU/Perppu – Peraturan Presiden – Perda Provinsi",
+        "C": "UU/Perppu – Peraturan Presiden – Peraturan Pemerintah – Perda Provinsi",
+        "D": "Peraturan Presiden – Peraturan Pemerintah – UU/Perppu – Perda Provinsi",
+        "E": "UU/Perppu – Perda Provinsi – Peraturan Pemerintah – Peraturan Presiden"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hierarki: UUD 1945, TAP MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Warga merasa dipersulit saat mengurus layanan administrasi di sebuah kantor kecamatan dan pengaduannya tidak ditanggapi. Lembaga negara yang berwenang mengawasi penyelenggaraan pelayanan publik adalah ...",
+      "opsi": {
+        "A": "Komisi Yudisial",
+        "B": "Komisi Pemberantasan Korupsi",
+        "C": "Badan Pemeriksa Keuangan",
+        "D": "Ombudsman Republik Indonesia",
+        "E": "Mahkamah Konstitusi"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ombudsman (UU 37/2008) mengawasi pelayanan publik dan menangani dugaan maladministrasi."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Teks Proklamasi Kemerdekaan Indonesia dibacakan di ...",
+      "opsi": {
+        "A": "Rumah Laksamana Maeda",
+        "B": "Jalan Pegangsaan Timur Nomor 56, Jakarta",
+        "C": "Rengasdengklok",
+        "D": "Lapangan Ikada",
+        "E": "Gedung Joang 45"
+      },
+      "jawaban": "B",
+      "pembahasan": "Proklamasi dibacakan di kediaman Soekarno, Jalan Pegangsaan Timur 56. Naskahnya disusun di rumah Laksamana Maeda."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Pada peristiwa Bandung Lautan Api (24 Maret 1946), para pejuang dan warga membakar sebagian kota Bandung sebelum meninggalkannya. Tujuan utama tindakan itu adalah ...",
+      "opsi": {
+        "A": "Untuk memusnahkan dokumen milik Jepang",
+        "B": "Sebagai tanda menyerah kepada Sekutu",
+        "C": "Untuk membangun kembali kota dengan tata ruang baru",
+        "D": "Agar warga pindah ke Jakarta",
+        "E": "Agar kota tidak dapat dimanfaatkan Sekutu dan NICA sebagai markas militer"
+      },
+      "jawaban": "E",
+      "pembahasan": "Setelah ultimatum Sekutu agar Bandung selatan dikosongkan, pejuang memakai taktik bumi hangus supaya kota itu tidak dapat dipakai musuh."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Terjadi perkelahian antara pemuda dari dua suku berbeda di sebuah pasar. Sikap polisi yang paling mencerminkan semangat Bhinneka Tunggal Ika adalah ...",
+      "opsi": {
+        "A": "Menindak pelaku dari suku pendatang saja",
+        "B": "Membiarkan karena khawatir memperbesar konflik suku",
+        "C": "Menindak tegas semua pelaku secara adil tanpa membedakan suku, lalu menggandeng tokoh kedua suku untuk meredakan ketegangan",
+        "D": "Memisahkan pasar untuk masing-masing suku",
+        "E": "Meminta suku yang kalah jumlah meninggalkan daerah itu"
+      },
+      "jawaban": "C",
+      "pembahasan": "Keadilan tanpa diskriminasi dan pelibatan tokoh masyarakat menjaga persatuan dalam keberagaman."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Pulau Sipadan dan Ligitan diputuskan Mahkamah Internasional pada 2002 menjadi milik Malaysia. Alasan utama putusan tersebut adalah ...",
+      "opsi": {
+        "A": "Malaysia (dan Inggris sebelumnya) dinilai lebih nyata melakukan pengelolaan dan pengawasan atas kedua pulau",
+        "B": "Kedua pulau lebih dekat ke daratan Malaysia",
+        "C": "Penduduk kedua pulau memilih bergabung dengan Malaysia",
+        "D": "Indonesia tidak mengajukan gugatan",
+        "E": "Kedua pulau termasuk wilayah ZEE Malaysia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mahkamah memakai prinsip effectivités, yaitu bukti penguasaan dan pengelolaan efektif seperti pemungutan pajak telur penyu dan pembangunan mercusuar. Pelajarannya: pulau-pulau terluar harus dikelola secara nyata."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Lagu Indonesia Raya pertama kali diperdengarkan secara instrumental oleh W.R. Supratman pada peristiwa ...",
+      "opsi": {
+        "A": "Proklamasi Kemerdekaan, 17 Agustus 1945",
+        "B": "Sidang BPUPKI, 1 Juni 1945",
+        "C": "Kongres Budi Utomo, 1908",
+        "D": "Kongres Pemuda II, 28 Oktober 1928",
+        "E": "Konferensi Meja Bundar, 1949"
+      },
+      "jawaban": "D",
+      "pembahasan": "W.R. Supratman memperdengarkan Indonesia Raya dengan biola pada penutupan Kongres Pemuda II, 28 Oktober 1928."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Ketetapan MPRS yang melarang penyebaran ajaran komunisme/marxisme-leninisme di Indonesia dan masih berlaku hingga kini adalah ...",
+      "opsi": {
+        "A": "TAP MPRS Nomor II/MPRS/1960",
+        "B": "TAP MPRS Nomor XXV/MPRS/1966",
+        "C": "TAP MPR Nomor II/MPR/1978",
+        "D": "TAP MPR Nomor VI/MPR/2000",
+        "E": "TAP MPRS Nomor IX/MPRS/1966"
+      },
+      "jawaban": "B",
+      "pembahasan": "TAP MPRS XXV/1966 membubarkan PKI dan melarang ajaran komunisme. TAP MPR II/1978 adalah P4, yang sudah dicabut, dan TAP MPR VI/2000 tentang pemisahan TNI-Polri."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "mudah",
+      "teks": "Seorang pelanggar lalu lintas menawarkan \"uang damai\" kepada polisi yang menghentikannya. Tindakan polisi yang tepat adalah ...",
+      "opsi": {
+        "A": "Menerima karena jumlahnya kecil",
+        "B": "Menerima lalu menyerahkannya ke kas kantor",
+        "C": "Membiarkan pelanggar pergi tanpa tindakan",
+        "D": "Meminta pelanggar membayar lebih besar",
+        "E": "Menolak dan memproses pelanggaran sesuai aturan, misalnya dengan tilang"
+      },
+      "jawaban": "E",
+      "pembahasan": "Menerima uang damai adalah suap. Penegakan hukum harus transparan dan sesuai prosedur."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Dalam rapat organisasi, musyawarah tidak menghasilkan mufakat setelah semua pendapat dibahas. Menurut nilai sila keempat, langkah berikutnya yang tepat adalah ...",
+      "opsi": {
+        "A": "Menunda keputusan tanpa batas waktu",
+        "B": "Menyerahkan keputusan kepada anggota paling senior",
+        "C": "Mengambil keputusan dengan suara terbanyak dan semua pihak menerimanya dengan tanggung jawab",
+        "D": "Membubarkan rapat",
+        "E": "Mengikuti pendapat pihak yang paling keras bersuara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pemungutan suara dapat dipakai bila mufakat tidak tercapai. Hasilnya diterima dengan iktikad baik oleh semua pihak."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Warga menangkap seorang pencuri lalu memukulinya beramai-ramai. Tindakan ini paling bertentangan dengan ketentuan UUD NRI 1945 bahwa ...",
+      "opsi": {
+        "A": "Negara Indonesia adalah negara hukum (Pasal 1 ayat 3)",
+        "B": "Kedaulatan berada di tangan rakyat (Pasal 1 ayat 2)",
+        "C": "Negara Indonesia adalah negara kesatuan (Pasal 1 ayat 1)",
+        "D": "Tiap warga berhak atas pekerjaan (Pasal 27 ayat 2)",
+        "E": "Negara menguasai cabang produksi penting (Pasal 33 ayat 2)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dalam negara hukum, sanksi hanya dijatuhkan melalui proses hukum. Main hakim sendiri melanggar hukum dan HAM."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Seorang anggota KPU kabupaten diduga menerima hadiah dari salah satu calon. Lembaga yang berwenang memeriksa dan memutus dugaan pelanggaran kode etik penyelenggara pemilu tersebut adalah ...",
+      "opsi": {
+        "A": "Mahkamah Konstitusi",
+        "B": "Bawaslu",
+        "C": "KPU RI",
+        "D": "Dewan Kehormatan Penyelenggara Pemilu (DKPP)",
+        "E": "Komisi Yudisial"
+      },
+      "jawaban": "D",
+      "pembahasan": "DKPP (UU 7/2017) menangani pelanggaran kode etik anggota KPU dan Bawaslu. Bawaslu mengawasi pelanggaran proses pemilu, MK memutus sengketa hasil, dan aspek pidananya tetap dapat diproses penegak hukum."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Akun media sosial menyebarkan unggahan yang menghina suku tertentu dan memicu ketegangan antarwarga. Tindakan yang paling tepat bagi warga yang melihatnya adalah ...",
+      "opsi": {
+        "A": "Membalas dengan hinaan terhadap suku pengunggah",
+        "B": "Tidak membagikannya dan melaporkannya ke platform serta kanal pengaduan kepolisian siber",
+        "C": "Membagikannya agar orang lain tahu",
+        "D": "Mencari alamat pengunggah lalu mendatanginya",
+        "E": "Mengabaikannya karena hanya di dunia maya"
+      },
+      "jawaban": "B",
+      "pembahasan": "Ujaran kebencian berbasis SARA dapat dipidana menurut UU ITE. Melapor melalui jalur resmi mencegah konflik meluas."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Sikap cinta tanah air secara berlebihan sampai merendahkan bangsa lain disebut ...",
+      "opsi": {
+        "A": "Patriotisme",
+        "B": "Kosmopolitanisme",
+        "C": "Primordialisme",
+        "D": "Etnosentrisme",
+        "E": "Chauvinisme"
+      },
+      "jawaban": "E",
+      "pembahasan": "Chauvinisme adalah nasionalisme sempit yang merendahkan bangsa lain. Primordialisme mengutamakan ikatan asal (suku, daerah), dan etnosentrisme menilai budaya lain dengan ukuran budaya sendiri."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Sikap yang paling tepat dalam menghadapi masuknya budaya asing melalui media digital adalah ...",
+      "opsi": {
+        "A": "Menolak semua budaya asing",
+        "B": "Menerima semua budaya asing agar dianggap modern",
+        "C": "Menyaring budaya asing, mengambil yang positif, dan tetap melestarikan budaya sendiri",
+        "D": "Menghindari media digital",
+        "E": "Meniru gaya hidup asing sepenuhnya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Sikap selektif menjaga identitas bangsa sambil tetap terbuka terhadap kemajuan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sulit",
+      "teks": "Menurut UU Nomor 26 Tahun 2000, pelanggaran HAM yang berat meliputi ...",
+      "opsi": {
+        "A": "Kejahatan genosida dan kejahatan terhadap kemanusiaan",
+        "B": "Kejahatan perang dan terorisme",
+        "C": "Korupsi dan pencucian uang",
+        "D": "Penganiayaan berat dan pembunuhan berencana",
+        "E": "Perdagangan orang dan narkotika"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasal 7 UU 26/2000 tentang Pengadilan HAM: pelanggaran HAM berat meliputi genosida dan kejahatan terhadap kemanusiaan."
+    },
+    {
+      "topik": "Wawasan Kebangsaan",
+      "tingkat": "sedang",
+      "teks": "Pidato Mohammad Hatta tahun 1948 yang menjadi dasar politik luar negeri bebas aktif berjudul ...",
+      "opsi": {
+        "A": "Indonesia Menggugat",
+        "B": "Lahirnya Pancasila",
+        "C": "Indonesia Merdeka",
+        "D": "Mendayung di Antara Dua Karang",
+        "E": "Di Bawah Bendera Revolusi"
+      },
+      "jawaban": "D",
+      "pembahasan": "\"Mendayung di Antara Dua Karang\" disampaikan Hatta di depan KNIP tahun 1948. Pidato ini menegaskan Indonesia tidak memihak blok Barat maupun Timur."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Angka satuan dari 7²⁰²⁶ adalah ...",
+      "opsi": {
+        "A": "7",
+        "B": "9",
+        "C": "3",
+        "D": "1",
+        "E": "49"
+      },
+      "jawaban": "B",
+      "pembahasan": "Angka satuan pangkat 7 berulang: 7, 9, 3, 1 (siklus 4). 2026 dibagi 4 bersisa 2, jadi angka satuannya sama dengan 7², yaitu 9."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Banyak bilangan bulat dari 1 sampai 100 yang habis dibagi 3 atau 5 adalah ...",
+      "opsi": {
+        "A": "53",
+        "B": "33",
+        "C": "40",
+        "D": "45",
+        "E": "47"
+      },
+      "jawaban": "E",
+      "pembahasan": "Habis dibagi 3: 33. Habis dibagi 5: 20. Habis dibagi 15 (terhitung dua kali): 6. Jadi 33 + 20 − 6 = 47."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Tiga lampu sirene berkedip setiap 4 detik, 6 detik, dan 10 detik. Jika ketiganya berkedip bersamaan, mereka akan berkedip bersamaan lagi setelah ... detik.",
+      "opsi": {
+        "A": "20",
+        "B": "24",
+        "C": "60",
+        "D": "120",
+        "E": "30"
+      },
+      "jawaban": "C",
+      "pembahasan": "KPK dari 4, 6, dan 10 adalah 60."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Hasil dari 1 + 2 + 3 + ... + 50 adalah ...",
+      "opsi": {
+        "A": "1.275",
+        "B": "1.250",
+        "C": "2.550",
+        "D": "1.225",
+        "E": "1.300"
+      },
+      "jawaban": "A",
+      "pembahasan": "Rumus n(n + 1)/2 = 50 × 51 : 2 = 1.275."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Jumlah semua bilangan ganjil dari 1 sampai 99 adalah ...",
+      "opsi": {
+        "A": "2.450",
+        "B": "5.000",
+        "C": "2.550",
+        "D": "2.500",
+        "E": "4.950"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ada 50 bilangan ganjil dari 1 sampai 99, dan jumlah n bilangan ganjil pertama = n². Jadi 50² = 2.500."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Banyak susunan berbeda yang dapat dibentuk dari huruf-huruf kata TARUNA adalah ...",
+      "opsi": {
+        "A": "720",
+        "B": "360",
+        "C": "120",
+        "D": "180",
+        "E": "240"
+      },
+      "jawaban": "B",
+      "pembahasan": "Ada 6 huruf dengan huruf A muncul 2 kali, sehingga 6! : 2! = 720 : 2 = 360."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Dari 8 anggota regu akan dipilih 3 orang untuk tugas patroli. Banyak cara memilih adalah ...",
+      "opsi": {
+        "A": "336",
+        "B": "24",
+        "C": "112",
+        "D": "28",
+        "E": "56"
+      },
+      "jawaban": "E",
+      "pembahasan": "Urutan tidak diperhatikan, jadi memakai kombinasi C(8,3) = 8 × 7 × 6 : 6 = 56."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Sepuluh orang saling berjabat tangan tepat satu kali dengan setiap orang lainnya. Banyak jabat tangan yang terjadi adalah ...",
+      "opsi": {
+        "A": "90",
+        "B": "100",
+        "C": "45",
+        "D": "50",
+        "E": "55"
+      },
+      "jawaban": "C",
+      "pembahasan": "C(10,2) = 10 × 9 : 2 = 45."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Dua dadu dilempar bersamaan. Peluang jumlah mata dadu sama dengan 7 adalah ...",
+      "opsi": {
+        "A": "1/6",
+        "B": "7/36",
+        "C": "1/12",
+        "D": "5/36",
+        "E": "1/9"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pasangan berjumlah 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), yaitu 6 dari 36 kemungkinan, sehingga peluangnya 1/6."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Sisa pembagian 2¹⁰ oleh 7 adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2",
+        "E": "0"
+      },
+      "jawaban": "D",
+      "pembahasan": "2³ = 8 bersisa 1 jika dibagi 7. 2¹⁰ = (2³)³ × 2, sehingga sisanya 1 × 2 = 2. Cek: 1.024 = 7 × 146 + 2."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Jika x + 1/x = 3, maka nilai x² + 1/x² adalah ...",
+      "opsi": {
+        "A": "9",
+        "B": "7",
+        "C": "11",
+        "D": "5",
+        "E": "8"
+      },
+      "jawaban": "B",
+      "pembahasan": "(x + 1/x)² = x² + 2 + 1/x². Jadi 9 = x² + 1/x² + 2, sehingga x² + 1/x² = 7."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Diketahui 2a + 3b = 12 dan a − b = 1. Nilai a × b adalah ...",
+      "opsi": {
+        "A": "5",
+        "B": "8",
+        "C": "4",
+        "D": "9",
+        "E": "6"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dari a = b + 1: 2(b + 1) + 3b = 12, sehingga 5b = 10, b = 2, dan a = 3. Jadi a × b = 6."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Jumlah kecelakaan lalu lintas turun dari 120 kasus menjadi 90 kasus. Persentase penurunannya adalah ...",
+      "opsi": {
+        "A": "30%",
+        "B": "33,3%",
+        "C": "25%",
+        "D": "20%",
+        "E": "75%"
+      },
+      "jawaban": "C",
+      "pembahasan": "Penurunan 30 dari 120 = 30/120 = 25%. Jebakannya membagi dengan 90 (33,3%)."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Harga BBM naik 20%. Agar pengeluaran untuk BBM tetap sama, konsumsi BBM harus dikurangi sebesar ...",
+      "opsi": {
+        "A": "16⅔%",
+        "B": "20%",
+        "C": "15%",
+        "D": "25%",
+        "E": "18%"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pengeluaran = harga × konsumsi. 1,2 × k = 1, sehingga k = 5/6. Konsumsi turun 1/6 = 16⅔%, bukan 20%."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Besar sudut terkecil antara jarum jam dan jarum menit pada pukul 03.30 adalah ...",
+      "opsi": {
+        "A": "90°",
+        "B": "60°",
+        "C": "105°",
+        "D": "75°",
+        "E": "80°"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jarum menit di 180°. Jarum jam bergerak 0,5° per menit: 90° + 15° = 105°. Selisihnya 180° − 105° = 75°."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "A dan B berlari searah dari titik start yang sama pada lintasan melingkar sepanjang 400 m. Kecepatan A 5 m/s dan B 3 m/s. A menyusul B untuk pertama kalinya setelah ... detik.",
+      "opsi": {
+        "A": "80",
+        "B": "200",
+        "C": "50",
+        "D": "100",
+        "E": "133"
+      },
+      "jawaban": "B",
+      "pembahasan": "A harus unggul satu putaran (400 m). Selisih kecepatan 2 m/s, sehingga waktunya 400 : 2 = 200 detik."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Suku ke-20 dari barisan aritmetika 5, 9, 13, ... adalah ...",
+      "opsi": {
+        "A": "85",
+        "B": "77",
+        "C": "80",
+        "D": "84",
+        "E": "81"
+      },
+      "jawaban": "E",
+      "pembahasan": "Un = a + (n − 1)b = 5 + 19 × 4 = 81."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Suku ke-3 sebuah barisan geometri adalah 12 dan suku ke-6 adalah 96. Jumlah lima suku pertama barisan itu adalah ...",
+      "opsi": {
+        "A": "96",
+        "B": "186",
+        "C": "93",
+        "D": "45",
+        "E": "189"
+      },
+      "jawaban": "C",
+      "pembahasan": "r³ = 96 : 12 = 8, jadi r = 2 dan a = 12 : 4 = 3. S₅ = 3(2⁵ − 1) = 3 × 31 = 93."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Keliling sebuah lingkaran 44 cm. Dengan π = 22/7, luas lingkaran itu adalah ... cm².",
+      "opsi": {
+        "A": "154",
+        "B": "616",
+        "C": "144",
+        "D": "77",
+        "E": "308"
+      },
+      "jawaban": "A",
+      "pembahasan": "2πr = 44, sehingga r = 7 cm. Luas = 22/7 × 49 = 154 cm²."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "mudah",
+      "teks": "Sebuah tangga sepanjang 5 m disandarkan ke dinding. Kaki tangga berjarak 3 m dari dinding. Tinggi ujung atas tangga dari lantai adalah ...",
+      "opsi": {
+        "A": "2 m",
+        "B": "3,5 m",
+        "C": "4,5 m",
+        "D": "4 m",
+        "E": "8 m"
+      },
+      "jawaban": "D",
+      "pembahasan": "Teorema Pythagoras: √(5² − 3²) = √16 = 4 m."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Rata-rata lima bilangan adalah 20. Jika satu bilangan dihapus, rata-rata empat bilangan sisanya menjadi 18. Bilangan yang dihapus adalah ...",
+      "opsi": {
+        "A": "2",
+        "B": "28",
+        "C": "20",
+        "D": "24",
+        "E": "38"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jumlah awal 5 × 20 = 100. Jumlah sisa 4 × 18 = 72. Bilangan yang dihapus 100 − 72 = 28."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Sebuah perahu menempuh 36 km searah arus dalam 3 jam, dan 36 km melawan arus dalam 4 jam. Kecepatan arus sungai adalah ... km/jam.",
+      "opsi": {
+        "A": "3",
+        "B": "10,5",
+        "C": "2",
+        "D": "1",
+        "E": "1,5"
+      },
+      "jawaban": "E",
+      "pembahasan": "Searah arus: v + a = 12. Melawan arus: v − a = 9. Jadi 2a = 3 dan a = 1,5 km/jam."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sedang",
+      "teks": "Banyak bilangan prima antara 1 dan 30 adalah ...",
+      "opsi": {
+        "A": "9",
+        "B": "11",
+        "C": "10",
+        "D": "8",
+        "E": "12"
+      },
+      "jawaban": "C",
+      "pembahasan": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29: ada 10 bilangan. Ingat, 1 bukan bilangan prima."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Jika 3 ekor ayam menghasilkan 3 butir telur dalam 3 hari, maka 6 ekor ayam dalam 6 hari menghasilkan ... butir telur.",
+      "opsi": {
+        "A": "12",
+        "B": "6",
+        "C": "18",
+        "D": "36",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "Satu ayam menghasilkan 1 butir per 3 hari, atau 1/3 butir per hari. 6 ayam × 6 hari × 1/3 = 12 butir."
+    },
+    {
+      "topik": "Penalaran Numerik",
+      "tingkat": "sulit",
+      "teks": "Banyak bilangan bulat x yang memenuhi |2x − 3| < 5 adalah ...",
+      "opsi": {
+        "A": "5",
+        "B": "3",
+        "C": "6",
+        "D": "4",
+        "E": "7"
+      },
+      "jawaban": "D",
+      "pembahasan": "−5 < 2x − 3 < 5, sehingga −2 < 2x < 8 dan −1 < x < 4. Bilangan bulatnya 0, 1, 2, 3, yaitu 4 bilangan."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Not only ___ the report on time, but he also presented it to the commander.",
+      "opsi": {
+        "A": "he finished",
+        "B": "did he finish",
+        "C": "he did finish",
+        "D": "finished he",
+        "E": "has he finish"
+      },
+      "jawaban": "B",
+      "pembahasan": "When \"not only\" begins a sentence, the subject and auxiliary are inverted: \"Not only did he finish ...\""
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Hardly had the patrol car arrived ___ the alarm stopped.",
+      "opsi": {
+        "A": "than",
+        "B": "then",
+        "C": "that",
+        "D": "as soon",
+        "E": "when"
+      },
+      "jawaban": "E",
+      "pembahasan": "The fixed pattern is \"Hardly/Scarcely ... when\". \"No sooner ... than\" uses \"than\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "The committee recommended that every applicant ___ the form before Friday.",
+      "opsi": {
+        "A": "submits",
+        "B": "submitted",
+        "C": "submit",
+        "D": "will submit",
+        "E": "submitting"
+      },
+      "jawaban": "C",
+      "pembahasan": "After verbs like recommend, suggest, and insist + that, English uses the subjunctive base form: \"that every applicant submit\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "I'd rather you ___ the details of the case to anyone.",
+      "opsi": {
+        "A": "didn't mention",
+        "B": "don't mention",
+        "C": "not mention",
+        "D": "haven't mentioned",
+        "E": "won't mention"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Would rather + another subject\" is followed by the past form for present or future meaning: \"I'd rather you didn't mention ...\""
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The evidence, along with the witnesses' statements, ___ reviewed yesterday.",
+      "opsi": {
+        "A": "were",
+        "B": "have been",
+        "C": "are",
+        "D": "was",
+        "E": "being"
+      },
+      "jawaban": "D",
+      "pembahasan": "The subject is \"the evidence\" (singular). Phrases with \"along with\" do not change the verb."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Had the witness spoken earlier, the suspect ___.",
+      "opsi": {
+        "A": "would be caught",
+        "B": "would have been caught",
+        "C": "will have been caught",
+        "D": "had been caught",
+        "E": "was caught"
+      },
+      "jawaban": "B",
+      "pembahasan": "This is an inverted third conditional (If the witness had spoken ...). The result clause uses \"would have + past participle\", here in the passive form."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Neither the officers nor the sergeant ___ aware of the change in schedule.",
+      "opsi": {
+        "A": "were",
+        "B": "are",
+        "C": "have been",
+        "D": "be",
+        "E": "was"
+      },
+      "jawaban": "E",
+      "pembahasan": "With \"neither ... nor\", the verb agrees with the nearer subject: \"the sergeant\" (singular) → was."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The officer remained ___ even when the crowd started shouting at him.",
+      "opsi": {
+        "A": "composing",
+        "B": "compose",
+        "C": "composed",
+        "D": "composure",
+        "E": "composedly"
+      },
+      "jawaban": "C",
+      "pembahasan": "After \"remain\" (a linking verb), we use an adjective: composed (calm)."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"meticulous\" is closest in meaning to ...",
+      "opsi": {
+        "A": "very careful",
+        "B": "careless",
+        "C": "quick",
+        "D": "generous",
+        "E": "nervous"
+      },
+      "jawaban": "A",
+      "pembahasan": "Meticulous = showing great attention to detail; very careful."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The opposite of \"reluctant\" is ...",
+      "opsi": {
+        "A": "hesitant",
+        "B": "unwilling",
+        "C": "doubtful",
+        "D": "willing",
+        "E": "slow"
+      },
+      "jawaban": "D",
+      "pembahasan": "Reluctant = unwilling. Its opposite is willing. \"Hesitant\" and \"unwilling\" are synonyms."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "It is high time the government ___ stricter rules on online fraud.",
+      "opsi": {
+        "A": "introduces",
+        "B": "introduced",
+        "C": "introduce",
+        "D": "will introduce",
+        "E": "has introduced"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"It is (high) time + subject\" is followed by the past simple to express that something should already happen."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "Choose the grammatically correct sentence.",
+      "opsi": {
+        "A": "Each of the candidates have prepared well.",
+        "B": "Each of the candidate has prepared well.",
+        "C": "Each candidates has prepared well.",
+        "D": "Each of candidates have prepared well.",
+        "E": "Each of the candidates has prepared well."
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Each of the + plural noun\" takes a singular verb: \"Each of the candidates has ...\""
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The investigator suggested ___ the meeting until all the evidence was collected.",
+      "opsi": {
+        "A": "to postpone",
+        "B": "postpone",
+        "C": "postponing",
+        "D": "postponed",
+        "E": "postpones"
+      },
+      "jawaban": "C",
+      "pembahasan": "\"Suggest\" is followed by a gerund (-ing) or a that-clause, not by \"to + verb\"."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "By the time the flood reached the village, the new bridge ___.",
+      "opsi": {
+        "A": "had been completed",
+        "B": "has been completed",
+        "C": "was completing",
+        "D": "completed",
+        "E": "is completed"
+      },
+      "jawaban": "A",
+      "pembahasan": "Past perfect passive for an action finished before another past event."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "The more you practice, ___ you become.",
+      "opsi": {
+        "A": "more confident",
+        "B": "the most confident",
+        "C": "the confident",
+        "D": "the more confident",
+        "E": "most confident"
+      },
+      "jawaban": "D",
+      "pembahasan": "The double comparative pattern is \"The more ..., the more ...\""
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "What is the main idea of the text?",
+      "opsi": {
+        "A": "Banks in Indonesia have weak computer systems.",
+        "B": "Online fraud relies largely on deceiving people, so the police combine investigation with continuous public education.",
+        "C": "Artificial intelligence is the main cause of crime in Indonesia.",
+        "D": "Police officers should stop visiting schools and villages.",
+        "E": "Online fraud is decreasing because of better technology."
+      },
+      "jawaban": "B",
+      "pembahasan": "The text explains why fraud succeeds (people are tricked) and how the police respond (investigation + education), ending with the need for continuous awareness.",
+      "stimulus": "Read the text for questions 91–95.\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals no longer need to break into houses; instead, they send fake messages that appear to come from banks, delivery companies, or even government offices. These messages often create a sense of urgency, such as warning that an account will be blocked within an hour. Victims who panic are more likely to click a link or share a one-time password (OTP) without thinking.\n\nPolice cyber units say that technology alone cannot stop these crimes. Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily. For this reason, the police now combine investigation with public education. Officers visit schools and villages to explain a simple rule: no legitimate institution will ever ask for your OTP.\n\nHowever, education campaigns face a challenge. Fraud techniques change quickly, and the messages are becoming more convincing, sometimes even using artificial intelligence to imitate a family member's voice. Experts therefore argue that awareness must be continuous rather than a one-time lesson."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Why do fraudsters create \"a sense of urgency\" in their messages?",
+      "opsi": {
+        "A": "To give victims enough time to contact the bank",
+        "B": "To show that the message comes from the government",
+        "C": "To help the police trace the message",
+        "D": "To warn victims about real problems with their accounts",
+        "E": "To make victims act quickly without thinking carefully"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraph 1: \"Victims who panic are more likely to click a link or share an OTP without thinking.\"",
+      "stimulus": "Read the text for questions 91–95.\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals no longer need to break into houses; instead, they send fake messages that appear to come from banks, delivery companies, or even government offices. These messages often create a sense of urgency, such as warning that an account will be blocked within an hour. Victims who panic are more likely to click a link or share a one-time password (OTP) without thinking.\n\nPolice cyber units say that technology alone cannot stop these crimes. Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily. For this reason, the police now combine investigation with public education. Officers visit schools and villages to explain a simple rule: no legitimate institution will ever ask for your OTP.\n\nHowever, education campaigns face a challenge. Fraud techniques change quickly, and the messages are becoming more convincing, sometimes even using artificial intelligence to imitate a family member's voice. Experts therefore argue that awareness must be continuous rather than a one-time lesson."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "According to the police cyber units, many fraud cases succeed mainly because ...",
+      "opsi": {
+        "A": "banking systems are easy to hack",
+        "B": "the police do not have enough officers",
+        "C": "people voluntarily give criminals access to their accounts",
+        "D": "fraud messages are always sent at night",
+        "E": "victims do not own smartphones"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 2: \"Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily.\"",
+      "stimulus": "Read the text for questions 91–95.\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals no longer need to break into houses; instead, they send fake messages that appear to come from banks, delivery companies, or even government offices. These messages often create a sense of urgency, such as warning that an account will be blocked within an hour. Victims who panic are more likely to click a link or share a one-time password (OTP) without thinking.\n\nPolice cyber units say that technology alone cannot stop these crimes. Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily. For this reason, the police now combine investigation with public education. Officers visit schools and villages to explain a simple rule: no legitimate institution will ever ask for your OTP.\n\nHowever, education campaigns face a challenge. Fraud techniques change quickly, and the messages are becoming more convincing, sometimes even using artificial intelligence to imitate a family member's voice. Experts therefore argue that awareness must be continuous rather than a one-time lesson."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"legitimate\" in paragraph 2 is closest in meaning to ...",
+      "opsi": {
+        "A": "official and genuine",
+        "B": "large and famous",
+        "C": "fast and efficient",
+        "D": "foreign",
+        "E": "dangerous"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"No legitimate institution\" means no real, official institution.",
+      "stimulus": "Read the text for questions 91–95.\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals no longer need to break into houses; instead, they send fake messages that appear to come from banks, delivery companies, or even government offices. These messages often create a sense of urgency, such as warning that an account will be blocked within an hour. Victims who panic are more likely to click a link or share a one-time password (OTP) without thinking.\n\nPolice cyber units say that technology alone cannot stop these crimes. Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily. For this reason, the police now combine investigation with public education. Officers visit schools and villages to explain a simple rule: no legitimate institution will ever ask for your OTP.\n\nHowever, education campaigns face a challenge. Fraud techniques change quickly, and the messages are becoming more convincing, sometimes even using artificial intelligence to imitate a family member's voice. Experts therefore argue that awareness must be continuous rather than a one-time lesson."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "What can be inferred from the last paragraph?",
+      "opsi": {
+        "A": "Artificial intelligence has made online fraud impossible to stop.",
+        "B": "Education campaigns should be replaced by stricter laws.",
+        "C": "Family members are usually involved in fraud.",
+        "D": "A single awareness lesson is unlikely to protect people for a long time.",
+        "E": "Fraud techniques have not changed in recent years."
+      },
+      "jawaban": "D",
+      "pembahasan": "Because techniques change quickly, experts argue awareness must be continuous, implying one lesson is not enough.",
+      "stimulus": "Read the text for questions 91–95.\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals no longer need to break into houses; instead, they send fake messages that appear to come from banks, delivery companies, or even government offices. These messages often create a sense of urgency, such as warning that an account will be blocked within an hour. Victims who panic are more likely to click a link or share a one-time password (OTP) without thinking.\n\nPolice cyber units say that technology alone cannot stop these crimes. Many cases succeed not because the systems are weak, but because people are tricked into handing over access voluntarily. For this reason, the police now combine investigation with public education. Officers visit schools and villages to explain a simple rule: no legitimate institution will ever ask for your OTP.\n\nHowever, education campaigns face a challenge. Fraud techniques change quickly, and the messages are becoming more convincing, sometimes even using artificial intelligence to imitate a family member's voice. Experts therefore argue that awareness must be continuous rather than a one-time lesson."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "According to the text, traditional policing was mainly measured by ...",
+      "opsi": {
+        "A": "the level of trust from residents",
+        "B": "response time and the number of arrests",
+        "C": "the number of community meetings",
+        "D": "how many problems residents solved",
+        "E": "the number of reported thefts"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraph 1, first sentence.",
+      "stimulus": "Read the text for questions 96–100.\n\nFor decades, policing was measured mainly by how quickly officers responded to calls and how many arrests they made. Community policing challenges this view. It argues that the police are most effective when they work with residents to identify and solve local problems before crimes occur.\n\nSupporters point to cases where regular contact between officers and residents built trust. When people trust the police, they share information more willingly, which helps prevent crime. In one district, the number of reported thefts actually rose after a community program began. At first this looked like failure, but researchers found that residents were simply more willing to report crimes they had previously ignored.\n\nCritics, on the other hand, note that community policing is difficult to evaluate. Its benefits, such as trust and cooperation, are not easily counted, and results may take years to appear. Some also worry that officers spending time at community meetings will have less time for patrols. Nevertheless, most experts agree that the approach works best when it complements, rather than replaces, traditional law enforcement."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Why did the number of reported thefts rise in one district after the program began?",
+      "opsi": {
+        "A": "The program caused more thefts to happen.",
+        "B": "Officers stopped patrolling the district.",
+        "C": "Researchers made mistakes in counting.",
+        "D": "Criminals moved into the district.",
+        "E": "Residents became more willing to report crimes they had previously ignored."
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraph 2: researchers found the rise reflected more reporting, not more crime.",
+      "stimulus": "Read the text for questions 96–100.\n\nFor decades, policing was measured mainly by how quickly officers responded to calls and how many arrests they made. Community policing challenges this view. It argues that the police are most effective when they work with residents to identify and solve local problems before crimes occur.\n\nSupporters point to cases where regular contact between officers and residents built trust. When people trust the police, they share information more willingly, which helps prevent crime. In one district, the number of reported thefts actually rose after a community program began. At first this looked like failure, but researchers found that residents were simply more willing to report crimes they had previously ignored.\n\nCritics, on the other hand, note that community policing is difficult to evaluate. Its benefits, such as trust and cooperation, are not easily counted, and results may take years to appear. Some also worry that officers spending time at community meetings will have less time for patrols. Nevertheless, most experts agree that the approach works best when it complements, rather than replaces, traditional law enforcement."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "Which of the following is a criticism of community policing mentioned in the text?",
+      "opsi": {
+        "A": "It makes residents distrust the police.",
+        "B": "It increases the number of arrests too much.",
+        "C": "Its benefits are hard to measure and may take years to appear.",
+        "D": "It is more expensive than buying new equipment.",
+        "E": "It has been banned in many countries."
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 3: benefits \"are not easily counted, and results may take years to appear.\"",
+      "stimulus": "Read the text for questions 96–100.\n\nFor decades, policing was measured mainly by how quickly officers responded to calls and how many arrests they made. Community policing challenges this view. It argues that the police are most effective when they work with residents to identify and solve local problems before crimes occur.\n\nSupporters point to cases where regular contact between officers and residents built trust. When people trust the police, they share information more willingly, which helps prevent crime. In one district, the number of reported thefts actually rose after a community program began. At first this looked like failure, but researchers found that residents were simply more willing to report crimes they had previously ignored.\n\nCritics, on the other hand, note that community policing is difficult to evaluate. Its benefits, such as trust and cooperation, are not easily counted, and results may take years to appear. Some also worry that officers spending time at community meetings will have less time for patrols. Nevertheless, most experts agree that the approach works best when it complements, rather than replaces, traditional law enforcement."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"complements\" in the last paragraph is closest in meaning to ...",
+      "opsi": {
+        "A": "adds to and supports",
+        "B": "praises",
+        "C": "replaces",
+        "D": "competes with",
+        "E": "reduces"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Complements, rather than replaces\" means it works together with traditional enforcement.",
+      "stimulus": "Read the text for questions 96–100.\n\nFor decades, policing was measured mainly by how quickly officers responded to calls and how many arrests they made. Community policing challenges this view. It argues that the police are most effective when they work with residents to identify and solve local problems before crimes occur.\n\nSupporters point to cases where regular contact between officers and residents built trust. When people trust the police, they share information more willingly, which helps prevent crime. In one district, the number of reported thefts actually rose after a community program began. At first this looked like failure, but researchers found that residents were simply more willing to report crimes they had previously ignored.\n\nCritics, on the other hand, note that community policing is difficult to evaluate. Its benefits, such as trust and cooperation, are not easily counted, and results may take years to appear. Some also worry that officers spending time at community meetings will have less time for patrols. Nevertheless, most experts agree that the approach works best when it complements, rather than replaces, traditional law enforcement."
+    },
+    {
+      "topik": "Bahasa Inggris",
+      "tingkat": "sulit",
+      "teks": "What is the writer's overall position on community policing?",
+      "opsi": {
+        "A": "It is a complete failure and should be stopped.",
+        "B": "It should fully replace traditional policing.",
+        "C": "It is useful only in rural areas.",
+        "D": "It is valuable but should be combined with traditional law enforcement.",
+        "E": "Its effects can be measured easily by arrest numbers."
+      },
+      "jawaban": "D",
+      "pembahasan": "The final sentence summarizes the balanced view: it works best when it complements traditional enforcement.",
+      "stimulus": "Read the text for questions 96–100.\n\nFor decades, policing was measured mainly by how quickly officers responded to calls and how many arrests they made. Community policing challenges this view. It argues that the police are most effective when they work with residents to identify and solve local problems before crimes occur.\n\nSupporters point to cases where regular contact between officers and residents built trust. When people trust the police, they share information more willingly, which helps prevent crime. In one district, the number of reported thefts actually rose after a community program began. At first this looked like failure, but researchers found that residents were simply more willing to report crimes they had previously ignored.\n\nCritics, on the other hand, note that community policing is difficult to evaluate. Its benefits, such as trust and cooperation, are not easily counted, and results may take years to appear. Some also worry that officers spending time at community meetings will have less time for patrols. Nevertheless, most experts agree that the approach works best when it complements, rather than replaces, traditional law enforcement."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
