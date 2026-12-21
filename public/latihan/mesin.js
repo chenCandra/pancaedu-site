@@ -1079,7 +1079,9 @@
         'psikotes-ist-lengkap-02', 'psikotes-gambar-02', 'psikotes-sikap-kerja-02',
         'tka-matematika-01', 'tka-bahasa-indonesia-01', 'tka-bahasa-inggris-01',
         'tka-matematika-02', 'tka-bahasa-indonesia-02', 'tka-bahasa-inggris-02',
-        'tka-fisika-01', 'tka-fisika-02'
+        'tka-fisika-01', 'tka-fisika-02',
+        'psikotes-ist-lengkap-03', 'psikotes-gambar-03', 'psikotes-sikap-kerja-03',
+        'tka-matematika-03', 'tka-bahasa-indonesia-03', 'tka-bahasa-inggris-03', 'tka-fisika-03'
       ];
       function posisi(daftarUrut, nilai) {
         var i = daftarUrut.indexOf(nilai);
