@@ -1,0 +1,2459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi UTBK-SNBT — Paket 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "utbk-snbt-03",
+  "label": "Paket 3 · Lengkap 9 subtes",
+  "judul": "Simulasi UTBK-SNBT — Paket 3",
+  "kategori": "Simulasi UTBK-SNBT",
+  "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+  "ikon": "🎓",
+  "warna": "ungu",
+  "waktuMenit": 195,
+  "untuk": "Calon mahasiswa PTN (jalur cadangan)",
+  "sorotan": [
+    "160 soal · 195 menit",
+    "9 subtes berwaktu",
+    "TPS + Literasi"
+  ],
+  "jumlahSoal": 160
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Simulasi UTBK-SNBT, soal disusun sendiri.
+    window.DATA_LATIHAN = {
+  "id": "utbk-snbt-03",
+  "judul": "Simulasi UTBK-SNBT — Paket 3",
+  "kategori": "Simulasi UTBK-SNBT",
+  "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+  "waktuMenit": 195,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda",
+  "bagian": [
+    {
+      "nama": "PU · Penalaran Induktif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Temukan pola atau aturan dari deret, pasangan, atau susunan bilangan dan huruf."
+    },
+    {
+      "nama": "PU · Penalaran Deduktif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Tarik simpulan yang pasti benar dari pernyataan yang diberikan."
+    },
+    {
+      "nama": "PU · Penalaran Kuantitatif",
+      "jumlah": 10,
+      "menit": 10,
+      "petunjuk": "Bandingkan kuantitas P dan Q, selesaikan soal hitungan singkat, dan nilai kecukupan data. Pada soal P–Q dan kecukupan data, urutan pilihan jawaban tetap."
+    },
+    {
+      "nama": "PPU · Pengetahuan dan Pemahaman Umum",
+      "jumlah": 20,
+      "menit": 15,
+      "petunjuk": "Makna kata, imbuhan, rujukan, dan hubungan antarkalimat dalam teks."
+    },
+    {
+      "nama": "PBM · Pemahaman Bacaan dan Menulis",
+      "jumlah": 20,
+      "menit": 25,
+      "petunjuk": "Ejaan, kalimat efektif, kata baku, konjungsi, dan kepaduan paragraf."
+    },
+    {
+      "nama": "PK · Pengetahuan Kuantitatif",
+      "jumlah": 20,
+      "menit": 20,
+      "petunjuk": "Aljabar, geometri, statistika, peluang, dan konsep matematika dasar."
+    },
+    {
+      "nama": "Literasi dalam Bahasa Indonesia",
+      "jumlah": 30,
+      "menit": 42.5,
+      "petunjuk": "Enam teks, masing-masing 5 soal: gagasan utama, informasi, simpulan, sikap penulis, dan data."
+    },
+    {
+      "nama": "Literasi dalam Bahasa Inggris",
+      "jumlah": 20,
+      "menit": 20,
+      "petunjuk": "Four passages with five questions each: main idea, details, vocabulary, inference."
+    },
+    {
+      "nama": "Penalaran Matematika",
+      "jumlah": 20,
+      "menit": 42.5,
+      "petunjuk": "Empat konteks sehari-hari, masing-masing 5 soal. Boleh mencorat-coret di kertas; tanpa kalkulator."
+    }
+  ],
+  "keteranganMulai": [
+    "Susunan, jumlah soal, dan waktu setiap subtes mengikuti UTBK-SNBT 2026 dari SNPMB: TPS 6 subtes (90 soal, 90 menit) dan Tes Literasi 3 subtes (70 soal, 105 menit).",
+    "Soal disusun sendiri untuk latihan, mengikuti jenis soal yang diujikan. UTBK asli juga memakai bentuk pilihan ganda kompleks dan isian singkat; di sini semua soal pilihan ganda.",
+    "Setiap subtes punya waktu sendiri dan tidak bisa dibuka kembali setelah lewat, seperti di ruang ujian. Siapkan ±3 jam 15 menit tanpa gangguan.",
+    "UTBK tidak memakai nilai minus. Isi semua soal; tebakan lebih baik daripada kosong."
+  ],
+  "soal": [
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "2, 6, 12, 20, 30, ...",
+      "opsi": {
+        "A": "40",
+        "B": "42",
+        "C": "36",
+        "D": "44",
+        "E": "48"
+      },
+      "jawaban": "B",
+      "pembahasan": "Selisihnya 4, 6, 8, 10, berikutnya 12: 30 + 12 = 42."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "3, 5, 9, 17, 33, ...",
+      "opsi": {
+        "A": "64",
+        "B": "49",
+        "C": "66",
+        "D": "57",
+        "E": "65"
+      },
+      "jawaban": "E",
+      "pembahasan": "Selisihnya 2, 4, 8, 16 (dikali 2), berikutnya 32: 33 + 32 = 65."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "A, C, F, J, O, ...",
+      "opsi": {
+        "A": "T",
+        "B": "V",
+        "C": "U",
+        "D": "S",
+        "E": "W"
+      },
+      "jawaban": "C",
+      "pembahasan": "Loncatan huruf +2, +3, +4, +5, berikutnya +6: O (15) + 6 = U (21)."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "1, 4, 2, 8, 3, 12, 4, ...",
+      "opsi": {
+        "A": "16",
+        "B": "5",
+        "C": "14",
+        "D": "20",
+        "E": "15"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dua deret berselang-seling: 1, 2, 3, 4 dan 4, 8, 12, 16. Suku berikutnya milik deret kedua: 16."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "mudah",
+      "teks": "1, 3, 4, 7, 11, 18, ...",
+      "opsi": {
+        "A": "25",
+        "B": "28",
+        "C": "31",
+        "D": "29",
+        "E": "36"
+      },
+      "jawaban": "D",
+      "pembahasan": "Setiap suku = jumlah dua suku sebelumnya: 11 + 18 = 29."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "100, 95, 85, 70, 50, ...",
+      "opsi": {
+        "A": "30",
+        "B": "25",
+        "C": "20",
+        "D": "35",
+        "E": "15"
+      },
+      "jawaban": "B",
+      "pembahasan": "Selisihnya −5, −10, −15, −20, berikutnya −25: 50 − 25 = 25."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "Pasangan bilangan: 3 → 10, 5 → 26, 7 → 50, 9 → ...",
+      "opsi": {
+        "A": "81",
+        "B": "72",
+        "C": "80",
+        "D": "90",
+        "E": "82"
+      },
+      "jawaban": "E",
+      "pembahasan": "Aturannya x² + 1: 9² + 1 = 82."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sulit",
+      "teks": "2, 3, 6, 18, 108, ...",
+      "opsi": {
+        "A": "648",
+        "B": "216",
+        "C": "1944",
+        "D": "1296",
+        "E": "2160"
+      },
+      "jawaban": "C",
+      "pembahasan": "Setiap suku = hasil kali dua suku sebelumnya: 18 × 108 = 1.944."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sulit",
+      "teks": "B2, D4, G7, K11, ...",
+      "opsi": {
+        "A": "P16",
+        "B": "O15",
+        "C": "Q17",
+        "D": "P15",
+        "E": "O16"
+      },
+      "jawaban": "A",
+      "pembahasan": "Huruf dan angka sama-sama naik +2, +3, +4, lalu +5: K (11) + 5 = P (16), jadi P16."
+    },
+    {
+      "topik": "PU: Penalaran Induktif",
+      "tingkat": "sedang",
+      "teks": "2, 4, 12, 48, 240, ...",
+      "opsi": {
+        "A": "1200",
+        "B": "960",
+        "C": "1680",
+        "D": "1440",
+        "E": "480"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dikali 2, 3, 4, 5, berikutnya dikali 6: 240 × 6 = 1.440."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Jika hujan turun, lapangan sekolah basah. Hari ini lapangan sekolah tidak basah. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Hari ini hujan turun",
+        "B": "Hari ini hujan tidak turun",
+        "C": "Lapangan kering karena cuaca panas",
+        "D": "Hujan turun tetapi lapangan tertutup terpal",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Modus tollens: p → q, ~q, maka ~p."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Semua pelari maraton berlatih setiap pagi. Sebagian anggota klub X adalah pelari maraton. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Semua anggota klub X berlatih setiap pagi",
+        "B": "Semua yang berlatih setiap pagi adalah pelari maraton",
+        "C": "Tidak ada anggota klub X yang berlatih setiap pagi",
+        "D": "Sebagian pelari maraton bukan anggota klub X",
+        "E": "Sebagian anggota klub X berlatih setiap pagi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Anggota klub X yang pelari maraton pasti berlatih setiap pagi. Pilihan lain tidak pasti benar."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Jika Andi lulus, ia kuliah di Bandung. Jika Andi kuliah di Bandung, ia tinggal di asrama. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Jika Andi tinggal di asrama, ia lulus",
+        "B": "Andi tidak lulus",
+        "C": "Jika Andi lulus, ia tinggal di asrama",
+        "D": "Jika Andi tidak lulus, ia tidak tinggal di asrama",
+        "E": "Andi kuliah di Bandung"
+      },
+      "jawaban": "C",
+      "pembahasan": "Silogisme: p → q dan q → r, maka p → r."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari pernyataan \"Semua siswa membawa bekal\" adalah ...",
+      "opsi": {
+        "A": "Ada siswa yang tidak membawa bekal",
+        "B": "Semua siswa tidak membawa bekal",
+        "C": "Tidak ada siswa yang membawa bekal",
+        "D": "Ada siswa yang membawa bekal",
+        "E": "Sebagian siswa membawa bekal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"semua p adalah q\" = \"ada p yang bukan q\"."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sulit",
+      "teks": "Lima orang, yaitu P, Q, R, S, dan T, duduk berjajar dari kiri ke kanan. Q duduk tepat di sebelah kanan P. R duduk di ujung paling kanan. S tidak duduk di ujung. T tidak duduk bersebelahan dengan S. Siapakah yang duduk di tengah?",
+      "opsi": {
+        "A": "P",
+        "B": "S",
+        "C": "T",
+        "D": "Q",
+        "E": "R"
+      },
+      "jawaban": "D",
+      "pembahasan": "R di kursi 5. Jika PQ di kursi 1–2, S dan T di 3–4 (bersebelahan, salah). Jika PQ di 3–4, S harus di 2 dan T di 1 (bersebelahan, salah). Jadi PQ di 2–3, S di 4, T di 1: T P Q S R. Tengah = Q."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "mudah",
+      "teks": "Rina pergi ke perpustakaan atau ke laboratorium. Rina tidak pergi ke laboratorium. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Rina tidak pergi ke mana-mana",
+        "B": "Rina pergi ke perpustakaan",
+        "C": "Rina pergi ke perpustakaan dan laboratorium",
+        "D": "Rina pulang ke rumah",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Silogisme disjungtif: p atau q, bukan q, maka p."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Tidak ada pegawai bagian keuangan yang datang terlambat. Sebagian peserta rapat datang terlambat. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Semua peserta rapat bukan pegawai bagian keuangan",
+        "B": "Sebagian pegawai bagian keuangan adalah peserta rapat",
+        "C": "Tidak ada peserta rapat yang tepat waktu",
+        "D": "Semua pegawai bagian keuangan adalah peserta rapat",
+        "E": "Sebagian peserta rapat bukan pegawai bagian keuangan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Peserta rapat yang terlambat pasti bukan pegawai keuangan. Tentang peserta yang tepat waktu tidak ada keterangan."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari pernyataan \"Jika jalan licin, pengendara melambat\" adalah ...",
+      "opsi": {
+        "A": "Jika jalan tidak licin, pengendara tidak melambat",
+        "B": "Jalan tidak licin dan pengendara melambat",
+        "C": "Jalan licin dan pengendara tidak melambat",
+        "D": "Jika pengendara melambat, jalan licin",
+        "E": "Jalan tidak licin atau pengendara melambat"
+      },
+      "jawaban": "C",
+      "pembahasan": "Ingkaran p → q adalah p ∧ ~q."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sedang",
+      "teks": "Nilai Dika lebih tinggi daripada Eka. Nilai Fani lebih rendah daripada Eka, tetapi lebih tinggi daripada Gita. Nilai Hana lebih tinggi daripada Dika. Siapakah yang nilainya terendah kedua?",
+      "opsi": {
+        "A": "Fani",
+        "B": "Gita",
+        "C": "Eka",
+        "D": "Dika",
+        "E": "Hana"
+      },
+      "jawaban": "A",
+      "pembahasan": "Urutan: Hana > Dika > Eka > Fani > Gita. Terendah kedua = Fani."
+    },
+    {
+      "topik": "PU: Penalaran Deduktif",
+      "tingkat": "sulit",
+      "teks": "Toko itu buka pada hari Minggu hanya jika pemiliknya tidak bepergian. Minggu ini toko itu buka. Simpulan yang paling tepat adalah ...",
+      "opsi": {
+        "A": "Pemilik toko bepergian pada Minggu ini",
+        "B": "Toko itu selalu buka setiap Minggu",
+        "C": "Jika pemilik tidak bepergian, toko pasti buka",
+        "D": "Pemilik toko tidak bepergian pada Minggu ini",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "D",
+      "pembahasan": "\"p hanya jika q\" berarti p → q. Toko buka (p) maka pemilik tidak bepergian (q). Kebalikannya (q → p) tidak pasti."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "P = 3⁴; Q = 4³. Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "B",
+      "pembahasan": "P = 81, Q = 64, jadi P > Q.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Harga sebuah buku setelah diskon 25% adalah Rp45.000. Harga buku sebelum diskon adalah ...",
+      "opsi": {
+        "A": "Rp56.250",
+        "B": "Rp60.000",
+        "C": "Rp33.750",
+        "D": "Rp55.000",
+        "E": "Rp70.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "75% × harga = 45.000, harga = 45.000 : 0,75 = 60.000."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "x > 0. P = x/(x + 1); Q = (x + 1)/(x + 2). Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Q − P = [(x + 1)² − x(x + 2)] / [(x + 1)(x + 2)] = 1 / [(x + 1)(x + 2)] > 0, jadi P < Q.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Rata-rata nilai 5 siswa adalah 70. Jika seorang siswa yang nilainya 90 keluar dari kelompok, rata-rata nilai 4 siswa lainnya adalah ...",
+      "opsi": {
+        "A": "70",
+        "B": "60",
+        "C": "67,5",
+        "D": "72,5",
+        "E": "65"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jumlah 5 × 70 = 350. Tanpa 90: 260 : 4 = 65."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "a dan b bilangan bulat dengan a + b = 10. P = a; Q = b. Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "D",
+      "pembahasan": "a = 6, b = 4 memberi P > Q; a = 3, b = 7 memberi P < Q. Hubungan tidak pasti.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Berapakah nilai x?\n(1) 2x + y = 11\n(2) x − y = 1",
+      "opsi": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup",
+        "C": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "D": "Setiap pernyataan saja sudah cukup",
+        "E": "Pernyataan (1) dan (2) tidak cukup"
+      },
+      "jawaban": "C",
+      "pembahasan": "Masing-masing satu persamaan dua variabel, tidak cukup. Bersama-sama: 3x = 12, x = 4.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Perbandingan umur ayah dan anaknya 7 : 2. Selisih umur mereka 30 tahun. Umur anak adalah ...",
+      "opsi": {
+        "A": "10 tahun",
+        "B": "14 tahun",
+        "C": "12 tahun",
+        "D": "8 tahun",
+        "E": "15 tahun"
+      },
+      "jawaban": "C",
+      "pembahasan": "Selisih 5 bagian = 30, 1 bagian = 6. Anak = 2 × 6 = 12."
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "P = 25% dari 80; Q = 80% dari 25. Manakah hubungan yang benar antara P dan Q?",
+      "opsi": {
+        "A": "P = Q",
+        "B": "P > Q",
+        "C": "P < Q",
+        "D": "Informasi yang diberikan tidak cukup untuk memutuskan"
+      },
+      "jawaban": "A",
+      "pembahasan": "P = 20 dan Q = 20.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Berapakah harga 1 kg apel?\n(1) Harga 3 kg apel Rp84.000\n(2) Harga 2 kg apel dan 1 kg jeruk Rp70.000",
+      "opsi": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup",
+        "C": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "D": "Setiap pernyataan saja sudah cukup",
+        "E": "Pernyataan (1) dan (2) tidak cukup"
+      },
+      "jawaban": "A",
+      "pembahasan": "(1) saja: 84.000 : 3 = 28.000, cukup. (2) saja memuat dua harga yang tidak diketahui, tidak cukup.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PU: Penalaran Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "n adalah bilangan bulat. Apakah n > 5?\n(1) n > 3\n(2) n < 8",
+      "opsi": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup",
+        "C": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "D": "Setiap pernyataan saja sudah cukup",
+        "E": "Pernyataan (1) dan (2) tidak cukup"
+      },
+      "jawaban": "E",
+      "pembahasan": "Bersama-sama n bisa 4, 5, 6, atau 7. n = 4 menjawab \"tidak\", n = 6 menjawab \"ya\". Tetap tidak cukup.",
+      "opsiTetap": true
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"meredam\" pada kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "mengurangi kekuatan",
+        "B": "memperbesar",
+        "C": "membelokkan arah",
+        "D": "memantulkan",
+        "E": "menyerap air"
+      },
+      "jawaban": "A",
+      "pembahasan": "Meredam = menahan sehingga kekuatannya berkurang.",
+      "stimulus": "(1) Hutan mangrove tumbuh di wilayah pasang surut pesisir dan muara sungai. (2) Akar-akarnya yang rapat mampu meredam empasan gelombang sehingga melindungi permukiman dari abrasi. (3) Selain itu, mangrove menyimpan karbon beberapa kali lipat lebih banyak daripada hutan daratan. (4) Sayangnya, alih fungsi lahan untuk tambak dan permukiman menyebabkan luas mangrove terus menyusut. (5) Oleh karena itu, rehabilitasi mangrove perlu melibatkan masyarakat pesisir agar hasilnya lestari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"abrasi\" pada kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "pendangkalan sungai",
+        "B": "banjir air pasang",
+        "C": "penurunan muka tanah",
+        "D": "pengikisan pantai oleh gelombang laut",
+        "E": "pencemaran laut"
+      },
+      "jawaban": "D",
+      "pembahasan": "Abrasi = pengikisan daratan pantai oleh gelombang.",
+      "stimulus": "(1) Hutan mangrove tumbuh di wilayah pasang surut pesisir dan muara sungai. (2) Akar-akarnya yang rapat mampu meredam empasan gelombang sehingga melindungi permukiman dari abrasi. (3) Selain itu, mangrove menyimpan karbon beberapa kali lipat lebih banyak daripada hutan daratan. (4) Sayangnya, alih fungsi lahan untuk tambak dan permukiman menyebabkan luas mangrove terus menyusut. (5) Oleh karena itu, rehabilitasi mangrove perlu melibatkan masyarakat pesisir agar hasilnya lestari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Frasa \"alih fungsi lahan\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "pergantian pemilik lahan",
+        "B": "perubahan penggunaan lahan dari fungsi semula",
+        "C": "penjualan lahan kepada negara",
+        "D": "penanaman ulang lahan",
+        "E": "perluasan lahan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Alih fungsi = beralihnya fungsi; di sini mangrove diubah menjadi tambak dan permukiman.",
+      "stimulus": "(1) Hutan mangrove tumbuh di wilayah pasang surut pesisir dan muara sungai. (2) Akar-akarnya yang rapat mampu meredam empasan gelombang sehingga melindungi permukiman dari abrasi. (3) Selain itu, mangrove menyimpan karbon beberapa kali lipat lebih banyak daripada hutan daratan. (4) Sayangnya, alih fungsi lahan untuk tambak dan permukiman menyebabkan luas mangrove terus menyusut. (5) Oleh karena itu, rehabilitasi mangrove perlu melibatkan masyarakat pesisir agar hasilnya lestari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Hubungan isi kalimat (4) dan kalimat (5) adalah ...",
+      "opsi": {
+        "A": "kalimat (5) bertentangan dengan kalimat (4)",
+        "B": "kalimat (5) membandingkan dua hal pada kalimat (4)",
+        "C": "kalimat (5) memberi contoh untuk kalimat (4)",
+        "D": "kalimat (5) menyatakan urutan waktu sesudah kalimat (4)",
+        "E": "kalimat (5) merupakan tindak lanjut atau akibat dari masalah pada kalimat (4)"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Oleh karena itu\" menandai akibat/simpulan: karena mangrove menyusut, perlu rehabilitasi.",
+      "stimulus": "(1) Hutan mangrove tumbuh di wilayah pasang surut pesisir dan muara sungai. (2) Akar-akarnya yang rapat mampu meredam empasan gelombang sehingga melindungi permukiman dari abrasi. (3) Selain itu, mangrove menyimpan karbon beberapa kali lipat lebih banyak daripada hutan daratan. (4) Sayangnya, alih fungsi lahan untuk tambak dan permukiman menyebabkan luas mangrove terus menyusut. (5) Oleh karena itu, rehabilitasi mangrove perlu melibatkan masyarakat pesisir agar hasilnya lestari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"lestari\" pada kalimat (5) bermakna ...",
+      "opsi": {
+        "A": "cepat selesai",
+        "B": "murah biayanya",
+        "C": "bertahan lama dan tidak rusak",
+        "D": "indah dipandang",
+        "E": "sangat luas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Lestari = tetap seperti keadaan semula, tidak berubah, bertahan.",
+      "stimulus": "(1) Hutan mangrove tumbuh di wilayah pasang surut pesisir dan muara sungai. (2) Akar-akarnya yang rapat mampu meredam empasan gelombang sehingga melindungi permukiman dari abrasi. (3) Selain itu, mangrove menyimpan karbon beberapa kali lipat lebih banyak daripada hutan daratan. (4) Sayangnya, alih fungsi lahan untuk tambak dan permukiman menyebabkan luas mangrove terus menyusut. (5) Oleh karena itu, rehabilitasi mangrove perlu melibatkan masyarakat pesisir agar hasilnya lestari."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"memindai\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "membaca sekilas untuk menemukan bagian tertentu",
+        "B": "membaca dengan suara keras",
+        "C": "menyalin teks",
+        "D": "mencetak teks",
+        "E": "membaca berulang-ulang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Memindai teks = melihat/membaca cepat untuk mencari informasi tertentu.",
+      "stimulus": "(1) Kebiasaan membaca generasi muda kini banyak beralih ke layar gawai. (2) Sejumlah penelitian menunjukkan bahwa pemahaman bacaan dari layar cenderung lebih rendah daripada dari kertas, terutama untuk teks panjang. (3) Pembaca layar cenderung memindai teks secara cepat dan melompati bagian yang dianggap kurang penting. (4) Meskipun demikian, kesenjangan itu dapat dipersempit apabila pembaca melatih diri membaca secara saksama. (5) Dengan kata lain, medium bukan satu-satunya penentu; strategi membaca juga berperan."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"saksama\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "cepat",
+        "B": "keras",
+        "C": "berkelompok",
+        "D": "teliti dan cermat",
+        "E": "santai"
+      },
+      "jawaban": "D",
+      "pembahasan": "Saksama = teliti, cermat.",
+      "stimulus": "(1) Kebiasaan membaca generasi muda kini banyak beralih ke layar gawai. (2) Sejumlah penelitian menunjukkan bahwa pemahaman bacaan dari layar cenderung lebih rendah daripada dari kertas, terutama untuk teks panjang. (3) Pembaca layar cenderung memindai teks secara cepat dan melompati bagian yang dianggap kurang penting. (4) Meskipun demikian, kesenjangan itu dapat dipersempit apabila pembaca melatih diri membaca secara saksama. (5) Dengan kata lain, medium bukan satu-satunya penentu; strategi membaca juga berperan."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Kata \"itu\" pada kalimat (4) merujuk pada ...",
+      "opsi": {
+        "A": "kebiasaan membaca generasi muda",
+        "B": "perbedaan pemahaman antara membaca di layar dan di kertas",
+        "C": "penelitian tentang gawai",
+        "D": "teks yang panjang",
+        "E": "bagian yang dianggap kurang penting"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Kesenjangan itu\" merujuk pada selisih pemahaman bacaan layar vs kertas pada kalimat (2).",
+      "stimulus": "(1) Kebiasaan membaca generasi muda kini banyak beralih ke layar gawai. (2) Sejumlah penelitian menunjukkan bahwa pemahaman bacaan dari layar cenderung lebih rendah daripada dari kertas, terutama untuk teks panjang. (3) Pembaca layar cenderung memindai teks secara cepat dan melompati bagian yang dianggap kurang penting. (4) Meskipun demikian, kesenjangan itu dapat dipersempit apabila pembaca melatih diri membaca secara saksama. (5) Dengan kata lain, medium bukan satu-satunya penentu; strategi membaca juga berperan."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Frasa \"Dengan kata lain\" pada kalimat (5) berfungsi ...",
+      "opsi": {
+        "A": "menyatakan pertentangan",
+        "B": "menyatakan sebab",
+        "C": "memberi contoh",
+        "D": "menyatakan urutan waktu",
+        "E": "menegaskan kembali gagasan dengan ungkapan berbeda"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Dengan kata lain\" = penegasan/penjelasan ulang.",
+      "stimulus": "(1) Kebiasaan membaca generasi muda kini banyak beralih ke layar gawai. (2) Sejumlah penelitian menunjukkan bahwa pemahaman bacaan dari layar cenderung lebih rendah daripada dari kertas, terutama untuk teks panjang. (3) Pembaca layar cenderung memindai teks secara cepat dan melompati bagian yang dianggap kurang penting. (4) Meskipun demikian, kesenjangan itu dapat dipersempit apabila pembaca melatih diri membaca secara saksama. (5) Dengan kata lain, medium bukan satu-satunya penentu; strategi membaca juga berperan."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"medium\" pada kalimat (5) bermakna ...",
+      "opsi": {
+        "A": "ukuran sedang",
+        "B": "tingkat menengah",
+        "C": "sarana atau perantara",
+        "D": "orang yang menjadi perantara roh",
+        "E": "media sosial"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dalam konteks ini medium = sarana penyampai teks (layar atau kertas).",
+      "stimulus": "(1) Kebiasaan membaca generasi muda kini banyak beralih ke layar gawai. (2) Sejumlah penelitian menunjukkan bahwa pemahaman bacaan dari layar cenderung lebih rendah daripada dari kertas, terutama untuk teks panjang. (3) Pembaca layar cenderung memindai teks secara cepat dan melompati bagian yang dianggap kurang penting. (4) Meskipun demikian, kesenjangan itu dapat dipersempit apabila pembaca melatih diri membaca secara saksama. (5) Dengan kata lain, medium bukan satu-satunya penentu; strategi membaca juga berperan."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"seiring\" pada kalimat (1) bermakna ...",
+      "opsi": {
+        "A": "bersamaan dengan",
+        "B": "berlawanan dengan",
+        "C": "sebelum",
+        "D": "tanpa",
+        "E": "sesudah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Seiring = sejalan, bersamaan.",
+      "stimulus": "(1) Volume sampah elektronik di Indonesia meningkat seiring makin pendeknya masa pakai gawai. (2) Sampah jenis ini mengandung logam berat, seperti timbal dan merkuri, yang berbahaya bila dibuang sembarangan. (3) Di sisi lain, sampah elektronik juga mengandung logam berharga yang dapat dipulihkan melalui proses daur ulang. (4) Sayangnya, sebagian besar pengolahan masih dilakukan secara informal tanpa standar keselamatan. (5) Pemerintah perlu memperbanyak titik pengumpulan resmi agar sampah elektronik tidak berakhir di tempat pembuangan biasa."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Frasa \"Di sisi lain\" pada kalimat (3) menunjukkan hubungan ...",
+      "opsi": {
+        "A": "sebab",
+        "B": "akibat",
+        "C": "urutan waktu",
+        "D": "pertentangan dengan isi kalimat sebelumnya",
+        "E": "syarat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kalimat (2) menyebut sisi berbahaya; kalimat (3) menyebut sisi bernilai. Keduanya dipertentangkan.",
+      "stimulus": "(1) Volume sampah elektronik di Indonesia meningkat seiring makin pendeknya masa pakai gawai. (2) Sampah jenis ini mengandung logam berat, seperti timbal dan merkuri, yang berbahaya bila dibuang sembarangan. (3) Di sisi lain, sampah elektronik juga mengandung logam berharga yang dapat dipulihkan melalui proses daur ulang. (4) Sayangnya, sebagian besar pengolahan masih dilakukan secara informal tanpa standar keselamatan. (5) Pemerintah perlu memperbanyak titik pengumpulan resmi agar sampah elektronik tidak berakhir di tempat pembuangan biasa."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"dipulihkan\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "dihancurkan",
+        "B": "diperoleh kembali",
+        "C": "dibuang",
+        "D": "dijual murah",
+        "E": "dicampur"
+      },
+      "jawaban": "B",
+      "pembahasan": "Logam berharga dapat diambil/diperoleh kembali melalui daur ulang.",
+      "stimulus": "(1) Volume sampah elektronik di Indonesia meningkat seiring makin pendeknya masa pakai gawai. (2) Sampah jenis ini mengandung logam berat, seperti timbal dan merkuri, yang berbahaya bila dibuang sembarangan. (3) Di sisi lain, sampah elektronik juga mengandung logam berharga yang dapat dipulihkan melalui proses daur ulang. (4) Sayangnya, sebagian besar pengolahan masih dilakukan secara informal tanpa standar keselamatan. (5) Pemerintah perlu memperbanyak titik pengumpulan resmi agar sampah elektronik tidak berakhir di tempat pembuangan biasa."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"informal\" pada kalimat (4) bermakna ...",
+      "opsi": {
+        "A": "tidak aman",
+        "B": "tidak murah",
+        "C": "tidak cepat",
+        "D": "tidak modern",
+        "E": "tidak resmi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Informal = tidak resmi.",
+      "stimulus": "(1) Volume sampah elektronik di Indonesia meningkat seiring makin pendeknya masa pakai gawai. (2) Sampah jenis ini mengandung logam berat, seperti timbal dan merkuri, yang berbahaya bila dibuang sembarangan. (3) Di sisi lain, sampah elektronik juga mengandung logam berharga yang dapat dipulihkan melalui proses daur ulang. (4) Sayangnya, sebagian besar pengolahan masih dilakukan secara informal tanpa standar keselamatan. (5) Pemerintah perlu memperbanyak titik pengumpulan resmi agar sampah elektronik tidak berakhir di tempat pembuangan biasa."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Gagasan pokok paragraf tersebut adalah ...",
+      "opsi": {
+        "A": "masa pakai gawai makin panjang",
+        "B": "logam berat hanya terdapat dalam sampah elektronik",
+        "C": "sampah elektronik berbahaya sekaligus bernilai sehingga perlu dikelola secara resmi",
+        "D": "pengolahan informal sudah memenuhi standar",
+        "E": "titik pengumpulan resmi sudah cukup banyak"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraf membahas bahaya, nilai, kendala pengolahan, dan saran pengelolaan resmi.",
+      "stimulus": "(1) Volume sampah elektronik di Indonesia meningkat seiring makin pendeknya masa pakai gawai. (2) Sampah jenis ini mengandung logam berat, seperti timbal dan merkuri, yang berbahaya bila dibuang sembarangan. (3) Di sisi lain, sampah elektronik juga mengandung logam berharga yang dapat dipulihkan melalui proses daur ulang. (4) Sayangnya, sebagian besar pengolahan masih dilakukan secara informal tanpa standar keselamatan. (5) Pemerintah perlu memperbanyak titik pengumpulan resmi agar sampah elektronik tidak berakhir di tempat pembuangan biasa."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"dekade\" pada kalimat (1) bermakna ...",
+      "opsi": {
+        "A": "kurun waktu sepuluh tahun",
+        "B": "kurun waktu seratus tahun",
+        "C": "kurun waktu lima tahun",
+        "D": "kurun waktu satu generasi",
+        "E": "kurun waktu seribu tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dekade = sepuluh tahun.",
+      "stimulus": "(1) Urbanisasi di negara berkembang berlangsung sangat cepat dalam beberapa dekade terakhir. (2) Kota menawarkan lapangan kerja dan fasilitas yang lebih lengkap sehingga menarik penduduk desa. (3) Akan tetapi, pertumbuhan penduduk yang pesat kerap tidak diimbangi ketersediaan hunian layak. (4) Akibatnya, muncul permukiman padat di bantaran sungai dan pinggiran rel. (5) Pembangunan desa yang merata dapat menjadi salah satu cara menekan arus urbanisasi."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "mudah",
+      "teks": "Kata \"kerap\" pada kalimat (3) dapat diganti dengan ...",
+      "opsi": {
+        "A": "jarang",
+        "B": "tidak pernah",
+        "C": "tiba-tiba",
+        "D": "sering",
+        "E": "perlahan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kerap = sering.",
+      "stimulus": "(1) Urbanisasi di negara berkembang berlangsung sangat cepat dalam beberapa dekade terakhir. (2) Kota menawarkan lapangan kerja dan fasilitas yang lebih lengkap sehingga menarik penduduk desa. (3) Akan tetapi, pertumbuhan penduduk yang pesat kerap tidak diimbangi ketersediaan hunian layak. (4) Akibatnya, muncul permukiman padat di bantaran sungai dan pinggiran rel. (5) Pembangunan desa yang merata dapat menjadi salah satu cara menekan arus urbanisasi."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Kata \"diimbangi\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "dikalahkan",
+        "B": "disertai dengan sesuatu yang setara",
+        "C": "dihambat",
+        "D": "dibandingkan",
+        "E": "dipercepat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Tidak diimbangi = tidak disertai ketersediaan hunian yang setara dengan pertumbuhan penduduk.",
+      "stimulus": "(1) Urbanisasi di negara berkembang berlangsung sangat cepat dalam beberapa dekade terakhir. (2) Kota menawarkan lapangan kerja dan fasilitas yang lebih lengkap sehingga menarik penduduk desa. (3) Akan tetapi, pertumbuhan penduduk yang pesat kerap tidak diimbangi ketersediaan hunian layak. (4) Akibatnya, muncul permukiman padat di bantaran sungai dan pinggiran rel. (5) Pembangunan desa yang merata dapat menjadi salah satu cara menekan arus urbanisasi."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sedang",
+      "teks": "Hubungan isi kalimat (3) dan kalimat (4) adalah ...",
+      "opsi": {
+        "A": "pertentangan",
+        "B": "perbandingan",
+        "C": "penjelasan dengan contoh",
+        "D": "syarat",
+        "E": "sebab–akibat"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Akibatnya\" pada kalimat (4) menandai akibat dari kurangnya hunian layak.",
+      "stimulus": "(1) Urbanisasi di negara berkembang berlangsung sangat cepat dalam beberapa dekade terakhir. (2) Kota menawarkan lapangan kerja dan fasilitas yang lebih lengkap sehingga menarik penduduk desa. (3) Akan tetapi, pertumbuhan penduduk yang pesat kerap tidak diimbangi ketersediaan hunian layak. (4) Akibatnya, muncul permukiman padat di bantaran sungai dan pinggiran rel. (5) Pembangunan desa yang merata dapat menjadi salah satu cara menekan arus urbanisasi."
+    },
+    {
+      "topik": "PPU",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang sesuai dengan isi paragraf tersebut adalah ...",
+      "opsi": {
+        "A": "urbanisasi di negara berkembang berlangsung lambat",
+        "B": "hunian layak di kota selalu mencukupi",
+        "C": "penduduk desa tertarik ke kota karena lapangan kerja dan fasilitas",
+        "D": "permukiman padat muncul di pusat perkantoran",
+        "E": "pembangunan desa mempercepat urbanisasi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kalimat (2). Pilihan lain bertentangan dengan kalimat (1), (3), (4), dan (5).",
+      "stimulus": "(1) Urbanisasi di negara berkembang berlangsung sangat cepat dalam beberapa dekade terakhir. (2) Kota menawarkan lapangan kerja dan fasilitas yang lebih lengkap sehingga menarik penduduk desa. (3) Akan tetapi, pertumbuhan penduduk yang pesat kerap tidak diimbangi ketersediaan hunian layak. (4) Akibatnya, muncul permukiman padat di bantaran sungai dan pinggiran rel. (5) Pembangunan desa yang merata dapat menjadi salah satu cara menekan arus urbanisasi."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kesalahan penulisan pada kalimat (5) adalah ...",
+      "opsi": {
+        "A": "\"di harapkan\" seharusnya \"diharapkan\" dan perlu tanda koma setelah \"Dengan demikian\"",
+        "B": "\"pengunjung\" seharusnya \"pengunjung-pengunjung\"",
+        "C": "\"berbelanja\" seharusnya \"belanja\"",
+        "D": "\"lebih nyaman\" seharusnya \"nyaman\"",
+        "E": "tidak ada kesalahan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Di- sebagai awalan ditulis serangkai: diharapkan. Ungkapan penghubung antarkalimat \"Dengan demikian\" diikuti koma.",
+      "stimulus": "(1) Setiap pagi, ratusan pedagang memadati pasar tradisional di pusat kota. (2) Sayangnya, kondisi pasar itu kumuh, becek, dan tidak teratur. (3) Pemerintah daerah berencana merevitalisasi pasar tersebut pada tahun depan. (4) Revitalisasi meliputi perbaikan saluran air, penataan los dan pemasangan atap baru. (5) Dengan demikian di harapkan pengunjung merasa lebih nyaman berbelanja."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Perbaikan penulisan kalimat (4) yang tepat adalah ...",
+      "opsi": {
+        "A": "Revitalisasi meliputi: perbaikan saluran air penataan los dan pemasangan atap baru.",
+        "B": "Revitalisasi meliputi perbaikan saluran air; penataan los; dan, pemasangan atap baru.",
+        "C": "Revitalisasi, meliputi perbaikan saluran air, penataan los dan pemasangan atap baru.",
+        "D": "Revitalisasi meliputi perbaikan saluran air, penataan los, dan pemasangan atap baru.",
+        "E": "Revitalisasi meliputi perbaikan, saluran air, penataan, los, dan pemasangan atap baru."
+      },
+      "jawaban": "D",
+      "pembahasan": "Tanda koma dipakai di antara unsur perincian, termasuk sebelum \"dan\" pada perincian tiga unsur atau lebih (PUEBI/EYD).",
+      "stimulus": "(1) Setiap pagi, ratusan pedagang memadati pasar tradisional di pusat kota. (2) Sayangnya, kondisi pasar itu kumuh, becek, dan tidak teratur. (3) Pemerintah daerah berencana merevitalisasi pasar tersebut pada tahun depan. (4) Revitalisasi meliputi perbaikan saluran air, penataan los dan pemasangan atap baru. (5) Dengan demikian di harapkan pengunjung merasa lebih nyaman berbelanja."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kata \"merevitalisasi\" pada kalimat (3) bermakna ...",
+      "opsi": {
+        "A": "membongkar seluruhnya",
+        "B": "memperbarui agar kembali berfungsi dengan baik",
+        "C": "memindahkan ke tempat lain",
+        "D": "menutup sementara",
+        "E": "menjual kepada swasta"
+      },
+      "jawaban": "B",
+      "pembahasan": "Revitalisasi = proses menghidupkan atau menggiatkan kembali.",
+      "stimulus": "(1) Setiap pagi, ratusan pedagang memadati pasar tradisional di pusat kota. (2) Sayangnya, kondisi pasar itu kumuh, becek, dan tidak teratur. (3) Pemerintah daerah berencana merevitalisasi pasar tersebut pada tahun depan. (4) Revitalisasi meliputi perbaikan saluran air, penataan los dan pemasangan atap baru. (5) Dengan demikian di harapkan pengunjung merasa lebih nyaman berbelanja."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kalimat yang paling tepat untuk melanjutkan paragraf tersebut adalah ...",
+      "opsi": {
+        "A": "Pasar modern selalu lebih baik daripada pasar tradisional.",
+        "B": "Banyak kota di luar negeri tidak memiliki pasar.",
+        "C": "Harga sayuran biasanya naik menjelang hari raya.",
+        "D": "Pemerintah pusat membangun jalan tol baru.",
+        "E": "Pedagang pun diharapkan ikut menjaga kebersihan pasar setelah revitalisasi selesai."
+      },
+      "jawaban": "E",
+      "pembahasan": "Kalimat lanjutan harus tetap membahas revitalisasi pasar tersebut.",
+      "stimulus": "(1) Setiap pagi, ratusan pedagang memadati pasar tradisional di pusat kota. (2) Sayangnya, kondisi pasar itu kumuh, becek, dan tidak teratur. (3) Pemerintah daerah berencana merevitalisasi pasar tersebut pada tahun depan. (4) Revitalisasi meliputi perbaikan saluran air, penataan los dan pemasangan atap baru. (5) Dengan demikian di harapkan pengunjung merasa lebih nyaman berbelanja."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kalimat yang tepat untuk mengisi bagian (3) adalah ...",
+      "opsi": {
+        "A": "Remaja sekarang lebih suka bermain gim daring.",
+        "B": "Bank sentral mengatur tingkat suku bunga.",
+        "C": "Keterampilan itu dapat dilatih melalui kebiasaan kecil sehari-hari.",
+        "D": "Utang negara meningkat setiap tahun.",
+        "E": "Uang kertas pertama kali dicetak di Tiongkok."
+      },
+      "jawaban": "C",
+      "pembahasan": "Kalimat (4) diawali \"Misalnya\", sehingga kalimat (3) harus menyebut gagasan umum yang dicontohkan oleh kalimat (4).",
+      "stimulus": "(1) Literasi keuangan penting dimiliki remaja sejak dini. (2) Remaja yang memahami pengelolaan uang cenderung tidak mudah terjerat utang konsumtif. (3) .... (4) Misalnya, menyisihkan sebagian uang saku untuk ditabung sebelum digunakan untuk keperluan lain. (5) Kebiasaan sederhana ini, jika dilakukan secara konsisten, akan membentuk perilaku keuangan yang sehat."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kata \"konsisten\" pada kalimat (5) bermakna ...",
+      "opsi": {
+        "A": "tetap dan tidak berubah-ubah",
+        "B": "sesekali",
+        "C": "terpaksa",
+        "D": "sembunyi-sembunyi",
+        "E": "berlebihan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsisten = tetap, taat asas.",
+      "stimulus": "(1) Literasi keuangan penting dimiliki remaja sejak dini. (2) Remaja yang memahami pengelolaan uang cenderung tidak mudah terjerat utang konsumtif. (3) .... (4) Misalnya, menyisihkan sebagian uang saku untuk ditabung sebelum digunakan untuk keperluan lain. (5) Kebiasaan sederhana ini, jika dilakukan secara konsisten, akan membentuk perilaku keuangan yang sehat."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Awalan ter- pada kata \"terjerat\" dalam kalimat (2) bermakna ...",
+      "opsi": {
+        "A": "paling",
+        "B": "dapat di-",
+        "C": "sudah selesai dilakukan",
+        "D": "dikenai sesuatu secara tidak sengaja",
+        "E": "saling"
+      },
+      "jawaban": "D",
+      "pembahasan": "Terjerat = terkena jerat tanpa sengaja (seperti terjatuh, tersandung).",
+      "stimulus": "(1) Literasi keuangan penting dimiliki remaja sejak dini. (2) Remaja yang memahami pengelolaan uang cenderung tidak mudah terjerat utang konsumtif. (3) .... (4) Misalnya, menyisihkan sebagian uang saku untuk ditabung sebelum digunakan untuk keperluan lain. (5) Kebiasaan sederhana ini, jika dilakukan secara konsisten, akan membentuk perilaku keuangan yang sehat."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Berdasarkan kata \"Misalnya\", kalimat (4) berfungsi sebagai ...",
+      "opsi": {
+        "A": "simpulan paragraf",
+        "B": "contoh dari gagasan kalimat sebelumnya",
+        "C": "pertentangan dengan kalimat sebelumnya",
+        "D": "sebab dari kalimat (5)",
+        "E": "gagasan utama paragraf"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Misalnya\" menandai contoh.",
+      "stimulus": "(1) Literasi keuangan penting dimiliki remaja sejak dini. (2) Remaja yang memahami pengelolaan uang cenderung tidak mudah terjerat utang konsumtif. (3) .... (4) Misalnya, menyisihkan sebagian uang saku untuk ditabung sebelum digunakan untuk keperluan lain. (5) Kebiasaan sederhana ini, jika dilakukan secara konsisten, akan membentuk perilaku keuangan yang sehat."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kesalahan penulisan kata pada kalimat (1) adalah ...",
+      "opsi": {
+        "A": "\"merupakan\" seharusnya \"merupakan sebagai\"",
+        "B": "\"penghasil\" seharusnya \"penghasilan\"",
+        "C": "\"terbesar\" seharusnya \"ter besar\"",
+        "D": "\"sampah\" seharusnya \"sampa\"",
+        "E": "\"didunia\" seharusnya \"di dunia\""
+      },
+      "jawaban": "E",
+      "pembahasan": "\"di\" sebagai kata depan (menunjukkan tempat) ditulis terpisah.",
+      "stimulus": "(1) Indonesia merupakan salah satu negara penghasil sampah plastik terbesar didunia. (2) Sebagian sampah plastik berakhir di laut dan membahayakan biota laut. (3) Penyu misalnya sering mengira kantong plastik sebagai ubur-ubur. (4) Untuk itu, gerakan mengurangi plastik sekali pakai perlu terus digalakan. (5) Masyarakat dapat memulainya dengan membawa tas belanja dan botol minum sendiri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Penulisan kalimat (3) yang benar adalah ...",
+      "opsi": {
+        "A": "Penyu misalnya, sering mengira kantong plastik sebagai ubur-ubur.",
+        "B": "Penyu, misalnya sering mengira kantong plastik sebagai ubur-ubur.",
+        "C": "Penyu, misalnya, sering mengira kantong plastik sebagai ubur-ubur.",
+        "D": "Penyu misalnya sering, mengira kantong plastik sebagai ubur-ubur.",
+        "E": "Penyu; misalnya sering mengira kantong plastik sebagai ubur-ubur."
+      },
+      "jawaban": "C",
+      "pembahasan": "Keterangan sisipan \"misalnya\" di tengah kalimat diapit dua tanda koma.",
+      "stimulus": "(1) Indonesia merupakan salah satu negara penghasil sampah plastik terbesar didunia. (2) Sebagian sampah plastik berakhir di laut dan membahayakan biota laut. (3) Penyu misalnya sering mengira kantong plastik sebagai ubur-ubur. (4) Untuk itu, gerakan mengurangi plastik sekali pakai perlu terus digalakan. (5) Masyarakat dapat memulainya dengan membawa tas belanja dan botol minum sendiri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Penulisan yang tepat untuk memperbaiki kata \"digalakan\" pada kalimat (4) adalah ...",
+      "opsi": {
+        "A": "digalakkan",
+        "B": "di galakan",
+        "C": "di galakkan",
+        "D": "digalak-kan",
+        "E": "tetap \"digalakan\""
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata dasar \"galak\" + -kan = galakkan; dengan di- menjadi digalakkan.",
+      "stimulus": "(1) Indonesia merupakan salah satu negara penghasil sampah plastik terbesar didunia. (2) Sebagian sampah plastik berakhir di laut dan membahayakan biota laut. (3) Penyu misalnya sering mengira kantong plastik sebagai ubur-ubur. (4) Untuk itu, gerakan mengurangi plastik sekali pakai perlu terus digalakan. (5) Masyarakat dapat memulainya dengan membawa tas belanja dan botol minum sendiri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Hubungan kalimat (5) dengan kalimat (4) adalah ...",
+      "opsi": {
+        "A": "kalimat (5) bertentangan dengan kalimat (4)",
+        "B": "kalimat (5) menjadi sebab kalimat (4)",
+        "C": "kalimat (5) mengulang kalimat (4) tanpa tambahan",
+        "D": "kalimat (5) menyebutkan cara melaksanakan gagasan pada kalimat (4)",
+        "E": "kalimat (5) tidak berhubungan dengan kalimat (4)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Membawa tas belanja dan botol minum adalah cara mengurangi plastik sekali pakai.",
+      "stimulus": "(1) Indonesia merupakan salah satu negara penghasil sampah plastik terbesar didunia. (2) Sebagian sampah plastik berakhir di laut dan membahayakan biota laut. (3) Penyu misalnya sering mengira kantong plastik sebagai ubur-ubur. (4) Untuk itu, gerakan mengurangi plastik sekali pakai perlu terus digalakan. (5) Masyarakat dapat memulainya dengan membawa tas belanja dan botol minum sendiri."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kalimat yang efektif adalah ...",
+      "opsi": {
+        "A": "Para peserta-peserta diminta hadir pukul 07.00.",
+        "B": "Para peserta diminta hadir pukul 07.00.",
+        "C": "Para peserta diminta untuk agar hadir pukul 07.00.",
+        "D": "Bagi para peserta diminta hadir pukul 07.00.",
+        "E": "Para peserta diminta hadir pada pukul 07.00 pagi."
+      },
+      "jawaban": "B",
+      "pembahasan": "B jamak ganda (para + ulang); C \"untuk agar\" mubazir; D subjek didahului \"bagi\"; E \"07.00 pagi\" mubazir."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Kelompok kata baku adalah ...",
+      "opsi": {
+        "A": "apotik, resiko, kwalitas",
+        "B": "apotek, resiko, kualitas",
+        "C": "apotik, risiko, kwalitas",
+        "D": "apotek, risiko, kwalitas",
+        "E": "apotek, risiko, kualitas"
+      },
+      "jawaban": "E",
+      "pembahasan": "Bentuk baku: apotek, risiko, kualitas."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Penulisan huruf kapital yang benar terdapat pada kalimat ...",
+      "opsi": {
+        "A": "Kami berlibur ke danau Toba pada Bulan Juli.",
+        "B": "Kami berlibur ke Danau toba pada bulan juli.",
+        "C": "Kami berlibur ke Danau Toba pada bulan Juli.",
+        "D": "kami berlibur ke Danau Toba pada Bulan Juli.",
+        "E": "Kami Berlibur ke Danau Toba pada bulan Juli."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nama geografi diawali kapital (Danau Toba); nama bulan kapital (Juli), tetapi kata \"bulan\" tidak."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Kata hubung yang tepat untuk melengkapi kalimat \"Ia tetap berangkat ke sekolah ... hujan turun sangat deras.\" adalah ...",
+      "opsi": {
+        "A": "meskipun",
+        "B": "karena",
+        "C": "sehingga",
+        "D": "agar",
+        "E": "lalu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hubungan pertentangan/konsesif: meskipun."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sedang",
+      "teks": "Penulisan gabungan kata yang semuanya benar adalah ...",
+      "opsi": {
+        "A": "kaca mata, sukarela, segitiga",
+        "B": "kacamata, suka rela, segi tiga",
+        "C": "kaca mata, suka rela, segitiga",
+        "D": "kacamata, sukarela, segitiga",
+        "E": "kacamata, suka rela, segitiga"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ketiganya gabungan kata yang sudah padu dan ditulis serangkai."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Penulisan bentuk terikat yang semuanya benar adalah ...",
+      "opsi": {
+        "A": "pasca panen, antar sekolah, non formal",
+        "B": "pascapanen, antarsekolah, nonformal",
+        "C": "pasca-panen, antar-sekolah, non-formal",
+        "D": "pascapanen, antar sekolah, nonformal",
+        "E": "pasca panen, antarsekolah, non-formal"
+      },
+      "jawaban": "B",
+      "pembahasan": "Bentuk terikat (pasca-, antar-, non-) ditulis serangkai dengan kata yang mengikutinya."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "mudah",
+      "teks": "Penulisan \"di\" yang benar terdapat pada kalimat ...",
+      "opsi": {
+        "A": "Buku itu di letakkan diatas meja.",
+        "B": "Buku itu diletakkan diatas meja.",
+        "C": "Buku itu di letakkan di atas meja.",
+        "D": "Buku itu di-letakkan di atas meja.",
+        "E": "Buku itu diletakkan di atas meja."
+      },
+      "jawaban": "E",
+      "pembahasan": "Awalan di- serangkai (diletakkan); kata depan di terpisah (di atas)."
+    },
+    {
+      "topik": "PBM",
+      "tingkat": "sulit",
+      "teks": "Kalimat yang TIDAK bermakna ganda adalah ...",
+      "opsi": {
+        "A": "Istri kapten yang cantik itu datang.",
+        "B": "Anak dokter yang pintar itu juara kelas.",
+        "C": "Kapten itu mempunyai istri yang cantik.",
+        "D": "Mobil pejabat yang baru itu mogok.",
+        "E": "Rumah guru yang besar itu dijual."
+      },
+      "jawaban": "C",
+      "pembahasan": "Pada B–E, keterangan \"yang ...\" dapat menerangkan kata pertama atau kedua."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Nilai dari 2/3 + 3/4 − 1/6 adalah ...",
+      "opsi": {
+        "A": "5/4",
+        "B": "7/6",
+        "C": "11/12",
+        "D": "4/3",
+        "E": "3/2"
+      },
+      "jawaban": "A",
+      "pembahasan": "8/12 + 9/12 − 2/12 = 15/12 = 5/4."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Bentuk sederhana dari √50 + √18 − √8 adalah ...",
+      "opsi": {
+        "A": "4√2",
+        "B": "8√2",
+        "C": "√60",
+        "D": "6√2",
+        "E": "10√2"
+      },
+      "jawaban": "D",
+      "pembahasan": "5√2 + 3√2 − 2√2 = 6√2."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Jika 2x − 5 = 3x + 4, nilai x adalah ...",
+      "opsi": {
+        "A": "9",
+        "B": "−9",
+        "C": "−1",
+        "D": "1",
+        "E": "−3"
+      },
+      "jawaban": "B",
+      "pembahasan": "2x − 3x = 4 + 5, −x = 9, x = −9."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Persamaan garis yang melalui titik (1, 2) dan (3, 8) adalah ...",
+      "opsi": {
+        "A": "y = 3x + 1",
+        "B": "y = 2x",
+        "C": "y = 6x − 4",
+        "D": "y = x + 1",
+        "E": "y = 3x − 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "m = (8 − 2)/(3 − 1) = 3; y − 2 = 3(x − 1), y = 3x − 1."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Akar-akar persamaan x² − 7x + 10 = 0 adalah p dan q. Nilai p² + q² adalah ...",
+      "opsi": {
+        "A": "49",
+        "B": "39",
+        "C": "29",
+        "D": "20",
+        "E": "69"
+      },
+      "jawaban": "C",
+      "pembahasan": "p + q = 7, pq = 10. p² + q² = 49 − 20 = 29."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Diketahui f(x) = 2x + 3 dan g(x) = x². Nilai (g ∘ f)(1) adalah ...",
+      "opsi": {
+        "A": "25",
+        "B": "5",
+        "C": "11",
+        "D": "16",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "f(1) = 5, g(5) = 25. (Nilai 5 adalah (f ∘ g)(1).)"
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Suku ke-3 barisan aritmetika adalah 11 dan suku ke-7 adalah 27. Suku ke-20 adalah ...",
+      "opsi": {
+        "A": "83",
+        "B": "75",
+        "C": "80",
+        "D": "79",
+        "E": "76"
+      },
+      "jawaban": "D",
+      "pembahasan": "4b = 16, b = 4, a = 3. U₂₀ = 3 + 19 × 4 = 79."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Jumlah 6 suku pertama deret 3 + 6 + 12 + ... adalah ...",
+      "opsi": {
+        "A": "192",
+        "B": "189",
+        "C": "96",
+        "D": "381",
+        "E": "93"
+      },
+      "jawaban": "B",
+      "pembahasan": "S₆ = 3(2⁶ − 1)/(2 − 1) = 3 × 63 = 189."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Dua dadu dilempar bersamaan. Peluang muncul jumlah mata dadu 8 adalah ...",
+      "opsi": {
+        "A": "1/6",
+        "B": "1/9",
+        "C": "7/36",
+        "D": "1/12",
+        "E": "5/36"
+      },
+      "jawaban": "E",
+      "pembahasan": "(2,6), (3,5), (4,4), (5,3), (6,2) = 5 dari 36."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Dari 7 siswa akan dipilih 3 orang untuk mewakili sekolah dalam lomba. Banyak cara memilih adalah ...",
+      "opsi": {
+        "A": "210",
+        "B": "21",
+        "C": "35",
+        "D": "42",
+        "E": "7"
+      },
+      "jawaban": "C",
+      "pembahasan": "C(7,3) = 7 × 6 × 5 / 6 = 35 (urutan tidak diperhatikan)."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Median dari data 4, 6, 6, 7, 8, 9, 9, 9 adalah ...",
+      "opsi": {
+        "A": "7,5",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "6,5"
+      },
+      "jawaban": "A",
+      "pembahasan": "Data sudah urut, n = 8. Median = (7 + 8)/2 = 7,5."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Sebuah segitiga memiliki panjang sisi 13 cm, 14 cm, dan 15 cm. Luas segitiga tersebut adalah ...",
+      "opsi": {
+        "A": "91 cm²",
+        "B": "105 cm²",
+        "C": "78 cm²",
+        "D": "84 cm²",
+        "E": "42 cm²"
+      },
+      "jawaban": "D",
+      "pembahasan": "s = 21. Luas = √(21 × 8 × 7 × 6) = √7056 = 84."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Luas juring lingkaran berjari-jari 7 cm dengan sudut pusat 90° adalah ... (π = 22/7)",
+      "opsi": {
+        "A": "154 cm²",
+        "B": "38,5 cm²",
+        "C": "77 cm²",
+        "D": "11 cm²",
+        "E": "19,25 cm²"
+      },
+      "jawaban": "B",
+      "pembahasan": "¼ × 22/7 × 49 = 38,5."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Himpunan penyelesaian x² − x − 6 < 0 adalah ...",
+      "opsi": {
+        "A": "x < −2 atau x > 3",
+        "B": "−3 < x < 2",
+        "C": "x < −3 atau x > 2",
+        "D": "x > 3",
+        "E": "−2 < x < 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "(x − 3)(x + 2) < 0, bernilai negatif di antara akar: −2 < x < 3."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Nilai dari ²log 8 + ³log 9 − ⁵log 1 adalah ...",
+      "opsi": {
+        "A": "6",
+        "B": "4",
+        "C": "5",
+        "D": "3",
+        "E": "7"
+      },
+      "jawaban": "C",
+      "pembahasan": "3 + 2 − 0 = 5."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "mudah",
+      "teks": "Jika x + y = 7 dan 2x − y = 5, nilai xy adalah ...",
+      "opsi": {
+        "A": "12",
+        "B": "10",
+        "C": "7",
+        "D": "15",
+        "E": "21"
+      },
+      "jawaban": "A",
+      "pembahasan": "3x = 12, x = 4, y = 3, xy = 12."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Titik puncak grafik y = x² − 6x + 5 adalah ...",
+      "opsi": {
+        "A": "(−3, −4)",
+        "B": "(3, 4)",
+        "C": "(−3, 32)",
+        "D": "(3, −4)",
+        "E": "(6, 5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "x = 6/2 = 3, y = 9 − 18 + 5 = −4."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Harga suatu barang naik 20%, kemudian turun 20% dari harga baru. Dibandingkan harga awal, harga akhirnya ...",
+      "opsi": {
+        "A": "tetap",
+        "B": "turun 4%",
+        "C": "naik 4%",
+        "D": "turun 2%",
+        "E": "naik 2%"
+      },
+      "jawaban": "B",
+      "pembahasan": "1,2 × 0,8 = 0,96, jadi turun 4%."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sedang",
+      "teks": "Kelas A (30 siswa) memiliki rata-rata 70 dan kelas B (20 siswa) memiliki rata-rata 80. Rata-rata gabungannya adalah ...",
+      "opsi": {
+        "A": "75",
+        "B": "72",
+        "C": "76",
+        "D": "73",
+        "E": "74"
+      },
+      "jawaban": "E",
+      "pembahasan": "(2.100 + 1.600)/50 = 74."
+    },
+    {
+      "topik": "PK: Pengetahuan Kuantitatif",
+      "tingkat": "sulit",
+      "teks": "Sebuah kerucut memiliki jari-jari alas 6 cm dan garis pelukis 10 cm. Volume kerucut adalah ... (π = 3,14)",
+      "opsi": {
+        "A": "376,8 cm³",
+        "B": "904,32 cm³",
+        "C": "301,44 cm³",
+        "D": "188,4 cm³",
+        "E": "150,72 cm³"
+      },
+      "jawaban": "C",
+      "pembahasan": "Tinggi = √(100 − 36) = 8. V = ⅓ × 3,14 × 36 × 8 = 301,44."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Gagasan utama teks tersebut adalah ...",
+      "opsi": {
+        "A": "kurang tidur pada remaja dipengaruhi faktor biologis dan jam masuk sekolah sehingga penyesuaian jam masuk patut dipertimbangkan",
+        "B": "remaja harus berhenti bermain gawai",
+        "C": "semua negara sudah memundurkan jam masuk sekolah",
+        "D": "hormon melatonin hanya dimiliki remaja",
+        "E": "orang tua menolak perubahan jam sekolah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks membahas sebab biologis, dampak jam masuk pagi, dan uji coba memundurkan jam masuk.",
+      "stimulus": "Remaja membutuhkan tidur sekitar 8–10 jam setiap malam. Namun, survei di sejumlah kota menunjukkan bahwa sebagian besar pelajar SMA tidur kurang dari tujuh jam pada hari sekolah. Penyebabnya tidak semata-mata kebiasaan bermain gawai. Pada masa pubertas, tubuh remaja melepaskan hormon melatonin—hormon pemicu kantuk—lebih lambat daripada anak-anak dan orang dewasa. Akibatnya, remaja secara alami baru mengantuk sekitar pukul sebelas malam.\n\nMasalahnya, banyak sekolah memulai pelajaran pukul 06.30 atau 07.00 sehingga siswa harus bangun sebelum pukul lima pagi. Kurang tidur yang berlangsung terus-menerus berkaitan dengan turunnya konsentrasi, mudah marah, dan meningkatnya risiko kecelakaan di jalan.\n\nBeberapa negara telah mencoba memundurkan jam masuk sekolah. Hasilnya, siswa tidur lebih lama, tingkat keterlambatan menurun, dan nilai pada jam pelajaran pertama membaik. Meski begitu, kebijakan ini tidak mudah diterapkan karena berkaitan dengan jadwal kerja orang tua dan jadwal transportasi umum."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Menurut teks, remaja baru mengantuk sekitar pukul sebelas malam karena ...",
+      "opsi": {
+        "A": "terlalu banyak bermain gawai",
+        "B": "tugas sekolah menumpuk",
+        "C": "terlalu banyak minum kopi",
+        "D": "melatonin dilepaskan lebih lambat pada masa pubertas",
+        "E": "jam masuk sekolah terlalu pagi"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraf pertama, kalimat keempat dan kelima.",
+      "stimulus": "Remaja membutuhkan tidur sekitar 8–10 jam setiap malam. Namun, survei di sejumlah kota menunjukkan bahwa sebagian besar pelajar SMA tidur kurang dari tujuh jam pada hari sekolah. Penyebabnya tidak semata-mata kebiasaan bermain gawai. Pada masa pubertas, tubuh remaja melepaskan hormon melatonin—hormon pemicu kantuk—lebih lambat daripada anak-anak dan orang dewasa. Akibatnya, remaja secara alami baru mengantuk sekitar pukul sebelas malam.\n\nMasalahnya, banyak sekolah memulai pelajaran pukul 06.30 atau 07.00 sehingga siswa harus bangun sebelum pukul lima pagi. Kurang tidur yang berlangsung terus-menerus berkaitan dengan turunnya konsentrasi, mudah marah, dan meningkatnya risiko kecelakaan di jalan.\n\nBeberapa negara telah mencoba memundurkan jam masuk sekolah. Hasilnya, siswa tidur lebih lama, tingkat keterlambatan menurun, dan nilai pada jam pelajaran pertama membaik. Meski begitu, kebijakan ini tidak mudah diterapkan karena berkaitan dengan jadwal kerja orang tua dan jadwal transportasi umum."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Kata \"semata-mata\" dalam kalimat \"Penyebabnya tidak semata-mata kebiasaan bermain gawai\" bermakna ...",
+      "opsi": {
+        "A": "terutama",
+        "B": "hanya",
+        "C": "sama sekali",
+        "D": "pasti",
+        "E": "sebagian"
+      },
+      "jawaban": "B",
+      "pembahasan": "Tidak semata-mata = tidak hanya; ada penyebab lain (biologis).",
+      "stimulus": "Remaja membutuhkan tidur sekitar 8–10 jam setiap malam. Namun, survei di sejumlah kota menunjukkan bahwa sebagian besar pelajar SMA tidur kurang dari tujuh jam pada hari sekolah. Penyebabnya tidak semata-mata kebiasaan bermain gawai. Pada masa pubertas, tubuh remaja melepaskan hormon melatonin—hormon pemicu kantuk—lebih lambat daripada anak-anak dan orang dewasa. Akibatnya, remaja secara alami baru mengantuk sekitar pukul sebelas malam.\n\nMasalahnya, banyak sekolah memulai pelajaran pukul 06.30 atau 07.00 sehingga siswa harus bangun sebelum pukul lima pagi. Kurang tidur yang berlangsung terus-menerus berkaitan dengan turunnya konsentrasi, mudah marah, dan meningkatnya risiko kecelakaan di jalan.\n\nBeberapa negara telah mencoba memundurkan jam masuk sekolah. Hasilnya, siswa tidur lebih lama, tingkat keterlambatan menurun, dan nilai pada jam pelajaran pertama membaik. Meski begitu, kebijakan ini tidak mudah diterapkan karena berkaitan dengan jadwal kerja orang tua dan jadwal transportasi umum."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Simpulan yang tepat dari paragraf ketiga adalah ...",
+      "opsi": {
+        "A": "memundurkan jam masuk sekolah tidak berdampak apa pun",
+        "B": "semua sekolah wajib memundurkan jam masuk",
+        "C": "tingkat keterlambatan siswa meningkat",
+        "D": "orang tua tidak bekerja pada pagi hari",
+        "E": "memundurkan jam masuk sekolah bermanfaat, tetapi penerapannya menghadapi kendala"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraf ketiga menyebut hasil positif, lalu \"Meski begitu\" menyebut kendala.",
+      "stimulus": "Remaja membutuhkan tidur sekitar 8–10 jam setiap malam. Namun, survei di sejumlah kota menunjukkan bahwa sebagian besar pelajar SMA tidur kurang dari tujuh jam pada hari sekolah. Penyebabnya tidak semata-mata kebiasaan bermain gawai. Pada masa pubertas, tubuh remaja melepaskan hormon melatonin—hormon pemicu kantuk—lebih lambat daripada anak-anak dan orang dewasa. Akibatnya, remaja secara alami baru mengantuk sekitar pukul sebelas malam.\n\nMasalahnya, banyak sekolah memulai pelajaran pukul 06.30 atau 07.00 sehingga siswa harus bangun sebelum pukul lima pagi. Kurang tidur yang berlangsung terus-menerus berkaitan dengan turunnya konsentrasi, mudah marah, dan meningkatnya risiko kecelakaan di jalan.\n\nBeberapa negara telah mencoba memundurkan jam masuk sekolah. Hasilnya, siswa tidur lebih lama, tingkat keterlambatan menurun, dan nilai pada jam pelajaran pertama membaik. Meski begitu, kebijakan ini tidak mudah diterapkan karena berkaitan dengan jadwal kerja orang tua dan jadwal transportasi umum."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang TIDAK sesuai dengan isi teks adalah ...",
+      "opsi": {
+        "A": "remaja membutuhkan tidur sekitar 8–10 jam",
+        "B": "kurang tidur berkaitan dengan risiko kecelakaan di jalan",
+        "C": "penyebab kurang tidur remaja hanyalah kebiasaan bermain gawai",
+        "D": "banyak sekolah memulai pelajaran pukul 06.30 atau 07.00",
+        "E": "kebijakan jam masuk berkaitan dengan jadwal transportasi umum"
+      },
+      "jawaban": "C",
+      "pembahasan": "Teks justru menyatakan penyebabnya \"tidak semata-mata\" gawai.",
+      "stimulus": "Remaja membutuhkan tidur sekitar 8–10 jam setiap malam. Namun, survei di sejumlah kota menunjukkan bahwa sebagian besar pelajar SMA tidur kurang dari tujuh jam pada hari sekolah. Penyebabnya tidak semata-mata kebiasaan bermain gawai. Pada masa pubertas, tubuh remaja melepaskan hormon melatonin—hormon pemicu kantuk—lebih lambat daripada anak-anak dan orang dewasa. Akibatnya, remaja secara alami baru mengantuk sekitar pukul sebelas malam.\n\nMasalahnya, banyak sekolah memulai pelajaran pukul 06.30 atau 07.00 sehingga siswa harus bangun sebelum pukul lima pagi. Kurang tidur yang berlangsung terus-menerus berkaitan dengan turunnya konsentrasi, mudah marah, dan meningkatnya risiko kecelakaan di jalan.\n\nBeberapa negara telah mencoba memundurkan jam masuk sekolah. Hasilnya, siswa tidur lebih lama, tingkat keterlambatan menurun, dan nilai pada jam pelajaran pertama membaik. Meski begitu, kebijakan ini tidak mudah diterapkan karena berkaitan dengan jadwal kerja orang tua dan jadwal transportasi umum."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Menurut teks, sebuah bahasa dikatakan terancam apabila ...",
+      "opsi": {
+        "A": "anak-anak tidak lagi mempelajarinya sebagai bahasa pertama",
+        "B": "penuturnya kurang dari 700 orang",
+        "C": "tidak diajarkan di sekolah",
+        "D": "tidak memiliki aksara sendiri",
+        "E": "tidak dipakai di media sosial"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama, kalimat ketiga.",
+      "stimulus": "Indonesia memiliki lebih dari 700 bahasa daerah. Ironisnya, banyak di antaranya kini terancam punah. Sebuah bahasa dikatakan terancam bila anak-anak tidak lagi mempelajarinya sebagai bahasa pertama. Di sejumlah daerah, orang tua memilih berbicara dalam bahasa Indonesia kepada anaknya karena menganggap bahasa daerah kurang berguna untuk sekolah dan pekerjaan.\n\nHilangnya sebuah bahasa berarti hilangnya pula pengetahuan yang tersimpan di dalamnya, seperti nama tumbuhan obat, cara membaca tanda alam, dan cerita rakyat. Pengetahuan semacam itu sering tidak pernah dicatat dan hanya diwariskan secara lisan.\n\nUpaya revitalisasi dapat dilakukan melalui muatan lokal di sekolah, festival tunas bahasa ibu, dan konten digital berbahasa daerah. Namun, para ahli menegaskan bahwa kunci utamanya tetap ada di rumah: selama keluarga masih menggunakan bahasa daerah dalam percakapan sehari-hari, bahasa itu akan tetap hidup."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Kata \"Ironisnya\" pada paragraf pertama menunjukkan ...",
+      "opsi": {
+        "A": "keadaan yang menggembirakan",
+        "B": "alasan yang masuk akal",
+        "C": "contoh yang mendukung",
+        "D": "keadaan yang bertolak belakang dengan yang seharusnya",
+        "E": "urutan peristiwa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ironis: kaya bahasa daerah, tetapi banyak yang terancam punah.",
+      "stimulus": "Indonesia memiliki lebih dari 700 bahasa daerah. Ironisnya, banyak di antaranya kini terancam punah. Sebuah bahasa dikatakan terancam bila anak-anak tidak lagi mempelajarinya sebagai bahasa pertama. Di sejumlah daerah, orang tua memilih berbicara dalam bahasa Indonesia kepada anaknya karena menganggap bahasa daerah kurang berguna untuk sekolah dan pekerjaan.\n\nHilangnya sebuah bahasa berarti hilangnya pula pengetahuan yang tersimpan di dalamnya, seperti nama tumbuhan obat, cara membaca tanda alam, dan cerita rakyat. Pengetahuan semacam itu sering tidak pernah dicatat dan hanya diwariskan secara lisan.\n\nUpaya revitalisasi dapat dilakukan melalui muatan lokal di sekolah, festival tunas bahasa ibu, dan konten digital berbahasa daerah. Namun, para ahli menegaskan bahwa kunci utamanya tetap ada di rumah: selama keluarga masih menggunakan bahasa daerah dalam percakapan sehari-hari, bahasa itu akan tetap hidup."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Mengapa hilangnya bahasa daerah dianggap merugikan?",
+      "opsi": {
+        "A": "bahasa Indonesia menjadi tidak berguna",
+        "B": "pengetahuan lokal yang hanya diwariskan secara lisan ikut hilang",
+        "C": "sekolah kehilangan muatan lokal",
+        "D": "jumlah penduduk daerah berkurang",
+        "E": "festival bahasa tidak bisa diadakan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraf kedua.",
+      "stimulus": "Indonesia memiliki lebih dari 700 bahasa daerah. Ironisnya, banyak di antaranya kini terancam punah. Sebuah bahasa dikatakan terancam bila anak-anak tidak lagi mempelajarinya sebagai bahasa pertama. Di sejumlah daerah, orang tua memilih berbicara dalam bahasa Indonesia kepada anaknya karena menganggap bahasa daerah kurang berguna untuk sekolah dan pekerjaan.\n\nHilangnya sebuah bahasa berarti hilangnya pula pengetahuan yang tersimpan di dalamnya, seperti nama tumbuhan obat, cara membaca tanda alam, dan cerita rakyat. Pengetahuan semacam itu sering tidak pernah dicatat dan hanya diwariskan secara lisan.\n\nUpaya revitalisasi dapat dilakukan melalui muatan lokal di sekolah, festival tunas bahasa ibu, dan konten digital berbahasa daerah. Namun, para ahli menegaskan bahwa kunci utamanya tetap ada di rumah: selama keluarga masih menggunakan bahasa daerah dalam percakapan sehari-hari, bahasa itu akan tetap hidup."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Sikap penulis terhadap upaya revitalisasi bahasa daerah adalah ...",
+      "opsi": {
+        "A": "menolak karena dianggap tidak efektif",
+        "B": "tidak peduli",
+        "C": "menganggap sekolah satu-satunya kunci",
+        "D": "meragukan pentingnya bahasa daerah",
+        "E": "mendukung, tetapi menekankan bahwa keluarga adalah kuncinya"
+      },
+      "jawaban": "E",
+      "pembahasan": "Penulis menyebut upaya sekolah dan digital, lalu menegaskan kunci utama ada di rumah.",
+      "stimulus": "Indonesia memiliki lebih dari 700 bahasa daerah. Ironisnya, banyak di antaranya kini terancam punah. Sebuah bahasa dikatakan terancam bila anak-anak tidak lagi mempelajarinya sebagai bahasa pertama. Di sejumlah daerah, orang tua memilih berbicara dalam bahasa Indonesia kepada anaknya karena menganggap bahasa daerah kurang berguna untuk sekolah dan pekerjaan.\n\nHilangnya sebuah bahasa berarti hilangnya pula pengetahuan yang tersimpan di dalamnya, seperti nama tumbuhan obat, cara membaca tanda alam, dan cerita rakyat. Pengetahuan semacam itu sering tidak pernah dicatat dan hanya diwariskan secara lisan.\n\nUpaya revitalisasi dapat dilakukan melalui muatan lokal di sekolah, festival tunas bahasa ibu, dan konten digital berbahasa daerah. Namun, para ahli menegaskan bahwa kunci utamanya tetap ada di rumah: selama keluarga masih menggunakan bahasa daerah dalam percakapan sehari-hari, bahasa itu akan tetap hidup."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Berdasarkan teks, apa yang paling mungkin terjadi jika seorang anak tumbuh dalam keluarga yang setiap hari bercakap dalam bahasa daerah?",
+      "opsi": {
+        "A": "anak itu tidak mampu berbahasa Indonesia",
+        "B": "anak itu akan tertinggal di sekolah",
+        "C": "bahasa daerah itu tetap hidup melalui anak tersebut",
+        "D": "bahasa daerah itu otomatis tercatat dalam buku",
+        "E": "anak itu tidak lagi memerlukan muatan lokal"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kalimat terakhir: selama keluarga memakai bahasa daerah, bahasa itu tetap hidup. Pilihan lain tidak didukung teks.",
+      "stimulus": "Indonesia memiliki lebih dari 700 bahasa daerah. Ironisnya, banyak di antaranya kini terancam punah. Sebuah bahasa dikatakan terancam bila anak-anak tidak lagi mempelajarinya sebagai bahasa pertama. Di sejumlah daerah, orang tua memilih berbicara dalam bahasa Indonesia kepada anaknya karena menganggap bahasa daerah kurang berguna untuk sekolah dan pekerjaan.\n\nHilangnya sebuah bahasa berarti hilangnya pula pengetahuan yang tersimpan di dalamnya, seperti nama tumbuhan obat, cara membaca tanda alam, dan cerita rakyat. Pengetahuan semacam itu sering tidak pernah dicatat dan hanya diwariskan secara lisan.\n\nUpaya revitalisasi dapat dilakukan melalui muatan lokal di sekolah, festival tunas bahasa ibu, dan konten digital berbahasa daerah. Namun, para ahli menegaskan bahwa kunci utamanya tetap ada di rumah: selama keluarga masih menggunakan bahasa daerah dalam percakapan sehari-hari, bahasa itu akan tetap hidup."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Kelompok yang waktu belajar mandirinya terus meningkat dari 2020 hingga 2024 adalah ...",
+      "opsi": {
+        "A": "kelas XII",
+        "B": "kelas X",
+        "C": "kelas XI",
+        "D": "kelas X dan XI",
+        "E": "semua kelas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kelas XII: 9,5 → 9,8 → 10,4.",
+      "stimulus": "Dinas pendidikan sebuah kabupaten mendata rata-rata waktu belajar mandiri siswa SMA (jam per minggu).\n\nKelas X: 2020 = 6,0; 2022 = 5,2; 2024 = 4,5\nKelas XI: 2020 = 6,8; 2022 = 6,0; 2024 = 5,6\nKelas XII: 2020 = 9,5; 2022 = 9,8; 2024 = 10,4\n\nDinas menduga bahwa penurunan pada kelas X dan XI berkaitan dengan meningkatnya waktu penggunaan media sosial, sedangkan kenaikan pada kelas XII didorong oleh persiapan seleksi masuk perguruan tinggi."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Penurunan waktu belajar terbesar dari 2020 ke 2024 terjadi pada ...",
+      "opsi": {
+        "A": "kelas XI, sebesar 1,2 jam",
+        "B": "kelas X, sebesar 0,8 jam",
+        "C": "kelas XII, sebesar 0,9 jam",
+        "D": "kelas X, sebesar 1,5 jam",
+        "E": "kelas XI, sebesar 0,8 jam"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kelas X: 6,0 − 4,5 = 1,5; kelas XI: 6,8 − 5,6 = 1,2.",
+      "stimulus": "Dinas pendidikan sebuah kabupaten mendata rata-rata waktu belajar mandiri siswa SMA (jam per minggu).\n\nKelas X: 2020 = 6,0; 2022 = 5,2; 2024 = 4,5\nKelas XI: 2020 = 6,8; 2022 = 6,0; 2024 = 5,6\nKelas XII: 2020 = 9,5; 2022 = 9,8; 2024 = 10,4\n\nDinas menduga bahwa penurunan pada kelas X dan XI berkaitan dengan meningkatnya waktu penggunaan media sosial, sedangkan kenaikan pada kelas XII didorong oleh persiapan seleksi masuk perguruan tinggi."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Pada tahun 2024, selisih waktu belajar mandiri kelas XII dan kelas X adalah ...",
+      "opsi": {
+        "A": "4,8 jam",
+        "B": "5,9 jam",
+        "C": "6,1 jam",
+        "D": "5,4 jam",
+        "E": "3,5 jam"
+      },
+      "jawaban": "B",
+      "pembahasan": "10,4 − 4,5 = 5,9.",
+      "stimulus": "Dinas pendidikan sebuah kabupaten mendata rata-rata waktu belajar mandiri siswa SMA (jam per minggu).\n\nKelas X: 2020 = 6,0; 2022 = 5,2; 2024 = 4,5\nKelas XI: 2020 = 6,8; 2022 = 6,0; 2024 = 5,6\nKelas XII: 2020 = 9,5; 2022 = 9,8; 2024 = 10,4\n\nDinas menduga bahwa penurunan pada kelas X dan XI berkaitan dengan meningkatnya waktu penggunaan media sosial, sedangkan kenaikan pada kelas XII didorong oleh persiapan seleksi masuk perguruan tinggi."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Pernyataan berikut yang merupakan dugaan, bukan data, adalah ...",
+      "opsi": {
+        "A": "kelas XII belajar 10,4 jam per minggu pada 2024",
+        "B": "kelas X belajar 6,0 jam per minggu pada 2020",
+        "C": "kelas XI belajar 6,0 jam per minggu pada 2022",
+        "D": "waktu belajar kelas XII pada 2024 lebih tinggi daripada 2022",
+        "E": "penurunan pada kelas X dan XI berkaitan dengan penggunaan media sosial"
+      },
+      "jawaban": "E",
+      "pembahasan": "Teks menyebut \"Dinas menduga\".",
+      "stimulus": "Dinas pendidikan sebuah kabupaten mendata rata-rata waktu belajar mandiri siswa SMA (jam per minggu).\n\nKelas X: 2020 = 6,0; 2022 = 5,2; 2024 = 4,5\nKelas XI: 2020 = 6,8; 2022 = 6,0; 2024 = 5,6\nKelas XII: 2020 = 9,5; 2022 = 9,8; 2024 = 10,4\n\nDinas menduga bahwa penurunan pada kelas X dan XI berkaitan dengan meningkatnya waktu penggunaan media sosial, sedangkan kenaikan pada kelas XII didorong oleh persiapan seleksi masuk perguruan tinggi."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Data tambahan yang paling diperlukan untuk menguji dugaan dinas tentang media sosial adalah ...",
+      "opsi": {
+        "A": "jumlah sekolah di kabupaten tersebut",
+        "B": "nilai rapor siswa kelas XII",
+        "C": "rata-rata waktu penggunaan media sosial siswa kelas X dan XI pada tahun-tahun yang sama",
+        "D": "jumlah guru di setiap sekolah",
+        "E": "jumlah lulusan yang diterima di perguruan tinggi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Untuk menguji kaitan, perlu data media sosial pada kelompok dan tahun yang sama.",
+      "stimulus": "Dinas pendidikan sebuah kabupaten mendata rata-rata waktu belajar mandiri siswa SMA (jam per minggu).\n\nKelas X: 2020 = 6,0; 2022 = 5,2; 2024 = 4,5\nKelas XI: 2020 = 6,8; 2022 = 6,0; 2024 = 5,6\nKelas XII: 2020 = 9,5; 2022 = 9,8; 2024 = 10,4\n\nDinas menduga bahwa penurunan pada kelas X dan XI berkaitan dengan meningkatnya waktu penggunaan media sosial, sedangkan kenaikan pada kelas XII didorong oleh persiapan seleksi masuk perguruan tinggi."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Pendapat utama penulis adalah ...",
+      "opsi": {
+        "A": "sekolah sebaiknya tidak melarang AI, tetapi mengubah cara menilai dan mengajarkan etika penggunaannya",
+        "B": "AI harus dilarang total di sekolah",
+        "C": "guru tidak perlu khawatir sama sekali",
+        "D": "tugas ringkasan paling tepat untuk menilai siswa",
+        "E": "dunia kerja menolak penggunaan AI"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf pertama menolak larangan total; paragraf kedua dan ketiga memberi jalan keluar.",
+      "stimulus": "Kehadiran aplikasi kecerdasan buatan (AI) yang mampu menulis esai dalam hitungan detik membuat sebagian guru cemas. Mereka khawatir siswa tidak lagi berlatih menulis dan berpikir. Kekhawatiran itu wajar, tetapi melarang total bukanlah jawaban. Siswa tetap dapat mengakses AI di luar sekolah, dan dunia kerja kelak justru menuntut kemampuan memanfaatkan teknologi itu.\n\nYang lebih penting adalah mengubah cara menilai. Tugas yang hanya meminta ringkasan informasi memang mudah dikerjakan mesin. Sebaliknya, tugas yang meminta siswa mengaitkan materi dengan pengalaman pribadi, mewawancarai narasumber, atau mempertahankan pendapat secara lisan jauh lebih sulit diserahkan kepada AI.\n\nSekolah juga perlu mengajarkan etika: kapan AI boleh dipakai, bagaimana menyebutkan penggunaannya, dan mengapa hasilnya harus diperiksa ulang. Dengan begitu, AI menjadi alat bantu belajar, bukan jalan pintas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Alasan penulis menolak larangan total adalah ...",
+      "opsi": {
+        "A": "AI selalu menghasilkan jawaban benar",
+        "B": "guru tidak mampu mengawasi siswa",
+        "C": "AI lebih murah daripada buku",
+        "D": "siswa tetap dapat mengakses AI di luar sekolah dan dunia kerja menuntut kemampuan memakainya",
+        "E": "siswa sudah pandai menulis"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraf pertama, kalimat terakhir.",
+      "stimulus": "Kehadiran aplikasi kecerdasan buatan (AI) yang mampu menulis esai dalam hitungan detik membuat sebagian guru cemas. Mereka khawatir siswa tidak lagi berlatih menulis dan berpikir. Kekhawatiran itu wajar, tetapi melarang total bukanlah jawaban. Siswa tetap dapat mengakses AI di luar sekolah, dan dunia kerja kelak justru menuntut kemampuan memanfaatkan teknologi itu.\n\nYang lebih penting adalah mengubah cara menilai. Tugas yang hanya meminta ringkasan informasi memang mudah dikerjakan mesin. Sebaliknya, tugas yang meminta siswa mengaitkan materi dengan pengalaman pribadi, mewawancarai narasumber, atau mempertahankan pendapat secara lisan jauh lebih sulit diserahkan kepada AI.\n\nSekolah juga perlu mengajarkan etika: kapan AI boleh dipakai, bagaimana menyebutkan penggunaannya, dan mengapa hasilnya harus diperiksa ulang. Dengan begitu, AI menjadi alat bantu belajar, bukan jalan pintas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Menurut penulis, tugas yang paling sulit diserahkan kepada AI adalah ...",
+      "opsi": {
+        "A": "meringkas satu bab buku",
+        "B": "mempertahankan pendapat secara lisan",
+        "C": "mencari definisi istilah",
+        "D": "merangkum berita",
+        "E": "menyusun ringkasan informasi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraf kedua.",
+      "stimulus": "Kehadiran aplikasi kecerdasan buatan (AI) yang mampu menulis esai dalam hitungan detik membuat sebagian guru cemas. Mereka khawatir siswa tidak lagi berlatih menulis dan berpikir. Kekhawatiran itu wajar, tetapi melarang total bukanlah jawaban. Siswa tetap dapat mengakses AI di luar sekolah, dan dunia kerja kelak justru menuntut kemampuan memanfaatkan teknologi itu.\n\nYang lebih penting adalah mengubah cara menilai. Tugas yang hanya meminta ringkasan informasi memang mudah dikerjakan mesin. Sebaliknya, tugas yang meminta siswa mengaitkan materi dengan pengalaman pribadi, mewawancarai narasumber, atau mempertahankan pendapat secara lisan jauh lebih sulit diserahkan kepada AI.\n\nSekolah juga perlu mengajarkan etika: kapan AI boleh dipakai, bagaimana menyebutkan penggunaannya, dan mengapa hasilnya harus diperiksa ulang. Dengan begitu, AI menjadi alat bantu belajar, bukan jalan pintas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Frasa \"jalan pintas\" pada paragraf terakhir bermakna ...",
+      "opsi": {
+        "A": "jalan yang jaraknya lebih pendek",
+        "B": "alat bantu yang sah",
+        "C": "metode belajar yang dianjurkan",
+        "D": "proses yang panjang",
+        "E": "cara mudah mencapai hasil tanpa melalui proses yang semestinya"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dipertentangkan dengan \"alat bantu belajar\".",
+      "stimulus": "Kehadiran aplikasi kecerdasan buatan (AI) yang mampu menulis esai dalam hitungan detik membuat sebagian guru cemas. Mereka khawatir siswa tidak lagi berlatih menulis dan berpikir. Kekhawatiran itu wajar, tetapi melarang total bukanlah jawaban. Siswa tetap dapat mengakses AI di luar sekolah, dan dunia kerja kelak justru menuntut kemampuan memanfaatkan teknologi itu.\n\nYang lebih penting adalah mengubah cara menilai. Tugas yang hanya meminta ringkasan informasi memang mudah dikerjakan mesin. Sebaliknya, tugas yang meminta siswa mengaitkan materi dengan pengalaman pribadi, mewawancarai narasumber, atau mempertahankan pendapat secara lisan jauh lebih sulit diserahkan kepada AI.\n\nSekolah juga perlu mengajarkan etika: kapan AI boleh dipakai, bagaimana menyebutkan penggunaannya, dan mengapa hasilnya harus diperiksa ulang. Dengan begitu, AI menjadi alat bantu belajar, bukan jalan pintas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang paling melemahkan argumen penulis adalah ...",
+      "opsi": {
+        "A": "banyak perusahaan memakai AI dalam pekerjaan sehari-hari",
+        "B": "siswa dapat mengakses AI di rumah",
+        "C": "penelitian menunjukkan siswa yang boleh memakai AI justru makin jarang memeriksa ulang hasilnya meskipun sudah diajari etika",
+        "D": "wawancara narasumber sulit dilakukan oleh AI",
+        "E": "sebagian guru mulai mengubah bentuk tugas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Argumen penulis bertumpu pada pengajaran etika agar AI menjadi alat bantu. Bukti bahwa etika tidak berhasil melemahkannya; pilihan lain justru mendukung.",
+      "stimulus": "Kehadiran aplikasi kecerdasan buatan (AI) yang mampu menulis esai dalam hitungan detik membuat sebagian guru cemas. Mereka khawatir siswa tidak lagi berlatih menulis dan berpikir. Kekhawatiran itu wajar, tetapi melarang total bukanlah jawaban. Siswa tetap dapat mengakses AI di luar sekolah, dan dunia kerja kelak justru menuntut kemampuan memanfaatkan teknologi itu.\n\nYang lebih penting adalah mengubah cara menilai. Tugas yang hanya meminta ringkasan informasi memang mudah dikerjakan mesin. Sebaliknya, tugas yang meminta siswa mengaitkan materi dengan pengalaman pribadi, mewawancarai narasumber, atau mempertahankan pendapat secara lisan jauh lebih sulit diserahkan kepada AI.\n\nSekolah juga perlu mengajarkan etika: kapan AI boleh dipakai, bagaimana menyebutkan penggunaannya, dan mengapa hasilnya harus diperiksa ulang. Dengan begitu, AI menjadi alat bantu belajar, bukan jalan pintas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Konflik yang dihadapi Pak Darto adalah ...",
+      "opsi": {
+        "A": "kebimbangan antara menjual lahan atau tetap bertani di lahan itu",
+        "B": "pertengkaran dengan tetangga",
+        "C": "tidak memiliki modal membeli bibit",
+        "D": "dilarang mengikuti pelatihan",
+        "E": "ditipu oleh pengembang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Surat penawaran belum ditandatangani; ia merenung lama.",
+      "stimulus": "Sudah tiga musim Pak Darto menanam jagung di lahan miring itu. Setiap tahun hasilnya selalu kalah oleh hama dan kemarau. Tetangganya menyarankan agar ia menjual saja lahan itu kepada pengembang yang datang dengan tawaran menggiurkan.\n\nMalam itu Pak Darto duduk lama di beranda. Di tangannya ada surat penawaran yang belum ditandatangani. Ia teringat ayahnya yang dulu menanam kopi di lahan yang sama dan berkata bahwa tanah tidak pernah berbohong kepada orang yang sabar.\n\nEsok paginya, ia pergi ke balai desa, bukan untuk menemui pengembang, melainkan untuk mendaftar pelatihan pertanian terasering. Surat penawaran itu ia selipkan di bawah tumpukan koran bekas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Makna ungkapan \"tanah tidak pernah berbohong kepada orang yang sabar\" adalah ...",
+      "opsi": {
+        "A": "tanah selalu subur di mana pun",
+        "B": "orang sabar tidak pernah gagal panen",
+        "C": "tanah harus dijual ketika harganya tinggi",
+        "D": "kesabaran dan ketekunan mengolah tanah pada akhirnya membuahkan hasil",
+        "E": "petani tidak boleh berbohong"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ungkapan kiasan tentang ketekunan.",
+      "stimulus": "Sudah tiga musim Pak Darto menanam jagung di lahan miring itu. Setiap tahun hasilnya selalu kalah oleh hama dan kemarau. Tetangganya menyarankan agar ia menjual saja lahan itu kepada pengembang yang datang dengan tawaran menggiurkan.\n\nMalam itu Pak Darto duduk lama di beranda. Di tangannya ada surat penawaran yang belum ditandatangani. Ia teringat ayahnya yang dulu menanam kopi di lahan yang sama dan berkata bahwa tanah tidak pernah berbohong kepada orang yang sabar.\n\nEsok paginya, ia pergi ke balai desa, bukan untuk menemui pengembang, melainkan untuk mendaftar pelatihan pertanian terasering. Surat penawaran itu ia selipkan di bawah tumpukan koran bekas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Tindakan Pak Darto menyelipkan surat penawaran di bawah tumpukan koran bekas menunjukkan bahwa ...",
+      "opsi": {
+        "A": "ia sudah menandatangani surat itu",
+        "B": "ia memutuskan tidak menjual lahannya, setidaknya untuk saat ini",
+        "C": "surat itu hilang",
+        "D": "ia ingin menyerahkan surat itu kepada tetangga",
+        "E": "ia marah kepada pengembang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Surat disingkirkan, sementara ia mendaftar pelatihan bertani.",
+      "stimulus": "Sudah tiga musim Pak Darto menanam jagung di lahan miring itu. Setiap tahun hasilnya selalu kalah oleh hama dan kemarau. Tetangganya menyarankan agar ia menjual saja lahan itu kepada pengembang yang datang dengan tawaran menggiurkan.\n\nMalam itu Pak Darto duduk lama di beranda. Di tangannya ada surat penawaran yang belum ditandatangani. Ia teringat ayahnya yang dulu menanam kopi di lahan yang sama dan berkata bahwa tanah tidak pernah berbohong kepada orang yang sabar.\n\nEsok paginya, ia pergi ke balai desa, bukan untuk menemui pengembang, melainkan untuk mendaftar pelatihan pertanian terasering. Surat penawaran itu ia selipkan di bawah tumpukan koran bekas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Alasan Pak Darto mendaftar pelatihan terasering yang paling mungkin adalah ...",
+      "opsi": {
+        "A": "disuruh oleh pengembang",
+        "B": "ingin menjadi pegawai balai desa",
+        "C": "ingin menjual sertifikat pelatihan",
+        "D": "pelatihan itu wajib bagi semua warga",
+        "E": "ingin memperbaiki cara bertani di lahan miring agar hasilnya lebih baik"
+      },
+      "jawaban": "E",
+      "pembahasan": "Terasering adalah teknik bertani di lahan miring; lahannya miring dan hasilnya selalu buruk.",
+      "stimulus": "Sudah tiga musim Pak Darto menanam jagung di lahan miring itu. Setiap tahun hasilnya selalu kalah oleh hama dan kemarau. Tetangganya menyarankan agar ia menjual saja lahan itu kepada pengembang yang datang dengan tawaran menggiurkan.\n\nMalam itu Pak Darto duduk lama di beranda. Di tangannya ada surat penawaran yang belum ditandatangani. Ia teringat ayahnya yang dulu menanam kopi di lahan yang sama dan berkata bahwa tanah tidak pernah berbohong kepada orang yang sabar.\n\nEsok paginya, ia pergi ke balai desa, bukan untuk menemui pengembang, melainkan untuk mendaftar pelatihan pertanian terasering. Surat penawaran itu ia selipkan di bawah tumpukan koran bekas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Watak Pak Darto yang tergambar dalam cerita adalah ...",
+      "opsi": {
+        "A": "mudah menyerah",
+        "B": "serakah",
+        "C": "gigih dan memegang teguh nasihat keluarga",
+        "D": "pemarah",
+        "E": "acuh tak acuh"
+      },
+      "jawaban": "C",
+      "pembahasan": "Ia tidak menyerah meski tiga musim gagal, dan teringat nasihat ayahnya.",
+      "stimulus": "Sudah tiga musim Pak Darto menanam jagung di lahan miring itu. Setiap tahun hasilnya selalu kalah oleh hama dan kemarau. Tetangganya menyarankan agar ia menjual saja lahan itu kepada pengembang yang datang dengan tawaran menggiurkan.\n\nMalam itu Pak Darto duduk lama di beranda. Di tangannya ada surat penawaran yang belum ditandatangani. Ia teringat ayahnya yang dulu menanam kopi di lahan yang sama dan berkata bahwa tanah tidak pernah berbohong kepada orang yang sabar.\n\nEsok paginya, ia pergi ke balai desa, bukan untuk menemui pengembang, melainkan untuk mendaftar pelatihan pertanian terasering. Surat penawaran itu ia selipkan di bawah tumpukan koran bekas."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sulit",
+      "teks": "Jika rata-rata penghematan sepanjang tahun hanya separuh dari penghematan pada hari cerah, waktu yang diperlukan agar total penghematan menyamai biaya awal kira-kira ...",
+      "opsi": {
+        "A": "14 tahun",
+        "B": "7 tahun",
+        "C": "3,5 tahun",
+        "D": "28 tahun",
+        "E": "10 tahun"
+      },
+      "jawaban": "A",
+      "pembahasan": "Separuh = Rp5.800 per hari. 30.000.000 : 5.800 ≈ 5.170 hari ≈ 14 tahun. (7 tahun bila setiap hari cerah.)",
+      "stimulus": "Pemasangan panel surya di atap rumah (PLTS atap) mulai dilirik masyarakat perkotaan. Panel berkapasitas 2.000 watt-peak dapat menghasilkan sekitar 8 kWh listrik per hari pada kondisi cerah. Dengan tarif listrik sekitar Rp1.450 per kWh, penghematan yang diperoleh kurang lebih Rp11.600 per hari.\n\nMeski demikian, biaya awal pemasangan masih tinggi, yakni sekitar Rp30 juta untuk kapasitas tersebut. Selain itu, produksi listrik turun drastis pada musim hujan, sedangkan pemakaian listrik rumah tangga paling tinggi justru terjadi pada malam hari, saat panel tidak bekerja. Tanpa baterai yang harganya mahal, listrik pada malam hari tetap bersumber dari jaringan PLN.\n\nOleh karena itu, para pengamat menyarankan calon pengguna menghitung pola pemakaian listrik rumahnya terlebih dahulu sebelum memutuskan memasang PLTS atap."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Informasi utama paragraf kedua adalah ...",
+      "opsi": {
+        "A": "keuntungan PLTS atap",
+        "B": "cara memasang panel surya",
+        "C": "harga baterai",
+        "D": "kendala pemasangan PLTS atap",
+        "E": "tarif listrik PLN"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraf kedua membahas biaya awal, musim hujan, dan malam hari.",
+      "stimulus": "Pemasangan panel surya di atap rumah (PLTS atap) mulai dilirik masyarakat perkotaan. Panel berkapasitas 2.000 watt-peak dapat menghasilkan sekitar 8 kWh listrik per hari pada kondisi cerah. Dengan tarif listrik sekitar Rp1.450 per kWh, penghematan yang diperoleh kurang lebih Rp11.600 per hari.\n\nMeski demikian, biaya awal pemasangan masih tinggi, yakni sekitar Rp30 juta untuk kapasitas tersebut. Selain itu, produksi listrik turun drastis pada musim hujan, sedangkan pemakaian listrik rumah tangga paling tinggi justru terjadi pada malam hari, saat panel tidak bekerja. Tanpa baterai yang harganya mahal, listrik pada malam hari tetap bersumber dari jaringan PLN.\n\nOleh karena itu, para pengamat menyarankan calon pengguna menghitung pola pemakaian listrik rumahnya terlebih dahulu sebelum memutuskan memasang PLTS atap."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "mudah",
+      "teks": "Mengapa pengguna PLTS atap tanpa baterai tetap bergantung pada PLN?",
+      "opsi": {
+        "A": "panel rusak pada musim hujan",
+        "B": "panel tidak menghasilkan listrik pada malam hari, saat pemakaian paling tinggi",
+        "C": "tarif PLN lebih murah",
+        "D": "panel hanya bekerja saat mendung",
+        "E": "PLN melarang PLTS atap"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraf kedua, kalimat ketiga dan keempat.",
+      "stimulus": "Pemasangan panel surya di atap rumah (PLTS atap) mulai dilirik masyarakat perkotaan. Panel berkapasitas 2.000 watt-peak dapat menghasilkan sekitar 8 kWh listrik per hari pada kondisi cerah. Dengan tarif listrik sekitar Rp1.450 per kWh, penghematan yang diperoleh kurang lebih Rp11.600 per hari.\n\nMeski demikian, biaya awal pemasangan masih tinggi, yakni sekitar Rp30 juta untuk kapasitas tersebut. Selain itu, produksi listrik turun drastis pada musim hujan, sedangkan pemakaian listrik rumah tangga paling tinggi justru terjadi pada malam hari, saat panel tidak bekerja. Tanpa baterai yang harganya mahal, listrik pada malam hari tetap bersumber dari jaringan PLN.\n\nOleh karena itu, para pengamat menyarankan calon pengguna menghitung pola pemakaian listrik rumahnya terlebih dahulu sebelum memutuskan memasang PLTS atap."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Kata \"dilirik\" pada paragraf pertama bermakna ...",
+      "opsi": {
+        "A": "dihindari",
+        "B": "dilarang",
+        "C": "diwajibkan",
+        "D": "dilihat tanpa minat",
+        "E": "mulai diminati"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dalam konteks ini dilirik = mulai menarik perhatian/diminati.",
+      "stimulus": "Pemasangan panel surya di atap rumah (PLTS atap) mulai dilirik masyarakat perkotaan. Panel berkapasitas 2.000 watt-peak dapat menghasilkan sekitar 8 kWh listrik per hari pada kondisi cerah. Dengan tarif listrik sekitar Rp1.450 per kWh, penghematan yang diperoleh kurang lebih Rp11.600 per hari.\n\nMeski demikian, biaya awal pemasangan masih tinggi, yakni sekitar Rp30 juta untuk kapasitas tersebut. Selain itu, produksi listrik turun drastis pada musim hujan, sedangkan pemakaian listrik rumah tangga paling tinggi justru terjadi pada malam hari, saat panel tidak bekerja. Tanpa baterai yang harganya mahal, listrik pada malam hari tetap bersumber dari jaringan PLN.\n\nOleh karena itu, para pengamat menyarankan calon pengguna menghitung pola pemakaian listrik rumahnya terlebih dahulu sebelum memutuskan memasang PLTS atap."
+    },
+    {
+      "topik": "Literasi B. Indonesia",
+      "tingkat": "sedang",
+      "teks": "Saran para pengamat menunjukkan bahwa keputusan memasang PLTS atap sebaiknya ...",
+      "opsi": {
+        "A": "diambil secepatnya sebelum harga naik",
+        "B": "ditunda sampai harga baterai turun",
+        "C": "disesuaikan dengan pola pemakaian listrik setiap rumah",
+        "D": "diserahkan kepada PLN",
+        "E": "dilakukan hanya pada musim hujan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraf ketiga.",
+      "stimulus": "Pemasangan panel surya di atap rumah (PLTS atap) mulai dilirik masyarakat perkotaan. Panel berkapasitas 2.000 watt-peak dapat menghasilkan sekitar 8 kWh listrik per hari pada kondisi cerah. Dengan tarif listrik sekitar Rp1.450 per kWh, penghematan yang diperoleh kurang lebih Rp11.600 per hari.\n\nMeski demikian, biaya awal pemasangan masih tinggi, yakni sekitar Rp30 juta untuk kapasitas tersebut. Selain itu, produksi listrik turun drastis pada musim hujan, sedangkan pemakaian listrik rumah tangga paling tinggi justru terjadi pada malam hari, saat panel tidak bekerja. Tanpa baterai yang harganya mahal, listrik pada malam hari tetap bersumber dari jaringan PLN.\n\nOleh karena itu, para pengamat menyarankan calon pengguna menghitung pola pemakaian listrik rumahnya terlebih dahulu sebelum memutuskan memasang PLTS atap."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the passage mainly about?",
+      "opsi": {
+        "A": "how rising ocean temperatures threaten coral reefs and what is being done",
+        "B": "why corals have bright colors",
+        "C": "the history of the Coral Triangle",
+        "D": "how algae carry out photosynthesis",
+        "E": "fishing methods in Indonesia"
+      },
+      "jawaban": "A",
+      "pembahasan": "The passage explains bleaching, its cause, and efforts to help reefs.",
+      "stimulus": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Corals get their bright colors from tiny algae that live inside their tissues. The algae produce food for the coral through photosynthesis, and in return, the coral provides them with shelter.\n\nWhen ocean temperatures rise even one or two degrees above normal for several weeks, this partnership breaks down. Stressed corals expel the algae and turn white, a process known as bleaching. Bleached corals are not dead, but they are starving. If temperatures return to normal quickly, the algae can recolonize the coral; if not, the coral may die.\n\nIndonesia, which sits at the heart of the Coral Triangle, has some of the richest reefs on Earth. Scientists are now testing ways to help reefs survive, such as breeding corals that tolerate heat and reducing local threats like destructive fishing, which make reefs less able to recover."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "The word \"expel\" in paragraph 2 is closest in meaning to ...",
+      "opsi": {
+        "A": "absorb",
+        "B": "feed",
+        "C": "protect",
+        "D": "force out",
+        "E": "multiply"
+      },
+      "jawaban": "D",
+      "pembahasan": "Corals push the algae out, so they turn white.",
+      "stimulus": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Corals get their bright colors from tiny algae that live inside their tissues. The algae produce food for the coral through photosynthesis, and in return, the coral provides them with shelter.\n\nWhen ocean temperatures rise even one or two degrees above normal for several weeks, this partnership breaks down. Stressed corals expel the algae and turn white, a process known as bleaching. Bleached corals are not dead, but they are starving. If temperatures return to normal quickly, the algae can recolonize the coral; if not, the coral may die.\n\nIndonesia, which sits at the heart of the Coral Triangle, has some of the richest reefs on Earth. Scientists are now testing ways to help reefs survive, such as breeding corals that tolerate heat and reducing local threats like destructive fishing, which make reefs less able to recover."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "According to the passage, bleached corals ...",
+      "opsi": {
+        "A": "are already dead",
+        "B": "are still alive but lack food",
+        "C": "grow faster than normal",
+        "D": "produce more algae",
+        "E": "turn red"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Bleached corals are not dead, but they are starving.\"",
+      "stimulus": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Corals get their bright colors from tiny algae that live inside their tissues. The algae produce food for the coral through photosynthesis, and in return, the coral provides them with shelter.\n\nWhen ocean temperatures rise even one or two degrees above normal for several weeks, this partnership breaks down. Stressed corals expel the algae and turn white, a process known as bleaching. Bleached corals are not dead, but they are starving. If temperatures return to normal quickly, the algae can recolonize the coral; if not, the coral may die.\n\nIndonesia, which sits at the heart of the Coral Triangle, has some of the richest reefs on Earth. Scientists are now testing ways to help reefs survive, such as breeding corals that tolerate heat and reducing local threats like destructive fishing, which make reefs less able to recover."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The relationship between corals and the algae inside them can best be described as ...",
+      "opsi": {
+        "A": "harmful to the coral",
+        "B": "harmful to the algae",
+        "C": "a competition for food",
+        "D": "unrelated",
+        "E": "beneficial to both"
+      },
+      "jawaban": "E",
+      "pembahasan": "Algae give food; corals give shelter.",
+      "stimulus": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Corals get their bright colors from tiny algae that live inside their tissues. The algae produce food for the coral through photosynthesis, and in return, the coral provides them with shelter.\n\nWhen ocean temperatures rise even one or two degrees above normal for several weeks, this partnership breaks down. Stressed corals expel the algae and turn white, a process known as bleaching. Bleached corals are not dead, but they are starving. If temperatures return to normal quickly, the algae can recolonize the coral; if not, the coral may die.\n\nIndonesia, which sits at the heart of the Coral Triangle, has some of the richest reefs on Earth. Scientists are now testing ways to help reefs survive, such as breeding corals that tolerate heat and reducing local threats like destructive fishing, which make reefs less able to recover."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "It can be inferred from the passage that reducing destructive fishing ...",
+      "opsi": {
+        "A": "stops ocean temperatures from rising",
+        "B": "causes bleaching",
+        "C": "helps reefs recover better after bleaching",
+        "D": "is the only way to save reefs",
+        "E": "has no effect on coral reefs"
+      },
+      "jawaban": "C",
+      "pembahasan": "Local threats \"make reefs less able to recover\", so reducing them helps recovery.",
+      "stimulus": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Corals get their bright colors from tiny algae that live inside their tissues. The algae produce food for the coral through photosynthesis, and in return, the coral provides them with shelter.\n\nWhen ocean temperatures rise even one or two degrees above normal for several weeks, this partnership breaks down. Stressed corals expel the algae and turn white, a process known as bleaching. Bleached corals are not dead, but they are starving. If temperatures return to normal quickly, the algae can recolonize the coral; if not, the coral may die.\n\nIndonesia, which sits at the heart of the Coral Triangle, has some of the richest reefs on Earth. Scientists are now testing ways to help reefs survive, such as breeding corals that tolerate heat and reducing local threats like destructive fishing, which make reefs less able to recover."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What is the main purpose of the notice?",
+      "opsi": {
+        "A": "to inform students about a temporary closure and a new system",
+        "B": "to invite students to a book fair",
+        "C": "to announce higher library fines",
+        "D": "to recruit library assistants",
+        "E": "to ask students to buy new books"
+      },
+      "jawaban": "A",
+      "pembahasan": "It explains the closure and the new digital catalog.",
+      "stimulus": "NOTICE TO ALL GRADE 10 STUDENTS\n\nThe school library will be closed from Monday, 12 January, to Wednesday, 14 January, for the installation of a new digital catalog system. During this period, students may return books at the box beside the teachers' room. No fines will be charged for books that are due on those dates; their due date will automatically be extended to Friday, 16 January.\n\nStarting Thursday, students will be able to search for books and reserve them online using their student ID number. Training sessions on how to use the new system will be held during the second break on Thursday and Friday. Attendance is optional but highly recommended.\n\n— Library Coordinator"
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "A student has a book that is due on Tuesday, 13 January. What should the student do?",
+      "opsi": {
+        "A": "pay a fine on Tuesday",
+        "B": "return it on Monday, 12 January",
+        "C": "stop borrowing books from the library",
+        "D": "return it by Friday, 16 January, without paying a fine",
+        "E": "attend a training session before returning it"
+      },
+      "jawaban": "D",
+      "pembahasan": "Books due during the closure get a new due date of 16 January with no fine.",
+      "stimulus": "NOTICE TO ALL GRADE 10 STUDENTS\n\nThe school library will be closed from Monday, 12 January, to Wednesday, 14 January, for the installation of a new digital catalog system. During this period, students may return books at the box beside the teachers' room. No fines will be charged for books that are due on those dates; their due date will automatically be extended to Friday, 16 January.\n\nStarting Thursday, students will be able to search for books and reserve them online using their student ID number. Training sessions on how to use the new system will be held during the second break on Thursday and Friday. Attendance is optional but highly recommended.\n\n— Library Coordinator"
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "Where can students return books while the library is closed?",
+      "opsi": {
+        "A": "at the principal's office",
+        "B": "in the box beside the teachers' room",
+        "C": "through the website",
+        "D": "at the school canteen",
+        "E": "at the library counter"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "NOTICE TO ALL GRADE 10 STUDENTS\n\nThe school library will be closed from Monday, 12 January, to Wednesday, 14 January, for the installation of a new digital catalog system. During this period, students may return books at the box beside the teachers' room. No fines will be charged for books that are due on those dates; their due date will automatically be extended to Friday, 16 January.\n\nStarting Thursday, students will be able to search for books and reserve them online using their student ID number. Training sessions on how to use the new system will be held during the second break on Thursday and Friday. Attendance is optional but highly recommended.\n\n— Library Coordinator"
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "The word \"optional\" in paragraph 2 is closest in meaning to ...",
+      "opsi": {
+        "A": "compulsory",
+        "B": "expensive",
+        "C": "difficult",
+        "D": "brief",
+        "E": "not required"
+      },
+      "jawaban": "E",
+      "pembahasan": "Optional = students may choose whether to attend.",
+      "stimulus": "NOTICE TO ALL GRADE 10 STUDENTS\n\nThe school library will be closed from Monday, 12 January, to Wednesday, 14 January, for the installation of a new digital catalog system. During this period, students may return books at the box beside the teachers' room. No fines will be charged for books that are due on those dates; their due date will automatically be extended to Friday, 16 January.\n\nStarting Thursday, students will be able to search for books and reserve them online using their student ID number. Training sessions on how to use the new system will be held during the second break on Thursday and Friday. Attendance is optional but highly recommended.\n\n— Library Coordinator"
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "What can be inferred about Thursday, 15 January?",
+      "opsi": {
+        "A": "the library will close for another week",
+        "B": "students will not be able to reserve books",
+        "C": "the library will open again with the new catalog system",
+        "D": "library fines will double",
+        "E": "the training sessions will be cancelled"
+      },
+      "jawaban": "C",
+      "pembahasan": "The closure ends on Wednesday, and online search starts on Thursday.",
+      "stimulus": "NOTICE TO ALL GRADE 10 STUDENTS\n\nThe school library will be closed from Monday, 12 January, to Wednesday, 14 January, for the installation of a new digital catalog system. During this period, students may return books at the box beside the teachers' room. No fines will be charged for books that are due on those dates; their due date will automatically be extended to Friday, 16 January.\n\nStarting Thursday, students will be able to search for books and reserve them online using their student ID number. Training sessions on how to use the new system will be held during the second break on Thursday and Friday. Attendance is optional but highly recommended.\n\n— Library Coordinator"
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "According to psychologists, procrastination is mainly ...",
+      "opsi": {
+        "A": "a problem of managing emotions",
+        "B": "a sign of laziness",
+        "C": "a lack of intelligence",
+        "D": "caused only by deadlines",
+        "E": "a time-management skill"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1, sentence 2.",
+      "stimulus": "Most people think procrastination is a problem of laziness or poor time management. Psychologists, however, increasingly describe it as a problem of managing emotions. When a task makes us feel anxious, bored, or insecure, putting it off provides immediate relief. Unfortunately, that relief is temporary, and the stress returns, often stronger, as the deadline approaches.\n\nResearch suggests that people who forgive themselves for procrastinating are less likely to procrastinate again on the next task. This may seem surprising, since one might expect self-criticism to motivate change. In fact, harsh self-criticism tends to increase negative feelings, which makes avoiding the task even more tempting.\n\nOne practical strategy is to make the first step extremely small, such as writing just one sentence or opening the textbook for five minutes. Starting reduces the uncomfortable feelings, and many people find they continue working once they have begun."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "The word \"relief\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "a punishment",
+        "B": "a reward of money",
+        "C": "confusion",
+        "D": "a feeling of ease after stress",
+        "E": "extra energy"
+      },
+      "jawaban": "D",
+      "pembahasan": "Putting off a task makes the bad feeling go away for a while.",
+      "stimulus": "Most people think procrastination is a problem of laziness or poor time management. Psychologists, however, increasingly describe it as a problem of managing emotions. When a task makes us feel anxious, bored, or insecure, putting it off provides immediate relief. Unfortunately, that relief is temporary, and the stress returns, often stronger, as the deadline approaches.\n\nResearch suggests that people who forgive themselves for procrastinating are less likely to procrastinate again on the next task. This may seem surprising, since one might expect self-criticism to motivate change. In fact, harsh self-criticism tends to increase negative feelings, which makes avoiding the task even more tempting.\n\nOne practical strategy is to make the first step extremely small, such as writing just one sentence or opening the textbook for five minutes. Starting reduces the uncomfortable feelings, and many people find they continue working once they have begun."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "Why does the author say the research finding \"may seem surprising\"?",
+      "opsi": {
+        "A": "because forgiving oneself is very rare",
+        "B": "because people usually expect self-criticism, not self-forgiveness, to reduce procrastination",
+        "C": "because research on procrastination is new",
+        "D": "because most people never procrastinate",
+        "E": "because deadlines always cause stress"
+      },
+      "jawaban": "B",
+      "pembahasan": "The next sentence explains: one might expect self-criticism to motivate change.",
+      "stimulus": "Most people think procrastination is a problem of laziness or poor time management. Psychologists, however, increasingly describe it as a problem of managing emotions. When a task makes us feel anxious, bored, or insecure, putting it off provides immediate relief. Unfortunately, that relief is temporary, and the stress returns, often stronger, as the deadline approaches.\n\nResearch suggests that people who forgive themselves for procrastinating are less likely to procrastinate again on the next task. This may seem surprising, since one might expect self-criticism to motivate change. In fact, harsh self-criticism tends to increase negative feelings, which makes avoiding the task even more tempting.\n\nOne practical strategy is to make the first step extremely small, such as writing just one sentence or opening the textbook for five minutes. Starting reduces the uncomfortable feelings, and many people find they continue working once they have begun."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "Which strategy does the author recommend?",
+      "opsi": {
+        "A": "working for hours without breaks",
+        "B": "criticizing oneself harshly",
+        "C": "waiting until one feels motivated",
+        "D": "setting many deadlines at once",
+        "E": "starting with a very small first step"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraph 3.",
+      "stimulus": "Most people think procrastination is a problem of laziness or poor time management. Psychologists, however, increasingly describe it as a problem of managing emotions. When a task makes us feel anxious, bored, or insecure, putting it off provides immediate relief. Unfortunately, that relief is temporary, and the stress returns, often stronger, as the deadline approaches.\n\nResearch suggests that people who forgive themselves for procrastinating are less likely to procrastinate again on the next task. This may seem surprising, since one might expect self-criticism to motivate change. In fact, harsh self-criticism tends to increase negative feelings, which makes avoiding the task even more tempting.\n\nOne practical strategy is to make the first step extremely small, such as writing just one sentence or opening the textbook for five minutes. Starting reduces the uncomfortable feelings, and many people find they continue working once they have begun."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The author's tone in the passage is best described as ...",
+      "opsi": {
+        "A": "angry",
+        "B": "humorous",
+        "C": "informative and practical",
+        "D": "doubtful about psychology",
+        "E": "indifferent"
+      },
+      "jawaban": "C",
+      "pembahasan": "The author explains research and gives practical advice.",
+      "stimulus": "Most people think procrastination is a problem of laziness or poor time management. Psychologists, however, increasingly describe it as a problem of managing emotions. When a task makes us feel anxious, bored, or insecure, putting it off provides immediate relief. Unfortunately, that relief is temporary, and the stress returns, often stronger, as the deadline approaches.\n\nResearch suggests that people who forgive themselves for procrastinating are less likely to procrastinate again on the next task. This may seem surprising, since one might expect self-criticism to motivate change. In fact, harsh self-criticism tends to increase negative feelings, which makes avoiding the task even more tempting.\n\nOne practical strategy is to make the first step extremely small, such as writing just one sentence or opening the textbook for five minutes. Starting reduces the uncomfortable feelings, and many people find they continue working once they have begun."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "According to the passage, a subak is ...",
+      "opsi": {
+        "A": "a community system for sharing irrigation water",
+        "B": "a type of rice",
+        "C": "a temple ceremony only",
+        "D": "a government program from the 1970s",
+        "E": "a tourist resort"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "For about a thousand years, farmers in Bali have managed water for their rice terraces through a system called subak. Each subak is a community of farmers who share water from the same source, usually a spring or a river channel. Decisions about when to plant and how to divide the water are made together, often in meetings connected to water temples.\n\nThis cooperation has practical benefits. By planting at the same time, neighboring fields are harvested together, leaving pests with no food for a period and reducing outbreaks. In the 1970s, farmers were encouraged to plant continuously to increase production. Pest problems soon grew worse, and later studies showed that the traditional schedule had been more effective than it first appeared.\n\nIn 2012, UNESCO recognized the subak system as part of a World Heritage cultural landscape. Today, it faces new pressures, as rising land prices tempt farmers to sell their fields for tourism development."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "How does planting at the same time reduce pests?",
+      "opsi": {
+        "A": "farmers share pesticides",
+        "B": "temples keep insects away",
+        "C": "the water floods the pests",
+        "D": "after the shared harvest, pests have no food for a period",
+        "E": "farmers plant pest-resistant rice"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraph 2, sentence 2.",
+      "stimulus": "For about a thousand years, farmers in Bali have managed water for their rice terraces through a system called subak. Each subak is a community of farmers who share water from the same source, usually a spring or a river channel. Decisions about when to plant and how to divide the water are made together, often in meetings connected to water temples.\n\nThis cooperation has practical benefits. By planting at the same time, neighboring fields are harvested together, leaving pests with no food for a period and reducing outbreaks. In the 1970s, farmers were encouraged to plant continuously to increase production. Pest problems soon grew worse, and later studies showed that the traditional schedule had been more effective than it first appeared.\n\nIn 2012, UNESCO recognized the subak system as part of a World Heritage cultural landscape. Today, it faces new pressures, as rising land prices tempt farmers to sell their fields for tourism development."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "mudah",
+      "teks": "What happened after farmers were encouraged to plant continuously?",
+      "opsi": {
+        "A": "production doubled without any problems",
+        "B": "pest problems became worse",
+        "C": "UNESCO recognized subak",
+        "D": "land prices fell",
+        "E": "farmers built more temples"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Pest problems soon grew worse.\"",
+      "stimulus": "For about a thousand years, farmers in Bali have managed water for their rice terraces through a system called subak. Each subak is a community of farmers who share water from the same source, usually a spring or a river channel. Decisions about when to plant and how to divide the water are made together, often in meetings connected to water temples.\n\nThis cooperation has practical benefits. By planting at the same time, neighboring fields are harvested together, leaving pests with no food for a period and reducing outbreaks. In the 1970s, farmers were encouraged to plant continuously to increase production. Pest problems soon grew worse, and later studies showed that the traditional schedule had been more effective than it first appeared.\n\nIn 2012, UNESCO recognized the subak system as part of a World Heritage cultural landscape. Today, it faces new pressures, as rising land prices tempt farmers to sell their fields for tourism development."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sedang",
+      "teks": "The word \"tempt\" in paragraph 3 is closest in meaning to ...",
+      "opsi": {
+        "A": "forbid",
+        "B": "force by law",
+        "C": "warn",
+        "D": "punish",
+        "E": "attract or persuade"
+      },
+      "jawaban": "E",
+      "pembahasan": "Rising prices make selling attractive.",
+      "stimulus": "For about a thousand years, farmers in Bali have managed water for their rice terraces through a system called subak. Each subak is a community of farmers who share water from the same source, usually a spring or a river channel. Decisions about when to plant and how to divide the water are made together, often in meetings connected to water temples.\n\nThis cooperation has practical benefits. By planting at the same time, neighboring fields are harvested together, leaving pests with no food for a period and reducing outbreaks. In the 1970s, farmers were encouraged to plant continuously to increase production. Pest problems soon grew worse, and later studies showed that the traditional schedule had been more effective than it first appeared.\n\nIn 2012, UNESCO recognized the subak system as part of a World Heritage cultural landscape. Today, it faces new pressures, as rising land prices tempt farmers to sell their fields for tourism development."
+    },
+    {
+      "topik": "Literasi B. Inggris",
+      "tingkat": "sulit",
+      "teks": "What does the experience of the 1970s suggest?",
+      "opsi": {
+        "A": "modern methods are always better than traditional ones",
+        "B": "pests cannot be controlled",
+        "C": "traditional practices may have scientific value that is not obvious at first",
+        "D": "government programs always succeed",
+        "E": "tourism protects rice fields"
+      },
+      "jawaban": "C",
+      "pembahasan": "Later studies showed the traditional schedule worked better than it first appeared.",
+      "stimulus": "For about a thousand years, farmers in Bali have managed water for their rice terraces through a system called subak. Each subak is a community of farmers who share water from the same source, usually a spring or a river channel. Decisions about when to plant and how to divide the water are made together, often in meetings connected to water temples.\n\nThis cooperation has practical benefits. By planting at the same time, neighboring fields are harvested together, leaving pests with no food for a period and reducing outbreaks. In the 1970s, farmers were encouraged to plant continuously to increase production. Pest problems soon grew worse, and later studies showed that the traditional schedule had been more effective than it first appeared.\n\nIn 2012, UNESCO recognized the subak system as part of a World Heritage cultural landscape. Today, it faces new pressures, as rising land prices tempt farmers to sell their fields for tourism development."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Biaya parkir untuk mobil yang parkir selama 3 jam 20 menit adalah ...",
+      "opsi": {
+        "A": "Rp14.000",
+        "B": "Rp11.000",
+        "C": "Rp15.000",
+        "D": "Rp12.000",
+        "E": "Rp17.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dihitung 4 jam: 5.000 + 3 × 3.000 = 14.000.",
+      "stimulus": "Tarif parkir mobil di sebuah mal: Rp5.000 untuk 1 jam pertama dan Rp3.000 untuk setiap jam berikutnya. Bagian dari satu jam dihitung satu jam penuh. Tarif paling banyak Rp25.000 per kendaraan per hari."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Biaya parkir untuk mobil yang parkir selama 9 jam adalah ...",
+      "opsi": {
+        "A": "Rp29.000",
+        "B": "Rp27.000",
+        "C": "Rp32.000",
+        "D": "Rp25.000",
+        "E": "Rp24.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "5.000 + 8 × 3.000 = 29.000, melebihi batas, jadi dibayar Rp25.000.",
+      "stimulus": "Tarif parkir mobil di sebuah mal: Rp5.000 untuk 1 jam pertama dan Rp3.000 untuk setiap jam berikutnya. Bagian dari satu jam dihitung satu jam penuh. Tarif paling banyak Rp25.000 per kendaraan per hari."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Lama parkir terhitung paling sedikit agar pengendara membayar tarif maksimal adalah ...",
+      "opsi": {
+        "A": "7 jam",
+        "B": "8 jam",
+        "C": "6 jam",
+        "D": "9 jam",
+        "E": "10 jam"
+      },
+      "jawaban": "B",
+      "pembahasan": "7 jam = 23.000 (belum maksimal); 8 jam = 26.000 → dibayar 25.000.",
+      "stimulus": "Tarif parkir mobil di sebuah mal: Rp5.000 untuk 1 jam pertama dan Rp3.000 untuk setiap jam berikutnya. Bagian dari satu jam dihitung satu jam penuh. Tarif paling banyak Rp25.000 per kendaraan per hari."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Seorang pengendara membayar Rp20.000. Lama parkir yang mungkin adalah ...",
+      "opsi": {
+        "A": "4 jam 50 menit",
+        "B": "6 jam 10 menit",
+        "C": "5 jam",
+        "D": "7 jam",
+        "E": "5 jam 40 menit"
+      },
+      "jawaban": "E",
+      "pembahasan": "Rp20.000 = 5.000 + 5 × 3.000 → 6 jam terhitung, yaitu lebih dari 5 jam sampai 6 jam. 5 jam tepat = Rp17.000.",
+      "stimulus": "Tarif parkir mobil di sebuah mal: Rp5.000 untuk 1 jam pertama dan Rp3.000 untuk setiap jam berikutnya. Bagian dari satu jam dihitung satu jam penuh. Tarif paling banyak Rp25.000 per kendaraan per hari."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Pak Budi parkir pada dua hari berbeda, masing-masing selama 10 jam. Total biaya parkirnya adalah ...",
+      "opsi": {
+        "A": "Rp64.000",
+        "B": "Rp25.000",
+        "C": "Rp50.000",
+        "D": "Rp58.000",
+        "E": "Rp32.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Setiap hari 5.000 + 9 × 3.000 = 32.000 → dibayar 25.000. Dua hari = 50.000.",
+      "stimulus": "Tarif parkir mobil di sebuah mal: Rp5.000 untuk 1 jam pertama dan Rp3.000 untuk setiap jam berikutnya. Bagian dari satu jam dihitung satu jam penuh. Tarif paling banyak Rp25.000 per kendaraan per hari."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Tepung yang diperlukan untuk membuat 30 potong kue adalah ...",
+      "opsi": {
+        "A": "750 g",
+        "B": "600 g",
+        "C": "900 g",
+        "D": "720 g",
+        "E": "650 g"
+      },
+      "jawaban": "A",
+      "pembahasan": "30/12 = 2,5; 300 × 2,5 = 750 g.",
+      "stimulus": "Resep kue untuk 12 potong membutuhkan 300 g tepung, 4 butir telur, 150 g gula, dan 200 ml susu. Harga bahan: tepung Rp12.000/kg, telur Rp2.000/butir, gula Rp16.000/kg, dan susu Rp20.000/liter. Banyak bahan sebanding dengan banyak potong kue."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Telur yang diperlukan untuk membuat 30 potong kue adalah ...",
+      "opsi": {
+        "A": "8 butir",
+        "B": "12 butir",
+        "C": "9 butir",
+        "D": "10 butir",
+        "E": "11 butir"
+      },
+      "jawaban": "D",
+      "pembahasan": "4 × 2,5 = 10.",
+      "stimulus": "Resep kue untuk 12 potong membutuhkan 300 g tepung, 4 butir telur, 150 g gula, dan 200 ml susu. Harga bahan: tepung Rp12.000/kg, telur Rp2.000/butir, gula Rp16.000/kg, dan susu Rp20.000/liter. Banyak bahan sebanding dengan banyak potong kue."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Biaya bahan untuk membuat 12 potong kue adalah ...",
+      "opsi": {
+        "A": "Rp16.400",
+        "B": "Rp18.000",
+        "C": "Rp20.000",
+        "D": "Rp14.000",
+        "E": "Rp19.600"
+      },
+      "jawaban": "B",
+      "pembahasan": "Tepung 3.600 + telur 8.000 + gula 2.400 + susu 4.000 = 18.000.",
+      "stimulus": "Resep kue untuk 12 potong membutuhkan 300 g tepung, 4 butir telur, 150 g gula, dan 200 ml susu. Harga bahan: tepung Rp12.000/kg, telur Rp2.000/butir, gula Rp16.000/kg, dan susu Rp20.000/liter. Banyak bahan sebanding dengan banyak potong kue."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Jika dibuat 36 potong dan setiap potong dijual Rp2.500, keuntungan (dihitung dari biaya bahan saja) adalah ...",
+      "opsi": {
+        "A": "Rp12.000",
+        "B": "Rp54.000",
+        "C": "Rp90.000",
+        "D": "Rp30.000",
+        "E": "Rp36.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Biaya 3 × 18.000 = 54.000; penjualan 90.000; untung 36.000.",
+      "stimulus": "Resep kue untuk 12 potong membutuhkan 300 g tepung, 4 butir telur, 150 g gula, dan 200 ml susu. Harga bahan: tepung Rp12.000/kg, telur Rp2.000/butir, gula Rp16.000/kg, dan susu Rp20.000/liter. Banyak bahan sebanding dengan banyak potong kue."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Dengan persediaan 1 kg tepung dan 10 butir telur (bahan lain cukup), banyak potong kue paling banyak yang dapat dibuat adalah ...",
+      "opsi": {
+        "A": "40 potong",
+        "B": "36 potong",
+        "C": "30 potong",
+        "D": "24 potong",
+        "E": "12 potong"
+      },
+      "jawaban": "C",
+      "pembahasan": "Tepung cukup untuk 1000/300 × 12 = 40 potong; telur cukup untuk 10/4 × 12 = 30 potong. Yang membatasi adalah telur: 30.",
+      "stimulus": "Resep kue untuk 12 potong membutuhkan 300 g tepung, 4 butir telur, 150 g gula, dan 200 ml susu. Harga bahan: tepung Rp12.000/kg, telur Rp2.000/butir, gula Rp16.000/kg, dan susu Rp20.000/liter. Banyak bahan sebanding dengan banyak potong kue."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Kereta A tiba di Kota Q pukul ...",
+      "opsi": {
+        "A": "12.00",
+        "B": "11.30",
+        "C": "12.30",
+        "D": "13.00",
+        "E": "11.00"
+      },
+      "jawaban": "A",
+      "pembahasan": "360 : 90 = 4 jam; 08.00 + 4 jam = 12.00.",
+      "stimulus": "Kereta A berangkat dari Kota P pukul 08.00 menuju Kota Q yang berjarak 360 km dengan kecepatan rata-rata 90 km/jam. Kereta B berangkat dari Kota Q pukul 08.30 menuju Kota P dengan kecepatan rata-rata 60 km/jam pada jalur yang berbeda."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Kereta B tiba di Kota P pukul ...",
+      "opsi": {
+        "A": "14.00",
+        "B": "15.00",
+        "C": "13.30",
+        "D": "14.30",
+        "E": "15.30"
+      },
+      "jawaban": "D",
+      "pembahasan": "360 : 60 = 6 jam; 08.30 + 6 jam = 14.30.",
+      "stimulus": "Kereta A berangkat dari Kota P pukul 08.00 menuju Kota Q yang berjarak 360 km dengan kecepatan rata-rata 90 km/jam. Kereta B berangkat dari Kota Q pukul 08.30 menuju Kota P dengan kecepatan rata-rata 60 km/jam pada jalur yang berbeda."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Kedua kereta berpapasan pada pukul ...",
+      "opsi": {
+        "A": "10.24",
+        "B": "10.36",
+        "C": "10.30",
+        "D": "10.45",
+        "E": "11.06"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pukul 08.30 kereta A sudah menempuh 45 km; sisa 315 km ditutup dengan kecepatan gabungan 150 km/jam: 2,1 jam = 2 jam 6 menit. 08.30 + 2.06 = 10.36.",
+      "stimulus": "Kereta A berangkat dari Kota P pukul 08.00 menuju Kota Q yang berjarak 360 km dengan kecepatan rata-rata 90 km/jam. Kereta B berangkat dari Kota Q pukul 08.30 menuju Kota P dengan kecepatan rata-rata 60 km/jam pada jalur yang berbeda."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Saat berpapasan, jarak kedua kereta dari Kota P adalah ...",
+      "opsi": {
+        "A": "216 km",
+        "B": "225 km",
+        "C": "126 km",
+        "D": "240 km",
+        "E": "234 km"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kereta A berjalan 2,6 jam × 90 = 234 km (cek: B 2,1 × 60 = 126; 234 + 126 = 360).",
+      "stimulus": "Kereta A berangkat dari Kota P pukul 08.00 menuju Kota Q yang berjarak 360 km dengan kecepatan rata-rata 90 km/jam. Kereta B berangkat dari Kota Q pukul 08.30 menuju Kota P dengan kecepatan rata-rata 60 km/jam pada jalur yang berbeda."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Agar kereta B tiba di Kota P tepat pukul 12.00, kecepatan rata-ratanya harus sekitar ...",
+      "opsi": {
+        "A": "90 km/jam",
+        "B": "120 km/jam",
+        "C": "103 km/jam",
+        "D": "96 km/jam",
+        "E": "110 km/jam"
+      },
+      "jawaban": "C",
+      "pembahasan": "Waktu 3,5 jam: 360 : 3,5 ≈ 102,9 km/jam.",
+      "stimulus": "Kereta A berangkat dari Kota P pukul 08.00 menuju Kota Q yang berjarak 360 km dengan kecepatan rata-rata 90 km/jam. Kereta B berangkat dari Kota Q pukul 08.30 menuju Kota P dengan kecepatan rata-rata 60 km/jam pada jalur yang berbeda."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Besar tabungan Rina pada minggu ke-8 adalah ...",
+      "opsi": {
+        "A": "Rp24.000",
+        "B": "Rp26.000",
+        "C": "Rp22.000",
+        "D": "Rp16.000",
+        "E": "Rp18.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "10.000 + 7 × 2.000 = 24.000.",
+      "stimulus": "Rina menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya ia menabung Rp2.000 lebih banyak daripada minggu sebelumnya. Kakaknya menabung tetap Rp20.000 setiap minggu, mulai minggu pertama."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sedang",
+      "teks": "Total tabungan Rina setelah 8 minggu adalah ...",
+      "opsi": {
+        "A": "Rp112.000",
+        "B": "Rp192.000",
+        "C": "Rp144.000",
+        "D": "Rp136.000",
+        "E": "Rp128.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "8/2 × (10.000 + 24.000) = 136.000.",
+      "stimulus": "Rina menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya ia menabung Rp2.000 lebih banyak daripada minggu sebelumnya. Kakaknya menabung tetap Rp20.000 setiap minggu, mulai minggu pertama."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "mudah",
+      "teks": "Pada minggu ke berapa setoran Rina sama dengan setoran kakaknya?",
+      "opsi": {
+        "A": "ke-5",
+        "B": "ke-6",
+        "C": "ke-11",
+        "D": "ke-10",
+        "E": "ke-7"
+      },
+      "jawaban": "B",
+      "pembahasan": "10.000 + 2.000(n − 1) = 20.000 → n = 6.",
+      "stimulus": "Rina menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya ia menabung Rp2.000 lebih banyak daripada minggu sebelumnya. Kakaknya menabung tetap Rp20.000 setiap minggu, mulai minggu pertama."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Total tabungan Rina pertama kali mencapai Rp300.000 atau lebih pada minggu ke- ...",
+      "opsi": {
+        "A": "13",
+        "B": "12",
+        "C": "15",
+        "D": "16",
+        "E": "14"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sₙ = n(9.000 + 1.000n). S₁₃ = 286.000; S₁₄ = 322.000.",
+      "stimulus": "Rina menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya ia menabung Rp2.000 lebih banyak daripada minggu sebelumnya. Kakaknya menabung tetap Rp20.000 setiap minggu, mulai minggu pertama."
+    },
+    {
+      "topik": "Penalaran Matematika",
+      "tingkat": "sulit",
+      "teks": "Total tabungan Rina pertama kali melebihi total tabungan kakaknya pada minggu ke- ...",
+      "opsi": {
+        "A": "11",
+        "B": "10",
+        "C": "12",
+        "D": "6",
+        "E": "13"
+      },
+      "jawaban": "C",
+      "pembahasan": "Rina > kakak bila 9.000 + 1.000n > 20.000, yaitu n > 11. Pada minggu ke-11 totalnya sama (Rp220.000).",
+      "stimulus": "Rina menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya ia menabung Rp2.000 lebih banyak daripada minggu sebelumnya. Kakaknya menabung tetap Rp20.000 setiap minggu, mulai minggu pertama."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
