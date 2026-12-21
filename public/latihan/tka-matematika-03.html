@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Matematika — Part 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-matematika-03",
+  "label": "Matematika · Part 3",
+  "judul": "Simulasi TKA SMA Matematika — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Bilangan",
+    "Aljabar",
+    "Geometri",
+    "Trigonometri",
+    "Data & Peluang"
+  ],
+  "jumlahSoal": 25
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-matematika-03",
+  "judul": "Simulasi TKA SMA Matematika — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA mata uji Matematika: 25 soal, 75 menit.",
+    "Ada 3 bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan.",
+    "Soal PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Cakupan: bilangan, aljabar & fungsi, geometri & pengukuran, trigonometri, serta data & peluang."
+  ],
+  "soal": [
+    {
+      "topik": "Bilangan",
+      "tingkat": "mudah",
+      "teks": "Nilai dari (2⁵ × 4⁻¹) : 8^(1/3) adalah ...",
+      "opsi": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "16",
+        "E": "1/2"
+      },
+      "jawaban": "B",
+      "pembahasan": "2⁵ × 4⁻¹ = 32 : 4 = 8. 8^(1/3) = 2. Hasil 8 : 2 = 4.",
+      "trik": "Ubah ke basis 2: 2^(5 − 2 − 1) = 2² = 4."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Bentuk sederhana dari 6/(√5 − √2) adalah ...",
+      "opsi": {
+        "A": "2(√5 − √2)",
+        "B": "6(√5 + √2)",
+        "C": "(√5 + √2)/2",
+        "D": "3(√5 + √2)",
+        "E": "2(√5 + √2)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kalikan sekawan: 6(√5 + √2)/(5 − 2) = 2(√5 + √2)."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sedang",
+      "teks": "Nilai ²log 48 − ²log 3 + ³log 27 adalah ...",
+      "opsi": {
+        "A": "6",
+        "B": "5",
+        "C": "7",
+        "D": "8",
+        "E": "4"
+      },
+      "jawaban": "C",
+      "pembahasan": "²log(48/3) = ²log 16 = 4; ³log 27 = 3. Jumlah 7."
+    },
+    {
+      "topik": "Bilangan",
+      "tingkat": "sulit",
+      "teks": "Seorang siswa menabung Rp2.000.000 di bank dengan bunga majemuk 5% per tahun. Besar tabungan setelah 2 tahun adalah ...",
+      "opsi": {
+        "A": "Rp2.205.000",
+        "B": "Rp2.200.000",
+        "C": "Rp2.210.000",
+        "D": "Rp2.100.000",
+        "E": "Rp2.250.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "2.000.000 × 1,05² = 2.000.000 × 1,1025 = 2.205.000."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "mudah",
+      "teks": "Himpunan penyelesaian dari 2x − 5 > 3x + 1 adalah ...",
+      "opsi": {
+        "A": "x > −6",
+        "B": "x < 6",
+        "C": "x > 6",
+        "D": "x < −6",
+        "E": "x < −4"
+      },
+      "jawaban": "D",
+      "pembahasan": "2x − 3x > 1 + 5 → −x > 6 → x < −6 (tanda berbalik saat dibagi negatif)."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Akar-akar persamaan x² − 5x + 6 = 0 adalah p dan q. Nilai p² + q² adalah ...",
+      "opsi": {
+        "A": "25",
+        "B": "13",
+        "C": "12",
+        "D": "19",
+        "E": "37"
+      },
+      "jawaban": "B",
+      "pembahasan": "p + q = 5, pq = 6. p² + q² = (p + q)² − 2pq = 25 − 12 = 13."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Diketahui f(x) = 3x + 2 dan g(x) = x − 4. Nilai (f∘g)(6) adalah ...",
+      "opsi": {
+        "A": "20",
+        "B": "14",
+        "C": "16",
+        "D": "10",
+        "E": "8"
+      },
+      "jawaban": "E",
+      "pembahasan": "g(6) = 2; f(2) = 3 × 2 + 2 = 8."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "teks": "Harga 2 kg apel dan 3 kg jeruk Rp85.000, sedangkan 3 kg apel dan 2 kg jeruk Rp90.000. Harga 1 kg apel adalah ...",
+      "opsi": {
+        "A": "Rp15.000",
+        "B": "Rp25.000",
+        "C": "Rp20.000",
+        "D": "Rp18.000",
+        "E": "Rp22.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jumlahkan: 5a + 5j = 175.000 → a + j = 35.000. Kurangkan: a − j = 5.000. Jadi a = 20.000."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Pilih semua pernyataan yang BENAR.",
+      "opsi": {
+        "A": "f(x) = x² − 6x + 8 memotong sumbu X di x = 2 dan x = 4.",
+        "B": "Titik puncak f(x) = x² − 6x + 8 adalah (3, −1).",
+        "C": "f(x) = x² − 6x + 8 terbuka ke bawah.",
+        "D": "Nilai minimum f(x) = x² − 6x + 8 adalah −1.",
+        "E": "Sumbu simetrinya x = −3."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "(x − 2)(x − 4) = 0. Sumbu simetri x = 3, f(3) = 9 − 18 + 8 = −1, jadi puncak (3, −1) dan minimum −1. a = 1 > 0, terbuka ke atas."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Diketahui barisan aritmetika 5, 9, 13, 17, .... Tentukan benar atau salah setiap pernyataan.",
+      "pernyataan": [
+        {
+          "teks": "Beda barisan adalah 4.",
+          "benar": true
+        },
+        {
+          "teks": "Suku ke-10 adalah 41.",
+          "benar": true
+        },
+        {
+          "teks": "Jumlah 10 suku pertama adalah 230.",
+          "benar": true
+        },
+        {
+          "teks": "Suku ke-n dirumuskan Uₙ = 4n + 5.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "b = 4. Uₙ = 5 + (n − 1)4 = 4n + 1, sehingga U₁₀ = 41. S₁₀ = 10/2 × (5 + 41) = 230."
+    },
+    {
+      "topik": "Aljabar & Fungsi",
+      "tingkat": "sulit",
+      "teks": "Suku ke-3 barisan geometri adalah 12 dan suku ke-6 adalah 96. Suku pertamanya adalah ...",
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "2",
+        "E": "1,5"
+      },
+      "jawaban": "A",
+      "pembahasan": "r³ = 96 : 12 = 8 → r = 2. U₁ = 12 : 2² = 3."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "mudah",
+      "teks": "Sebuah tabung berjari-jari 7 cm dan tinggi 10 cm. Volumenya adalah ... (π = 22/7)",
+      "opsi": {
+        "A": "440 cm³",
+        "B": "1.540 cm²",
+        "C": "770 cm³",
+        "D": "1.540 cm³",
+        "E": "3.080 cm³"
+      },
+      "jawaban": "D",
+      "pembahasan": "V = πr²t = 22/7 × 49 × 10 = 1.540 cm³."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sedang",
+      "teks": "Titik A(2, 3) dicerminkan terhadap garis y = x, lalu digeser oleh (−1, 4). Bayangan akhirnya adalah ...",
+      "opsi": {
+        "A": "(3, 2)",
+        "B": "(2, 6)",
+        "C": "(1, 7)",
+        "D": "(−2, 6)",
+        "E": "(6, 2)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pencerminan y = x: (3, 2). Translasi (−1, 4): (2, 6)."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sedang",
+      "teks": "Panjang diagonal ruang kubus yang rusuknya 6 cm adalah ...",
+      "opsi": {
+        "A": "6√2 cm",
+        "B": "12 cm",
+        "C": "18 cm",
+        "D": "3√6 cm",
+        "E": "6√3 cm"
+      },
+      "jawaban": "E",
+      "pembahasan": "Diagonal ruang kubus = s√3 = 6√3 cm."
+    },
+    {
+      "topik": "Geometri & Pengukuran",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "teks": "Sebuah kerucut berjari-jari 6 cm dan tinggi 8 cm. Tentukan benar atau salah setiap pernyataan. (Gunakan π.)",
+      "pernyataan": [
+        {
+          "teks": "Garis pelukisnya 10 cm.",
+          "benar": true
+        },
+        {
+          "teks": "Volumenya 96π cm³.",
+          "benar": true
+        },
+        {
+          "teks": "Luas selimutnya 60π cm².",
+          "benar": true
+        },
+        {
+          "teks": "Luas permukaannya 120π cm².",
+          "benar": false
+        }
+      ],
+      "pembahasan": "s = √(36 + 64) = 10. V = 1/3 × π × 36 × 8 = 96π. Selimut = πrs = 60π. Permukaan = πr² + πrs = 36π + 60π = 96π, bukan 120π."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "mudah",
+      "teks": "Nilai sin 30° + cos 60° + tan 45° adalah ...",
+      "opsi": {
+        "A": "1",
+        "B": "3/2",
+        "C": "2",
+        "D": "5/2",
+        "E": "√3"
+      },
+      "jawaban": "C",
+      "pembahasan": "1/2 + 1/2 + 1 = 2."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Dalam segitiga siku-siku, sin α = 3/5 dan α lancip. Nilai tan α adalah ...",
+      "opsi": {
+        "A": "3/4",
+        "B": "4/3",
+        "C": "4/5",
+        "D": "5/3",
+        "E": "3/5"
+      },
+      "jawaban": "A",
+      "pembahasan": "Sisi depan 3, miring 5, samping 4. tan α = 3/4."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sedang",
+      "teks": "Seorang anak berdiri 20 m dari kaki menara dan melihat puncaknya dengan sudut elevasi 60°. Jika tinggi mata diabaikan, tinggi menara adalah ...",
+      "opsi": {
+        "A": "20 m",
+        "B": "10√3 m",
+        "C": "40 m",
+        "D": "20√3 m",
+        "E": "20/√3 m"
+      },
+      "jawaban": "D",
+      "pembahasan": "tan 60° = t/20 → t = 20√3 m."
+    },
+    {
+      "topik": "Trigonometri",
+      "tingkat": "sulit",
+      "teks": "Pada segitiga ABC, panjang AB = 8 cm, AC = 6 cm, dan sudut A = 60°. Panjang BC adalah ...",
+      "opsi": {
+        "A": "10 cm",
+        "B": "2√13 cm",
+        "C": "2√37 cm",
+        "D": "4√3 cm",
+        "E": "7 cm"
+      },
+      "jawaban": "B",
+      "pembahasan": "Aturan kosinus: BC² = 64 + 36 − 2 × 8 × 6 × 1/2 = 52. BC = √52 = 2√13 cm."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "mudah",
+      "teks": "Rata-rata dari data 6, 8, 7, 9, 5, 7 adalah ...",
+      "opsi": {
+        "A": "6,5",
+        "B": "7,5",
+        "C": "8",
+        "D": "6",
+        "E": "7"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jumlah 42 : 6 = 7."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dua dadu dilempar bersamaan. Peluang muncul jumlah mata dadu 8 adalah ...",
+      "opsi": {
+        "A": "1/6",
+        "B": "1/9",
+        "C": "5/36",
+        "D": "7/36",
+        "E": "1/12"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pasangan berjumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 dari 36."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dari 7 calon pengurus akan dipilih ketua, sekretaris, dan bendahara. Banyak susunan berbeda yang mungkin adalah ...",
+      "opsi": {
+        "A": "210",
+        "B": "35",
+        "C": "343",
+        "D": "120",
+        "E": "21"
+      },
+      "jawaban": "A",
+      "pembahasan": "Permutasi P(7,3) = 7 × 6 × 5 = 210 karena jabatan berbeda (urutan penting)."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sedang",
+      "teks": "Dari 8 siswa akan dipilih 3 orang untuk mewakili sekolah dalam lomba beregu. Banyak cara memilih adalah ...",
+      "opsi": {
+        "A": "336",
+        "B": "24",
+        "C": "112",
+        "D": "56",
+        "E": "28"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kombinasi C(8,3) = 8 × 7 × 6 : 6 = 56 (urutan tidak penting)."
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Pilih semua pernyataan yang BENAR tentang data tersebut.",
+      "opsi": {
+        "A": "Rata-ratanya 70.",
+        "B": "Mediannya 70.",
+        "C": "Modusnya 80.",
+        "D": "Jangkauannya 40.",
+        "E": "Ada 6 siswa yang nilainya di atas rata-rata."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Rata-rata: (50×2 + 60×4 + 70×8 + 80×4 + 90×2) : 20 = 1.400 : 20 = 70. Data ke-10 dan ke-11 bernilai 70 → median 70. Modus 70. Jangkauan 90 − 50 = 40. Di atas 70 ada 4 + 2 = 6 siswa (E benar).",
+      "stimulus": "Nilai ujian 20 siswa:\nNilai 50 → 2 siswa\nNilai 60 → 4 siswa\nNilai 70 → 8 siswa\nNilai 80 → 4 siswa\nNilai 90 → 2 siswa"
+    },
+    {
+      "topik": "Data & Peluang",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "teks": "Sebuah kantong berisi 4 bola merah dan 6 bola putih. Diambil 2 bola sekaligus secara acak. Tentukan benar atau salah setiap pernyataan.",
+      "pernyataan": [
+        {
+          "teks": "Banyak cara mengambil 2 bola adalah 45.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil 2 bola merah adalah 2/15.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil 2 bola putih adalah 1/3.",
+          "benar": true
+        },
+        {
+          "teks": "Peluang terambil 1 merah dan 1 putih adalah 1/2.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "C(10,2) = 45. 2 merah: C(4,2) = 6 → 6/45 = 2/15. 2 putih: C(6,2) = 15 → 15/45 = 1/3. 1 merah 1 putih: 4 × 6 = 24 → 24/45 = 8/15, bukan 1/2."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

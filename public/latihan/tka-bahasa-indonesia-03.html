@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Indonesia — Part 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-indonesia-03",
+  "label": "Bahasa Indonesia · Part 3",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Artikel & opini",
+    "Cerpen & puisi",
+    "Data survei",
+    "Fakta & opini"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-indonesia-03",
+  "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Indonesia: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Menurut teks, perkiraan jumlah sampah makanan di Indonesia adalah ...",
+      "opsi": {
+        "A": "115–184 ton per kota per tahun",
+        "B": "115–184 kg per orang per tahun",
+        "C": "184 kg per keluarga per bulan",
+        "D": "115 kg per orang per bulan",
+        "E": "1,15 juta ton per hari"
+      },
+      "jawaban": "B",
+      "pembahasan": "Disebut pada paragraf (1).",
+      "stimulus": "Teks 1 — Nasi yang Tersisa di Piring\n\n(1) Setiap hari, di rumah, warung, dan pesta, ada makanan yang berakhir di tempat sampah. Sebagian karena terlalu banyak dimasak, sebagian karena tidak dihabiskan. Kajian pemerintah pada 2021 memperkirakan bahwa sampah makanan di Indonesia mencapai 115–184 kilogram per orang per tahun.\n\n(2) Dampaknya tidak berhenti pada uang yang terbuang. Makanan yang membusuk di tempat pembuangan akhir menghasilkan gas metana, gas rumah kaca yang memerangkap panas jauh lebih kuat daripada karbon dioksida. Padahal, untuk menghasilkan sepiring nasi diperlukan air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Semua itu ikut terbuang bersama sisa makanan.\n\n(3) Mengurangi sampah makanan dapat dimulai dari kebiasaan sederhana: berbelanja dengan daftar, memasak secukupnya, mengambil makanan sedikit demi sedikit, dan menyimpan sisa makanan dengan benar. Beberapa kota juga mulai mengolah sisa makanan menjadi kompos atau pakan maggot. Dengan langkah kecil yang dilakukan banyak orang, jumlah makanan yang terbuang dapat berkurang secara nyata."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Teks 1 — Nasi yang Tersisa di Piring\n\n(1) Setiap hari, di rumah, warung, dan pesta, ada makanan yang berakhir di tempat sampah. Sebagian karena terlalu banyak dimasak, sebagian karena tidak dihabiskan. Kajian pemerintah pada 2021 memperkirakan bahwa sampah makanan di Indonesia mencapai 115–184 kilogram per orang per tahun.\n\n(2) Dampaknya tidak berhenti pada uang yang terbuang. Makanan yang membusuk di tempat pembuangan akhir menghasilkan gas metana, gas rumah kaca yang memerangkap panas jauh lebih kuat daripada karbon dioksida. Padahal, untuk menghasilkan sepiring nasi diperlukan air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Semua itu ikut terbuang bersama sisa makanan.\n\n(3) Mengurangi sampah makanan dapat dimulai dari kebiasaan sederhana: berbelanja dengan daftar, memasak secukupnya, mengambil makanan sedikit demi sedikit, dan menyimpan sisa makanan dengan benar. Beberapa kota juga mulai mengolah sisa makanan menjadi kompos atau pakan maggot. Dengan langkah kecil yang dilakukan banyak orang, jumlah makanan yang terbuang dapat berkurang secara nyata.",
+      "teks": "Sumber daya yang ikut terbuang bersama sisa makanan menurut paragraf (2) adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "air",
+        "B": "pupuk",
+        "C": "tenaga petani",
+        "D": "listrik rumah tangga",
+        "E": "bahan bakar pengangkutan"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Paragraf (2) menyebut air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Listrik rumah tangga tidak disebut."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Penulis menyebut gas metana untuk menunjukkan bahwa sampah makanan ...",
+      "opsi": {
+        "A": "mudah diolah menjadi kompos",
+        "B": "tidak berbau bila dibuang",
+        "C": "menghasilkan energi untuk listrik",
+        "D": "lebih berbahaya daripada sampah plastik",
+        "E": "berdampak pada perubahan iklim"
+      },
+      "jawaban": "E",
+      "pembahasan": "Metana adalah gas rumah kaca yang memerangkap panas, sehingga sampah makanan memperparah pemanasan global.",
+      "stimulus": "Teks 1 — Nasi yang Tersisa di Piring\n\n(1) Setiap hari, di rumah, warung, dan pesta, ada makanan yang berakhir di tempat sampah. Sebagian karena terlalu banyak dimasak, sebagian karena tidak dihabiskan. Kajian pemerintah pada 2021 memperkirakan bahwa sampah makanan di Indonesia mencapai 115–184 kilogram per orang per tahun.\n\n(2) Dampaknya tidak berhenti pada uang yang terbuang. Makanan yang membusuk di tempat pembuangan akhir menghasilkan gas metana, gas rumah kaca yang memerangkap panas jauh lebih kuat daripada karbon dioksida. Padahal, untuk menghasilkan sepiring nasi diperlukan air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Semua itu ikut terbuang bersama sisa makanan.\n\n(3) Mengurangi sampah makanan dapat dimulai dari kebiasaan sederhana: berbelanja dengan daftar, memasak secukupnya, mengambil makanan sedikit demi sedikit, dan menyimpan sisa makanan dengan benar. Beberapa kota juga mulai mengolah sisa makanan menjadi kompos atau pakan maggot. Dengan langkah kecil yang dilakukan banyak orang, jumlah makanan yang terbuang dapat berkurang secara nyata."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Hubungan isi paragraf (2) dan (3) adalah ...",
+      "opsi": {
+        "A": "paragraf (2) memberi contoh, paragraf (3) memberi definisi",
+        "B": "paragraf (3) membantah paragraf (2)",
+        "C": "paragraf (2) menjelaskan dampak, paragraf (3) menawarkan cara mengatasinya",
+        "D": "keduanya menjelaskan penyebab yang sama",
+        "E": "paragraf (3) mengulang data paragraf (2)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraf (2) dampak, paragraf (3) solusi.",
+      "stimulus": "Teks 1 — Nasi yang Tersisa di Piring\n\n(1) Setiap hari, di rumah, warung, dan pesta, ada makanan yang berakhir di tempat sampah. Sebagian karena terlalu banyak dimasak, sebagian karena tidak dihabiskan. Kajian pemerintah pada 2021 memperkirakan bahwa sampah makanan di Indonesia mencapai 115–184 kilogram per orang per tahun.\n\n(2) Dampaknya tidak berhenti pada uang yang terbuang. Makanan yang membusuk di tempat pembuangan akhir menghasilkan gas metana, gas rumah kaca yang memerangkap panas jauh lebih kuat daripada karbon dioksida. Padahal, untuk menghasilkan sepiring nasi diperlukan air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Semua itu ikut terbuang bersama sisa makanan.\n\n(3) Mengurangi sampah makanan dapat dimulai dari kebiasaan sederhana: berbelanja dengan daftar, memasak secukupnya, mengambil makanan sedikit demi sedikit, dan menyimpan sisa makanan dengan benar. Beberapa kota juga mulai mengolah sisa makanan menjadi kompos atau pakan maggot. Dengan langkah kecil yang dilakukan banyak orang, jumlah makanan yang terbuang dapat berkurang secara nyata."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Kalimat yang paling tepat menjadi simpulan teks adalah ...",
+      "opsi": {
+        "A": "Kebiasaan kecil yang dilakukan banyak orang dapat mengurangi sampah makanan dan dampaknya.",
+        "B": "Pemerintah harus melarang pesta agar tidak ada sampah makanan.",
+        "C": "Sampah makanan hanya masalah warung dan restoran.",
+        "D": "Metana adalah gas paling berbahaya di dunia.",
+        "E": "Kompos adalah satu-satunya cara mengolah sisa makanan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menyajikan masalah, dampak, dan solusi berupa kebiasaan sederhana serta pengolahan.",
+      "stimulus": "Teks 1 — Nasi yang Tersisa di Piring\n\n(1) Setiap hari, di rumah, warung, dan pesta, ada makanan yang berakhir di tempat sampah. Sebagian karena terlalu banyak dimasak, sebagian karena tidak dihabiskan. Kajian pemerintah pada 2021 memperkirakan bahwa sampah makanan di Indonesia mencapai 115–184 kilogram per orang per tahun.\n\n(2) Dampaknya tidak berhenti pada uang yang terbuang. Makanan yang membusuk di tempat pembuangan akhir menghasilkan gas metana, gas rumah kaca yang memerangkap panas jauh lebih kuat daripada karbon dioksida. Padahal, untuk menghasilkan sepiring nasi diperlukan air, pupuk, tenaga petani, dan bahan bakar untuk pengangkutan. Semua itu ikut terbuang bersama sisa makanan.\n\n(3) Mengurangi sampah makanan dapat dimulai dari kebiasaan sederhana: berbelanja dengan daftar, memasak secukupnya, mengambil makanan sedikit demi sedikit, dan menyimpan sisa makanan dengan benar. Beberapa kota juga mulai mengolah sisa makanan menjadi kompos atau pakan maggot. Dengan langkah kecil yang dilakukan banyak orang, jumlah makanan yang terbuang dapat berkurang secara nyata."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Mengapa tokoh \"aku\" makan di belakang kelas?",
+      "opsi": {
+        "A": "Ia ingin makan bersama Raka.",
+        "B": "Bangku depan sudah penuh.",
+        "C": "Ia tidak suka tempe.",
+        "D": "Ia malu karena kotak bekalnya ditertawakan.",
+        "E": "Gurunya melarang makan di kelas."
+      },
+      "jawaban": "D",
+      "pembahasan": "Setelah Raka menertawakan kotaknya, ia menutup kotak dan menyendiri.",
+      "stimulus": "Teks 2 — Kotak Bekal Nenek (cerpen)\n\nSetiap pagi Nenek menyiapkan kotak bekal untukku: nasi, sayur bening, dan sepotong tempe goreng. Kotaknya dari aluminium, penyok di satu sudut, dan tutupnya harus ditekan keras agar terkunci. Teman-temanku membawa kotak plastik berwarna cerah dengan sekat-sekat rapi.\n\nSuatu siang, Raka menunjuk kotakku dan tertawa. \"Itu kotak bekal zaman kapan?\" Aku menutupnya cepat-cepat dan makan di belakang kelas. Sejak itu, kotak bekal Nenek sering kubawa pulang dalam keadaan masih penuh. Aku membeli jajan di kantin dengan uang saku.\n\nSore itu Nenek mencuci kotak yang masih berisi. Ia tidak bertanya apa-apa. Ia hanya berkata pelan, \"Tempenya digoreng pakai minyak baru tadi pagi.\" Keesokan harinya, di dalam kotak ada secarik kertas: \"Kalau bosan tempe, bilang Nenek, ya.\"\n\nAku memandangi tulisan tangan yang miring itu lama sekali. Siang itu aku makan di kelas, di bangku depan. Kotak penyok itu kubuka lebar-lebar. Raka melirik, lalu bertanya pelan, \"Tempenya masih ada?\""
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Sikap Nenek ketika mencuci kotak yang masih berisi menunjukkan bahwa ia ...",
+      "opsi": {
+        "A": "marah tetapi menahan diri",
+        "B": "memahami perasaan cucunya tanpa memarahinya",
+        "C": "tidak menyadari bekalnya tidak dimakan",
+        "D": "ingin cucunya membeli jajan",
+        "E": "kecewa dan berhenti menyiapkan bekal"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nenek tidak bertanya atau memarahi; ia justru menawarkan mengganti menu.",
+      "stimulus": "Teks 2 — Kotak Bekal Nenek (cerpen)\n\nSetiap pagi Nenek menyiapkan kotak bekal untukku: nasi, sayur bening, dan sepotong tempe goreng. Kotaknya dari aluminium, penyok di satu sudut, dan tutupnya harus ditekan keras agar terkunci. Teman-temanku membawa kotak plastik berwarna cerah dengan sekat-sekat rapi.\n\nSuatu siang, Raka menunjuk kotakku dan tertawa. \"Itu kotak bekal zaman kapan?\" Aku menutupnya cepat-cepat dan makan di belakang kelas. Sejak itu, kotak bekal Nenek sering kubawa pulang dalam keadaan masih penuh. Aku membeli jajan di kantin dengan uang saku.\n\nSore itu Nenek mencuci kotak yang masih berisi. Ia tidak bertanya apa-apa. Ia hanya berkata pelan, \"Tempenya digoreng pakai minyak baru tadi pagi.\" Keesokan harinya, di dalam kotak ada secarik kertas: \"Kalau bosan tempe, bilang Nenek, ya.\"\n\nAku memandangi tulisan tangan yang miring itu lama sekali. Siang itu aku makan di kelas, di bangku depan. Kotak penyok itu kubuka lebar-lebar. Raka melirik, lalu bertanya pelan, \"Tempenya masih ada?\""
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Perubahan sikap tokoh \"aku\" pada akhir cerita dipicu oleh ...",
+      "opsi": {
+        "A": "teguran guru",
+        "B": "kotak bekal baru dari Nenek",
+        "C": "permintaan maaf Raka",
+        "D": "uang saku yang habis",
+        "E": "catatan kecil dari Nenek di dalam kotak bekal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Setelah membaca catatan Nenek, ia makan di bangku depan dengan kotak terbuka.",
+      "stimulus": "Teks 2 — Kotak Bekal Nenek (cerpen)\n\nSetiap pagi Nenek menyiapkan kotak bekal untukku: nasi, sayur bening, dan sepotong tempe goreng. Kotaknya dari aluminium, penyok di satu sudut, dan tutupnya harus ditekan keras agar terkunci. Teman-temanku membawa kotak plastik berwarna cerah dengan sekat-sekat rapi.\n\nSuatu siang, Raka menunjuk kotakku dan tertawa. \"Itu kotak bekal zaman kapan?\" Aku menutupnya cepat-cepat dan makan di belakang kelas. Sejak itu, kotak bekal Nenek sering kubawa pulang dalam keadaan masih penuh. Aku membeli jajan di kantin dengan uang saku.\n\nSore itu Nenek mencuci kotak yang masih berisi. Ia tidak bertanya apa-apa. Ia hanya berkata pelan, \"Tempenya digoreng pakai minyak baru tadi pagi.\" Keesokan harinya, di dalam kotak ada secarik kertas: \"Kalau bosan tempe, bilang Nenek, ya.\"\n\nAku memandangi tulisan tangan yang miring itu lama sekali. Siang itu aku makan di kelas, di bangku depan. Kotak penyok itu kubuka lebar-lebar. Raka melirik, lalu bertanya pelan, \"Tempenya masih ada?\""
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "stimulus": "Teks 2 — Kotak Bekal Nenek (cerpen)\n\nSetiap pagi Nenek menyiapkan kotak bekal untukku: nasi, sayur bening, dan sepotong tempe goreng. Kotaknya dari aluminium, penyok di satu sudut, dan tutupnya harus ditekan keras agar terkunci. Teman-temanku membawa kotak plastik berwarna cerah dengan sekat-sekat rapi.\n\nSuatu siang, Raka menunjuk kotakku dan tertawa. \"Itu kotak bekal zaman kapan?\" Aku menutupnya cepat-cepat dan makan di belakang kelas. Sejak itu, kotak bekal Nenek sering kubawa pulang dalam keadaan masih penuh. Aku membeli jajan di kantin dengan uang saku.\n\nSore itu Nenek mencuci kotak yang masih berisi. Ia tidak bertanya apa-apa. Ia hanya berkata pelan, \"Tempenya digoreng pakai minyak baru tadi pagi.\" Keesokan harinya, di dalam kotak ada secarik kertas: \"Kalau bosan tempe, bilang Nenek, ya.\"\n\nAku memandangi tulisan tangan yang miring itu lama sekali. Siang itu aku makan di kelas, di bangku depan. Kotak penyok itu kubuka lebar-lebar. Raka melirik, lalu bertanya pelan, \"Tempenya masih ada?\"",
+      "teks": "Tentukan apakah setiap pernyataan berikut sesuai atau tidak sesuai dengan isi cerpen.",
+      "pernyataan": [
+        {
+          "teks": "Kotak bekal Nenek terbuat dari aluminium dan penyok.",
+          "benar": true
+        },
+        {
+          "teks": "Nenek bertanya mengapa bekalnya tidak dimakan.",
+          "benar": false
+        },
+        {
+          "teks": "Raka akhirnya tertarik pada isi kotak bekal itu.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Nenek tidak bertanya apa-apa. Pertanyaan Raka \"Tempenya masih ada?\" menunjukkan ia tertarik.",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ]
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Amanat yang paling tepat dari cerpen tersebut adalah ...",
+      "opsi": {
+        "A": "Kita harus selalu membawa bekal ke sekolah.",
+        "B": "Jangan bergaul dengan teman yang suka mengejek.",
+        "C": "Kasih sayang tulus lebih berharga daripada penampilan barang.",
+        "D": "Barang lama harus segera diganti.",
+        "E": "Uang saku sebaiknya ditabung."
+      },
+      "jawaban": "C",
+      "pembahasan": "Tokoh menyadari bahwa perhatian Nenek lebih penting daripada rasa malu karena kotak bekal tua.",
+      "stimulus": "Teks 2 — Kotak Bekal Nenek (cerpen)\n\nSetiap pagi Nenek menyiapkan kotak bekal untukku: nasi, sayur bening, dan sepotong tempe goreng. Kotaknya dari aluminium, penyok di satu sudut, dan tutupnya harus ditekan keras agar terkunci. Teman-temanku membawa kotak plastik berwarna cerah dengan sekat-sekat rapi.\n\nSuatu siang, Raka menunjuk kotakku dan tertawa. \"Itu kotak bekal zaman kapan?\" Aku menutupnya cepat-cepat dan makan di belakang kelas. Sejak itu, kotak bekal Nenek sering kubawa pulang dalam keadaan masih penuh. Aku membeli jajan di kantin dengan uang saku.\n\nSore itu Nenek mencuci kotak yang masih berisi. Ia tidak bertanya apa-apa. Ia hanya berkata pelan, \"Tempenya digoreng pakai minyak baru tadi pagi.\" Keesokan harinya, di dalam kotak ada secarik kertas: \"Kalau bosan tempe, bilang Nenek, ya.\"\n\nAku memandangi tulisan tangan yang miring itu lama sekali. Siang itu aku makan di kelas, di bangku depan. Kotak penyok itu kubuka lebar-lebar. Raka melirik, lalu bertanya pelan, \"Tempenya masih ada?\""
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Berapa banyak pelajar yang memiliki waktu layar 4 sampai 6 jam per hari?",
+      "opsi": {
+        "A": "140 pelajar",
+        "B": "35 pelajar",
+        "C": "120 pelajar",
+        "D": "100 pelajar",
+        "E": "160 pelajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "35% × 400 = 140 pelajar.",
+      "stimulus": "Teks 3 — Waktu Layar Pelajar\n\nSebuah survei pada 400 pelajar SMA di satu kabupaten menanyakan rata-rata waktu layar (menatap ponsel, komputer, atau televisi) di luar jam pelajaran per hari.\n\nWaktu layar per hari | Persentase pelajar\nKurang dari 2 jam    | 10%\n2 sampai 4 jam       | 30%\n4 sampai 6 jam       | 35%\nLebih dari 6 jam     | 25%\n\nSurvei yang sama mencatat bahwa pelajar dengan waktu layar lebih dari 6 jam paling banyak melaporkan tidur kurang dari 7 jam per malam. Penyelenggara survei menyarankan agar sekolah dan orang tua membuat kesepakatan jam tanpa ponsel, misalnya satu jam sebelum tidur."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Persentase pelajar yang waktu layarnya 4 jam atau lebih per hari adalah ...",
+      "opsi": {
+        "A": "35%",
+        "B": "25%",
+        "C": "40%",
+        "D": "60%",
+        "E": "70%"
+      },
+      "jawaban": "D",
+      "pembahasan": "35% + 25% = 60%.",
+      "stimulus": "Teks 3 — Waktu Layar Pelajar\n\nSebuah survei pada 400 pelajar SMA di satu kabupaten menanyakan rata-rata waktu layar (menatap ponsel, komputer, atau televisi) di luar jam pelajaran per hari.\n\nWaktu layar per hari | Persentase pelajar\nKurang dari 2 jam    | 10%\n2 sampai 4 jam       | 30%\n4 sampai 6 jam       | 35%\nLebih dari 6 jam     | 25%\n\nSurvei yang sama mencatat bahwa pelajar dengan waktu layar lebih dari 6 jam paling banyak melaporkan tidur kurang dari 7 jam per malam. Penyelenggara survei menyarankan agar sekolah dan orang tua membuat kesepakatan jam tanpa ponsel, misalnya satu jam sebelum tidur."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "stimulus": "Teks 3 — Waktu Layar Pelajar\n\nSebuah survei pada 400 pelajar SMA di satu kabupaten menanyakan rata-rata waktu layar (menatap ponsel, komputer, atau televisi) di luar jam pelajaran per hari.\n\nWaktu layar per hari | Persentase pelajar\nKurang dari 2 jam    | 10%\n2 sampai 4 jam       | 30%\n4 sampai 6 jam       | 35%\nLebih dari 6 jam     | 25%\n\nSurvei yang sama mencatat bahwa pelajar dengan waktu layar lebih dari 6 jam paling banyak melaporkan tidur kurang dari 7 jam per malam. Penyelenggara survei menyarankan agar sekolah dan orang tua membuat kesepakatan jam tanpa ponsel, misalnya satu jam sebelum tidur.",
+      "teks": "Tentukan benar atau salah setiap simpulan berikut berdasarkan teks.",
+      "pernyataan": [
+        {
+          "teks": "Kelompok terbesar adalah pelajar dengan waktu layar 4–6 jam.",
+          "benar": true
+        },
+        {
+          "teks": "Lebih dari separuh pelajar memiliki waktu layar kurang dari 4 jam.",
+          "benar": false
+        },
+        {
+          "teks": "Survei membuktikan bahwa ponsel adalah satu-satunya penyebab kurang tidur.",
+          "benar": false
+        },
+        {
+          "teks": "Ada 100 pelajar dengan waktu layar lebih dari 6 jam.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "4–6 jam = 35% (terbesar). Kurang dari 4 jam hanya 40%. Survei mencatat hubungan, bukan membuktikan penyebab tunggal. 25% × 400 = 100."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "Saran penyelenggara survei didasarkan pada temuan bahwa ...",
+      "opsi": {
+        "A": "pelajar tidak memiliki ponsel",
+        "B": "pelajar dengan waktu layar tinggi banyak yang tidur kurang dari 7 jam",
+        "C": "sekolah melarang ponsel",
+        "D": "orang tua tidak peduli waktu layar",
+        "E": "pelajar lebih suka menonton televisi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Hubungan waktu layar tinggi dan kurang tidur menjadi dasar saran jam tanpa ponsel.",
+      "stimulus": "Teks 3 — Waktu Layar Pelajar\n\nSebuah survei pada 400 pelajar SMA di satu kabupaten menanyakan rata-rata waktu layar (menatap ponsel, komputer, atau televisi) di luar jam pelajaran per hari.\n\nWaktu layar per hari | Persentase pelajar\nKurang dari 2 jam    | 10%\n2 sampai 4 jam       | 30%\n4 sampai 6 jam       | 35%\nLebih dari 6 jam     | 25%\n\nSurvei yang sama mencatat bahwa pelajar dengan waktu layar lebih dari 6 jam paling banyak melaporkan tidur kurang dari 7 jam per malam. Penyelenggara survei menyarankan agar sekolah dan orang tua membuat kesepakatan jam tanpa ponsel, misalnya satu jam sebelum tidur."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Kelemahan data dalam teks bila digunakan untuk menyimpulkan kebiasaan seluruh pelajar Indonesia adalah ...",
+      "opsi": {
+        "A": "jumlah responden terlalu besar",
+        "B": "data disajikan dalam bentuk tabel",
+        "C": "persentasenya berjumlah 100%",
+        "D": "waktu layar diukur per hari",
+        "E": "survei hanya melibatkan pelajar SMA di satu kabupaten"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sampel terbatas pada satu kabupaten sehingga belum mewakili seluruh Indonesia.",
+      "stimulus": "Teks 3 — Waktu Layar Pelajar\n\nSebuah survei pada 400 pelajar SMA di satu kabupaten menanyakan rata-rata waktu layar (menatap ponsel, komputer, atau televisi) di luar jam pelajaran per hari.\n\nWaktu layar per hari | Persentase pelajar\nKurang dari 2 jam    | 10%\n2 sampai 4 jam       | 30%\n4 sampai 6 jam       | 35%\nLebih dari 6 jam     | 25%\n\nSurvei yang sama mencatat bahwa pelajar dengan waktu layar lebih dari 6 jam paling banyak melaporkan tidur kurang dari 7 jam per malam. Penyelenggara survei menyarankan agar sekolah dan orang tua membuat kesepakatan jam tanpa ponsel, misalnya satu jam sebelum tidur."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Pendapat penulis tentang seragam sekolah adalah ...",
+      "opsi": {
+        "A": "seragam harus dihapus",
+        "B": "seragam hanya untuk SD",
+        "C": "seragam tetap diperlukan",
+        "D": "seragam membatasi kreativitas",
+        "E": "seragam terlalu mahal"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraf (1): \"saya berpendapat seragam tetap diperlukan.\"",
+      "stimulus": "Teks 4 — Seragam Sekolah: Pengikat atau Pengekang?\n\n(1) Seragam sekolah sering dianggap membosankan. Namun, saya berpendapat seragam tetap diperlukan. Seragam menyamarkan perbedaan ekonomi di antara siswa. Di sekolah tanpa seragam, siswa dari keluarga mampu dapat memamerkan pakaian bermerek, sedangkan siswa lain merasa minder.\n\n(2) Seragam juga menghemat waktu dan biaya. Siswa tidak perlu bingung memilih pakaian setiap pagi, dan orang tua tidak harus membeli banyak pakaian untuk sekolah. Selain itu, seragam memudahkan guru dan petugas keamanan mengenali siswa ketika berada di luar sekolah.\n\n(3) Memang, ada yang mengatakan seragam membatasi kreativitas. Akan tetapi, kreativitas tidak ditentukan oleh pakaian. Siswa dapat berekspresi melalui karya, pendapat, dan kegiatan ekstrakurikuler. Oleh karena itu, alih-alih menghapus seragam, sekolah dapat memberi satu hari dalam seminggu untuk pakaian bebas yang sopan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Teks 4 — Seragam Sekolah: Pengikat atau Pengekang?\n\n(1) Seragam sekolah sering dianggap membosankan. Namun, saya berpendapat seragam tetap diperlukan. Seragam menyamarkan perbedaan ekonomi di antara siswa. Di sekolah tanpa seragam, siswa dari keluarga mampu dapat memamerkan pakaian bermerek, sedangkan siswa lain merasa minder.\n\n(2) Seragam juga menghemat waktu dan biaya. Siswa tidak perlu bingung memilih pakaian setiap pagi, dan orang tua tidak harus membeli banyak pakaian untuk sekolah. Selain itu, seragam memudahkan guru dan petugas keamanan mengenali siswa ketika berada di luar sekolah.\n\n(3) Memang, ada yang mengatakan seragam membatasi kreativitas. Akan tetapi, kreativitas tidak ditentukan oleh pakaian. Siswa dapat berekspresi melalui karya, pendapat, dan kegiatan ekstrakurikuler. Oleh karena itu, alih-alih menghapus seragam, sekolah dapat memberi satu hari dalam seminggu untuk pakaian bebas yang sopan.",
+      "teks": "Alasan yang dikemukakan penulis untuk mendukung seragam adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "menyamarkan perbedaan ekonomi siswa",
+        "B": "menghemat waktu dan biaya",
+        "C": "memudahkan siswa dikenali di luar sekolah",
+        "D": "meningkatkan nilai ujian",
+        "E": "mengurangi jumlah ekstrakurikuler"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Ketiga alasan itu ada di paragraf (1) dan (2). Nilai ujian dan ekstrakurikuler tidak disebut sebagai alasan."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Paragraf (3) berfungsi untuk ...",
+      "opsi": {
+        "A": "menanggapi pendapat yang berlawanan dan memberi usulan",
+        "B": "memperkenalkan masalah",
+        "C": "memberi data statistik",
+        "D": "menceritakan pengalaman penulis",
+        "E": "menyimpulkan tanpa alasan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf (3) menyanggah anggapan \"seragam membatasi kreativitas\" lalu mengusulkan hari pakaian bebas.",
+      "stimulus": "Teks 4 — Seragam Sekolah: Pengikat atau Pengekang?\n\n(1) Seragam sekolah sering dianggap membosankan. Namun, saya berpendapat seragam tetap diperlukan. Seragam menyamarkan perbedaan ekonomi di antara siswa. Di sekolah tanpa seragam, siswa dari keluarga mampu dapat memamerkan pakaian bermerek, sedangkan siswa lain merasa minder.\n\n(2) Seragam juga menghemat waktu dan biaya. Siswa tidak perlu bingung memilih pakaian setiap pagi, dan orang tua tidak harus membeli banyak pakaian untuk sekolah. Selain itu, seragam memudahkan guru dan petugas keamanan mengenali siswa ketika berada di luar sekolah.\n\n(3) Memang, ada yang mengatakan seragam membatasi kreativitas. Akan tetapi, kreativitas tidak ditentukan oleh pakaian. Siswa dapat berekspresi melalui karya, pendapat, dan kegiatan ekstrakurikuler. Oleh karena itu, alih-alih menghapus seragam, sekolah dapat memberi satu hari dalam seminggu untuk pakaian bebas yang sopan."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Kata \"alih-alih\" pada paragraf (3) bermakna ...",
+      "opsi": {
+        "A": "sesudah",
+        "B": "karena",
+        "C": "meskipun",
+        "D": "daripada",
+        "E": "sehingga"
+      },
+      "jawaban": "D",
+      "pembahasan": "Alih-alih = daripada; sebagai ganti.",
+      "stimulus": "Teks 4 — Seragam Sekolah: Pengikat atau Pengekang?\n\n(1) Seragam sekolah sering dianggap membosankan. Namun, saya berpendapat seragam tetap diperlukan. Seragam menyamarkan perbedaan ekonomi di antara siswa. Di sekolah tanpa seragam, siswa dari keluarga mampu dapat memamerkan pakaian bermerek, sedangkan siswa lain merasa minder.\n\n(2) Seragam juga menghemat waktu dan biaya. Siswa tidak perlu bingung memilih pakaian setiap pagi, dan orang tua tidak harus membeli banyak pakaian untuk sekolah. Selain itu, seragam memudahkan guru dan petugas keamanan mengenali siswa ketika berada di luar sekolah.\n\n(3) Memang, ada yang mengatakan seragam membatasi kreativitas. Akan tetapi, kreativitas tidak ditentukan oleh pakaian. Siswa dapat berekspresi melalui karya, pendapat, dan kegiatan ekstrakurikuler. Oleh karena itu, alih-alih menghapus seragam, sekolah dapat memberi satu hari dalam seminggu untuk pakaian bebas yang sopan."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Penilaian yang tepat terhadap teks tersebut adalah ...",
+      "opsi": {
+        "A": "argumennya didukung data statistik yang lengkap",
+        "B": "argumennya didukung alasan, tetapi belum disertai data atau bukti penelitian",
+        "C": "teks itu bersifat netral tanpa pendapat",
+        "D": "penulis menolak seragam sepenuhnya",
+        "E": "teks hanya berisi pengalaman pribadi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Penulis memberi alasan logis dan menanggapi sanggahan, tetapi tidak mengutip data atau penelitian.",
+      "stimulus": "Teks 4 — Seragam Sekolah: Pengikat atau Pengekang?\n\n(1) Seragam sekolah sering dianggap membosankan. Namun, saya berpendapat seragam tetap diperlukan. Seragam menyamarkan perbedaan ekonomi di antara siswa. Di sekolah tanpa seragam, siswa dari keluarga mampu dapat memamerkan pakaian bermerek, sedangkan siswa lain merasa minder.\n\n(2) Seragam juga menghemat waktu dan biaya. Siswa tidak perlu bingung memilih pakaian setiap pagi, dan orang tua tidak harus membeli banyak pakaian untuk sekolah. Selain itu, seragam memudahkan guru dan petugas keamanan mengenali siswa ketika berada di luar sekolah.\n\n(3) Memang, ada yang mengatakan seragam membatasi kreativitas. Akan tetapi, kreativitas tidak ditentukan oleh pakaian. Siswa dapat berekspresi melalui karya, pendapat, dan kegiatan ekstrakurikuler. Oleh karena itu, alih-alih menghapus seragam, sekolah dapat memberi satu hari dalam seminggu untuk pakaian bebas yang sopan."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Latar tempat yang digambarkan dalam puisi adalah ...",
+      "opsi": {
+        "A": "pantai",
+        "B": "pasar",
+        "C": "sekolah",
+        "D": "hutan",
+        "E": "sawah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Padi, orang-orangan, petak, dan lumpur menunjukkan sawah.",
+      "stimulus": "Teks 5 — Sawah Pagi (puisi)\n\nembun masih menggantung di ujung padi\nseperti doa ibu yang belum selesai\nburung pipit bertengger di orang-orangan\ntak takut lagi pada baju lusuh bapak\n\nmatahari turun pelan dari bukit\nmenyisir petak demi petak\ndan lumpur yang semalam dingin\nkini hangat di telapak kaki\n\ndi sini, kami belajar menunggu\nbahwa yang ditanam hari ini\nakan menguning tanpa tergesa"
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Larik \"burung pipit bertengger di orang-orangan / tak takut lagi pada baju lusuh bapak\" menyiratkan bahwa ...",
+      "opsi": {
+        "A": "bapak sedang mengusir burung",
+        "B": "burung pipit adalah peliharaan keluarga",
+        "C": "orang-orangan sawah memakai baju bekas bapak dan tidak lagi menakuti burung",
+        "D": "bapak membeli baju baru",
+        "E": "sawah tidak lagi ditanami"
+      },
+      "jawaban": "C",
+      "pembahasan": "Orang-orangan berbaju lusuh milik bapak sudah tidak ditakuti pipit.",
+      "stimulus": "Teks 5 — Sawah Pagi (puisi)\n\nembun masih menggantung di ujung padi\nseperti doa ibu yang belum selesai\nburung pipit bertengger di orang-orangan\ntak takut lagi pada baju lusuh bapak\n\nmatahari turun pelan dari bukit\nmenyisir petak demi petak\ndan lumpur yang semalam dingin\nkini hangat di telapak kaki\n\ndi sini, kami belajar menunggu\nbahwa yang ditanam hari ini\nakan menguning tanpa tergesa"
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "Majas yang digunakan dalam larik \"embun masih menggantung di ujung padi / seperti doa ibu yang belum selesai\" adalah ...",
+      "opsi": {
+        "A": "simile (perumpamaan)",
+        "B": "hiperbola",
+        "C": "metonimia",
+        "D": "litotes",
+        "E": "repetisi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kata \"seperti\" membandingkan embun dengan doa ibu secara eksplisit.",
+      "stimulus": "Teks 5 — Sawah Pagi (puisi)\n\nembun masih menggantung di ujung padi\nseperti doa ibu yang belum selesai\nburung pipit bertengger di orang-orangan\ntak takut lagi pada baju lusuh bapak\n\nmatahari turun pelan dari bukit\nmenyisir petak demi petak\ndan lumpur yang semalam dingin\nkini hangat di telapak kaki\n\ndi sini, kami belajar menunggu\nbahwa yang ditanam hari ini\nakan menguning tanpa tergesa"
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "Makna bait terakhir puisi tersebut adalah ...",
+      "opsi": {
+        "A": "petani harus bekerja lebih cepat",
+        "B": "padi tidak akan pernah menguning",
+        "C": "menanam padi tidak membutuhkan waktu",
+        "D": "hasil yang baik memerlukan kesabaran",
+        "E": "anak-anak tidak suka menunggu"
+      },
+      "jawaban": "D",
+      "pembahasan": "\"Akan menguning tanpa tergesa\" = proses tumbuh perlu waktu; pesan kesabaran.",
+      "stimulus": "Teks 5 — Sawah Pagi (puisi)\n\nembun masih menggantung di ujung padi\nseperti doa ibu yang belum selesai\nburung pipit bertengger di orang-orangan\ntak takut lagi pada baju lusuh bapak\n\nmatahari turun pelan dari bukit\nmenyisir petak demi petak\ndan lumpur yang semalam dingin\nkini hangat di telapak kaki\n\ndi sini, kami belajar menunggu\nbahwa yang ditanam hari ini\nakan menguning tanpa tergesa"
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "teks": "Suasana yang paling menonjol dalam puisi tersebut adalah ...",
+      "opsi": {
+        "A": "tegang dan menakutkan",
+        "B": "tenang dan penuh harapan",
+        "C": "sedih dan putus asa",
+        "D": "ramai dan meriah",
+        "E": "marah dan kecewa"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pagi di sawah, matahari pelan, lumpur hangat, dan menunggu panen membangun suasana tenang dan berharap.",
+      "stimulus": "Teks 5 — Sawah Pagi (puisi)\n\nembun masih menggantung di ujung padi\nseperti doa ibu yang belum selesai\nburung pipit bertengger di orang-orangan\ntak takut lagi pada baju lusuh bapak\n\nmatahari turun pelan dari bukit\nmenyisir petak demi petak\ndan lumpur yang semalam dingin\nkini hangat di telapak kaki\n\ndi sini, kami belajar menunggu\nbahwa yang ditanam hari ini\nakan menguning tanpa tergesa"
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Menurut teks, Indonesia memiliki sekitar ... gunung api aktif.",
+      "opsi": {
+        "A": "172",
+        "B": "27",
+        "C": "217",
+        "D": "1.270",
+        "E": "127"
+      },
+      "jawaban": "E",
+      "pembahasan": "Disebut pada paragraf (1).",
+      "stimulus": "Teks 6 — Mengapa Tanah di Sekitar Gunung Api Subur?\n\n(1) Indonesia memiliki sekitar 127 gunung api aktif. Letusannya dapat menimbulkan bencana, tetapi daerah di sekitar gunung api justru dikenal sebagai lahan pertanian yang subur. Mengapa demikian?\n\n(2) Saat meletus, gunung api mengeluarkan abu dan material vulkanik lain. Abu vulkanik mengandung mineral seperti kalium, kalsium, magnesium, dan fosfor yang dibutuhkan tanaman. Namun, mineral itu tidak langsung dapat diserap. Abu harus mengalami pelapukan terlebih dahulu, yaitu terurai oleh hujan, panas, dan aktivitas mikroorganisme.\n\n(3) Proses pelapukan ini memerlukan waktu bertahun-tahun. Karena itu, sesaat setelah letusan, abu yang tebal justru dapat merusak tanaman dan membuat tanah keras. Setelah melapuk, abu berubah menjadi tanah yang gembur dan kaya hara. Iklim tropis yang hangat dan lembap mempercepat proses tersebut.\n\n(4) Inilah sebabnya lereng gunung seperti Merapi dan Bromo dipenuhi kebun sayur dan sawah. Masyarakat setempat menerima risiko bencana karena manfaat jangka panjang yang mereka peroleh dari tanah yang subur."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Teks 6 — Mengapa Tanah di Sekitar Gunung Api Subur?\n\n(1) Indonesia memiliki sekitar 127 gunung api aktif. Letusannya dapat menimbulkan bencana, tetapi daerah di sekitar gunung api justru dikenal sebagai lahan pertanian yang subur. Mengapa demikian?\n\n(2) Saat meletus, gunung api mengeluarkan abu dan material vulkanik lain. Abu vulkanik mengandung mineral seperti kalium, kalsium, magnesium, dan fosfor yang dibutuhkan tanaman. Namun, mineral itu tidak langsung dapat diserap. Abu harus mengalami pelapukan terlebih dahulu, yaitu terurai oleh hujan, panas, dan aktivitas mikroorganisme.\n\n(3) Proses pelapukan ini memerlukan waktu bertahun-tahun. Karena itu, sesaat setelah letusan, abu yang tebal justru dapat merusak tanaman dan membuat tanah keras. Setelah melapuk, abu berubah menjadi tanah yang gembur dan kaya hara. Iklim tropis yang hangat dan lembap mempercepat proses tersebut.\n\n(4) Inilah sebabnya lereng gunung seperti Merapi dan Bromo dipenuhi kebun sayur dan sawah. Masyarakat setempat menerima risiko bencana karena manfaat jangka panjang yang mereka peroleh dari tanah yang subur.",
+      "teks": "Mineral dalam abu vulkanik yang disebutkan dalam teks adalah ... (Jawaban benar lebih dari satu.)",
+      "opsi": {
+        "A": "kalium",
+        "B": "kalsium",
+        "C": "natrium",
+        "D": "magnesium",
+        "E": "fosfor"
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Paragraf (2) menyebut kalium, kalsium, magnesium, dan fosfor. Natrium tidak disebut."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "Mengapa sesaat setelah letusan, abu vulkanik justru dapat merusak tanaman?",
+      "opsi": {
+        "A": "Abu mengandung terlalu banyak air",
+        "B": "Abu langsung berubah menjadi tanah gembur",
+        "C": "Abu belum melapuk sehingga mineralnya belum dapat diserap dan menutupi tanah",
+        "D": "Abu membuat suhu tanah turun drastis",
+        "E": "Abu mengusir mikroorganisme selamanya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraf (3): abu tebal yang belum melapuk merusak tanaman dan membuat tanah keras.",
+      "stimulus": "Teks 6 — Mengapa Tanah di Sekitar Gunung Api Subur?\n\n(1) Indonesia memiliki sekitar 127 gunung api aktif. Letusannya dapat menimbulkan bencana, tetapi daerah di sekitar gunung api justru dikenal sebagai lahan pertanian yang subur. Mengapa demikian?\n\n(2) Saat meletus, gunung api mengeluarkan abu dan material vulkanik lain. Abu vulkanik mengandung mineral seperti kalium, kalsium, magnesium, dan fosfor yang dibutuhkan tanaman. Namun, mineral itu tidak langsung dapat diserap. Abu harus mengalami pelapukan terlebih dahulu, yaitu terurai oleh hujan, panas, dan aktivitas mikroorganisme.\n\n(3) Proses pelapukan ini memerlukan waktu bertahun-tahun. Karena itu, sesaat setelah letusan, abu yang tebal justru dapat merusak tanaman dan membuat tanah keras. Setelah melapuk, abu berubah menjadi tanah yang gembur dan kaya hara. Iklim tropis yang hangat dan lembap mempercepat proses tersebut.\n\n(4) Inilah sebabnya lereng gunung seperti Merapi dan Bromo dipenuhi kebun sayur dan sawah. Masyarakat setempat menerima risiko bencana karena manfaat jangka panjang yang mereka peroleh dari tanah yang subur."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "stimulus": "Teks 6 — Mengapa Tanah di Sekitar Gunung Api Subur?\n\n(1) Indonesia memiliki sekitar 127 gunung api aktif. Letusannya dapat menimbulkan bencana, tetapi daerah di sekitar gunung api justru dikenal sebagai lahan pertanian yang subur. Mengapa demikian?\n\n(2) Saat meletus, gunung api mengeluarkan abu dan material vulkanik lain. Abu vulkanik mengandung mineral seperti kalium, kalsium, magnesium, dan fosfor yang dibutuhkan tanaman. Namun, mineral itu tidak langsung dapat diserap. Abu harus mengalami pelapukan terlebih dahulu, yaitu terurai oleh hujan, panas, dan aktivitas mikroorganisme.\n\n(3) Proses pelapukan ini memerlukan waktu bertahun-tahun. Karena itu, sesaat setelah letusan, abu yang tebal justru dapat merusak tanaman dan membuat tanah keras. Setelah melapuk, abu berubah menjadi tanah yang gembur dan kaya hara. Iklim tropis yang hangat dan lembap mempercepat proses tersebut.\n\n(4) Inilah sebabnya lereng gunung seperti Merapi dan Bromo dipenuhi kebun sayur dan sawah. Masyarakat setempat menerima risiko bencana karena manfaat jangka panjang yang mereka peroleh dari tanah yang subur.",
+      "teks": "Tentukan apakah setiap pernyataan berikut sesuai atau tidak sesuai dengan isi teks.",
+      "pernyataan": [
+        {
+          "teks": "Pelapukan abu vulkanik dibantu hujan, panas, dan mikroorganisme.",
+          "benar": true
+        },
+        {
+          "teks": "Iklim tropis memperlambat pelapukan abu.",
+          "benar": false
+        },
+        {
+          "teks": "Masyarakat lereng gunung menerima risiko bencana karena manfaat jangka panjang tanah subur.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Iklim tropis yang hangat dan lembap justru mempercepat pelapukan.",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ]
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Struktur teks tersebut paling tepat disebut ...",
+      "opsi": {
+        "A": "eksplanasi: pernyataan umum, urutan sebab-akibat, dan penutup",
+        "B": "narasi: orientasi, komplikasi, resolusi",
+        "C": "eksposisi: tesis, argumen, penegasan ulang",
+        "D": "prosedur: tujuan, bahan, langkah",
+        "E": "deskripsi: identifikasi dan bagian-bagian"
+      },
+      "jawaban": "A",
+      "pembahasan": "Teks menjelaskan proses sebab-akibat (mengapa tanah subur): ciri teks eksplanasi.",
+      "stimulus": "Teks 6 — Mengapa Tanah di Sekitar Gunung Api Subur?\n\n(1) Indonesia memiliki sekitar 127 gunung api aktif. Letusannya dapat menimbulkan bencana, tetapi daerah di sekitar gunung api justru dikenal sebagai lahan pertanian yang subur. Mengapa demikian?\n\n(2) Saat meletus, gunung api mengeluarkan abu dan material vulkanik lain. Abu vulkanik mengandung mineral seperti kalium, kalsium, magnesium, dan fosfor yang dibutuhkan tanaman. Namun, mineral itu tidak langsung dapat diserap. Abu harus mengalami pelapukan terlebih dahulu, yaitu terurai oleh hujan, panas, dan aktivitas mikroorganisme.\n\n(3) Proses pelapukan ini memerlukan waktu bertahun-tahun. Karena itu, sesaat setelah letusan, abu yang tebal justru dapat merusak tanaman dan membuat tanah keras. Setelah melapuk, abu berubah menjadi tanah yang gembur dan kaya hara. Iklim tropis yang hangat dan lembap mempercepat proses tersebut.\n\n(4) Inilah sebabnya lereng gunung seperti Merapi dan Bromo dipenuhi kebun sayur dan sawah. Masyarakat setempat menerima risiko bencana karena manfaat jangka panjang yang mereka peroleh dari tanah yang subur."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Fisika — Part 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "label": "Fisika · Part 3",
+  "id": "tka-fisika-03",
+  "judul": "Simulasi TKA SMA Fisika — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 60,
+  "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+  "sorotan": [
+    "Kinematika",
+    "Dinamika",
+    "Fluida",
+    "Gelombang",
+    "Kalor & Termodinamika",
+    "Kelistrikan"
+  ],
+  "jumlahSoal": 25
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Format: TKA SMA mapel pilihan (25 soal, 60 menit; Kepmendikdasmen 56/2026).
+    // Cakupan: kisi-kisi TKA Fisika Pusmendik (kinematika, dinamika, fluida, gelombang, kalor & termodinamika, kelistrikan).
+    // Part 2: konsep setara paket simulasi TKA Fisika resmi, redaksi, konteks, dan angka disusun ulang; gambar SVG sendiri.
+    window.DATA_LATIHAN = {
+  "id": "tka-fisika-03",
+  "judul": "Simulasi TKA SMA Fisika — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+  "waktuMenit": 60,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & Benar/Salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA mata pelajaran pilihan Fisika: 25 soal, 60 menit.",
+    "Ada 3 bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan Benar/Salah atau Sesuai/Tidak sesuai per pernyataan.",
+    "Soal pilihan ganda kompleks dan Benar/Salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Cakupan sesuai kisi-kisi TKA Fisika: kinematika, dinamika, fluida, gelombang (bunyi & cahaya), kalor & termodinamika, serta kelistrikan.",
+    "Gunakan g = 10 m/s² kecuali disebutkan lain. Siapkan kertas coretan."
+  ],
+  "soal": [
+    {
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Jarak total yang ditempuh mobil adalah ...",
+      "opsi": {
+        "A": "25 m",
+        "B": "75 m",
+        "C": "100 m",
+        "D": "125 m",
+        "E": "150 m"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kinematika › GLB dan GLBB · Level 2 Penerapan. Tahap 1: s = ½at² = ½ × 2 × 25 = 25 m, kecepatan akhir v = at = 10 m/s. Tahap 2: s = vt = 10 × 10 = 100 m. Total 125 m.",
+      "stimulus": "Sebuah mobil mula-mula diam, lalu dipercepat 2 m/s² selama 5 sekon. Setelah itu mobil bergerak dengan kecepatan tetap selama 10 sekon.",
+      "jebakan": "100 m hanya jarak tahap kedua."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Sebuah batu dijatuhkan tanpa kecepatan awal dari ketinggian 45 m (g = 10 m/s², hambatan udara diabaikan). Waktu yang diperlukan batu untuk sampai di tanah adalah ...",
+      "opsi": {
+        "A": "1,5 s",
+        "B": "3 s",
+        "C": "4,5 s",
+        "D": "6 s",
+        "E": "9 s"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak jatuh bebas · Level 2 Penerapan. h = ½gt² → 45 = 5t² → t² = 9 → t = 3 s."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Tinggi maksimum yang dicapai bola adalah ...",
+      "opsi": {
+        "A": "2,5 m",
+        "B": "5 m",
+        "C": "10 m",
+        "D": "15 m",
+        "E": "20 m"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak parabola · Level 2 Penerapan. v₀y = 20 sin 30° = 10 m/s. h maks = v₀y²/(2g) = 100/20 = 5 m.",
+      "stimulus": "Sebuah bola ditendang dari tanah dengan kecepatan awal 20 m/s membentuk sudut 30° terhadap horizontal (g = 10 m/s²).",
+      "jebakan": "15 m didapat bila memakai cos 30° untuk komponen vertikal."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Tentukan Benar atau Salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Percepatan sepeda pada 0–4 s adalah 2 m/s².",
+          "benar": true
+        },
+        {
+          "teks": "Jarak yang ditempuh pada 0–4 s adalah 16 m.",
+          "benar": true
+        },
+        {
+          "teks": "Jarak total selama 12 s adalah 72 m.",
+          "benar": true
+        },
+        {
+          "teks": "Perlambatan pada 10–12 s adalah 2 m/s².",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Kinematika › Grafik v–t · Level 3 Penalaran. a = 8/4 = 2 m/s². Jarak = luas di bawah grafik: 0–4 s = ½ × 4 × 8 = 16 m; 4–10 s = 6 × 8 = 48 m; 10–12 s = ½ × 2 × 8 = 8 m; total 72 m. Perlambatan 10–12 s = 8/2 = 4 m/s².",
+      "stimulus": "Data kecepatan sebuah sepeda yang bergerak lurus:\n• 0–4 s: kecepatan naik beraturan dari 0 menjadi 8 m/s\n• 4–10 s: kecepatan tetap 8 m/s\n• 10–12 s: kecepatan turun beraturan dari 8 m/s menjadi 0"
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "sedang",
+      "teks": "Sebuah roda berjari-jari 0,5 m berputar 120 putaran per menit. Kelajuan linear titik di tepi roda adalah ...",
+      "opsi": {
+        "A": "0,5π m/s",
+        "B": "π m/s",
+        "C": "2π m/s",
+        "D": "4π m/s",
+        "E": "60π m/s"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak melingkar beraturan · Level 2 Penerapan. ω = 120 × 2π / 60 = 4π rad/s. v = ωr = 4π × 0,5 = 2π m/s (≈ 6,3 m/s)."
+    },
+    {
+      "topik": "Kinematika",
+      "tingkat": "mudah",
+      "teks": "Dua mobil berjarak 500 m bergerak saling mendekat pada jalan lurus dengan kecepatan tetap 30 m/s dan 20 m/s. Kedua mobil berpapasan setelah ...",
+      "opsi": {
+        "A": "5 s",
+        "B": "10 s",
+        "C": "16,7 s",
+        "D": "25 s",
+        "E": "50 s"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kinematika › Gerak relatif · Level 2 Penerapan. Kecepatan relatif saling mendekat = 30 + 20 = 50 m/s. t = 500/50 = 10 s.",
+      "jebakan": "50 s muncul bila kecepatan dikurangkan (30 − 20)."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Balok bermassa 4 kg di atas lantai mendatar ditarik gaya mendatar 20 N. Koefisien gesek kinetik lantai 0,2 (g = 10 m/s²). Percepatan balok adalah ...",
+      "opsi": {
+        "A": "2 m/s²",
+        "B": "3 m/s²",
+        "C": "4 m/s²",
+        "D": "5 m/s²",
+        "E": "7 m/s²"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum II Newton dan gaya gesek · Level 2 Penerapan. Gaya gesek f = μmg = 0,2 × 40 = 8 N. a = (20 − 8)/4 = 3 m/s².",
+      "jebakan": "5 m/s² didapat bila gaya gesek dilupakan."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Seseorang bermassa 60 kg berdiri di dalam lift yang bergerak naik dengan percepatan 2 m/s² (g = 10 m/s²). Gaya normal lantai lift pada orang itu adalah ...",
+      "opsi": {
+        "A": "120 N",
+        "B": "480 N",
+        "C": "600 N",
+        "D": "660 N",
+        "E": "720 N"
+      },
+      "jawaban": "E",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum Newton pada lift · Level 2 Penerapan. N − mg = ma → N = m(g + a) = 60 × 12 = 720 N.",
+      "jebakan": "480 N adalah hasil untuk lift yang dipercepat turun."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "mudah",
+      "teks": "Bola bermassa 0,5 kg dilempar vertikal ke atas dengan kecepatan 10 m/s (g = 10 m/s², hambatan udara diabaikan). Tinggi maksimum bola adalah ...",
+      "opsi": {
+        "A": "2,5 m",
+        "B": "5 m",
+        "C": "10 m",
+        "D": "20 m",
+        "E": "50 m"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Dinamika › Hukum kekekalan energi mekanik · Level 2 Penerapan. ½mv² = mgh → h = v²/(2g) = 100/20 = 5 m. Massa tidak memengaruhi hasil."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sedang",
+      "teks": "Troli A bermassa 2 kg bergerak 6 m/s menumbuk troli B bermassa 1 kg yang diam. Setelah tumbukan kedua troli menempel dan bergerak bersama. Kecepatan keduanya setelah tumbukan adalah ...",
+      "opsi": {
+        "A": "1 m/s",
+        "B": "2 m/s",
+        "C": "3 m/s",
+        "D": "4 m/s",
+        "E": "6 m/s"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Dinamika › Momentum dan tumbukan · Level 2 Penerapan. Kekekalan momentum: 2 × 6 = (2 + 1)v → v = 4 m/s."
+    },
+    {
+      "topik": "Dinamika",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Pilih semua pernyataan yang BENAR.",
+      "opsi": {
+        "A": "Energi kinetik balok di dasar bidang miring 100 J.",
+        "B": "Kelajuan balok di dasar bidang miring 10 m/s.",
+        "C": "Usaha oleh gaya berat selama balok turun 100 J.",
+        "D": "Energi mekanik balok bertambah selama meluncur.",
+        "E": "Jika bidang miring kasar, kelajuan di dasar lebih kecil dari 10 m/s."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Dinamika › Usaha dan energi · Level 3 Penalaran. Ep = mgh = 100 J berubah seluruhnya menjadi Ek (licin). v = √(2gh) = 10 m/s. Usaha gaya berat = mgh = 100 J. Energi mekanik tetap (bukan bertambah). Pada bidang kasar sebagian energi hilang sebagai kalor, jadi v < 10 m/s.",
+      "stimulus": "Balok bermassa 2 kg dilepas dari puncak bidang miring licin setinggi 5 m (g = 10 m/s²)."
+    },
+    {
+      "topik": "Fluida",
+      "tingkat": "mudah",
+      "teks": "Sebuah balok kayu bermassa jenis 600 kg/m³ terapung di air (massa jenis 1.000 kg/m³). Bagian balok yang tercelup di dalam air adalah ...",
+      "opsi": {
+        "A": "6%",
+        "B": "40%",
+        "C": "50%",
+        "D": "60%",
+        "E": "100%"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Fluida › Hukum Archimedes · Level 2 Penerapan. Saat terapung: ρ_benda × V = ρ_air × V_celup → V_celup/V = 600/1.000 = 60%.",
+      "jebakan": "40% adalah bagian yang muncul di atas air."
+    },
+    {
+      "topik": "Fluida",
+      "tingkat": "sedang",
+      "teks": "Air mengalir dalam pipa dari penampang 20 cm² dengan kelajuan 2 m/s ke penampang 5 cm². Kelajuan air pada penampang kecil adalah ...",
+      "opsi": {
+        "A": "0,5 m/s",
+        "B": "2 m/s",
+        "C": "4 m/s",
+        "D": "8 m/s",
+        "E": "40 m/s"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Fluida › Persamaan kontinuitas · Level 2 Penerapan. A₁v₁ = A₂v₂ → 20 × 2 = 5 × v₂ → v₂ = 8 m/s."
+    },
+    {
+      "topik": "Fluida",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Tentukan Sesuai atau Tidak sesuai untuk setiap penjelasan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Udara yang bergerak cepat di ujung pipa memiliki tekanan lebih rendah.",
+          "benar": true
+        },
+        {
+          "teks": "Cairan terdorong naik karena tekanan udara di permukaan cairan lebih besar daripada di ujung pipa.",
+          "benar": true
+        },
+        {
+          "teks": "Cairan naik karena massa jenis cairan lebih kecil daripada udara.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Fluida › Prinsip Bernoulli · Level 3 Penalaran. Prinsip Bernoulli: kecepatan aliran besar → tekanan kecil. Beda tekanan mendorong cairan naik. Massa jenis cairan jauh lebih besar daripada udara.",
+      "stimulus": "Penyemprot nyamuk bekerja dengan meniupkan udara cepat melewati ujung atas pipa kecil yang tercelup ke dalam cairan obat.",
+      "label": [
+        "Sesuai",
+        "Tidak sesuai"
+      ]
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "mudah",
+      "teks": "Sebuah gelombang memiliki frekuensi 50 Hz dan panjang gelombang 0,4 m. Cepat rambat gelombang tersebut adalah ...",
+      "opsi": {
+        "A": "0,008 m/s",
+        "B": "2 m/s",
+        "C": "12,5 m/s",
+        "D": "20 m/s",
+        "E": "125 m/s"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Gelombang › Cepat rambat gelombang · Level 2 Penerapan. v = λf = 0,4 × 50 = 20 m/s."
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "teks": "Tentukan Benar atau Salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Saat ambulans mendekat, frekuensi yang terdengar lebih tinggi daripada frekuensi sirene sebenarnya.",
+          "benar": true
+        },
+        {
+          "teks": "Saat ambulans menjauh, frekuensi yang terdengar lebih rendah daripada frekuensi sirene sebenarnya.",
+          "benar": true
+        },
+        {
+          "teks": "Perubahan frekuensi terjadi karena sirene benar-benar mengubah nadanya.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Gelombang › Efek Doppler · Level 3 Penalaran. Efek Doppler: sumber mendekat → frekuensi terdengar naik; menjauh → turun. Frekuensi sumber sebenarnya tetap.",
+      "stimulus": "Sebuah ambulans dengan sirene menyala melaju mendekati seorang pejalan kaki yang diam, lalu melewatinya dan menjauh."
+    },
+    {
+      "topik": "Gelombang",
+      "tingkat": "sulit",
+      "tipe": "majemuk",
+      "teks": "Pilih semua pernyataan yang BENAR tentang bayangan benda.",
+      "opsi": {
+        "A": "Jarak bayangan 30 cm di belakang lensa.",
+        "B": "Bayangan bersifat nyata dan terbalik.",
+        "C": "Bayangan diperbesar 2 kali.",
+        "D": "Bayangan bersifat maya dan tegak.",
+        "E": "Jarak bayangan 6 cm."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Gelombang › Optik: lensa cembung · Level 3 Penalaran. 1/s' = 1/10 − 1/15 = 1/30 → s' = 30 cm (positif: nyata, di belakang lensa). M = s'/s = 2, terbalik.",
+      "stimulus": "Sebuah benda diletakkan 15 cm di depan lensa cembung yang jarak fokusnya 10 cm."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "mudah",
+      "teks": "Kalor yang diperlukan untuk memanaskan 2 kg air dari 20 °C menjadi 70 °C adalah ... (kalor jenis air 4.200 J/kg°C)",
+      "opsi": {
+        "A": "42 kJ",
+        "B": "84 kJ",
+        "C": "210 kJ",
+        "D": "420 kJ",
+        "E": "8.400 kJ"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kalor › Kalor jenis · Level 2 Penerapan. Q = mcΔT = 2 × 4.200 × 50 = 420.000 J = 420 kJ."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "teks": "Sebanyak 200 g air bersuhu 80 °C dicampur dengan 300 g air bersuhu 20 °C. Jika tidak ada kalor yang hilang, suhu akhir campuran adalah ...",
+      "opsi": {
+        "A": "44 °C",
+        "B": "50 °C",
+        "C": "56 °C",
+        "D": "60 °C",
+        "E": "80 °C"
+      },
+      "jawaban": "A",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kalor › Asas Black · Level 2 Penerapan. Asas Black: 200(80 − T) = 300(T − 20) → 16.000 − 200T = 300T − 6.000 → T = 44 °C.",
+      "jebakan": "50 °C adalah rata-rata biasa tanpa memperhitungkan massa."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "teks": "Rel baja sepanjang 10 m dipanaskan sehingga suhunya naik 50 °C. Koefisien muai panjang baja 1,2 × 10⁻⁵ /°C. Pertambahan panjang rel adalah ...",
+      "opsi": {
+        "A": "3 mm",
+        "B": "6 mm",
+        "C": "12 mm",
+        "D": "60 mm",
+        "E": "600 mm"
+      },
+      "jawaban": "B",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kalor › Pemuaian panjang · Level 2 Penerapan. ΔL = L₀αΔT = 10 × 1,2 × 10⁻⁵ × 50 = 6 × 10⁻³ m = 6 mm."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sedang",
+      "teks": "Gas ideal bervolume 2 L bersuhu 300 K dipanaskan pada tekanan tetap hingga suhunya 450 K. Volume gas menjadi ...",
+      "opsi": {
+        "A": "1 L",
+        "B": "1,33 L",
+        "C": "2 L",
+        "D": "2,5 L",
+        "E": "3 L"
+      },
+      "jawaban": "E",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Termodinamika › Gas ideal isobarik · Level 2 Penerapan. Isobarik: V₁/T₁ = V₂/T₂ → V₂ = 2 × 450/300 = 3 L."
+    },
+    {
+      "topik": "Kalor & Termodinamika",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "teks": "Tentukan Benar atau Salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Efisiensi mesin 50%.",
+          "benar": true
+        },
+        {
+          "teks": "Usaha yang dihasilkan dalam satu siklus 500 J.",
+          "benar": true
+        },
+        {
+          "teks": "Kalor yang dibuang ke reservoir dingin 500 J.",
+          "benar": true
+        },
+        {
+          "teks": "Efisiensi mesin dapat mencapai 100% bila semua gesekan dihilangkan.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Termodinamika › Mesin Carnot · Level 3 Penalaran. η = 1 − T₂/T₁ = 1 − 300/600 = 50%. W = ηQ₁ = 500 J. Q₂ = Q₁ − W = 500 J. Menurut hukum II termodinamika, efisiensi 100% tidak mungkin walau tanpa gesekan.",
+      "stimulus": "Sebuah mesin Carnot bekerja di antara reservoir bersuhu 600 K dan 300 K. Dalam satu siklus mesin menyerap kalor 1.000 J dari reservoir panas."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "sedang",
+      "teks": "Kuat arus yang keluar dari baterai adalah ...",
+      "opsi": {
+        "A": "0,8 A",
+        "B": "1 A",
+        "C": "1,33 A",
+        "D": "2 A",
+        "E": "4 A"
+      },
+      "jawaban": "D",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kelistrikan › Rangkaian seri-paralel · Level 2 Penerapan. Paralel 6 Ω dan 6 Ω = 3 Ω. Total 3 + 3 = 6 Ω. I = 12/6 = 2 A.",
+      "stimulus": "Dua resistor masing-masing 6 Ω disusun paralel, lalu rangkaian paralel itu disusun seri dengan resistor 3 Ω. Ujung-ujung rangkaian dihubungkan ke baterai 12 V (hambatan dalam diabaikan).",
+      "jebakan": "0,8 A muncul bila semua resistor dianggap seri (15 Ω)."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "mudah",
+      "teks": "Sebuah lampu 60 W menyala 5 jam setiap hari. Energi listrik yang dipakai selama 30 hari adalah ...",
+      "opsi": {
+        "A": "0,3 kWh",
+        "B": "1,8 kWh",
+        "C": "9 kWh",
+        "D": "90 kWh",
+        "E": "300 kWh"
+      },
+      "jawaban": "C",
+      "opsiTetap": true,
+      "pembahasan": "Kisi-kisi: Kelistrikan › Energi dan daya listrik · Level 2 Penerapan. W = P × t = 60 W × 150 jam = 9.000 Wh = 9 kWh."
+    },
+    {
+      "topik": "Kelistrikan",
+      "tingkat": "sulit",
+      "tipe": "benar-salah",
+      "teks": "Tentukan Benar atau Salah setiap pernyataan berikut.",
+      "pernyataan": [
+        {
+          "teks": "Kedua muatan saling tolak-menolak.",
+          "benar": true
+        },
+        {
+          "teks": "Gaya yang dialami muatan +2q dua kali lebih besar daripada gaya pada muatan +q.",
+          "benar": false
+        },
+        {
+          "teks": "Jika jaraknya dijadikan 2r, gayanya menjadi F/4.",
+          "benar": true
+        },
+        {
+          "teks": "Jika masing-masing muatan dijadikan dua kali semula, gayanya menjadi 4F.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "Kisi-kisi: Kelistrikan › Hukum Coulomb · Level 3 Penalaran. Muatan sejenis tolak-menolak. Menurut hukum III Newton, kedua muatan mengalami gaya yang sama besar. F ∝ q₁q₂/r²: jarak 2× → F/4; kedua muatan 2× → 4F.",
+      "stimulus": "Dua muatan titik +q dan +2q terpisah sejauh r dan saling memberi gaya F."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>

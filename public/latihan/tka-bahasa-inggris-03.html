@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi TKA SMA Bahasa Inggris — Part 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "tka-bahasa-inggris-03",
+  "label": "Bahasa Inggris · Part 3",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+  "ikon": "📊",
+  "warna": "teal",
+  "waktuMenit": 75,
+  "untuk": "Siswa SMA kelas XII",
+  "sorotan": [
+    "Announcement & email",
+    "Short story",
+    "Data",
+    "Opinion"
+  ],
+  "jumlahSoal": 30
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // Teks dan soal disusun sendiri mengikuti kerangka TKA SMA (Pusmendik), bukan salinan soal resmi.
+    window.DATA_LATIHAN = {
+  "id": "tka-bahasa-inggris-03",
+  "judul": "Simulasi TKA SMA Bahasa Inggris — Part 3",
+  "kategori": "Simulasi TKA SMA",
+  "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+  "waktuMenit": 75,
+  "acakSoal": false,
+  "formatSoal": "PG, PG kompleks & benar-salah",
+  "keteranganMulai": [
+    "Mengikuti format TKA SMA 2026 mata uji Bahasa Inggris: 30 soal, 75 menit.",
+    "Ada 6 teks bacaan (informasi dan sastra), masing-masing diikuti 5 soal. Teks ditampilkan di atas soal; gulir kotak teks bila panjang.",
+    "Bentuk soal: pilihan ganda (satu jawaban), pilihan ganda kompleks (pilih semua jawaban benar), dan benar-salah per pernyataan. PG kompleks dan benar-salah dinilai benar hanya jika SEMUA bagiannya tepat.",
+    "Aspek yang diuji: pemahaman tekstual, pemahaman inferensial, serta evaluasi dan apresiasi."
+  ],
+  "soal": [
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "How long can students keep borrowed books before renewing them?",
+      "opsi": {
+        "A": "3 days",
+        "B": "7 days",
+        "C": "14 days",
+        "D": "one month",
+        "E": "until Saturday"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Students may borrow up to 3 books for 7 days.\"",
+      "stimulus": "Text 1 — Notice\n\nSCHOOL LIBRARY: NEW RULES FROM 4 JANUARY\n\n• Opening hours: Monday–Friday, 07.00–16.00. Saturday, 08.00–12.00.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once online if no one else has reserved them.\n• Late returns: Rp1.000 per book per day. Students with unpaid fines cannot borrow new books.\n• Laptops can be borrowed for use inside the library only. Show your student card at the front desk.\n• Food is not allowed. Drinks in closed bottles are permitted.\n• The discussion room (max. 6 people) must be booked one day in advance at the front desk.\n\nQuestions? Contact Ms. Ratna, Head Librarian."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "stimulus": "Text 1 — Notice\n\nSCHOOL LIBRARY: NEW RULES FROM 4 JANUARY\n\n• Opening hours: Monday–Friday, 07.00–16.00. Saturday, 08.00–12.00.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once online if no one else has reserved them.\n• Late returns: Rp1.000 per book per day. Students with unpaid fines cannot borrow new books.\n• Laptops can be borrowed for use inside the library only. Show your student card at the front desk.\n• Food is not allowed. Drinks in closed bottles are permitted.\n• The discussion room (max. 6 people) must be booked one day in advance at the front desk.\n\nQuestions? Contact Ms. Ratna, Head Librarian.",
+      "teks": "Decide whether each of the following is allowed or not allowed according to the notice.",
+      "pernyataan": [
+        {
+          "teks": "Drinking water from a closed bottle in the library.",
+          "benar": true
+        },
+        {
+          "teks": "Taking a library laptop home for the weekend.",
+          "benar": false
+        },
+        {
+          "teks": "Booking the discussion room for 5 people one day before.",
+          "benar": true
+        },
+        {
+          "teks": "Borrowing a new book while you still have an unpaid fine.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "Closed drinks are permitted; laptops are for use inside only; groups up to 6 must book a day early; unpaid fines block new loans.",
+      "label": [
+        "Allowed",
+        "Not allowed"
+      ]
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "A student returns two books three days late. How much is the fine?",
+      "opsi": {
+        "A": "Rp3.000",
+        "B": "Rp2.000",
+        "C": "Rp9.000",
+        "D": "Rp1.000",
+        "E": "Rp6.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Rp1.000 × 2 books × 3 days = Rp6.000.",
+      "stimulus": "Text 1 — Notice\n\nSCHOOL LIBRARY: NEW RULES FROM 4 JANUARY\n\n• Opening hours: Monday–Friday, 07.00–16.00. Saturday, 08.00–12.00.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once online if no one else has reserved them.\n• Late returns: Rp1.000 per book per day. Students with unpaid fines cannot borrow new books.\n• Laptops can be borrowed for use inside the library only. Show your student card at the front desk.\n• Food is not allowed. Drinks in closed bottles are permitted.\n• The discussion room (max. 6 people) must be booked one day in advance at the front desk.\n\nQuestions? Contact Ms. Ratna, Head Librarian."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "A book cannot be renewed online if ...",
+      "opsi": {
+        "A": "it is borrowed on Saturday",
+        "B": "it is a laptop",
+        "C": "another student has reserved it",
+        "D": "the student has a student card",
+        "E": "it was borrowed for 7 days"
+      },
+      "jawaban": "C",
+      "pembahasan": "\"Books can be renewed once online if no one else has reserved them.\"",
+      "stimulus": "Text 1 — Notice\n\nSCHOOL LIBRARY: NEW RULES FROM 4 JANUARY\n\n• Opening hours: Monday–Friday, 07.00–16.00. Saturday, 08.00–12.00.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once online if no one else has reserved them.\n• Late returns: Rp1.000 per book per day. Students with unpaid fines cannot borrow new books.\n• Laptops can be borrowed for use inside the library only. Show your student card at the front desk.\n• Food is not allowed. Drinks in closed bottles are permitted.\n• The discussion room (max. 6 people) must be booked one day in advance at the front desk.\n\nQuestions? Contact Ms. Ratna, Head Librarian."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "What is the main purpose of the text?",
+      "opsi": {
+        "A": "To inform students about new library rules",
+        "B": "To advertise new books",
+        "C": "To invite students to a discussion",
+        "D": "To announce a new head librarian",
+        "E": "To sell laptops to students"
+      },
+      "jawaban": "A",
+      "pembahasan": "The notice lists new rules starting 4 January.",
+      "stimulus": "Text 1 — Notice\n\nSCHOOL LIBRARY: NEW RULES FROM 4 JANUARY\n\n• Opening hours: Monday–Friday, 07.00–16.00. Saturday, 08.00–12.00.\n• Students may borrow up to 3 books for 7 days. Books can be renewed once online if no one else has reserved them.\n• Late returns: Rp1.000 per book per day. Students with unpaid fines cannot borrow new books.\n• Laptops can be borrowed for use inside the library only. Show your student card at the front desk.\n• Food is not allowed. Drinks in closed bottles are permitted.\n• The discussion room (max. 6 people) must be booked one day in advance at the front desk.\n\nQuestions? Contact Ms. Ratna, Head Librarian."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Why did Nadia stay late at school?",
+      "opsi": {
+        "A": "To play volleyball",
+        "B": "To wait for her mother",
+        "C": "To buy roasted corn",
+        "D": "To finish a poster for the science fair",
+        "E": "To study in the library"
+      },
+      "jawaban": "D",
+      "pembahasan": "Stated in paragraph 1.",
+      "stimulus": "Text 2 — The Last Bus\n\nNadia checked her watch again. 5.55. The last bus to her village left at six, and the bus stop was still two streets away. She had stayed late at school to finish a poster for the science fair, and now her legs were heavy from running.\n\nWhen she turned the corner, she saw the bus pulling away. \"Wait!\" she shouted, but the bus did not stop. Nadia sat down on the bench, breathing hard, and wondered how she would explain to her mother.\n\nA few minutes later, an old man selling roasted corn pushed his cart toward the stop. \"Missed it?\" he asked. Nadia nodded. The man smiled. \"My nephew drives a pick-up to your village every evening to deliver vegetables. He passes here at half past six.\" He handed her a piece of corn. \"Eat first. Worrying is easier on a full stomach.\"\n\nAt 6.30, a small green truck stopped in front of the bench. Nadia climbed in, holding her poster carefully. As the truck drove away, she waved at the old man, who was already calling out to the next customer."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "\"Now her legs were heavy from running.\" This sentence shows that Nadia was ...",
+      "opsi": {
+        "A": "injured",
+        "B": "tired",
+        "C": "excited",
+        "D": "bored",
+        "E": "lost"
+      },
+      "jawaban": "B",
+      "pembahasan": "Heavy legs after running = tired.",
+      "stimulus": "Text 2 — The Last Bus\n\nNadia checked her watch again. 5.55. The last bus to her village left at six, and the bus stop was still two streets away. She had stayed late at school to finish a poster for the science fair, and now her legs were heavy from running.\n\nWhen she turned the corner, she saw the bus pulling away. \"Wait!\" she shouted, but the bus did not stop. Nadia sat down on the bench, breathing hard, and wondered how she would explain to her mother.\n\nA few minutes later, an old man selling roasted corn pushed his cart toward the stop. \"Missed it?\" he asked. Nadia nodded. The man smiled. \"My nephew drives a pick-up to your village every evening to deliver vegetables. He passes here at half past six.\" He handed her a piece of corn. \"Eat first. Worrying is easier on a full stomach.\"\n\nAt 6.30, a small green truck stopped in front of the bench. Nadia climbed in, holding her poster carefully. As the truck drove away, she waved at the old man, who was already calling out to the next customer."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "What does the old man mean by \"Worrying is easier on a full stomach\"?",
+      "opsi": {
+        "A": "She should not worry about anything in life.",
+        "B": "Eating corn will make the bus come back.",
+        "C": "She is too hungry to think about the bus.",
+        "D": "He wants her to buy more corn.",
+        "E": "She should eat and stay calm because help is coming."
+      },
+      "jawaban": "E",
+      "pembahasan": "He kindly tells her to eat first because there is a solution.",
+      "stimulus": "Text 2 — The Last Bus\n\nNadia checked her watch again. 5.55. The last bus to her village left at six, and the bus stop was still two streets away. She had stayed late at school to finish a poster for the science fair, and now her legs were heavy from running.\n\nWhen she turned the corner, she saw the bus pulling away. \"Wait!\" she shouted, but the bus did not stop. Nadia sat down on the bench, breathing hard, and wondered how she would explain to her mother.\n\nA few minutes later, an old man selling roasted corn pushed his cart toward the stop. \"Missed it?\" he asked. Nadia nodded. The man smiled. \"My nephew drives a pick-up to your village every evening to deliver vegetables. He passes here at half past six.\" He handed her a piece of corn. \"Eat first. Worrying is easier on a full stomach.\"\n\nAt 6.30, a small green truck stopped in front of the bench. Nadia climbed in, holding her poster carefully. As the truck drove away, she waved at the old man, who was already calling out to the next customer."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Text 2 — The Last Bus\n\nNadia checked her watch again. 5.55. The last bus to her village left at six, and the bus stop was still two streets away. She had stayed late at school to finish a poster for the science fair, and now her legs were heavy from running.\n\nWhen she turned the corner, she saw the bus pulling away. \"Wait!\" she shouted, but the bus did not stop. Nadia sat down on the bench, breathing hard, and wondered how she would explain to her mother.\n\nA few minutes later, an old man selling roasted corn pushed his cart toward the stop. \"Missed it?\" he asked. Nadia nodded. The man smiled. \"My nephew drives a pick-up to your village every evening to deliver vegetables. He passes here at half past six.\" He handed her a piece of corn. \"Eat first. Worrying is easier on a full stomach.\"\n\nAt 6.30, a small green truck stopped in front of the bench. Nadia climbed in, holding her poster carefully. As the truck drove away, she waved at the old man, who was already calling out to the next customer.",
+      "teks": "Which statements about the old man are TRUE according to the story? (More than one answer is correct.)",
+      "opsi": {
+        "A": "He sells roasted corn.",
+        "B": "His nephew drives a pick-up truck.",
+        "C": "He drove Nadia home himself.",
+        "D": "He gave Nadia some corn.",
+        "E": "He was angry with Nadia."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "He sells corn, his nephew drives the pick-up, and he gave her corn. The nephew drove her, not him; he was kind, not angry."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "What is the moral value of the story?",
+      "opsi": {
+        "A": "Always run to catch the bus.",
+        "B": "Never stay late at school.",
+        "C": "Small acts of kindness from strangers can solve big problems.",
+        "D": "Selling corn is a good business.",
+        "E": "Science fairs are not important."
+      },
+      "jawaban": "C",
+      "pembahasan": "The stranger's help turned Nadia's problem into a happy ending.",
+      "stimulus": "Text 2 — The Last Bus\n\nNadia checked her watch again. 5.55. The last bus to her village left at six, and the bus stop was still two streets away. She had stayed late at school to finish a poster for the science fair, and now her legs were heavy from running.\n\nWhen she turned the corner, she saw the bus pulling away. \"Wait!\" she shouted, but the bus did not stop. Nadia sat down on the bench, breathing hard, and wondered how she would explain to her mother.\n\nA few minutes later, an old man selling roasted corn pushed his cart toward the stop. \"Missed it?\" he asked. Nadia nodded. The man smiled. \"My nephew drives a pick-up to your village every evening to deliver vegetables. He passes here at half past six.\" He handed her a piece of corn. \"Eat first. Worrying is easier on a full stomach.\"\n\nAt 6.30, a small green truck stopped in front of the bench. Nadia climbed in, holding her poster carefully. As the truck drove away, she waved at the old man, who was already calling out to the next customer."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Where are floating solar farms built?",
+      "opsi": {
+        "A": "On lakes, reservoirs, and dams",
+        "B": "On rooftops",
+        "C": "In deserts",
+        "D": "On mountains",
+        "E": "In the open sea only"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "Text 3 — Floating Solar Farms\n\nSolar panels need space, and in crowded countries, land is expensive. One solution is to put solar panels on water. Floating solar farms are built on lakes, reservoirs, and dams, where the panels rest on plastic platforms anchored to the bottom.\n\nFloating panels have several advantages. The water underneath keeps them cooler, and cooler panels produce electricity more efficiently than hot ones. The panels also shade the water, which reduces evaporation, an important benefit in dry seasons. Because many reservoirs already have power lines for hydroelectric plants, connecting the solar farm to the grid is easier.\n\nThere are challenges, too. Floating systems cost more to build than ground systems, and they must be designed to survive strong winds and waves. Scientists are also studying how the shade affects fish and plants in the water. In 2023, Indonesia opened one of the largest floating solar farms in Southeast Asia on the Cirata Reservoir in West Java."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Text 3 — Floating Solar Farms\n\nSolar panels need space, and in crowded countries, land is expensive. One solution is to put solar panels on water. Floating solar farms are built on lakes, reservoirs, and dams, where the panels rest on plastic platforms anchored to the bottom.\n\nFloating panels have several advantages. The water underneath keeps them cooler, and cooler panels produce electricity more efficiently than hot ones. The panels also shade the water, which reduces evaporation, an important benefit in dry seasons. Because many reservoirs already have power lines for hydroelectric plants, connecting the solar farm to the grid is easier.\n\nThere are challenges, too. Floating systems cost more to build than ground systems, and they must be designed to survive strong winds and waves. Scientists are also studying how the shade affects fish and plants in the water. In 2023, Indonesia opened one of the largest floating solar farms in Southeast Asia on the Cirata Reservoir in West Java.",
+      "teks": "Which are advantages of floating solar farms mentioned in the text? (More than one answer is correct.)",
+      "opsi": {
+        "A": "The panels stay cooler and work more efficiently.",
+        "B": "They reduce water evaporation.",
+        "C": "They are cheaper to build than ground systems.",
+        "D": "Connecting to the grid is easier at many reservoirs.",
+        "E": "They increase the number of fish."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "D"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Paragraph 2 lists cooling, reduced evaporation, and easier grid connection. Cost is higher (paragraph 3), and effects on fish are still being studied."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "The word \"anchored\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "painted",
+        "B": "floating away",
+        "C": "broken",
+        "D": "fixed in place",
+        "E": "folded"
+      },
+      "jawaban": "D",
+      "pembahasan": "Anchored = held firmly to the bottom.",
+      "stimulus": "Text 3 — Floating Solar Farms\n\nSolar panels need space, and in crowded countries, land is expensive. One solution is to put solar panels on water. Floating solar farms are built on lakes, reservoirs, and dams, where the panels rest on plastic platforms anchored to the bottom.\n\nFloating panels have several advantages. The water underneath keeps them cooler, and cooler panels produce electricity more efficiently than hot ones. The panels also shade the water, which reduces evaporation, an important benefit in dry seasons. Because many reservoirs already have power lines for hydroelectric plants, connecting the solar farm to the grid is easier.\n\nThere are challenges, too. Floating systems cost more to build than ground systems, and they must be designed to survive strong winds and waves. Scientists are also studying how the shade affects fish and plants in the water. In 2023, Indonesia opened one of the largest floating solar farms in Southeast Asia on the Cirata Reservoir in West Java."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "teks": "Why is reduced evaporation especially important in dry seasons?",
+      "opsi": {
+        "A": "Solar panels do not work in dry seasons.",
+        "B": "Water in reservoirs is more limited then.",
+        "C": "Fish need less water in dry seasons.",
+        "D": "Rain falls more often in dry seasons.",
+        "E": "Power lines are turned off."
+      },
+      "jawaban": "B",
+      "pembahasan": "In dry seasons water is scarce, so keeping it from evaporating matters more.",
+      "stimulus": "Text 3 — Floating Solar Farms\n\nSolar panels need space, and in crowded countries, land is expensive. One solution is to put solar panels on water. Floating solar farms are built on lakes, reservoirs, and dams, where the panels rest on plastic platforms anchored to the bottom.\n\nFloating panels have several advantages. The water underneath keeps them cooler, and cooler panels produce electricity more efficiently than hot ones. The panels also shade the water, which reduces evaporation, an important benefit in dry seasons. Because many reservoirs already have power lines for hydroelectric plants, connecting the solar farm to the grid is easier.\n\nThere are challenges, too. Floating systems cost more to build than ground systems, and they must be designed to survive strong winds and waves. Scientists are also studying how the shade affects fish and plants in the water. In 2023, Indonesia opened one of the largest floating solar farms in Southeast Asia on the Cirata Reservoir in West Java."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "The writer's attitude toward floating solar farms is best described as ...",
+      "opsi": {
+        "A": "strongly against",
+        "B": "completely uninterested",
+        "C": "angry",
+        "D": "only positive with no problems",
+        "E": "balanced, presenting both benefits and challenges"
+      },
+      "jawaban": "E",
+      "pembahasan": "The text discusses advantages (paragraph 2) and challenges (paragraph 3).",
+      "stimulus": "Text 3 — Floating Solar Farms\n\nSolar panels need space, and in crowded countries, land is expensive. One solution is to put solar panels on water. Floating solar farms are built on lakes, reservoirs, and dams, where the panels rest on plastic platforms anchored to the bottom.\n\nFloating panels have several advantages. The water underneath keeps them cooler, and cooler panels produce electricity more efficiently than hot ones. The panels also shade the water, which reduces evaporation, an important benefit in dry seasons. Because many reservoirs already have power lines for hydroelectric plants, connecting the solar farm to the grid is easier.\n\nThere are challenges, too. Floating systems cost more to build than ground systems, and they must be designed to survive strong winds and waves. Scientists are also studying how the shade affects fish and plants in the water. In 2023, Indonesia opened one of the largest floating solar farms in Southeast Asia on the Cirata Reservoir in West Java."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "Why does Bima want to postpone the meeting?",
+      "opsi": {
+        "A": "Mr. Hendra is sick.",
+        "B": "The bus companies are closed.",
+        "C": "Several committee members have a volleyball competition.",
+        "D": "The class trip has been cancelled.",
+        "E": "The school is closed on Thursday."
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "Text 4 — Email\n\nFrom: Bima Pratama\nTo: Mr. Hendra (Class Advisor)\nSubject: Request to postpone the class trip meeting\n\nDear Mr. Hendra,\n\nI am writing on behalf of the class committee. We planned to hold the meeting about our class trip this Thursday after school. However, several committee members will be taking part in the district volleyball competition on that day.\n\nWould it be possible to move the meeting to next Monday at the same time? We will use the extra days to collect price quotes from three bus companies, so we can present a clearer budget at the meeting.\n\nThank you for your understanding. I look forward to your reply.\n\nBest regards,\nBima Pratama\nClass Committee Chairperson"
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "When does Bima suggest holding the meeting?",
+      "opsi": {
+        "A": "Next Monday after school",
+        "B": "This Thursday after school",
+        "C": "This Friday morning",
+        "D": "Next Thursday",
+        "E": "During the competition"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Move the meeting to next Monday at the same time.\"",
+      "stimulus": "Text 4 — Email\n\nFrom: Bima Pratama\nTo: Mr. Hendra (Class Advisor)\nSubject: Request to postpone the class trip meeting\n\nDear Mr. Hendra,\n\nI am writing on behalf of the class committee. We planned to hold the meeting about our class trip this Thursday after school. However, several committee members will be taking part in the district volleyball competition on that day.\n\nWould it be possible to move the meeting to next Monday at the same time? We will use the extra days to collect price quotes from three bus companies, so we can present a clearer budget at the meeting.\n\nThank you for your understanding. I look forward to your reply.\n\nBest regards,\nBima Pratama\nClass Committee Chairperson"
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "What will the committee do with the extra days?",
+      "opsi": {
+        "A": "Practice volleyball",
+        "B": "Choose a new chairperson",
+        "C": "Cancel the trip",
+        "D": "Collect price quotes from three bus companies",
+        "E": "Visit Mr. Hendra"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "Text 4 — Email\n\nFrom: Bima Pratama\nTo: Mr. Hendra (Class Advisor)\nSubject: Request to postpone the class trip meeting\n\nDear Mr. Hendra,\n\nI am writing on behalf of the class committee. We planned to hold the meeting about our class trip this Thursday after school. However, several committee members will be taking part in the district volleyball competition on that day.\n\nWould it be possible to move the meeting to next Monday at the same time? We will use the extra days to collect price quotes from three bus companies, so we can present a clearer budget at the meeting.\n\nThank you for your understanding. I look forward to your reply.\n\nBest regards,\nBima Pratama\nClass Committee Chairperson"
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "stimulus": "Text 4 — Email\n\nFrom: Bima Pratama\nTo: Mr. Hendra (Class Advisor)\nSubject: Request to postpone the class trip meeting\n\nDear Mr. Hendra,\n\nI am writing on behalf of the class committee. We planned to hold the meeting about our class trip this Thursday after school. However, several committee members will be taking part in the district volleyball competition on that day.\n\nWould it be possible to move the meeting to next Monday at the same time? We will use the extra days to collect price quotes from three bus companies, so we can present a clearer budget at the meeting.\n\nThank you for your understanding. I look forward to your reply.\n\nBest regards,\nBima Pratama\nClass Committee Chairperson",
+      "teks": "Decide whether each statement is true or false according to the email.",
+      "pernyataan": [
+        {
+          "teks": "Bima writes for the class committee.",
+          "benar": true
+        },
+        {
+          "teks": "The meeting was originally planned for Monday.",
+          "benar": false
+        },
+        {
+          "teks": "The committee wants to present a clearer budget.",
+          "benar": true
+        }
+      ],
+      "pembahasan": "He writes \"on behalf of the class committee\"; the original plan was Thursday; extra days are for price quotes and a clearer budget."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sedang",
+      "teks": "The tone of the email is best described as ...",
+      "opsi": {
+        "A": "angry and demanding",
+        "B": "polite and formal",
+        "C": "funny and casual",
+        "D": "sad and worried",
+        "E": "rude and short"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Would it be possible...\", \"Thank you for your understanding\" = polite and formal.",
+      "stimulus": "Text 4 — Email\n\nFrom: Bima Pratama\nTo: Mr. Hendra (Class Advisor)\nSubject: Request to postpone the class trip meeting\n\nDear Mr. Hendra,\n\nI am writing on behalf of the class committee. We planned to hold the meeting about our class trip this Thursday after school. However, several committee members will be taking part in the district volleyball competition on that day.\n\nWould it be possible to move the meeting to next Monday at the same time? We will use the extra days to collect price quotes from three bus companies, so we can present a clearer budget at the meeting.\n\nThank you for your understanding. I look forward to your reply.\n\nBest regards,\nBima Pratama\nClass Committee Chairperson"
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "How many students spend most of their pocket money on mobile data or credit?",
+      "opsi": {
+        "A": "84",
+        "B": "30",
+        "C": "20",
+        "D": "10",
+        "E": "56"
+      },
+      "jawaban": "E",
+      "pembahasan": "From the table.",
+      "stimulus": "Text 5 — How Students Spend Their Pocket Money\n\nA survey asked 200 students in one school how they spend most of their weekly pocket money.\n\nCategory               | Number of students\nFood and drinks        | 84\nMobile data / credit   | 56\nSavings                | 30\nTransport              | 20\nBooks and stationery   | 10\n\nThe survey also found that students who saved part of their money every week were more likely to have a clear goal, such as buying a bicycle or paying for a course."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "What percentage of students spend most of their money on food and drinks?",
+      "opsi": {
+        "A": "84%",
+        "B": "28%",
+        "C": "42%",
+        "D": "15%",
+        "E": "50%"
+      },
+      "jawaban": "C",
+      "pembahasan": "84 : 200 = 42%.",
+      "stimulus": "Text 5 — How Students Spend Their Pocket Money\n\nA survey asked 200 students in one school how they spend most of their weekly pocket money.\n\nCategory               | Number of students\nFood and drinks        | 84\nMobile data / credit   | 56\nSavings                | 30\nTransport              | 20\nBooks and stationery   | 10\n\nThe survey also found that students who saved part of their money every week were more likely to have a clear goal, such as buying a bicycle or paying for a course."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "tipe": "benar-salah",
+      "stimulus": "Text 5 — How Students Spend Their Pocket Money\n\nA survey asked 200 students in one school how they spend most of their weekly pocket money.\n\nCategory               | Number of students\nFood and drinks        | 84\nMobile data / credit   | 56\nSavings                | 30\nTransport              | 20\nBooks and stationery   | 10\n\nThe survey also found that students who saved part of their money every week were more likely to have a clear goal, such as buying a bicycle or paying for a course.",
+      "teks": "Decide whether each conclusion is true or false based on the text.",
+      "pernyataan": [
+        {
+          "teks": "Food and drinks is the most common category.",
+          "benar": true
+        },
+        {
+          "teks": "More students save than spend on transport.",
+          "benar": true
+        },
+        {
+          "teks": "Exactly half of the students spend most on food and drinks.",
+          "benar": false
+        },
+        {
+          "teks": "The survey proves that saving makes students rich.",
+          "benar": false
+        }
+      ],
+      "pembahasan": "84 is the highest; 30 > 20; 84 is not 100 (half of 200); the survey only shows that savers more often have a clear goal."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "teks": "Students who spend most of their money on books and stationery and those who save make up ... of the total.",
+      "opsi": {
+        "A": "20%",
+        "B": "40%",
+        "C": "30%",
+        "D": "10%",
+        "E": "25%"
+      },
+      "jawaban": "A",
+      "pembahasan": "10 + 30 = 40 students = 20% of 200.",
+      "stimulus": "Text 5 — How Students Spend Their Pocket Money\n\nA survey asked 200 students in one school how they spend most of their weekly pocket money.\n\nCategory               | Number of students\nFood and drinks        | 84\nMobile data / credit   | 56\nSavings                | 30\nTransport              | 20\nBooks and stationery   | 10\n\nThe survey also found that students who saved part of their money every week were more likely to have a clear goal, such as buying a bicycle or paying for a course."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "Which conclusion is best supported by the last paragraph?",
+      "opsi": {
+        "A": "All students should stop buying food.",
+        "B": "Mobile data is too expensive.",
+        "C": "Saving is only for students with high pocket money.",
+        "D": "Having a clear goal is linked with the habit of saving.",
+        "E": "Courses are more important than bicycles."
+      },
+      "jawaban": "D",
+      "pembahasan": "Savers were \"more likely to have a clear goal\".",
+      "stimulus": "Text 5 — How Students Spend Their Pocket Money\n\nA survey asked 200 students in one school how they spend most of their weekly pocket money.\n\nCategory               | Number of students\nFood and drinks        | 84\nMobile data / credit   | 56\nSavings                | 30\nTransport              | 20\nBooks and stationery   | 10\n\nThe survey also found that students who saved part of their money every week were more likely to have a clear goal, such as buying a bicycle or paying for a course."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "mudah",
+      "teks": "What is the writer's opinion?",
+      "opsi": {
+        "A": "Cooking should only be taught at home.",
+        "B": "Cooking should be taught at school.",
+        "C": "Schools should sell instant noodles.",
+        "D": "Cooking lessons are too expensive.",
+        "E": "Students should not cook."
+      },
+      "jawaban": "B",
+      "pembahasan": "\"I disagree. Cooking lessons teach skills that every young person needs.\"",
+      "stimulus": "Text 6 — Should Students Learn to Cook at School?\n\nSome people think cooking should be taught at home, not at school. I disagree. Cooking lessons teach skills that every young person needs.\n\nFirst, many teenagers today depend on instant noodles and fried snacks because they do not know how to make simple, healthy meals. Cooking classes can teach them to prepare balanced food on a small budget. Second, cooking involves mathematics and science: students measure ingredients, follow ratios, and observe how heat changes food. Finally, cooking in groups builds teamwork and responsibility, since each student must complete a task for the meal to succeed.\n\nOf course, schools need kitchens and ingredients, which cost money. However, simple lessons can use portable stoves and local ingredients. The benefits for students' health and independence are worth the investment."
+    },
+    {
+      "topik": "Pemahaman Tekstual",
+      "tingkat": "sedang",
+      "tipe": "majemuk",
+      "stimulus": "Text 6 — Should Students Learn to Cook at School?\n\nSome people think cooking should be taught at home, not at school. I disagree. Cooking lessons teach skills that every young person needs.\n\nFirst, many teenagers today depend on instant noodles and fried snacks because they do not know how to make simple, healthy meals. Cooking classes can teach them to prepare balanced food on a small budget. Second, cooking involves mathematics and science: students measure ingredients, follow ratios, and observe how heat changes food. Finally, cooking in groups builds teamwork and responsibility, since each student must complete a task for the meal to succeed.\n\nOf course, schools need kitchens and ingredients, which cost money. However, simple lessons can use portable stoves and local ingredients. The benefits for students' health and independence are worth the investment.",
+      "teks": "Which reasons does the writer give to support cooking lessons? (More than one answer is correct.)",
+      "opsi": {
+        "A": "They teach students to make healthy meals on a small budget.",
+        "B": "They involve mathematics and science.",
+        "C": "They build teamwork and responsibility.",
+        "D": "They help students become professional chefs.",
+        "E": "They reduce school fees."
+      },
+      "jawaban": [
+        "A",
+        "B",
+        "C"
+      ],
+      "opsiTetap": true,
+      "pembahasan": "Paragraph 2 gives three reasons: healthy meals, maths and science, teamwork. D and E are not mentioned."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sedang",
+      "teks": "The word \"ratios\" in paragraph 2 refers to ...",
+      "opsi": {
+        "A": "cooking temperatures",
+        "B": "the number of students",
+        "C": "prices of food",
+        "D": "kitchen tools",
+        "E": "the relationship between amounts of ingredients"
+      },
+      "jawaban": "E",
+      "pembahasan": "Ratios = comparisons of quantities, here ingredient amounts.",
+      "stimulus": "Text 6 — Should Students Learn to Cook at School?\n\nSome people think cooking should be taught at home, not at school. I disagree. Cooking lessons teach skills that every young person needs.\n\nFirst, many teenagers today depend on instant noodles and fried snacks because they do not know how to make simple, healthy meals. Cooking classes can teach them to prepare balanced food on a small budget. Second, cooking involves mathematics and science: students measure ingredients, follow ratios, and observe how heat changes food. Finally, cooking in groups builds teamwork and responsibility, since each student must complete a task for the meal to succeed.\n\nOf course, schools need kitchens and ingredients, which cost money. However, simple lessons can use portable stoves and local ingredients. The benefits for students' health and independence are worth the investment."
+    },
+    {
+      "topik": "Pemahaman Inferensial",
+      "tingkat": "sulit",
+      "teks": "Why does the writer mention portable stoves and local ingredients?",
+      "opsi": {
+        "A": "To describe a home kitchen",
+        "B": "To show that schools already have kitchens",
+        "C": "To answer the objection that cooking lessons are costly",
+        "D": "To recommend fried snacks",
+        "E": "To criticize local food"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 3 responds to the cost problem with cheaper options.",
+      "stimulus": "Text 6 — Should Students Learn to Cook at School?\n\nSome people think cooking should be taught at home, not at school. I disagree. Cooking lessons teach skills that every young person needs.\n\nFirst, many teenagers today depend on instant noodles and fried snacks because they do not know how to make simple, healthy meals. Cooking classes can teach them to prepare balanced food on a small budget. Second, cooking involves mathematics and science: students measure ingredients, follow ratios, and observe how heat changes food. Finally, cooking in groups builds teamwork and responsibility, since each student must complete a task for the meal to succeed.\n\nOf course, schools need kitchens and ingredients, which cost money. However, simple lessons can use portable stoves and local ingredients. The benefits for students' health and independence are worth the investment."
+    },
+    {
+      "topik": "Evaluasi & Apresiasi",
+      "tingkat": "sulit",
+      "teks": "What is the generic structure of the text?",
+      "opsi": {
+        "A": "Thesis – arguments – reiteration (analytical exposition)",
+        "B": "Orientation – complication – resolution (narrative)",
+        "C": "General statement – sequence of explanation (explanation)",
+        "D": "Goal – materials – steps (procedure)",
+        "E": "Identification – description (descriptive)"
+      },
+      "jawaban": "A",
+      "pembahasan": "The writer states a position, supports it with arguments, and restates it: analytical exposition.",
+      "stimulus": "Text 6 — Should Students Learn to Cook at School?\n\nSome people think cooking should be taught at home, not at school. I disagree. Cooking lessons teach skills that every young person needs.\n\nFirst, many teenagers today depend on instant noodles and fried snacks because they do not know how to make simple, healthy meals. Cooking classes can teach them to prepare balanced food on a small budget. Second, cooking involves mathematics and science: students measure ingredients, follow ratios, and observe how heat changes food. Finally, cooking in groups builds teamwork and responsibility, since each student must complete a task for the meal to succeed.\n\nOf course, schools need kitchens and ingredients, which cost money. However, simple lessons can use portable stoves and local ingredients. The benefits for students' health and independence are worth the investment."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
