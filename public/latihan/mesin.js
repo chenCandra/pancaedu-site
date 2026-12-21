@@ -1057,7 +1057,43 @@
         if (!grup[x.kategori]) { grup[x.kategori] = []; urutan.push(x.kategori); }
         grup[x.kategori].push(x);
       });
-      urutan.sort(function (a, b) { return (/^try out/i.test(b) ? 1 : 0) - (/^try out/i.test(a) ? 1 : 0); });
+      // Urutan belajar yang disarankan untuk Kenzie (kelas X): tes yang tidak
+      // bergantung pada pelajaran sekolah dulu, materi kelas XI-XII belakangan.
+      // Jenis tes yang belum ada di daftar ini tampil paling bawah.
+      var URUTAN_BELAJAR = [
+        { kategori: 'Try Out SKD Kedinasan', alasan: 'Tes tertulis Unhan 2026, Akademi TNI & sekolah kedinasan. Tidak butuh materi kelas XI–XII.' },
+        { kategori: 'Psikotes', alasan: 'Dipakai di semua seleksi. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
+        { kategori: 'Seleksi TNI', alasan: 'Pancasila & wawasan kebangsaan, sejalan dengan TWK di SKD.' },
+        { kategori: 'Seleksi Paskibra', alasan: 'Selingan sesuai kegiatan Paskibra sekarang.' },
+        { kategori: 'Simulasi TOEFL ITP', alasan: 'Bahasa Inggris naik pelan-pelan; target 500+ di kelas XII.' },
+        { kategori: 'Seleksi PKN STAN', alasan: 'TPA & bahasa Inggris, mirip TIU. Kedinasan bergaji tertinggi.' },
+        { kategori: 'Simulasi TKA SMA', alasan: 'Mulai Matematika & bahasa; Fisika setelah bab gerak & gaya di sekolah.' },
+        { kategori: 'Simulasi Akademik Polri', alasan: 'Materi SMA tingkat lanjut. Kerjakan saat kelas XI.' },
+        { kategori: 'Seleksi Unhan', alasan: 'Format lama (2025). Sejak 2026 Unhan memakai SKD, jadi cukup sebagai tambahan.' },
+        { kategori: 'Simulasi UTBK-SNBT', alasan: 'Cadangan bila jalur kedinasan belum lolos. Fokus mulai kelas XI–XII.' },
+        { kategori: 'Olimpiade Sains (OSN)', alasan: 'Paling sulit. Coba setelah bab gerak & gaya dikuasai.' }
+      ];
+      // Urutan paket di dalam satu jenis tes (yang tidak disebut: urut nama file).
+      var URUTAN_PAKET = [
+        'psikotes-kecermatan-01', 'psikotes-ist-lengkap-01', 'psikotes-kraepelin-01', 'psikotes-gambar-01', 'psikotes-sikap-kerja-01',
+        'psikotes-ist-lengkap-02', 'psikotes-gambar-02', 'psikotes-sikap-kerja-02',
+        'tka-matematika-01', 'tka-bahasa-indonesia-01', 'tka-bahasa-inggris-01',
+        'tka-matematika-02', 'tka-bahasa-indonesia-02', 'tka-bahasa-inggris-02',
+        'tka-fisika-01', 'tka-fisika-02'
+      ];
+      function posisi(daftarUrut, nilai) {
+        var i = daftarUrut.indexOf(nilai);
+        return i === -1 ? daftarUrut.length : i;
+      }
+      var namaUrutan = URUTAN_BELAJAR.map(function (u) { return u.kategori; });
+      var alasanUrutan = {};
+      URUTAN_BELAJAR.forEach(function (u) { alasanUrutan[u.kategori] = u.alasan; });
+      urutan.sort(function (a, b) { return posisi(namaUrutan, a) - posisi(namaUrutan, b); });
+      Object.keys(grup).forEach(function (kat) {
+        grup[kat] = grup[kat].map(function (x, i) { return { x: x, i: i }; })
+          .sort(function (a, b) { return (posisi(URUTAN_PAKET, a.x.id) - posisi(URUTAN_PAKET, b.x.id)) || (a.i - b.i); })
+          .map(function (o) { return o.x; });
+      });
 
       var BATAS_TAMPIL = 5; // paket berikutnya disembunyikan di balik tombol "Lihat semua"
 
@@ -1084,8 +1120,9 @@
           urutan.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
           '</div>';
       }
+      html += '<p class="urutan-catatan">📌 Disusun sesuai <strong>urutan belajar yang disarankan</strong>: kerjakan dari atas ke bawah. Tes yang butuh materi kelas XI–XII ada di bagian bawah.</p>';
       html += '<div class="grid-jenis">';
-      urutan.forEach(function (kat) {
+      urutan.forEach(function (kat, noKat) {
         // Paket utama = simulasi utuh. Paket berjenis "sesi" hanya latihan satu
         // bagian tes dan ditampilkan terpisah agar tidak dikira paket lengkap.
         var semuaIsi = grup[kat];
@@ -1096,15 +1133,18 @@
         var contoh = isi[0];
         var selesai = isi.filter(function (x) { return terakhir[x.id]; }).length;
         var persen = Math.round((selesai / isi.length) * 100);
-        var unggulan = /^try out/i.test(kat);
+        var unggulan = noKat === 0;
         html +=
           '<section class="kartu-jenis warna-' + escapeHtml(contoh.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" data-kategori="' + escapeHtml(kat) + '">' +
+          '<div class="urutan-label"><span class="urutan-no">Langkah ' + (noKat + 1) + '</span>' +
+          (noKat === 0 ? '<span class="urutan-mulai">⭐ Mulai di sini</span>' : '') + '</div>' +
           '<div class="kartu-jenis-kepala">' +
           '<span class="kartu-latihan-ikon" aria-hidden="true">' + escapeHtml(contoh.ikon || '📝') + '</span>' +
           '<div><h3>' + escapeHtml(kat) + '</h3>' +
           (contoh.untuk ? '<span class="kartu-latihan-untuk">👥 ' + escapeHtml(contoh.untuk) + '</span>' : '') + '</div>' +
           '<span class="kartu-jenis-jumlah">' + isi.length + ' paket</span>' +
           '</div>' +
+          (alasanUrutan[kat] ? '<p class="urutan-alasan">' + escapeHtml(alasanUrutan[kat]) + '</p>' : '') +
           (isi.length === 1 && contoh.deskripsi ? '<p class="kartu-jenis-desk">' + escapeHtml(contoh.deskripsi) + '</p>' : '') +
           '<div class="kartu-jenis-progres" title="Paket yang sudah dikerjakan di perangkat ini">' +
           '<div class="progres-track"><div class="progres-isi" style="width:' + persen + '%"></div></div>' +

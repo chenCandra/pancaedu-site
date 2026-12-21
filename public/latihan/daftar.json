@@ -1,5 +1,62 @@
 [
   {
+    "id": "osn-fisika-01",
+    "judul": "Simulasi OSN-K Fisika SMA — Paket 1",
+    "kategori": "Olimpiade Sains (OSN)",
+    "deskripsi": "Simulasi OSN Fisika tingkat kabupaten/kota: 20 soal isian singkat berupa angka dalam 120 menit, fokus mekanika seperti OSN-K terbaru.",
+    "ikon": "🏅",
+    "warna": "ungu",
+    "jumlahSoal": 20,
+    "waktuMenit": 120,
+    "untuk": "Siswa SMA calon peserta OSN-K Fisika",
+    "label": "OSN-K Fisika · Paket 1",
+    "sorotan": [
+      "20 isian singkat",
+      "Jawaban angka",
+      "Mekanika",
+      "Bobot 2–3 poin"
+    ],
+    "path": "/latihan/osn-fisika-01.html"
+  },
+  {
+    "id": "osn-fisika-02",
+    "judul": "Simulasi OSN-K Fisika SMA — Paket 2",
+    "kategori": "Olimpiade Sains (OSN)",
+    "deskripsi": "Simulasi OSN Fisika tingkat kabupaten/kota: 20 soal isian singkat berupa angka dalam 120 menit, fokus mekanika seperti OSN-K terbaru.",
+    "ikon": "🏅",
+    "warna": "ungu",
+    "jumlahSoal": 20,
+    "waktuMenit": 120,
+    "untuk": "Siswa SMA calon peserta OSN-K Fisika",
+    "label": "OSN-K Fisika · Paket 2",
+    "sorotan": [
+      "20 isian singkat",
+      "Jawaban angka",
+      "Mekanika",
+      "Bobot 2–3 poin"
+    ],
+    "path": "/latihan/osn-fisika-02.html"
+  },
+  {
+    "id": "osn-fisika-03",
+    "judul": "Simulasi OSN-K Fisika SMA — Paket 3",
+    "kategori": "Olimpiade Sains (OSN)",
+    "deskripsi": "Paket tingkat lanjut OSN-K Fisika: 20 soal isian angka dalam 120 menit, soal bertahap yang menggabungkan beberapa konsep sesuai kisi-kisi resmi OSN-K.",
+    "ikon": "🏅",
+    "warna": "ungu",
+    "jumlahSoal": 20,
+    "waktuMenit": 120,
+    "untuk": "Siswa SMA calon peserta OSN-K Fisika",
+    "label": "OSN-K Fisika · Paket 3 (lanjut)",
+    "sorotan": [
+      "20 isian singkat",
+      "Jawaban angka",
+      "Mekanika",
+      "Lebih sulit"
+    ],
+    "path": "/latihan/osn-fisika-03.html"
+  },
+  {
     "id": "psikotes-gambar-01",
     "judul": "Psikotes Tes Gambar (Figural) — Part 1",
     "kategori": "Psikotes",
