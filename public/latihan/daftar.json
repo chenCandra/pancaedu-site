@@ -57,6 +57,25 @@
     "path": "/latihan/osn-fisika-03.html"
   },
   {
+    "id": "osn-fisika-04",
+    "judul": "Simulasi OSN-K Fisika SMA — Paket 4",
+    "kategori": "Olimpiade Sains (OSN)",
+    "deskripsi": "Paket tingkat lanjut OSN-K Fisika: 20 soal isian angka dalam 120 menit, mencakup semua bab kisi-kisi resmi (mekanika, gravitasi, osilasi, listrik-magnet, termofisika).",
+    "ikon": "🏅",
+    "warna": "ungu",
+    "jumlahSoal": 20,
+    "waktuMenit": 120,
+    "untuk": "Siswa SMA calon peserta OSN-K Fisika",
+    "label": "OSN-K Fisika · Paket 4 (lanjut)",
+    "sorotan": [
+      "20 isian singkat",
+      "Jawaban angka",
+      "Semua bab kisi-kisi",
+      "Lebih sulit"
+    ],
+    "path": "/latihan/osn-fisika-04.html"
+  },
+  {
     "id": "psikotes-gambar-01",
     "judul": "Psikotes Tes Gambar (Figural) — Part 1",
     "kategori": "Psikotes",
@@ -95,6 +114,25 @@
     "path": "/latihan/psikotes-gambar-02.html"
   },
   {
+    "id": "psikotes-gambar-03",
+    "judul": "Psikotes Tes Gambar (Figural) — Part 3",
+    "kategori": "Psikotes",
+    "deskripsi": "30 soal gambar dalam 20 menit: deret gambar, matriks 3×3, klasifikasi (cari yang berbeda), dan analogi gambar.",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 30,
+    "waktuMenit": 20,
+    "untuk": "Calon taruna, TNI & Polri",
+    "label": "Tes Gambar (Figural) · Part 3",
+    "sorotan": [
+      "Deret gambar",
+      "Matriks 3×3",
+      "Cari yang berbeda",
+      "Analogi gambar"
+    ],
+    "path": "/latihan/psikotes-gambar-03.html"
+  },
+  {
     "id": "psikotes-ist-lengkap-01",
     "judul": "Simulasi Tes Kecerdasan (gaya IST) Lengkap — Paket 1",
     "kategori": "Psikotes",
@@ -129,6 +167,24 @@
       "Kubus & merakit bentuk"
     ],
     "path": "/latihan/psikotes-ist-lengkap-02.html"
+  },
+  {
+    "id": "psikotes-ist-lengkap-03",
+    "judul": "Simulasi Tes Kecerdasan (gaya IST) Lengkap — Paket 3",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi utuh 9 subtes gaya IST: 176 soal dengan waktu per subtes seperti tes asli (±72 menit termasuk 3 menit hafalan).",
+    "ikon": "🧠",
+    "warna": "oranye",
+    "jumlahSoal": 176,
+    "waktuMenit": 72,
+    "untuk": "Calon taruna, TNI, Polri & kedinasan",
+    "label": "Paket 3 · IST Lengkap 9 subtes",
+    "sorotan": [
+      "176 soal · 9 subtes",
+      "Waktu per subtes",
+      "Kubus & merakit bentuk"
+    ],
+    "path": "/latihan/psikotes-ist-lengkap-03.html"
   },
   {
     "id": "psikotes-kecerdasan-01",
@@ -246,6 +302,24 @@
     "path": "/latihan/psikotes-sikap-kerja-02.html"
   },
   {
+    "id": "psikotes-sikap-kerja-03",
+    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 3",
+    "kategori": "Psikotes",
+    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "ikon": "🧭",
+    "warna": "oranye",
+    "jumlahSoal": 40,
+    "waktuMenit": 30,
+    "untuk": "Calon taruna, TNI, Polri & kedinasan",
+    "label": "Sikap Kerja & Kepribadian · Part 3",
+    "sorotan": [
+      "Nilai bertingkat 1–5",
+      "8 aspek sikap",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-sikap-kerja-03.html"
+  },
+  {
     "id": "paskibra-00",
     "judul": "Paskibra — Latihan 1",
     "kategori": "Seleksi Paskibra",
@@ -280,6 +354,24 @@
       "PBB"
     ],
     "path": "/latihan/paskibra-01.html"
+  },
+  {
+    "id": "paskibra-02",
+    "judul": "Paskibra — Latihan 3",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Lanjutan: proklamasi, Bendera Pusaka, lambang negara, lembaga negara, sejarah Paskibraka, formasi 17-8-45, dan PBB.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 20,
+    "waktuMenit": 30,
+    "untuk": "Calon anggota Paskibraka",
+    "label": "Latihan 3",
+    "sorotan": [
+      "Lembaga negara",
+      "Perpres Paskibraka",
+      "PBB"
+    ],
+    "path": "/latihan/paskibra-02.html"
   },
   {
     "id": "stan-tpa-tbi-01",
@@ -318,6 +410,24 @@
     "path": "/latihan/stan-tpa-tbi-02.html"
   },
   {
+    "id": "stan-tpa-tbi-03",
+    "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 3",
+    "kategori": "Seleksi PKN STAN",
+    "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+    "ikon": "🏛️",
+    "warna": "hijau",
+    "jumlahSoal": 140,
+    "waktuMenit": 150,
+    "untuk": "Calon mahasiswa PKN STAN",
+    "label": "Paket 3 · TPA + TBI",
+    "sorotan": [
+      "TPA 90 soal · 90 menit",
+      "TBI 50 soal · 60 menit",
+      "Waktu per bagian"
+    ],
+    "path": "/latihan/stan-tpa-tbi-03.html"
+  },
+  {
     "id": "tni-mental-ideologi-01",
     "judul": "Simulasi Tes Mental Ideologi TNI — Paket 1",
     "kategori": "Seleksi TNI",
@@ -352,6 +462,24 @@
       "Pembahasan + dasar hukum"
     ],
     "path": "/latihan/tni-mental-ideologi-02.html"
+  },
+  {
+    "id": "tni-mental-ideologi-03",
+    "judul": "Simulasi Tes Mental Ideologi TNI — Paket 3",
+    "kategori": "Seleksi TNI",
+    "deskripsi": "62 soal: 42 pengetahuan (Pancasila, UUD 1945, NKRI & bela negara, Bhinneka Tunggal Ika, sejarah & bahaya ideologi, ke-TNI-an) dan 20 soal sikap bernilai 1–5.",
+    "ikon": "🦅",
+    "warna": "hijau",
+    "jumlahSoal": 62,
+    "waktuMenit": 45,
+    "untuk": "Calon Akmil, Bintara & Tamtama TNI",
+    "label": "Mental Ideologi · Paket 3",
+    "sorotan": [
+      "42 pengetahuan + 20 sikap",
+      "Bahan wawancara",
+      "Pembahasan + dasar hukum"
+    ],
+    "path": "/latihan/tni-mental-ideologi-03.html"
   },
   {
     "id": "unhan-tpa-01",
@@ -411,6 +539,25 @@
     "path": "/latihan/polri-akademik-02.html"
   },
   {
+    "id": "polri-akademik-03",
+    "judul": "Simulasi Tes Akademik Polri — Paket 3",
+    "kategori": "Simulasi Akademik Polri",
+    "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+    "ikon": "👮",
+    "warna": "biru",
+    "jumlahSoal": 100,
+    "waktuMenit": 90,
+    "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+    "label": "Paket 3",
+    "sorotan": [
+      "Pengetahuan Umum",
+      "Wawasan Kebangsaan",
+      "Penalaran Numerik",
+      "Bahasa Inggris"
+    ],
+    "path": "/latihan/polri-akademik-03.html"
+  },
+  {
     "id": "tka-bahasa-indonesia-01",
     "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 1",
     "kategori": "Simulasi TKA SMA",
@@ -449,6 +596,25 @@
     "path": "/latihan/tka-bahasa-indonesia-02.html"
   },
   {
+    "id": "tka-bahasa-indonesia-03",
+    "judul": "Simulasi TKA SMA Bahasa Indonesia — Part 3",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks (artikel, cerpen, data, opini, puisi, teks budaya), berisi PG, PG kompleks, dan benar-salah.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Indonesia · Part 3",
+    "sorotan": [
+      "Artikel & opini",
+      "Cerpen & puisi",
+      "Data survei",
+      "Fakta & opini"
+    ],
+    "path": "/latihan/tka-bahasa-indonesia-03.html"
+  },
+  {
     "id": "tka-bahasa-inggris-01",
     "judul": "Simulasi TKA SMA Bahasa Inggris — Part 1",
     "kategori": "Simulasi TKA SMA",
@@ -485,6 +651,25 @@
       "Opinion"
     ],
     "path": "/latihan/tka-bahasa-inggris-02.html"
+  },
+  {
+    "id": "tka-bahasa-inggris-03",
+    "judul": "Simulasi TKA SMA Bahasa Inggris — Part 3",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA 2026: 30 soal dalam 75 menit dari 6 teks bahasa Inggris (announcement, story, article, email, data, opinion), level B1.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 30,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Bahasa Inggris · Part 3",
+    "sorotan": [
+      "Announcement & email",
+      "Short story",
+      "Data",
+      "Opinion"
+    ],
+    "path": "/latihan/tka-bahasa-inggris-03.html"
   },
   {
     "id": "tka-fisika-01",
@@ -529,6 +714,27 @@
     "path": "/latihan/tka-fisika-02.html"
   },
   {
+    "id": "tka-fisika-03",
+    "judul": "Simulasi TKA SMA Fisika — Part 3",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua TKA SMA mapel pilihan Fisika: 25 soal dalam 60 menit dengan konteks dan angka baru, berisi pilihan ganda, pilihan ganda kompleks, dan Benar/Salah.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 60,
+    "untuk": "Siswa SMA (TKA mapel pilihan Fisika)",
+    "label": "Fisika · Part 3",
+    "sorotan": [
+      "Kinematika",
+      "Dinamika",
+      "Fluida",
+      "Gelombang",
+      "Kalor & Termodinamika",
+      "Kelistrikan"
+    ],
+    "path": "/latihan/tka-fisika-03.html"
+  },
+  {
     "id": "tka-matematika-01",
     "judul": "Simulasi TKA SMA Matematika — Part 1",
     "kategori": "Simulasi TKA SMA",
@@ -569,6 +775,26 @@
     "path": "/latihan/tka-matematika-02.html"
   },
   {
+    "id": "tka-matematika-03",
+    "judul": "Simulasi TKA SMA Matematika — Part 3",
+    "kategori": "Simulasi TKA SMA",
+    "deskripsi": "Paket kedua format TKA SMA: 25 soal dalam 75 menit, berisi pilihan ganda, pilihan ganda kompleks, dan benar-salah dengan konteks sehari-hari.",
+    "ikon": "📊",
+    "warna": "teal",
+    "jumlahSoal": 25,
+    "waktuMenit": 75,
+    "untuk": "Siswa SMA kelas XII",
+    "label": "Matematika · Part 3",
+    "sorotan": [
+      "Bilangan",
+      "Aljabar",
+      "Geometri",
+      "Trigonometri",
+      "Data & Peluang"
+    ],
+    "path": "/latihan/tka-matematika-03.html"
+  },
+  {
     "id": "toefl-itp-utuh-01",
     "judul": "Simulasi TOEFL ITP Lengkap — Paket 1",
     "kategori": "Simulasi TOEFL ITP",
@@ -603,6 +829,24 @@
       "Audio sekali putar"
     ],
     "path": "/latihan/toefl-itp-utuh-02.html"
+  },
+  {
+    "id": "toefl-itp-utuh-03",
+    "judul": "Simulasi TOEFL ITP Lengkap — Paket 3",
+    "kategori": "Simulasi TOEFL ITP",
+    "deskripsi": "Simulasi utuh TOEFL ITP Level 1: 3 section berurutan, 140 soal dalam 115 menit, waktu terpisah per section seperti tes asli.",
+    "ikon": "🗣️",
+    "warna": "ungu",
+    "jumlahSoal": 140,
+    "waktuMenit": 115,
+    "untuk": "Persiapan seleksi & beasiswa",
+    "label": "Paket 3 · Lengkap 3 section",
+    "sorotan": [
+      "140 soal · 115 menit",
+      "Waktu per section",
+      "Audio sekali putar"
+    ],
+    "path": "/latihan/toefl-itp-utuh-03.html"
   },
   {
     "id": "toefl-listening-01",
@@ -700,6 +944,24 @@
     "path": "/latihan/utbk-snbt-02.html"
   },
   {
+    "id": "utbk-snbt-03",
+    "judul": "Simulasi UTBK-SNBT — Paket 3",
+    "kategori": "Simulasi UTBK-SNBT",
+    "deskripsi": "Simulasi utuh UTBK-SNBT sesuai susunan resmi 2026: Tes Potensi Skolastik (90 soal, 90 menit) dan Tes Literasi (70 soal, 105 menit). 160 soal, 195 menit, 9 subtes dengan waktu masing-masing.",
+    "ikon": "🎓",
+    "warna": "ungu",
+    "jumlahSoal": 160,
+    "waktuMenit": 195,
+    "untuk": "Calon mahasiswa PTN (jalur cadangan)",
+    "label": "Paket 3 · Lengkap 9 subtes",
+    "sorotan": [
+      "160 soal · 195 menit",
+      "9 subtes berwaktu",
+      "TPS + Literasi"
+    ],
+    "path": "/latihan/utbk-snbt-03.html"
+  },
+  {
     "id": "skd-01",
     "judul": "Try Out SKD Kedinasan — Paket 1",
     "kategori": "Try Out SKD Kedinasan",
@@ -755,5 +1017,62 @@
       "Nilai + ambang batas"
     ],
     "path": "/latihan/skd-03.html"
+  },
+  {
+    "id": "skd-04",
+    "judul": "Try Out SKD Kedinasan — Paket 4",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi penuh SKD: TWK 30, TIU 35, TKP 45 soal dalam 100 menit. Format yang sama dipakai TKD Unhan 2026 (CAT BKN), jadi paket ini juga latihan Unhan.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
+    "label": "Paket 4",
+    "sorotan": [
+      "TWK 30 soal",
+      "TIU 35 soal",
+      "TKP 45 soal",
+      "Nilai + ambang batas"
+    ],
+    "path": "/latihan/skd-04.html"
+  },
+  {
+    "id": "skd-05",
+    "judul": "Try Out SKD Kedinasan — Paket 5 (Tingkat Seleksi)",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi SKD tingkat seleksi: TWK 30, TIU 35, TKP 45 soal dalam 100 menit. Sekitar 1/3 soal sulit, TWK berbentuk kasus (HOTS), dan TIU multi-langkah. Lolos ambang batas belum cukup: targetkan total 430+ agar aman di peringkat.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
+    "label": "Paket 5 · Sulit",
+    "sorotan": [
+      "Tingkat seleksi (sulit)",
+      "TWK kasus/HOTS",
+      "Target peringkat 430+",
+      "Format CAT BKN 110/100'"
+    ],
+    "path": "/latihan/skd-05.html"
+  },
+  {
+    "id": "skd-06",
+    "judul": "Try Out SKD Kedinasan — Paket 6 (Tingkat Seleksi)",
+    "kategori": "Try Out SKD Kedinasan",
+    "deskripsi": "Simulasi SKD tingkat seleksi: TWK 30, TIU 35, TKP 45 soal dalam 100 menit. Sekitar 1/3 soal sulit, TWK berbentuk kasus (HOTS), dan TIU multi-langkah. Lolos ambang batas belum cukup: targetkan total 430+ agar aman di peringkat.",
+    "ikon": "🎖️",
+    "warna": "merah",
+    "jumlahSoal": 110,
+    "waktuMenit": 100,
+    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
+    "label": "Paket 6 · Sulit",
+    "sorotan": [
+      "Tingkat seleksi (sulit)",
+      "TWK kasus/HOTS",
+      "Target peringkat 430+",
+      "Format CAT BKN 110/100'"
+    ],
+    "path": "/latihan/skd-06.html"
   }
 ]
