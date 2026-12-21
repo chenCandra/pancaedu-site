@@ -622,3 +622,16 @@ html { scroll-behavior: smooth; }
 .isian-satuan { font-weight: 700; color: var(--tinta-lembut); }
 .isian-cek { min-height: 1.2em; margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--salah); }
 .hasil-poin { margin: 0.35rem 0 0; font-weight: 700; color: var(--tinta-lembut); }
+
+/* ---------- Urutan belajar yang disarankan ---------- */
+.urutan-catatan {
+  font-size: 0.875rem; color: var(--tinta-lembut); background: var(--kuning-lembut);
+  border-radius: var(--radius-kecil); padding: 0.7rem 0.9rem; margin: 0 0 1rem;
+}
+.urutan-label { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.urutan-no, .urutan-mulai {
+  font-size: 0.75rem; font-weight: 800; letter-spacing: 0.02em; padding: 0.2rem 0.6rem; border-radius: 999px;
+}
+.urutan-no { background: var(--biru-lembut); color: var(--biru); }
+.urutan-mulai { background: var(--kuning); color: #3a2a00; }
+.urutan-alasan { font-size: 0.8125rem; color: var(--tinta-lembut); margin: 0.5rem 0 0; line-height: 1.5; }
