@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Seleksi PKN STAN: TPA + TBI — Paket 3 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "id": "stan-tpa-tbi-03",
+  "label": "Paket 3 · TPA + TBI",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 3",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "ikon": "🏛️",
+  "warna": "hijau",
+  "waktuMenit": 150,
+  "untuk": "Calon mahasiswa PKN STAN",
+  "sorotan": [
+    "TPA 90 soal · 90 menit",
+    "TBI 50 soal · 60 menit",
+    "Waktu per bagian"
+  ],
+  "jumlahSoal": 140
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    // undefined
+    window.DATA_LATIHAN = {
+  "id": "stan-tpa-tbi-03",
+  "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 3",
+  "kategori": "Seleksi PKN STAN",
+  "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+  "waktuMenit": 150,
+  "acakSoal": false,
+  "formatSoal": "Pilihan ganda A–E",
+  "bagian": [
+    {
+      "nama": "TPA · Tes Potensi Akademik",
+      "jumlah": 90,
+      "menit": 90,
+      "petunjuk": "Soal 1–30 verbal (sinonim, antonim, analogi, bacaan), 31–60 numerik (deret, aritmetika, soal cerita), 61–90 logika. Tanpa kalkulator."
+    },
+    {
+      "nama": "TBI · Tes Bahasa Inggris",
+      "jumlah": 50,
+      "menit": 60,
+      "petunjuk": "Structure (20), vocabulary (10), dan reading (2 bacaan × 10 soal)."
+    }
+  ],
+  "keteranganMulai": [
+    "Seleksi PKN STAN: SKD (CAT BKN, latih dengan Try Out SKD), lalu Seleksi Lanjutan I berisi TPA, TBI, psikotes, serta tes kesehatan dan kebugaran.",
+    "PKN STAN tidak memublikasikan jumlah soal dan waktu resmi TPA/TBI. Paket ini memakai susunan yang paling sering dilaporkan: TPA ±90 menit dan TBI ±60 menit. Ini simulasi.",
+    "Setiap bagian punya waktu sendiri; bagian yang sudah lewat tidak bisa dibuka lagi. Siapkan 2,5 jam tanpa gangguan.",
+    "Pada beberapa tahun, jawaban salah diberi nilai negatif. Di sini salah dan kosong sama-sama 0, jadi tetap biasakan menjawab hanya bila yakin."
+  ],
+  "soal": [
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata KONTRIBUSI adalah ...",
+      "opsi": {
+        "A": "hambatan",
+        "B": "sumbangan",
+        "C": "keuntungan",
+        "D": "tuntutan",
+        "E": "persaingan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kontribusi = sumbangan, andil."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "mudah",
+      "teks": "Sinonim kata FLUKTUASI adalah ...",
+      "opsi": {
+        "A": "kenaikan",
+        "B": "penurunan",
+        "C": "kestabilan",
+        "D": "kekacauan",
+        "E": "naik turun"
+      },
+      "jawaban": "E",
+      "pembahasan": "Fluktuasi = perubahan naik turun."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata AKUNTABEL adalah ...",
+      "opsi": {
+        "A": "dapat dihitung",
+        "B": "tepat waktu",
+        "C": "dapat dipertanggungjawabkan",
+        "D": "terbuka untuk umum",
+        "E": "sesuai anggaran"
+      },
+      "jawaban": "C",
+      "pembahasan": "Akuntabel = dapat dipertanggungjawabkan. \"Terbuka untuk umum\" adalah transparan."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata SURPLUS adalah ...",
+      "opsi": {
+        "A": "kelebihan",
+        "B": "kekurangan",
+        "C": "keseimbangan",
+        "D": "pinjaman",
+        "E": "tabungan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Surplus = kelebihan (pendapatan melebihi pengeluaran)."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata INSENTIF adalah ...",
+      "opsi": {
+        "A": "hukuman",
+        "B": "potongan",
+        "C": "pajak",
+        "D": "perangsang",
+        "E": "gaji pokok"
+      },
+      "jawaban": "D",
+      "pembahasan": "Insentif = tambahan penghasilan/perangsang untuk mendorong kinerja."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sedang",
+      "teks": "Sinonim kata VERIFIKASI adalah ...",
+      "opsi": {
+        "A": "penyusunan",
+        "B": "pemeriksaan kebenaran",
+        "C": "pengumuman",
+        "D": "pengesahan",
+        "E": "penilaian akhir"
+      },
+      "jawaban": "B",
+      "pembahasan": "Verifikasi = pemeriksaan tentang kebenaran laporan atau data."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sulit",
+      "teks": "Sinonim kata LIKUID adalah ...",
+      "opsi": {
+        "A": "padat",
+        "B": "berbunga tinggi",
+        "C": "berisiko",
+        "D": "jangka panjang",
+        "E": "mudah dicairkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dalam keuangan, aset likuid = mudah diubah menjadi uang tunai."
+    },
+    {
+      "topik": "Verbal: Sinonim",
+      "tingkat": "sulit",
+      "teks": "Sinonim kata KONKORDAN adalah ...",
+      "opsi": {
+        "A": "bertentangan",
+        "B": "bersaing",
+        "C": "sesuai",
+        "D": "berbeda",
+        "E": "berurutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konkordan = sesuai, selaras."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata DEFISIT adalah ...",
+      "opsi": {
+        "A": "surplus",
+        "B": "kerugian",
+        "C": "utang",
+        "D": "kekurangan",
+        "E": "anggaran"
+      },
+      "jawaban": "A",
+      "pembahasan": "Defisit = kekurangan; lawannya surplus."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "mudah",
+      "teks": "Antonim kata EKSPOR adalah ...",
+      "opsi": {
+        "A": "produksi",
+        "B": "distribusi",
+        "C": "konsumsi",
+        "D": "impor",
+        "E": "investasi"
+      },
+      "jawaban": "D",
+      "pembahasan": "Ekspor = menjual ke luar negeri; lawannya impor."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata INFLASI adalah ...",
+      "opsi": {
+        "A": "resesi",
+        "B": "deflasi",
+        "C": "devaluasi",
+        "D": "stagnasi",
+        "E": "depresiasi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Inflasi = kenaikan harga umum; lawannya deflasi."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata SENTRALISASI adalah ...",
+      "opsi": {
+        "A": "globalisasi",
+        "B": "privatisasi",
+        "C": "nasionalisasi",
+        "D": "modernisasi",
+        "E": "desentralisasi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sentralisasi = pemusatan; lawannya desentralisasi."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata KONSISTEN adalah ...",
+      "opsi": {
+        "A": "tetap",
+        "B": "teguh",
+        "C": "berubah-ubah",
+        "D": "tertib",
+        "E": "taat"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsisten = tetap, taat asas; lawannya berubah-ubah."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sedang",
+      "teks": "Antonim kata APRESIASI adalah ...",
+      "opsi": {
+        "A": "depresiasi",
+        "B": "penghargaan",
+        "C": "kenaikan",
+        "D": "pujian",
+        "E": "penilaian"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dalam nilai tukar, apresiasi = naik nilai; lawannya depresiasi."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata EKSPLISIT adalah ...",
+      "opsi": {
+        "A": "jelas",
+        "B": "tegas",
+        "C": "tertulis",
+        "D": "implisit",
+        "E": "terbuka"
+      },
+      "jawaban": "D",
+      "pembahasan": "Eksplisit = tersurat; lawannya implisit (tersirat)."
+    },
+    {
+      "topik": "Verbal: Antonim",
+      "tingkat": "sulit",
+      "teks": "Antonim kata PROGRESIF adalah ...",
+      "opsi": {
+        "A": "agresif",
+        "B": "regresif",
+        "C": "proaktif",
+        "D": "dinamis",
+        "E": "modern"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pajak progresif tarifnya naik seiring penghasilan; lawannya regresif."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "AUDITOR : LAPORAN KEUANGAN = EDITOR : ...",
+      "opsi": {
+        "A": "percetakan",
+        "B": "penulis",
+        "C": "koran",
+        "D": "pembaca",
+        "E": "naskah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Auditor memeriksa laporan keuangan; editor memeriksa naskah."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "mudah",
+      "teks": "PAJAK : NEGARA = IURAN : ...",
+      "opsi": {
+        "A": "anggota",
+        "B": "uang",
+        "C": "organisasi",
+        "D": "pegawai",
+        "E": "kas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pajak dibayarkan kepada negara; iuran dibayarkan kepada organisasi."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "RUPIAH : INDONESIA = YEN : ...",
+      "opsi": {
+        "A": "Jepang",
+        "B": "Tiongkok",
+        "C": "Korea",
+        "D": "Thailand",
+        "E": "Malaysia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mata uang dan negaranya."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "SEMEN : BETON = TEPUNG : ...",
+      "opsi": {
+        "A": "gandum",
+        "B": "oven",
+        "C": "pabrik",
+        "D": "roti",
+        "E": "adonan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Bahan utama dan produk jadinya. \"Adonan\" masih tahap antara."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sedang",
+      "teks": "NERACA : ASET = DAFTAR HADIR : ...",
+      "opsi": {
+        "A": "kantor",
+        "B": "pegawai",
+        "C": "tanda tangan",
+        "D": "jam",
+        "E": "gaji"
+      },
+      "jawaban": "B",
+      "pembahasan": "Neraca mencatat aset; daftar hadir mencatat pegawai yang hadir."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sulit",
+      "teks": "HEMAT : BOROS = CERMAT : ...",
+      "opsi": {
+        "A": "teliti",
+        "B": "pelit",
+        "C": "lamban",
+        "D": "rajin",
+        "E": "ceroboh"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pasangan lawan kata: cermat >< ceroboh."
+    },
+    {
+      "topik": "Verbal: Analogi",
+      "tingkat": "sulit",
+      "teks": "KUITANSI : PEMBAYARAN = IJAZAH : ...",
+      "opsi": {
+        "A": "sekolah",
+        "B": "nilai",
+        "C": "kelulusan",
+        "D": "guru",
+        "E": "ujian"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dokumen sebagai bukti suatu peristiwa: kuitansi bukti pembayaran, ijazah bukti kelulusan."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "mudah",
+      "teks": "Topik bacaan tersebut adalah ...",
+      "opsi": {
+        "A": "utang untuk membiayai belanja negara",
+        "B": "cara menghitung PDB",
+        "C": "sejarah undang-undang keuangan",
+        "D": "manfaat pajak bagi masyarakat",
+        "E": "pembangunan sekolah dan pelabuhan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Ketiga paragraf membahas pro-kontra dan kualitas penggunaan utang negara.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Menurut pendukung utang, generasi berikutnya wajar ikut menanggung pembayaran utang karena ...",
+      "opsi": {
+        "A": "mereka akan lebih kaya",
+        "B": "bunga utang akan turun",
+        "C": "pajak akan dihapus",
+        "D": "mereka juga menikmati hasil pembangunan",
+        "E": "utang otomatis lunas"
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraf 1: manfaat pembangunan juga dirasakan generasi berikutnya.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Kekhawatiran pengkritik utang adalah ...",
+      "opsi": {
+        "A": "pembangunan jalan terlalu cepat",
+        "B": "beban bunga menyempitkan belanja pendidikan dan kesehatan",
+        "C": "pajak terlalu rendah",
+        "D": "PDB terlalu tinggi",
+        "E": "utang tidak pernah dipakai"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraf 2: bunga utang adalah beban tetap yang mengurangi ruang belanja lain.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "mudah",
+      "teks": "Batas defisit anggaran menurut bacaan adalah ...",
+      "opsi": {
+        "A": "60 persen dari PDB",
+        "B": "3 persen dari total utang",
+        "C": "6 persen dari PDB",
+        "D": "30 persen dari pajak",
+        "E": "3 persen dari PDB"
+      },
+      "jawaban": "E",
+      "pembahasan": "Defisit paling tinggi 3% PDB; total utang paling tinggi 60% PDB.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sedang",
+      "teks": "Kata \"produktif\" dalam paragraf pertama paling dekat maknanya dengan ...",
+      "opsi": {
+        "A": "menghabiskan biaya",
+        "B": "berjangka pendek",
+        "C": "menghasilkan manfaat",
+        "D": "dikerjakan pemerintah",
+        "E": "tidak terencana"
+      },
+      "jawaban": "C",
+      "pembahasan": "Produktif = mampu menghasilkan.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Simpulan yang paling sesuai dengan paragraf ketiga adalah ...",
+      "opsi": {
+        "A": "utang yang dipakai untuk proyek berkualitas lebih penting daripada jumlahnya",
+        "B": "utang negara harus dihapus",
+        "C": "semakin besar utang semakin baik",
+        "D": "proyek pemerintah selalu terlambat",
+        "E": "ekonom menolak semua bentuk utang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Paragraf 3 menekankan kualitas penggunaan utang.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Verbal: Bacaan",
+      "tingkat": "sulit",
+      "teks": "Pernyataan yang TIDAK sesuai dengan bacaan adalah ...",
+      "opsi": {
+        "A": "Pertumbuhan ekonomi dapat menambah penerimaan pajak.",
+        "B": "Total utang dibatasi 60 persen dari PDB.",
+        "C": "Bunga utang merupakan beban tetap anggaran.",
+        "D": "Ekonom sepakat bahwa besarnya utang adalah hal terpenting.",
+        "E": "Proyek yang buruk dapat menjadi beban."
+      },
+      "jawaban": "D",
+      "pembahasan": "Bacaan menyebut kualitas penggunaan lebih penting daripada besarnya utang.",
+      "stimulus": "Bacaan untuk soal 24–30\n\nBelanja negara yang dibiayai utang sering diperdebatkan. Pendukungnya berpendapat bahwa utang wajar dipakai untuk membangun jalan, pelabuhan, dan sekolah, karena manfaat pembangunan itu dirasakan juga oleh generasi berikutnya yang ikut menanggung pembayarannya. Selama utang dipakai untuk kegiatan produktif, pertumbuhan ekonomi yang dihasilkan dapat menambah penerimaan pajak untuk melunasinya.\n\nPengkritik mengingatkan bahwa bunga utang adalah beban tetap dalam anggaran. Jika porsi pembayaran bunga terus membesar, ruang untuk belanja pendidikan dan kesehatan menyempit. Karena itu, undang-undang keuangan negara membatasi defisit anggaran paling tinggi 3 persen dari produk domestik bruto (PDB) dan total utang paling tinggi 60 persen dari PDB.\n\nPara ekonom umumnya sepakat bahwa yang lebih penting daripada besarnya utang adalah kualitas penggunaannya. Proyek yang direncanakan dengan buruk, terlambat selesai, atau tidak dipakai masyarakat akan menjadi beban tanpa memberi hasil."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "7, 12, 17, 22, 27, ...",
+      "opsi": {
+        "A": "31",
+        "B": "32",
+        "C": "33",
+        "D": "30",
+        "E": "34"
+      },
+      "jawaban": "B",
+      "pembahasan": "Bertambah 5."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "mudah",
+      "teks": "2, 6, 18, 54, ...",
+      "opsi": {
+        "A": "108",
+        "B": "72",
+        "C": "148",
+        "D": "216",
+        "E": "162"
+      },
+      "jawaban": "E",
+      "pembahasan": "Dikali 3."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "3, 5, 9, 15, 23, ...",
+      "opsi": {
+        "A": "31",
+        "B": "29",
+        "C": "33",
+        "D": "35",
+        "E": "37"
+      },
+      "jawaban": "C",
+      "pembahasan": "Selisih +2, +4, +6, +8, +10."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "64, 32, 48, 24, 36, ...",
+      "opsi": {
+        "A": "18",
+        "B": "12",
+        "C": "24",
+        "D": "16",
+        "E": "30"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola :2, ×1,5 bergantian: 36 : 2 = 18."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "1, 4, 9, 16, 25, 36, ...",
+      "opsi": {
+        "A": "42",
+        "B": "45",
+        "C": "48",
+        "D": "49",
+        "E": "64"
+      },
+      "jawaban": "D",
+      "pembahasan": "Bilangan kuadrat: 7² = 49."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "5, 8, 6, 9, 7, 10, ...",
+      "opsi": {
+        "A": "11",
+        "B": "8",
+        "C": "9",
+        "D": "12",
+        "E": "6"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pola +3, −2: 10 − 2 = 8."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sedang",
+      "teks": "A, C, F, J, O, ...",
+      "opsi": {
+        "A": "T",
+        "B": "S",
+        "C": "V",
+        "D": "W",
+        "E": "U"
+      },
+      "jawaban": "E",
+      "pembahasan": "Lompatan huruf +2, +3, +4, +5, +6: O (15) + 6 = U (21)."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sulit",
+      "teks": "2, 3, 5, 9, 17, 33, ...",
+      "opsi": {
+        "A": "49",
+        "B": "64",
+        "C": "65",
+        "D": "66",
+        "E": "57"
+      },
+      "jawaban": "C",
+      "pembahasan": "Selisih 1, 2, 4, 8, 16, 32: 33 + 32 = 65."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sulit",
+      "teks": "1, 2, 6, 24, 120, ...",
+      "opsi": {
+        "A": "720",
+        "B": "600",
+        "C": "240",
+        "D": "360",
+        "E": "840"
+      },
+      "jawaban": "A",
+      "pembahasan": "Dikali 2, 3, 4, 5, lalu 6."
+    },
+    {
+      "topik": "Numerik: Deret",
+      "tingkat": "sulit",
+      "teks": "4, 6, 10, 18, 34, ...",
+      "opsi": {
+        "A": "50",
+        "B": "58",
+        "C": "68",
+        "D": "66",
+        "E": "62"
+      },
+      "jawaban": "D",
+      "pembahasan": "Dikali 2 lalu dikurangi 2: 34 × 2 − 2 = 66."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "12,5% × 640 = ...",
+      "opsi": {
+        "A": "64",
+        "B": "80",
+        "C": "72",
+        "D": "96",
+        "E": "85"
+      },
+      "jawaban": "B",
+      "pembahasan": "12,5% = 1/8. 640 : 8 = 80."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "mudah",
+      "teks": "(0,75 + 1/4) × 36 = ...",
+      "opsi": {
+        "A": "27",
+        "B": "9",
+        "C": "30",
+        "D": "45",
+        "E": "36"
+      },
+      "jawaban": "E",
+      "pembahasan": "0,75 + 0,25 = 1; 1 × 36 = 36."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "√0,0144 = ...",
+      "opsi": {
+        "A": "0,012",
+        "B": "1,2",
+        "C": "0,12",
+        "D": "0,0012",
+        "E": "0,14"
+      },
+      "jawaban": "C",
+      "pembahasan": "√144 = 12; √0,0144 = 0,12 (empat angka desimal → dua)."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika 3x − 7 = 2x + 5, nilai 2x adalah ...",
+      "opsi": {
+        "A": "24",
+        "B": "12",
+        "C": "6",
+        "D": "10",
+        "E": "14"
+      },
+      "jawaban": "A",
+      "pembahasan": "x = 12, jadi 2x = 24."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "2⁵ + 3³ − 4² = ...",
+      "opsi": {
+        "A": "41",
+        "B": "45",
+        "C": "39",
+        "D": "43",
+        "E": "47"
+      },
+      "jawaban": "D",
+      "pembahasan": "32 + 27 − 16 = 43."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Nilai 999 × 25 adalah ...",
+      "opsi": {
+        "A": "24.995",
+        "B": "24.975",
+        "C": "25.975",
+        "D": "24.875",
+        "E": "24.925"
+      },
+      "jawaban": "B",
+      "pembahasan": "(1.000 − 1) × 25 = 25.000 − 25 = 24.975."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sedang",
+      "teks": "Jika a : b = 2 : 3 dan b : c = 4 : 5, maka a : c = ...",
+      "opsi": {
+        "A": "2 : 5",
+        "B": "6 : 5",
+        "C": "8 : 12",
+        "D": "3 : 5",
+        "E": "8 : 15"
+      },
+      "jawaban": "E",
+      "pembahasan": "Samakan b: a : b = 8 : 12, b : c = 12 : 15. Jadi a : c = 8 : 15."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sulit",
+      "teks": "Jika x + 1/x = 5, maka x² + 1/x² = ...",
+      "opsi": {
+        "A": "25",
+        "B": "27",
+        "C": "23",
+        "D": "21",
+        "E": "24"
+      },
+      "jawaban": "C",
+      "pembahasan": "(x + 1/x)² = x² + 2 + 1/x² = 25, jadi x² + 1/x² = 23."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sulit",
+      "teks": "Nilai (2/3) dari 45% dari 600 adalah ...",
+      "opsi": {
+        "A": "180",
+        "B": "270",
+        "C": "120",
+        "D": "200",
+        "E": "160"
+      },
+      "jawaban": "A",
+      "pembahasan": "45% × 600 = 270; 2/3 × 270 = 180."
+    },
+    {
+      "topik": "Numerik: Aritmetika",
+      "tingkat": "sulit",
+      "teks": "Jika 2ˣ = 32 dan 3ʸ = 81, maka x + y = ...",
+      "opsi": {
+        "A": "8",
+        "B": "10",
+        "C": "7",
+        "D": "9",
+        "E": "12"
+      },
+      "jawaban": "D",
+      "pembahasan": "2⁵ = 32 → x = 5. 3⁴ = 81 → y = 4. Jumlah 9."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "mudah",
+      "teks": "Harga barang Rp240.000 mendapat diskon 15%. Harga yang dibayar adalah ...",
+      "opsi": {
+        "A": "Rp225.000",
+        "B": "Rp204.000",
+        "C": "Rp216.000",
+        "D": "Rp210.000",
+        "E": "Rp196.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Diskon 36.000; 240.000 − 36.000 = 204.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "mudah",
+      "teks": "Seorang pegawai bekerja 8 jam sehari, 5 hari seminggu. Dalam 4 minggu ia bekerja ...",
+      "opsi": {
+        "A": "140 jam",
+        "B": "120 jam",
+        "C": "200 jam",
+        "D": "180 jam",
+        "E": "160 jam"
+      },
+      "jawaban": "E",
+      "pembahasan": "8 × 5 × 4 = 160 jam."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Modal Rp5.000.000 ditabung dengan bunga tunggal 6% per tahun. Setelah 8 bulan, bunganya ...",
+      "opsi": {
+        "A": "Rp300.000",
+        "B": "Rp240.000",
+        "C": "Rp200.000",
+        "D": "Rp180.000",
+        "E": "Rp400.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "5.000.000 × 6% × 8/12 = 200.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Pekerjaan diselesaikan A dalam 10 hari dan B dalam 15 hari. Jika dikerjakan bersama, selesai dalam ...",
+      "opsi": {
+        "A": "6 hari",
+        "B": "12,5 hari",
+        "C": "5 hari",
+        "D": "8 hari",
+        "E": "7,5 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "1/10 + 1/15 = 1/6, jadi 6 hari."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Rata-rata nilai 30 peserta 70. Rata-rata 20 peserta putra 66. Rata-rata peserta putri ...",
+      "opsi": {
+        "A": "74",
+        "B": "72",
+        "C": "80",
+        "D": "78",
+        "E": "76"
+      },
+      "jawaban": "D",
+      "pembahasan": "Total 2.100; putra 1.320; putri 780 : 10 = 78."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Dua pegawai berangkat dari kantor yang sama ke arah berlawanan dengan kecepatan 45 km/jam dan 55 km/jam. Setelah 2 jam 30 menit jarak keduanya ...",
+      "opsi": {
+        "A": "200 km",
+        "B": "250 km",
+        "C": "225 km",
+        "D": "275 km",
+        "E": "100 km"
+      },
+      "jawaban": "B",
+      "pembahasan": "(45 + 55) × 2,5 = 250 km."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sedang",
+      "teks": "Gaji Rani 20% lebih besar dari gaji Sari. Jika gaji Rani Rp7.200.000, gaji Sari adalah ...",
+      "opsi": {
+        "A": "Rp5.760.000",
+        "B": "Rp6.200.000",
+        "C": "Rp5.800.000",
+        "D": "Rp6.500.000",
+        "E": "Rp6.000.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Rani = 1,2 × Sari → Sari = 7.200.000 : 1,2 = 6.000.000."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Sebuah kantor membeli 3 printer dan 2 pemindai seharga Rp13.000.000. Harga 1 printer dan 1 pemindai Rp5.000.000. Harga satu pemindai adalah ...",
+      "opsi": {
+        "A": "Rp3.000.000",
+        "B": "Rp2.500.000",
+        "C": "Rp2.000.000",
+        "D": "Rp1.500.000",
+        "E": "Rp3.500.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "3P + 2S = 13 juta; P + S = 5 juta → 3P + 3S = 15 juta → S = 2 juta."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Dari 50 pegawai, 28 menguasai Excel, 22 menguasai SPSS, dan 9 menguasai keduanya. Pegawai yang tidak menguasai keduanya ada ...",
+      "opsi": {
+        "A": "9",
+        "B": "11",
+        "C": "7",
+        "D": "5",
+        "E": "10"
+      },
+      "jawaban": "A",
+      "pembahasan": "Yang menguasai minimal satu = 28 + 22 − 9 = 41. Tidak keduanya = 9."
+    },
+    {
+      "topik": "Numerik: Soal Cerita",
+      "tingkat": "sulit",
+      "teks": "Dalam kotak ada 5 kelereng merah, 3 biru, dan 2 hijau. Diambil 1 kelereng secara acak. Peluang yang terambil bukan merah adalah ...",
+      "opsi": {
+        "A": "3/10",
+        "B": "1/5",
+        "C": "2/5",
+        "D": "1/2",
+        "E": "3/5"
+      },
+      "jawaban": "D",
+      "pembahasan": "Bukan merah = 5 dari 10 = 1/2."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "mudah",
+      "teks": "Semua pegawai Kemenkeu wajib melaporkan LHKPN atau LHKASN. Dodi pegawai Kemenkeu. Simpulan ...",
+      "opsi": {
+        "A": "Dodi tidak wajib melapor.",
+        "B": "Dodi wajib melaporkan LHKPN atau LHKASN.",
+        "C": "Dodi pejabat eselon.",
+        "D": "Semua yang melapor adalah pegawai Kemenkeu.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Modus ponens dari pernyataan umum."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "mudah",
+      "teks": "Jika target tercapai, tim mendapat bonus. Tim tidak mendapat bonus. Simpulan ...",
+      "opsi": {
+        "A": "Target tercapai.",
+        "B": "Bonus dibatalkan atasan.",
+        "C": "Tim mendapat penghargaan lain.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Target tidak tercapai."
+      },
+      "jawaban": "E",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua auditor teliti. Sebagian pegawai baru adalah auditor. Simpulan ...",
+      "opsi": {
+        "A": "Semua pegawai baru teliti.",
+        "B": "Semua yang teliti adalah auditor.",
+        "C": "Sebagian pegawai baru teliti.",
+        "D": "Tidak ada pegawai baru yang teliti.",
+        "E": "Sebagian auditor bukan pegawai."
+      },
+      "jawaban": "C",
+      "pembahasan": "Pegawai baru yang auditor pasti teliti."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Semua laporan sudah diperiksa\" adalah ...",
+      "opsi": {
+        "A": "Ada laporan yang belum diperiksa.",
+        "B": "Semua laporan belum diperiksa.",
+        "C": "Tidak ada laporan yang diperiksa.",
+        "D": "Sebagian laporan sudah diperiksa.",
+        "E": "Laporan tidak perlu diperiksa."
+      },
+      "jawaban": "A",
+      "pembahasan": "Ingkaran \"semua p\" adalah \"ada yang tidak p\"."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Pernyataan yang setara dengan \"Jika pajak dibayar, pembangunan berjalan\" adalah ...",
+      "opsi": {
+        "A": "Jika pembangunan berjalan, pajak dibayar.",
+        "B": "Jika pajak tidak dibayar, pembangunan tidak berjalan.",
+        "C": "Pajak dibayar dan pembangunan berjalan.",
+        "D": "Jika pembangunan tidak berjalan, pajak tidak dibayar.",
+        "E": "Pajak dibayar atau pembangunan tidak berjalan."
+      },
+      "jawaban": "D",
+      "pembahasan": "p → q setara dengan kontraposisinya ~q → ~p (dan juga ~p ∨ q)."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ingkaran dari \"Rapat dimulai dan semua peserta hadir\" adalah ...",
+      "opsi": {
+        "A": "Rapat tidak dimulai dan semua peserta tidak hadir.",
+        "B": "Rapat tidak dimulai atau ada peserta yang tidak hadir.",
+        "C": "Rapat dimulai atau semua peserta hadir.",
+        "D": "Rapat tidak dimulai dan ada peserta yang hadir.",
+        "E": "Jika rapat dimulai, semua peserta hadir."
+      },
+      "jawaban": "B",
+      "pembahasan": "~(p ∧ q) = ~p ∨ ~q; ingkaran \"semua hadir\" = \"ada yang tidak hadir\"."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika hujan, jalan macet. Jika jalan macet, Andi terlambat. Hari ini hujan. Simpulan ...",
+      "opsi": {
+        "A": "Andi tidak terlambat.",
+        "B": "Jalan tidak macet.",
+        "C": "Andi naik ojek.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Andi terlambat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Silogisme lalu modus ponens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Tidak ada pegawai yang malas mendapat promosi. Sebagian pegawai muda malas. Simpulan ...",
+      "opsi": {
+        "A": "Semua pegawai muda tidak mendapat promosi.",
+        "B": "Semua pegawai muda malas.",
+        "C": "Sebagian pegawai muda tidak mendapat promosi.",
+        "D": "Sebagian pegawai yang dipromosikan malas.",
+        "E": "Tidak ada pegawai muda yang dipromosikan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Pegawai muda yang malas pasti tidak dipromosikan."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Hanya jika lulus SKD, peserta mengikuti seleksi lanjutan. Rudi mengikuti seleksi lanjutan. Simpulan ...",
+      "opsi": {
+        "A": "Rudi lulus SKD.",
+        "B": "Rudi tidak lulus SKD.",
+        "C": "Rudi diterima di STAN.",
+        "D": "Semua yang lulus SKD mengikuti seleksi lanjutan.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Hanya jika p, q\" berarti q → p. Rudi mengikuti seleksi lanjutan, jadi ia lulus SKD."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua A adalah B. Sebagian B adalah C. Simpulan yang PASTI benar ...",
+      "opsi": {
+        "A": "Sebagian A adalah C.",
+        "B": "Semua A adalah C.",
+        "C": "Tidak ada A yang C.",
+        "D": "Tidak ada simpulan yang pasti tentang A dan C.",
+        "E": "Semua C adalah A."
+      },
+      "jawaban": "D",
+      "pembahasan": "Bagian B yang C belum tentu termasuk A."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "mudah",
+      "teks": "Lima pegawai (P, Q, R, S, T) antre di loket. Q tepat di belakang P. T paling depan. S paling belakang. R tidak bersebelahan dengan T. Urutan kedua dari depan adalah ...",
+      "opsi": {
+        "A": "Q",
+        "B": "P",
+        "C": "R",
+        "D": "S",
+        "E": "T"
+      },
+      "jawaban": "B",
+      "pembahasan": "T posisi 1, S posisi 5. P–Q berurutan dan R tidak di posisi 2. Jadi P di 2, Q di 3, R di 4."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Enam berkas (1–6) diperiksa berurutan. Berkas 4 diperiksa sebelum berkas 2. Berkas 6 diperiksa terakhir. Berkas 1 diperiksa tepat setelah berkas 2. Berkas 3 diperiksa pertama. Berkas 5 diperiksa setelah berkas 1. Berkas keempat yang diperiksa adalah ...",
+      "opsi": {
+        "A": "berkas 2",
+        "B": "berkas 4",
+        "C": "berkas 5",
+        "D": "berkas 3",
+        "E": "berkas 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Urutan: 3, 4, 2, 1, 5, 6. Berkas keempat adalah berkas 1."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Nilai ujian: Ani > Budi, Cici < Dedi, Budi > Dedi, Eko < Cici. Siapa yang nilainya terendah?",
+      "opsi": {
+        "A": "Cici",
+        "B": "Dedi",
+        "C": "Eko",
+        "D": "Budi",
+        "E": "Ani"
+      },
+      "jawaban": "C",
+      "pembahasan": "Urutan: Ani > Budi > Dedi > Cici > Eko."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Kode: MEJA = NFKB. Maka KURSI = ...",
+      "opsi": {
+        "A": "LVSTJ",
+        "B": "LVSTI",
+        "C": "JTQRH",
+        "D": "LUSTJ",
+        "E": "LVRTJ"
+      },
+      "jawaban": "A",
+      "pembahasan": "Setiap huruf digeser satu ke depan: K→L, U→V, R→S, S→T, I→J."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jika 2 ⊕ 3 = 13 dan 4 ⊕ 1 = 17, maka 3 ⊕ 3 = ...",
+      "opsi": {
+        "A": "15",
+        "B": "9",
+        "C": "12",
+        "D": "18",
+        "E": "27"
+      },
+      "jawaban": "D",
+      "pembahasan": "a ⊕ b = a² + b²: 4 + 9 = 13, 16 + 1 = 17, 9 + 9 = 18."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Hari ini Rabu. Hari apakah 100 hari lagi?",
+      "opsi": {
+        "A": "Kamis",
+        "B": "Jumat",
+        "C": "Sabtu",
+        "D": "Rabu",
+        "E": "Selasa"
+      },
+      "jawaban": "B",
+      "pembahasan": "100 = 14 × 7 + 2. Rabu + 2 hari = Jumat."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Jam menunjukkan pukul 04.00. Sudut terkecil antara jarum jam dan jarum menit adalah ...",
+      "opsi": {
+        "A": "90°",
+        "B": "100°",
+        "C": "150°",
+        "D": "60°",
+        "E": "120°"
+      },
+      "jawaban": "E",
+      "pembahasan": "Setiap jam = 30°. Pukul 4 → 4 × 30° = 120°."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Dari kantor, Rina berjalan 6 km ke utara lalu 8 km ke timur. Jarak terpendek Rina dari kantor adalah ...",
+      "opsi": {
+        "A": "14 km",
+        "B": "12 km",
+        "C": "10 km",
+        "D": "8 km",
+        "E": "2 km"
+      },
+      "jawaban": "C",
+      "pembahasan": "√(6² + 8²) = 10 km."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "mudah",
+      "teks": "Sebab: tarif cukai rokok dinaikkan. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "harga rokok di pasaran naik",
+        "B": "jumlah petani tembakau bertambah",
+        "C": "penerimaan pajak penghasilan turun",
+        "D": "harga beras naik",
+        "E": "ekspor rokok dilarang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kenaikan cukai menaikkan harga jual rokok."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Pernyataan berikut yang merupakan fakta adalah ...",
+      "opsi": {
+        "A": "Pajak di Indonesia terlalu tinggi.",
+        "B": "Gaji pegawai pajak paling menarik.",
+        "C": "Kebijakan fiskal tahun ini kurang tepat.",
+        "D": "APBN ditetapkan setiap tahun dengan undang-undang.",
+        "E": "Semua orang senang membayar pajak."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pasal 23 UUD 1945 mengatur APBN ditetapkan setiap tahun dengan UU; pilihan lain adalah opini."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Ani lebih tua dari Beni. Cita lebih muda dari Beni. Dodi lebih tua dari Ani. Yang termuda adalah ...",
+      "opsi": {
+        "A": "Beni",
+        "B": "Cita",
+        "C": "Ani",
+        "D": "Dodi",
+        "E": "tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Urutan usia: Dodi > Ani > Beni > Cita."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Semua peserta yang lulus TPA mengikuti TBI. Sebagian peserta TBI lulus tes kesehatan. Budi tidak mengikuti TBI. Simpulan ...",
+      "opsi": {
+        "A": "Budi lulus tes kesehatan.",
+        "B": "Budi lulus TPA.",
+        "C": "Budi tidak lulus tes kesehatan.",
+        "D": "Tidak dapat disimpulkan apa pun tentang Budi.",
+        "E": "Budi tidak lulus TPA."
+      },
+      "jawaban": "E",
+      "pembahasan": "Modus tollens: lulus TPA → ikut TBI. Budi tidak ikut TBI, jadi tidak lulus TPA."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Pada satu rak ada 4 map: merah, kuning, hijau, biru. Map hijau tidak di ujung. Map merah tepat di kiri map kuning. Map biru di ujung kiri. Urutan dari kiri adalah ...",
+      "opsi": {
+        "A": "biru, merah, kuning, hijau",
+        "B": "biru, merah, hijau, kuning",
+        "C": "biru, hijau, merah, kuning",
+        "D": "hijau, biru, merah, kuning",
+        "E": "biru, kuning, merah, hijau"
+      },
+      "jawaban": "C",
+      "pembahasan": "Biru posisi 1. Hijau di posisi 2 atau 3; merah-kuning berurutan. Jika hijau di 3, merah-kuning tidak muat. Jadi hijau 2, merah 3, kuning 4."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Semua kepala seksi adalah pegawai tetap. Sebagian pegawai tetap adalah lulusan STAN. Simpulan yang PASTI benar ...",
+      "opsi": {
+        "A": "Belum tentu ada kepala seksi yang lulusan STAN.",
+        "B": "Sebagian kepala seksi lulusan STAN.",
+        "C": "Semua kepala seksi lulusan STAN.",
+        "D": "Semua lulusan STAN kepala seksi.",
+        "E": "Tidak ada kepala seksi yang lulusan STAN."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pegawai tetap yang lulusan STAN belum tentu termasuk kepala seksi, jadi tidak ada kepastian."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "x adalah bilangan bulat positif. Jika x² < 30 dan x > 4, maka x = ...",
+      "opsi": {
+        "A": "4",
+        "B": "6",
+        "C": "3",
+        "D": "5",
+        "E": "7"
+      },
+      "jawaban": "D",
+      "pembahasan": "x² < 30 → x ≤ 5; x > 4 → x = 5."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebuah bilangan dua angka. Angka puluhan 3 lebih besar dari angka satuan. Jumlah kedua angka 11. Bilangan itu adalah ...",
+      "opsi": {
+        "A": "47",
+        "B": "74",
+        "C": "83",
+        "D": "65",
+        "E": "56"
+      },
+      "jawaban": "B",
+      "pembahasan": "p − s = 3 dan p + s = 11 → p = 7, s = 4."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "mudah",
+      "teks": "Semua kendaraan dinas berpelat merah. Mobil X berpelat hitam. Simpulan ...",
+      "opsi": {
+        "A": "Mobil X kendaraan dinas.",
+        "B": "Mobil X milik pejabat.",
+        "C": "Semua pelat merah kendaraan dinas.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Mobil X bukan kendaraan dinas."
+      },
+      "jawaban": "E",
+      "pembahasan": "Modus tollens."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sedang",
+      "teks": "Dalam rapat ada 6 orang dan setiap orang berjabat tangan tepat sekali dengan semua orang lain. Banyak jabat tangan adalah ...",
+      "opsi": {
+        "A": "30",
+        "B": "36",
+        "C": "15",
+        "D": "12",
+        "E": "21"
+      },
+      "jawaban": "C",
+      "pembahasan": "C(6,2) = 6 × 5 : 2 = 15."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Sebab: suku bunga Bank Indonesia diturunkan. Akibat yang paling mungkin ...",
+      "opsi": {
+        "A": "bunga kredit cenderung turun dan pinjaman usaha meningkat",
+        "B": "tabungan masyarakat melonjak",
+        "C": "harga ekspor naik tajam",
+        "D": "jumlah pajak dikurangi",
+        "E": "nilai rupiah pasti menguat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penurunan suku bunga acuan mendorong bunga kredit turun sehingga permintaan kredit naik."
+    },
+    {
+      "topik": "Logika",
+      "tingkat": "sulit",
+      "teks": "Jika Senin libur, kantor tutup. Jika kantor tutup, layanan daring tetap buka. Layanan daring tidak buka. Simpulan ...",
+      "opsi": {
+        "A": "Senin libur.",
+        "B": "Kantor tutup.",
+        "C": "Layanan daring rusak.",
+        "D": "Senin tidak libur.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Rantai p → q → r dan ~r, jadi ~q dan ~p."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "The annual report ___ by the finance team last week.",
+      "opsi": {
+        "A": "prepared",
+        "B": "was prepared",
+        "C": "is preparing",
+        "D": "has prepare",
+        "E": "prepares"
+      },
+      "jawaban": "B",
+      "pembahasan": "Passive voice in the past: was prepared."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "If the budget is approved, the project ___ next month.",
+      "opsi": {
+        "A": "started",
+        "B": "would have started",
+        "C": "starting",
+        "D": "had started",
+        "E": "will start"
+      },
+      "jawaban": "E",
+      "pembahasan": "First conditional: if + present, will + verb."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "She has worked at the tax office ___ 2019.",
+      "opsi": {
+        "A": "for",
+        "B": "during",
+        "C": "since",
+        "D": "from",
+        "E": "at"
+      },
+      "jawaban": "C",
+      "pembahasan": "\"Since\" + a point in time."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "Neither the manager nor the employees ___ informed about the audit.",
+      "opsi": {
+        "A": "were",
+        "B": "was",
+        "C": "is",
+        "D": "be",
+        "E": "has"
+      },
+      "jawaban": "A",
+      "pembahasan": "With neither...nor, the verb agrees with the nearer subject (employees, plural): were."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The auditor asked me where ___.",
+      "opsi": {
+        "A": "were the documents",
+        "B": "are the documents",
+        "C": "the documents are being",
+        "D": "the documents were",
+        "E": "did the documents"
+      },
+      "jawaban": "D",
+      "pembahasan": "Embedded question uses statement word order."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "___ the heavy traffic, all participants arrived on time.",
+      "opsi": {
+        "A": "Although",
+        "B": "Despite",
+        "C": "Because",
+        "D": "Even",
+        "E": "However"
+      },
+      "jawaban": "B",
+      "pembahasan": "\"Despite\" + noun phrase."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The new policy is ___ than the previous one.",
+      "opsi": {
+        "A": "effectiver",
+        "B": "most effective",
+        "C": "effective",
+        "D": "more effectively",
+        "E": "more effective"
+      },
+      "jawaban": "E",
+      "pembahasan": "Comparative of a long adjective: more effective."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "I would have attended the seminar if I ___ about it earlier.",
+      "opsi": {
+        "A": "knew",
+        "B": "have known",
+        "C": "had known",
+        "D": "would know",
+        "E": "know"
+      },
+      "jawaban": "C",
+      "pembahasan": "Third conditional: if + past perfect."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The officer ___ helped us is very friendly.",
+      "opsi": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "whose",
+        "E": "what"
+      },
+      "jawaban": "A",
+      "pembahasan": "Relative pronoun for a person as subject: who."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "By the end of this year, the ministry ___ 50 new offices.",
+      "opsi": {
+        "A": "opens",
+        "B": "opened",
+        "C": "has opened",
+        "D": "will have opened",
+        "E": "is opening"
+      },
+      "jawaban": "D",
+      "pembahasan": "Future perfect with \"by the end of\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "It is important that every taxpayer ___ the form correctly.",
+      "opsi": {
+        "A": "completes",
+        "B": "complete",
+        "C": "completed",
+        "D": "to complete",
+        "E": "completing"
+      },
+      "jawaban": "B",
+      "pembahasan": "Subjunctive after \"It is important that\": base form."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The statistics in this report ___ collected from 34 provinces.",
+      "opsi": {
+        "A": "was",
+        "B": "has",
+        "C": "is",
+        "D": "have",
+        "E": "were"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Statistics\" (data figures) is plural: were collected."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Not only ___ the deadline, but he also exceeded the target.",
+      "opsi": {
+        "A": "he met",
+        "B": "he did meet",
+        "C": "did he meet",
+        "D": "met he",
+        "E": "does he met"
+      },
+      "jawaban": "C",
+      "pembahasan": "Inversion after \"Not only\" at the beginning: did he meet."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Hardly ___ the meeting when the power went out.",
+      "opsi": {
+        "A": "had they started",
+        "B": "they had started",
+        "C": "did they started",
+        "D": "they started",
+        "E": "have they started"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Hardly ... when\" with inversion and past perfect."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The proposal, ___ was submitted in May, has finally been approved.",
+      "opsi": {
+        "A": "that",
+        "B": "what",
+        "C": "who",
+        "D": "which",
+        "E": "where"
+      },
+      "jawaban": "D",
+      "pembahasan": "Non-defining relative clause (with commas) uses which, not that."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "mudah",
+      "teks": "Our office is closed ___ Sundays.",
+      "opsi": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "by",
+        "E": "during"
+      },
+      "jawaban": "B",
+      "pembahasan": "Days take \"on\"."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "Everyone in the department ___ to attend the training.",
+      "opsi": {
+        "A": "are required",
+        "B": "require",
+        "C": "requiring",
+        "D": "have required",
+        "E": "is required"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"Everyone\" is singular."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sedang",
+      "teks": "The manager suggested ___ the report before Friday.",
+      "opsi": {
+        "A": "to finish",
+        "B": "finish",
+        "C": "finishing",
+        "D": "finished",
+        "E": "to finishing"
+      },
+      "jawaban": "C",
+      "pembahasan": "\"Suggest\" is followed by a gerund."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "Had the documents been complete, the application ___ approved.",
+      "opsi": {
+        "A": "would have been",
+        "B": "will be",
+        "C": "would be",
+        "D": "had been",
+        "E": "was"
+      },
+      "jawaban": "A",
+      "pembahasan": "Inverted third conditional: Had + past participle, would have been."
+    },
+    {
+      "topik": "TBI: Structure",
+      "tingkat": "sulit",
+      "teks": "The more you practice, ___ you will become.",
+      "opsi": {
+        "A": "more confident",
+        "B": "the most confident",
+        "C": "most confident",
+        "D": "the more confident",
+        "E": "the confident"
+      },
+      "jawaban": "D",
+      "pembahasan": "Double comparative: the more ..., the more ...."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"revenue\" is closest in meaning to ...",
+      "opsi": {
+        "A": "expense",
+        "B": "income",
+        "C": "debt",
+        "D": "loss",
+        "E": "tax rate"
+      },
+      "jawaban": "B",
+      "pembahasan": "Revenue = income/pendapatan."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "mudah",
+      "teks": "The word \"deadline\" means ...",
+      "opsi": {
+        "A": "the beginning of a project",
+        "B": "a long holiday",
+        "C": "a type of contract",
+        "D": "a meeting schedule",
+        "E": "the latest time something must be done"
+      },
+      "jawaban": "E",
+      "pembahasan": "Deadline = batas waktu."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"fluctuate\" is closest in meaning to ...",
+      "opsi": {
+        "A": "stay the same",
+        "B": "disappear",
+        "C": "rise and fall",
+        "D": "grow steadily",
+        "E": "increase suddenly"
+      },
+      "jawaban": "C",
+      "pembahasan": "Fluctuate = naik turun."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"The figures were verified by an independent auditor.\" The word \"verified\" means ...",
+      "opsi": {
+        "A": "checked for accuracy",
+        "B": "published",
+        "C": "calculated",
+        "D": "ignored",
+        "E": "reduced"
+      },
+      "jawaban": "A",
+      "pembahasan": "Verify = memeriksa kebenaran."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The word \"mandatory\" is closest in meaning to ...",
+      "opsi": {
+        "A": "optional",
+        "B": "temporary",
+        "C": "expensive",
+        "D": "compulsory",
+        "E": "difficult"
+      },
+      "jawaban": "D",
+      "pembahasan": "Mandatory = wajib."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "The opposite of \"surplus\" is ...",
+      "opsi": {
+        "A": "profit",
+        "B": "deficit",
+        "C": "excess",
+        "D": "growth",
+        "E": "saving"
+      },
+      "jawaban": "B",
+      "pembahasan": "Surplus >< deficit."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sedang",
+      "teks": "\"The ministry will allocate funds for rural schools.\" The word \"allocate\" means ...",
+      "opsi": {
+        "A": "borrow",
+        "B": "collect",
+        "C": "refuse",
+        "D": "spend wastefully",
+        "E": "assign for a purpose"
+      },
+      "jawaban": "E",
+      "pembahasan": "Allocate = mengalokasikan."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sulit",
+      "teks": "The word \"comply\" is closest in meaning to ...",
+      "opsi": {
+        "A": "complain",
+        "B": "compare",
+        "C": "obey",
+        "D": "complete",
+        "E": "compete"
+      },
+      "jawaban": "C",
+      "pembahasan": "Comply with = mematuhi."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sulit",
+      "teks": "\"The company was audited after the discrepancy was found.\" The word \"discrepancy\" means ...",
+      "opsi": {
+        "A": "a difference that should not exist",
+        "B": "a large profit",
+        "C": "a new rule",
+        "D": "a delay in payment",
+        "E": "a computer error"
+      },
+      "jawaban": "A",
+      "pembahasan": "Discrepancy = ketidaksesuaian."
+    },
+    {
+      "topik": "TBI: Vocabulary",
+      "tingkat": "sulit",
+      "teks": "The word \"feasible\" is closest in meaning to ...",
+      "opsi": {
+        "A": "impossible",
+        "B": "profitable",
+        "C": "popular",
+        "D": "possible to do",
+        "E": "dangerous"
+      },
+      "jawaban": "D",
+      "pembahasan": "Feasible = layak/dapat dilaksanakan."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "mudah",
+      "teks": "What is the passage mainly about?",
+      "opsi": {
+        "A": "How to print invoices",
+        "B": "The use of electronic invoices for tax reporting",
+        "C": "The history of value-added tax",
+        "D": "Internet problems in rural areas",
+        "E": "How to open a small business"
+      },
+      "jawaban": "B",
+      "pembahasan": "The passage explains e-invoicing, its benefits, and challenges.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "mudah",
+      "teks": "In Indonesia, VAT invoices must be ...",
+      "opsi": {
+        "A": "printed and stored in boxes",
+        "B": "sent by post to the tax office",
+        "C": "approved by a bank",
+        "D": "written by hand",
+        "E": "issued electronically through an official application"
+      },
+      "jawaban": "E",
+      "pembahasan": "Stated in paragraph 1.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "According to the passage, how does e-invoicing reduce errors?",
+      "opsi": {
+        "A": "Officials check every invoice by hand.",
+        "B": "Businesses hire more accountants.",
+        "C": "The system checks ID numbers and calculations automatically.",
+        "D": "Invoices are printed twice.",
+        "E": "Customers check the invoices."
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"fake\" in paragraph 2 is closest in meaning to ...",
+      "opsi": {
+        "A": "false",
+        "B": "expensive",
+        "C": "old",
+        "D": "official",
+        "E": "large"
+      },
+      "jawaban": "A",
+      "pembahasan": "Fake = palsu.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Why does the government benefit from the instant flow of data?",
+      "opsi": {
+        "A": "It can reduce tax rates.",
+        "B": "It can close tax offices.",
+        "C": "It can print fewer forms.",
+        "D": "It can detect suspicious transactions earlier.",
+        "E": "It can stop using the internet."
+      },
+      "jawaban": "D",
+      "pembahasan": "Paragraph 2.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Which group may find e-invoicing difficult?",
+      "opsi": {
+        "A": "Large companies in big cities",
+        "B": "Small businesses with weak internet connections",
+        "C": "Tax officials",
+        "D": "Banks",
+        "E": "Foreign tourists"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paragraph 3.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"them\" in paragraph 3 refers to ...",
+      "opsi": {
+        "A": "tax offices",
+        "B": "invoices",
+        "C": "workshops",
+        "D": "officials",
+        "E": "small business owners"
+      },
+      "jawaban": "E",
+      "pembahasan": "\"To help them\" = to help small businesses/owners.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "What do tax offices do to support the change?",
+      "opsi": {
+        "A": "Give businesses free computers",
+        "B": "Cancel taxes for small businesses",
+        "C": "Hold free workshops and provide help desks",
+        "D": "Allow paper invoices forever",
+        "E": "Build new internet towers"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 3.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "It can be inferred that fake invoices were used to ...",
+      "opsi": {
+        "A": "pay less tax than required",
+        "B": "help customers",
+        "C": "speed up deliveries",
+        "D": "reduce paper use",
+        "E": "train new staff"
+      },
+      "jawaban": "A",
+      "pembahasan": "Fake invoices are \"a common way to avoid paying taxes\".",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "What do officials hope will happen in a few years?",
+      "opsi": {
+        "A": "All small businesses will close.",
+        "B": "VAT will be removed.",
+        "C": "Workshops will no longer be free.",
+        "D": "Paper invoices will be completely replaced.",
+        "E": "Taxes will be paid in cash only."
+      },
+      "jawaban": "D",
+      "pembahasan": "Last sentence.",
+      "stimulus": "Passage 1\n\nE-invoicing, or electronic invoicing, is changing how businesses report taxes. Instead of printing paper invoices and keeping them in boxes, companies create invoices in a government-approved system, and the data is sent directly to the tax authority. In Indonesia, value-added tax (VAT) invoices must be issued electronically through an official application.\n\nSupporters say e-invoicing reduces errors because the system automatically checks tax identification numbers and calculations. It also makes it much harder to create fake invoices, a common way to avoid paying taxes. For the government, the instant flow of data helps officials detect suspicious transactions earlier.\n\nHowever, the change is not easy for everyone. Small businesses in areas with weak internet connections may struggle to use the system, and some owners need training to understand it. To help them, tax offices hold free workshops and provide help desks. Officials hope that within a few years, paper invoices will be completely replaced."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "mudah",
+      "teks": "What is the main idea of the passage?",
+      "opsi": {
+        "A": "A high salary is the only way to save.",
+        "B": "Good habits are key to saving money.",
+        "C": "Stocks are the best investment.",
+        "D": "Online delivery is expensive.",
+        "E": "Banks pay high interest."
+      },
+      "jawaban": "B",
+      "pembahasan": "The passage argues habits matter more than salary.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "What does \"paying yourself first\" mean?",
+      "opsi": {
+        "A": "Buying something for yourself first",
+        "B": "Paying all bills before saving",
+        "C": "Asking your employer for a raise",
+        "D": "Spending money on yourself",
+        "E": "Saving a fixed portion as soon as income arrives"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "Why does automatic saving work well?",
+      "opsi": {
+        "A": "Banks give bonuses for it.",
+        "B": "It increases salaries.",
+        "C": "People are less tempted to spend the money.",
+        "D": "It removes all expenses.",
+        "E": "It is required by law."
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 1.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"fixed\" in paragraph 1 is closest in meaning to ...",
+      "opsi": {
+        "A": "set",
+        "B": "repaired",
+        "C": "small",
+        "D": "changing",
+        "E": "borrowed"
+      },
+      "jawaban": "A",
+      "pembahasan": "A fixed portion = jumlah tetap.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "According to paragraph 2, people who track their expenses often discover that ...",
+      "opsi": {
+        "A": "they earn more than they thought",
+        "B": "they need a new job",
+        "C": "banks charge too much",
+        "D": "small daily purchases add up",
+        "E": "they spend nothing on snacks"
+      },
+      "jawaban": "D",
+      "pembahasan": "Small purchases (\"leaks\") take a lot of money.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "The word \"leaks\" in paragraph 2 refers to ...",
+      "opsi": {
+        "A": "water pipes",
+        "B": "small, unnoticed expenses",
+        "C": "secret information",
+        "D": "large investments",
+        "E": "bank fees only"
+      },
+      "jawaban": "B",
+      "pembahasan": "Figurative: money slowly escaping through small purchases.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sedang",
+      "teks": "How large should an emergency fund be?",
+      "opsi": {
+        "A": "One month of salary",
+        "B": "One year of income",
+        "C": "The cost of a car",
+        "D": "Half of all savings",
+        "E": "Three to six months of living expenses"
+      },
+      "jawaban": "E",
+      "pembahasan": "Paragraph 3.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "What is the purpose of an emergency fund?",
+      "opsi": {
+        "A": "To buy stocks",
+        "B": "To pay for holidays",
+        "C": "To avoid borrowing at high interest when problems occur",
+        "D": "To lend money to friends",
+        "E": "To pay taxes"
+      },
+      "jawaban": "C",
+      "pembahasan": "Paragraph 3.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "According to the passage, when should people consider buying stocks?",
+      "opsi": {
+        "A": "After building an emergency fund",
+        "B": "Before saving anything",
+        "C": "Only when they have high incomes",
+        "D": "When they lose their jobs",
+        "E": "Never"
+      },
+      "jawaban": "A",
+      "pembahasan": "\"Only after the emergency fund is in place...\"",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    },
+    {
+      "topik": "TBI: Reading",
+      "tingkat": "sulit",
+      "teks": "Which statement is NOT supported by the passage?",
+      "opsi": {
+        "A": "Tracking expenses can reveal wasteful spending.",
+        "B": "Emergency funds protect families from expensive loans.",
+        "C": "Automatic saving reduces temptation.",
+        "D": "Saving is impossible for people with low incomes.",
+        "E": "Stocks are riskier than savings."
+      },
+      "jawaban": "D",
+      "pembahasan": "The passage says habits matter more than income, so saving is possible with low income.",
+      "stimulus": "Passage 2\n\nMany people believe that saving money requires a high income, but research suggests that habits matter more than salary. One effective method is \"paying yourself first\": as soon as income arrives, a fixed portion is moved into a savings account before any spending occurs. Because the money is set aside automatically, people are less tempted to spend it.\n\nAnother helpful habit is tracking expenses. People who record what they spend for just one month are often surprised by how much goes to small daily purchases such as snacks, drinks, and online delivery fees. Once these \"leaks\" are visible, they can be reduced without major sacrifices.\n\nFinancial planners also recommend building an emergency fund equal to three to six months of living expenses. This fund protects families from having to borrow at high interest when unexpected events occur, such as illness or job loss. Only after the emergency fund is in place should people consider riskier investments like stocks."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
