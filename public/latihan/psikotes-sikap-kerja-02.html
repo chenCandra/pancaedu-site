@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Psikotes: Sikap Kerja & Kepribadian — Part 2 — Latihan Kenzie</title>
+<title>Psikotes: Kepribadian & Sikap — Paket 1 — Latihan Kenzie</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/latihan/gaya.css">
 <script type="application/json" id="latihan-meta">
 {
   "id": "psikotes-sikap-kerja-02",
-  "label": "Sikap Kerja & Kepribadian · Part 2",
-  "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 2",
+  "label": "Kepribadian & Sikap · Paket 1 (umum)",
+  "judul": "Psikotes: Kepribadian & Sikap — Paket 1",
   "kategori": "Psikotes",
-  "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+  "deskripsi": "40 situasi sekolah, asrama, dan tempat tugas dari 8 aspek kepribadian dan sikap. Setiap pilihan bernilai 1–5.",
   "ikon": "🧭",
   "warna": "oranye",
   "waktuMenit": 30,
-  "untuk": "Calon taruna, TNI, Polri & kedinasan",
+  "untuk": "Calon peserta seleksi Polri, Unhan & kedinasan",
   "sorotan": [
     "Nilai bertingkat 1–5",
-    "8 aspek sikap",
+    "8 aspek kepribadian dan sikap",
     "Pembahasan tiap soal"
   ],
   "jumlahSoal": 40
@@ -31,860 +31,988 @@
   <div id="app"></div>
 
   <script>
-    // undefined
     window.DATA_LATIHAN = {
   "id": "psikotes-sikap-kerja-02",
-  "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 2",
+  "judul": "Psikotes: Kepribadian & Sikap — Paket 1",
   "kategori": "Psikotes",
-  "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+  "deskripsi": "40 situasi sekolah, asrama, dan tempat tugas dari 8 aspek kepribadian dan sikap. Setiap pilihan bernilai 1–5.",
   "waktuMenit": 30,
   "formatSoal": "Pilih sikap paling tepat (nilai 1–5)",
+  "bagian": [
+    {
+      "nama": "Kepribadian & Sikap",
+      "jumlah": 40,
+      "menit": 30,
+      "petunjuk": "Pilih tindakan yang paling tepat. Beberapa pilihan sama-sama baik, jadi cari yang paling kuat."
+    }
+  ],
   "keteranganMulai": [
-    "Latihan sikap kerja: pilih tindakan yang paling tepat. Setiap pilihan bernilai 1–5 seperti TKP, jadi tidak ada nilai nol kecuali tidak dijawab.",
-    "Aspek yang diukur: integritas, disiplin & tanggung jawab, kerja sama, kepemimpinan, stabilitas emosi, ketahanan kerja, loyalitas & hierarki, serta inisiatif & pelayanan.",
-    "Catatan penting: tes kepribadian asli (misalnya inventori ratusan pernyataan ya/tidak) tidak punya jawaban benar. Kerjakan dengan jujur dan konsisten, karena alat tes itu punya butir pengecek kebohongan. Latihan ini melatih cara berpikir sikap kerja, bukan menghafal jawaban.",
-    "Ini simulasi: panitia TNI, Polri dan kedinasan tidak memublikasikan soal atau kunci psikotes kepribadian."
+    "Delapan aspek: integritas, disiplin dan tanggung jawab, kerja sama, kepemimpinan, stabilitas emosi, ketahanan kerja, loyalitas dan hierarki, serta inisiatif dan pelayanan.",
+    "Di seleksi Polri, bagian ini paling dekat dengan tes kepribadian. Yang disebut \"sikap kerja\" di Polri adalah tes kecermatan, dan latihannya ada di paket terpisah.",
+    "Setiap pilihan bernilai 1–5. Tidak ada nilai nol kecuali soal tidak dijawab.",
+    "Pemilihan aspek, bentuk soal, waktu, dan nilai tiap pilihan disusun untuk latihan. Ini bukan kisi-kisi resmi panitia Polri, Unhan, atau kedinasan.",
+    "Pada tes asli, jawablah jujur dan konsisten. Banyak tes kepribadian tidak memiliki jawaban benar dan dapat mengenali jawaban yang dibuat-buat."
   ],
   "soal": [
     {
       "topik": "Integritas",
       "tingkat": "sedang",
-      "teks": "Saat mengisi formulir pendaftaran, Anda sadar tinggi badan Anda kurang 1 cm dari syarat. Seorang teman menyarankan menulis angka yang memenuhi syarat. Anda...",
+      "teks": "Anda panitia lomba. Sepupu Anda ikut sebagai peserta dan bertanya, \"Soalnya kira-kira tentang apa?\" Anda ...",
       "opsi": {
-        "A": "Menulis tinggi badan sebenarnya dan mencari jalur lain yang syaratnya sesuai",
-        "B": "Menulis angka sebenarnya lalu bertanya kepada panitia apakah ada toleransi",
-        "C": "Menunda pendaftaran sambil memikirkannya",
-        "D": "Menulis angka sebenarnya tetapi berharap petugas tidak memeriksa",
-        "E": "Menulis angka yang memenuhi syarat karena hanya selisih 1 cm"
+        "A": "menyebut hanya materi yang sudah diumumkan kepada semua peserta",
+        "B": "memberi petunjuk umum tentang bab yang sebaiknya lebih banyak dipelajari",
+        "C": "menceritakan jenis soalnya dan memintanya merahasiakan hal itu",
+        "D": "menolak menjawab apa pun dan memintanya jangan menghubungi Anda sampai lomba selesai",
+        "E": "mengatakan Anda tidak tahu soalnya supaya ia tidak tersinggung"
       },
       "skor": {
         "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
       },
       "jawaban": "A",
-      "pembahasan": "Data pendaftaran harus jujur; pemalsuan sekecil apa pun dapat menggugurkan peserta. Mencari jalur yang sesuai adalah sikap dewasa."
+      "pembahasan": "Informasi yang sudah terbuka boleh dibagikan kepada siapa saja, termasuk keluarga. Menolak bicara sama sekali juga bersih, tetapi memutus hubungan tanpa perlu. Berpura-pura tidak tahu sudah termasuk tidak jujur.",
+      "trik": "Uji adil: apakah semua peserta bisa mendapat informasi yang sama?",
+      "infoBenar": "Integritas: ucapan, catatan, dan tindakan tetap jujur, juga ketika merugikan diri sendiri atau tidak ada yang melihat.",
+      "infoSalah": "Petunjuk kecil tentang bab pun tetap kebocoran, karena hanya satu peserta yang menerimanya."
+    },
+    {
+      "topik": "Disiplin & Tanggung Jawab",
+      "tingkat": "sedang",
+      "teks": "Anda piket membuka ruang perpustakaan pukul 06.45. Hari ini kunci tertinggal di rumah, 15 menit dari sekolah. Sekarang pukul 06.30. Anda ...",
+      "opsi": {
+        "A": "meminta pengunjung menunggu sampai petugas lain yang punya kunci datang",
+        "B": "menghubungi penjaga sekolah supaya ruang dibuka dengan kunci cadangan",
+        "C": "menempel pengumuman bahwa perpustakaan hari ini dibuka lebih siang dari biasanya",
+        "D": "pulang secepatnya mengambil kunci dan memberi kabar bahwa Anda mungkin terlambat",
+        "E": "mengikuti pelajaran seperti biasa karena pengunjung pagi hari umumnya sedikit"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Tujuan piket adalah ruang terbuka tepat waktu, bukan kunci yang Anda pegang. Kunci cadangan mencapai tujuan itu. Pulang mengambil kunci menunjukkan tanggung jawab, tetapi pasti terlambat.",
+      "trik": "Tanya: cara mana yang membuat tugas tetap selesai tepat waktu?",
+      "infoBenar": "Disiplin dan tanggung jawab: menepati aturan dan janji, serta mengabari lebih awal ketika ada halangan.",
+      "infoSalah": "Pengumuman hanya memindahkan akibat kelalaian kepada pengunjung."
+    },
+    {
+      "topik": "Kerja Sama Tim",
+      "tingkat": "sedang",
+      "teks": "Kelompok Anda membagi tugas. Bagian Anda selesai dua hari lebih awal, sedangkan bagian Raka tersendat. Tenggat masih tiga hari. Anda ...",
+      "opsi": {
+        "A": "mengambil alih bagian Raka supaya kelompok pasti selesai tepat waktu",
+        "B": "melaporkan kepada guru bahwa keterlambatan nanti bukan dari Anda",
+        "C": "menanyakan kepada Raka bagian mana yang bisa Anda bantu selesaikan hari ini",
+        "D": "menyemangati Raka dan mengingatkannya bahwa tenggat tinggal tiga hari",
+        "E": "merapikan lagi bagian Anda sendiri sampai benar-benar sempurna"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Bertanya membuat bantuan tepat sasaran dan Raka tetap memegang tugasnya. Mengambil alih menyelamatkan tenggat, tetapi menghilangkan peran dan kesempatan belajarnya.",
+      "trik": "Bantu orangnya menyelesaikan, bukan menggantikan orangnya.",
+      "infoBenar": "Kerja sama: membantu tujuan bersama tanpa mengambil alih peran orang lain.",
+      "infoSalah": "Mengambil alih tampak paling berkorban, padahal waktunya masih cukup untuk bekerja bersama."
+    },
+    {
+      "topik": "Kepemimpinan",
+      "tingkat": "sedang",
+      "teks": "Anda ketua panitia. Dua seksi sama-sama meminta tambahan dana, sedangkan sisa dana hanya cukup untuk satu. Anda ...",
+      "opsi": {
+        "A": "membagi sisa dana sama rata agar kedua seksi merasa diperlakukan adil",
+        "B": "memberikan dana kepada seksi yang lebih dahulu mengajukan permintaan",
+        "C": "meminta kedua ketua seksi berunding sendiri dan menerima apa pun hasilnya",
+        "D": "meminta keduanya menunjukkan akibatnya bila permintaan itu tidak dipenuhi",
+        "E": "memberikannya kepada seksi yang paling jarang mengeluh"
+      },
+      "skor": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "jawaban": "D",
+      "pembahasan": "Dana terbatas diarahkan ke kebutuhan yang dampaknya paling besar, dan itu perlu keterangan dari keduanya. Membagi rata terasa adil, tetapi bisa membuat keduanya sama-sama kekurangan.",
+      "trik": "Adil = sesuai kebutuhan dan dampak, tidak selalu sama rata.",
+      "infoBenar": "Kepemimpinan: memberi arah, memutuskan dengan alasan yang jelas, dan memikul hasilnya.",
+      "infoSalah": "Urutan mengajukan atau sikap diam tidak menunjukkan seberapa penting kebutuhannya."
+    },
+    {
+      "topik": "Stabilitas Emosi",
+      "tingkat": "sedang",
+      "teks": "Saat Anda berpidato, mikrofon mati dan beberapa penonton tertawa. Anda ...",
+      "opsi": {
+        "A": "turun panggung dan meminta acara berikutnya dimulai lebih dahulu",
+        "B": "mempercepat pidato agar Anda bisa segera turun dari panggung",
+        "C": "menegur penonton yang tertawa supaya menghormati pembicara",
+        "D": "berhenti sejenak sampai mikrofon menyala kembali, kemudian mengulang dari awal",
+        "E": "melanjutkan dengan suara lebih keras sambil memberi isyarat kepada petugas"
+      },
+      "skor": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "jawaban": "E",
+      "pembahasan": "Gangguan teknis dihadapi dengan tenang: acara tetap berjalan dan masalahnya ditangani orang yang tepat. Menunggu juga tenang, tetapi acara terhenti dan pengulangan memakan waktu.",
+      "trik": "Gangguan kecil: tetap jalan, minta bantuan tanpa panik.",
+      "infoBenar": "Stabilitas emosi: perasaan tetap diakui, tetapi tindakan dipilih dengan tenang.",
+      "infoSalah": "Tawa penonton mudah terasa sebagai ejekan, padahal yang perlu diurus adalah mikrofonnya."
+    },
+    {
+      "topik": "Ketahanan Kerja",
+      "tingkat": "sedang",
+      "teks": "Anda bertugas memindahkan 500 buku. Setelah 200 buku, tangan Anda pegal dan sisa waktu dua jam. Anda ...",
+      "opsi": {
+        "A": "membagi sisanya menjadi beberapa putaran dengan jeda singkat",
+        "B": "beristirahat satu jam dahulu, baru memindahkan sisanya dengan tenaga penuh",
+        "C": "berhenti di 300 buku dan meminta petugas besok meneruskan",
+        "D": "melanjutkan tanpa berhenti selagi badan masih panas supaya cepat selesai",
+        "E": "mengangkat lebih banyak buku sekali jalan agar jumlah perjalanan berkurang"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Pekerjaan panjang lebih aman diselesaikan dengan irama kerja dan jeda. Terus tanpa berhenti menunjukkan daya tahan, tetapi kecepatan turun dan risiko cedera naik.",
+      "trik": "Kerja panjang = putaran pendek + jeda terukur.",
+      "infoBenar": "Ketahanan kerja: menyelesaikan tugas panjang atau berat dengan mengatur tenaga dan cara.",
+      "infoSalah": "Menambah beban sekali jalan terasa hemat, padahal otot yang lelah mudah cedera."
+    },
+    {
+      "topik": "Loyalitas & Hierarki",
+      "tingkat": "sedang",
+      "teks": "Pembina meminta regu Anda berlatih dengan formasi lama, padahal formasi baru yang Anda siapkan sudah dikuasai regu. Lomba tinggal dua minggu. Anda ...",
+      "opsi": {
+        "A": "meminta pembina melihat formasi baru dahulu sebelum regu mulai berlatih",
+        "B": "melatih formasi lama dan menanyakan pertimbangan pembina",
+        "C": "melatih formasi baru saat pembina tidak ada",
+        "D": "melatih formasi lama tanpa bertanya karena pembina lebih berpengalaman",
+        "E": "mengajak regu menyampaikan keberatan bersama supaya pembina berubah pikiran"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Arahan dijalankan, dan bertanya membantu regu memahami tujuannya. Patuh tanpa bertanya juga loyal, tetapi kesempatan belajar dan memberi masukan hilang.",
+      "trik": "Loyal = jalankan dan pahami, bukan sekadar diam.",
+      "infoBenar": "Loyalitas: menjalankan arahan yang sah, memberi masukan lewat jalur yang benar, dan tidak ikut melanggar hukum.",
+      "infoSalah": "Meminta pembina melihat dahulu itu sopan, tetapi menahan latihan sampai usul Anda ditanggapi."
+    },
+    {
+      "topik": "Inisiatif & Pelayanan",
+      "tingkat": "sedang",
+      "teks": "Di loket pendaftaran tempat Anda bertugas, orang terus menanyakan hal yang sama: letak ruang fotokopi. Anda ...",
+      "opsi": {
+        "A": "menjawab setiap pertanyaan dengan ramah dan sabar seperti biasa",
+        "B": "menulis \"hanya melayani pendaftaran\" di depan loket Anda",
+        "C": "membuat petunjuk arah yang jelas di dekat pintu masuk",
+        "D": "mengusulkan kepada panitia supaya besok ada petugas khusus penunjuk arah",
+        "E": "meminta orang yang bertanya melihat denah dan tidak mengganggu antrean"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Pertanyaan yang berulang menandakan ada informasi yang kurang. Petunjuk arah menyelesaikan sumbernya. Menjawab dengan ramah adalah layanan yang baik, tetapi antrean pendaftaran tetap terhambat.",
+      "trik": "Keluhan berulang → perbaiki sumbernya.",
+      "infoBenar": "Inisiatif dan pelayanan: memecahkan sumber masalah orang yang dilayani, dalam batas wewenang.",
+      "infoSalah": "Usulan petugas khusus boleh, tetapi lebih mahal dan baru berlaku besok."
     },
     {
       "topik": "Integritas",
       "tingkat": "sedang",
-      "teks": "Anda bertugas menjaga kantin kejujuran kelas dan melihat kas kurang Rp20.000. Anda...",
+      "teks": "Toko langganan sekolah menawarkan nota kosong kepada Anda sebagai bendahara. \"Isi sendiri saja, biar gampang,\" kata penjualnya. Anda ...",
       "opsi": {
-        "A": "Menunggu beberapa hari, siapa tahu ada yang membayar belakangan",
-        "B": "Menutupi kekurangan dengan uang sendiri tanpa melapor",
-        "C": "Mengubah catatan agar terlihat seimbang",
-        "D": "Mencatat kekurangan itu dan melaporkannya apa adanya kepada wali kelas",
-        "E": "Mengecek ulang catatan penjualan sebelum melapor"
+        "A": "menolak nota itu dan mencatat sendiri pembelian di buku kas tanpa bukti toko",
+        "B": "menerimanya dan mengisi dengan angka yang benar di sekolah",
+        "C": "menyimpannya sebagai cadangan kalau-kalau ada nota lain yang hilang",
+        "D": "meminta nota yang ditulis penjual sesuai barang dan harga sebenarnya",
+        "E": "mengisinya sedikit lebih tinggi untuk menutup ongkos perjalanan Anda"
       },
       "skor": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
         "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
+        "E": 1
       },
       "jawaban": "D",
-      "pembahasan": "Transparansi lebih penting daripada terlihat rapi. Menutupi dengan uang sendiri tampak baik tetapi menyembunyikan masalah."
+      "pembahasan": "Bukti belanja harus dibuat oleh penjual agar bisa diperiksa orang lain. Mencatat sendiri memang jujur, tetapi laporan tanpa bukti sulit dipertanggungjawabkan.",
+      "trik": "Jujur saja belum cukup; harus bisa dibuktikan.",
+      "infoBenar": "Integritas: ucapan, catatan, dan tindakan tetap jujur, juga ketika merugikan diri sendiri atau tidak ada yang melihat.",
+      "infoSalah": "Angka yang benar pada nota kosong tetap bermasalah, sebab nota itu bukan lagi pernyataan penjual."
+    },
+    {
+      "topik": "Disiplin & Tanggung Jawab",
+      "tingkat": "sedang",
+      "teks": "Guru memberi tugas pekanan tanpa pernah memeriksanya. Sudah sebulan begitu. Teman-teman berhenti mengerjakan. Anda ...",
+      "opsi": {
+        "A": "berhenti juga, karena tugas yang tidak diperiksa berarti tidak dianggap penting",
+        "B": "mengerjakan soal yang menurut Anda akan keluar di ulangan saja",
+        "C": "mengumpulkan soalnya untuk dikerjakan sekaligus menjelang ulangan akhir",
+        "D": "tetap mengerjakan semuanya serapi mungkin untuk berjaga-jaga bila suatu saat diperiksa",
+        "E": "tetap mengerjakan serta menanyakan bagian yang sulit kepada guru"
+      },
+      "skor": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "jawaban": "E",
+      "pembahasan": "Disiplin yang kuat tidak bergantung pada pemeriksaan. Bertanya membuat tugas itu benar-benar berguna. Mengerjakan demi berjaga-jaga juga disiplin, tetapi alasannya masih karena takut diperiksa.",
+      "trik": "Disiplin dari dalam: tetap jalan walau tidak dilihat.",
+      "infoBenar": "Disiplin dan tanggung jawab: menepati aturan dan janji, serta mengabari lebih awal ketika ada halangan.",
+      "infoSalah": "Perhatikan alasan di balik tindakan. Tindakan yang sama bisa digerakkan oleh tujuan atau oleh rasa takut."
+    },
+    {
+      "topik": "Kerja Sama Tim",
+      "tingkat": "sedang",
+      "teks": "Dalam tim baru, satu anggota berasal dari daerah lain dan logatnya sering ditirukan teman-teman sambil tertawa. Ia ikut tersenyum. Anda ...",
+      "opsi": {
+        "A": "berhenti ikut tertawa dan menanyakan perasaannya secara pribadi",
+        "B": "menganggapnya tanda akrab karena ia sendiri ikut tersenyum",
+        "C": "ikut menirukan logat daerah lain supaya ia tidak merasa sendirian",
+        "D": "menegur semua teman saat itu juga agar kebiasaan tersebut segera berhenti",
+        "E": "mengalihkan pembicaraan setiap kali logatnya mulai ditirukan"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Senyum belum tentu berarti nyaman. Menanyakan secara pribadi memberi tahu keadaan sebenarnya tanpa membuatnya jadi pusat perhatian. Teguran terbuka berniat baik, tetapi bisa membuatnya makin canggung.",
+      "trik": "Jangan menebak dari senyum; tanyakan di tempat yang aman.",
+      "infoBenar": "Kerja sama: membantu tujuan bersama tanpa mengambil alih peran orang lain.",
+      "infoSalah": "Mengalihkan pembicaraan meredakan sesaat, tetapi kebiasaannya tetap berulang."
+    },
+    {
+      "topik": "Kepemimpinan",
+      "tingkat": "sedang",
+      "teks": "Seorang anggota regu yang biasanya rajin mulai sering melamun dan salah gerakan selama sepekan. Anda sebagai ketua ...",
+      "opsi": {
+        "A": "memindahkannya ke barisan belakang agar kesalahannya tidak terlihat",
+        "B": "mengajaknya bicara berdua untuk mengetahui apa yang terjadi",
+        "C": "mengingatkan seluruh regu agar lebih berkonsentrasi tanpa menyebut namanya",
+        "D": "memberinya latihan tambahan berdua dengan Anda sampai gerakannya kembali benar",
+        "E": "membandingkannya dengan anggota lain supaya ia terpacu kembali"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Perubahan mendadak pada orang yang rajin biasanya ada sebabnya. Latihan tambahan menunjukkan kepedulian, tetapi mengobati gejala sebelum tahu penyebabnya.",
+      "trik": "Orang rajin tiba-tiba menurun → cari sebab sebelum memberi obat.",
+      "infoBenar": "Kepemimpinan: memberi arah, memutuskan dengan alasan yang jelas, dan memikul hasilnya.",
+      "infoSalah": "Peringatan umum terdengar halus, tetapi orang yang bersangkutan belum tentu terbantu."
+    },
+    {
+      "topik": "Stabilitas Emosi",
+      "tingkat": "sedang",
+      "teks": "Teman yang Anda tunggu datang terlambat satu jam tanpa kabar. Anda kesal. Begitu ia tiba, Anda ...",
+      "opsi": {
+        "A": "menyambutnya seperti biasa dan menyimpan rasa kesal itu untuk Anda sendiri",
+        "B": "menyindirnya di depan teman lain agar ia tidak mengulanginya",
+        "C": "menanyakan apa yang terjadi setelah mengatakan bahwa Anda kesal",
+        "D": "bersikap dingin sampai ia menyadari kesalahannya dan meminta maaf",
+        "E": "membalas dengan datang terlambat pada janji berikutnya"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Perasaan disampaikan dengan kata yang jelas, dan ia diberi kesempatan menjelaskan. Menyimpan kesal menjaga suasana, tetapi masalah yang sama mudah terulang dan kesalnya menumpuk.",
+      "trik": "Rumus: \"saya merasa ... karena ...\", sesudah itu dengarkan.",
+      "infoBenar": "Stabilitas emosi: perasaan tetap diakui, tetapi tindakan dipilih dengan tenang.",
+      "infoSalah": "Sikap dingin dan sindiran adalah kemarahan yang dikirim lewat jalan memutar."
+    },
+    {
+      "topik": "Ketahanan Kerja",
+      "tingkat": "sedang",
+      "teks": "Anda bekerja paruh waktu melayani pembeli. Menjelang tutup, toko masih ramai dan Anda sudah sangat lelah. Anda ...",
+      "opsi": {
+        "A": "mempercepat setiap layanan agar antrean segera habis meskipun percakapan dipersingkat",
+        "B": "meminta rekan menggantikan Anda di kasir selama sisa jam buka",
+        "C": "melayani seperlunya tanpa banyak bicara sampai waktu tutup tiba",
+        "D": "menjaga kesopanan kepada pembeli dan menunda pekerjaan lain yang bisa menunggu",
+        "E": "memasang tanda tutup lebih awal supaya tidak ada pembeli baru"
+      },
+      "skor": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "jawaban": "D",
+      "pembahasan": "Saat tenaga menipis, pilih yang paling penting dan lepaskan yang bisa ditunda. Mempercepat layanan membantu antrean, tetapi pembeli terakhir menerima layanan yang lebih buruk.",
+      "trik": "Lelah: kurangi jumlah pekerjaan, bukan mutunya.",
+      "infoBenar": "Ketahanan kerja: menyelesaikan tugas panjang atau berat dengan mengatur tenaga dan cara.",
+      "infoSalah": "Pertukaran tugas bisa dilakukan, tetapi rekan Anda mungkin sama lelahnya."
+    },
+    {
+      "topik": "Loyalitas & Hierarki",
+      "tingkat": "sedang",
+      "teks": "Atasan Anda keliru menyebut jadwal di depan peserta. Jika dibiarkan, peserta akan datang di jam yang salah. Anda ...",
+      "opsi": {
+        "A": "membiarkannya dan tetap diam, karena meralat atasan di depan umum tidak pantas",
+        "B": "menunggu acara selesai dan mengirim ralat kepada semua peserta",
+        "C": "memberi tahu peserta di dekat Anda bahwa jamnya keliru",
+        "D": "mengangkat tangan dan menyebutkan jam yang benar dengan sopan kepada semua peserta",
+        "E": "memberitahukannya pelan-pelan saat itu agar ia sendiri yang membetulkan"
+      },
+      "skor": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "jawaban": "E",
+      "pembahasan": "Informasi segera benar dan wibawa atasan tetap terjaga. Meralat langsung dengan sopan juga menyelamatkan peserta, tetapi tidak perlu dilakukan terbuka bila ada cara yang lebih halus.",
+      "trik": "Cepat benar + jaga kehormatan.",
+      "infoBenar": "Loyalitas: menjalankan arahan yang sah, memberi masukan lewat jalur yang benar, dan tidak ikut melanggar hukum.",
+      "infoSalah": "Ralat setelah acara berisiko tidak dibaca oleh peserta yang telanjur pulang."
+    },
+    {
+      "topik": "Inisiatif & Pelayanan",
+      "tingkat": "sedang",
+      "teks": "Seorang ibu datang tiga menit setelah loket tutup. Berkasnya lengkap dan hari ini hari terakhir. Atasan Anda masih di ruangan. Anda ...",
+      "opsi": {
+        "A": "meminta izin atasan yang masih di ruangan untuk memproses berkas itu",
+        "B": "memintanya kembali besok dengan harapan masih bisa diterima",
+        "C": "menunjuk tulisan jam layanan di kaca loket dan melanjutkan berkemas",
+        "D": "menerima berkasnya karena lengkap dan hanya terlambat tiga menit",
+        "E": "menjelaskan aturan penutupan dengan ramah dan menyarankan jalur pengaduan"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Anda membantu tanpa melampaui wewenang, dan atasan memang masih dapat ditanya. Langsung menerima juga menolong, tetapi berkasnya bisa dipersoalkan karena diterima di luar aturan.",
+      "trik": "Ingin menolong di luar aturan → minta izin yang berwenang.",
+      "infoBenar": "Inisiatif dan pelayanan: memecahkan sumber masalah orang yang dilayani, dalam batas wewenang.",
+      "infoSalah": "Menyuruh kembali besok memberi harapan yang Anda sendiri tidak yakin."
     },
     {
       "topik": "Integritas",
       "tingkat": "sedang",
-      "teks": "Teman satu tim meminta Anda menandatangani daftar hadir latihan atas namanya karena ia terlambat. Anda...",
+      "teks": "Artikel Anda dimuat di majalah sekolah dan banyak dipuji. Anda teringat satu paragrafnya disalin dari internet tanpa menyebut sumber. Anda ...",
       "opsi": {
-        "A": "Menandatangani dan menawarkan bantuan serupa di lain waktu",
-        "B": "Menolak dengan sopan dan menyarankan ia melapor langsung kepada pelatih",
-        "C": "Menolak dan mengingatkan bahwa daftar hadir harus diisi sendiri",
-        "D": "Diam saja dan tidak menanggapi",
-        "E": "Menandatangani sekali ini saja karena kasihan"
+        "A": "berjanji mencantumkan sumber pada semua tulisan berikutnya",
+        "B": "meminta redaksi mencantumkan sumber paragraf itu pada edisi berikutnya",
+        "C": "menunggu dahulu apakah ada pembaca yang mempersoalkan paragraf tersebut",
+        "D": "menulis permintaan maaf di akun pribadi Anda",
+        "E": "menganggapnya wajar karena hanya satu paragraf dan isinya pengetahuan umum"
       },
       "skor": {
+        "A": 3,
         "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
+        "C": 2,
+        "D": 4,
+        "E": 1
       },
       "jawaban": "B",
-      "pembahasan": "Menitip absen adalah bentuk ketidakjujuran. Menolak dengan sopan sambil memberi jalan keluar menjaga integritas dan pertemanan."
+      "pembahasan": "Kesalahan diperbaiki di tempat terjadinya, lewat pihak yang berwenang, agar pembaca majalah ikut tahu. Mengaku di akun pribadi juga jujur, tetapi tidak menjangkau semua pembaca majalah.",
+      "trik": "Perbaiki di tempat salahnya terjadi.",
+      "infoBenar": "Integritas: ucapan, catatan, dan tindakan tetap jujur, juga ketika merugikan diri sendiri atau tidak ada yang melihat.",
+      "infoSalah": "Janji untuk masa depan baik, tetapi tidak membetulkan kekeliruan yang sudah terbit."
+    },
+    {
+      "topik": "Disiplin & Tanggung Jawab",
+      "tingkat": "sedang",
+      "teks": "Anda sanggup menyelesaikan poster acara hari Jumat. Pada hari Rabu Anda sadar pekerjaan itu butuh waktu sampai Minggu. Anda ...",
+      "opsi": {
+        "A": "bekerja hingga larut agar tetap selesai Jumat walaupun hasilnya kurang rapi",
+        "B": "menyelesaikannya sampai Minggu karena acara sendiri baru berlangsung pekan depan",
+        "C": "memberi tahu panitia hari itu juga beserta bagian yang bisa selesai Jumat",
+        "D": "menyerahkan seluruh pekerjaan kepada teman lain yang lebih terbiasa mendesain",
+        "E": "memberi tahu panitia pada hari Jumat sambil menunjukkan hasil sementara"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Kabar lebih awal memberi panitia waktu untuk menyesuaikan rencana. Memaksakan diri memang menepati tanggal, tetapi mengorbankan mutu tanpa persetujuan panitia.",
+      "trik": "Janji terancam meleset → kabari sejak tahu, bukan sejak lewat.",
+      "infoBenar": "Disiplin dan tanggung jawab: menepati aturan dan janji, serta mengabari lebih awal ketika ada halangan.",
+      "infoSalah": "Kabar yang datang pada hari tenggat hampir sama merugikannya dengan tidak memberi kabar."
+    },
+    {
+      "topik": "Kerja Sama Tim",
+      "tingkat": "sedang",
+      "teks": "Tim Anda harus memutuskan warna seragam. Suara terbagi tiga sama kuat, dan rapat sudah berjalan satu jam. Anda mengusulkan ...",
+      "opsi": {
+        "A": "mengundi ketiga pilihan agar cepat selesai dan tidak ada yang merasa dikalahkan",
+        "B": "meminta ketua memutuskan sendiri dan semua anggota menerimanya",
+        "C": "menunda rapat sampai pekan depan agar semua orang berpikir ulang",
+        "D": "menyepakati dahulu kriteria seperti harga dan bahan sebelum memilih",
+        "E": "mengikuti pilihan anggota paling senior dan mengakhiri rapat"
+      },
+      "skor": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "jawaban": "D",
+      "pembahasan": "Kriteria bersama mengubah adu selera menjadi pertimbangan yang bisa dinilai. Undian cepat dan adil, tetapi tidak mempertimbangkan kebutuhan tim.",
+      "trik": "Buntu soal selera → sepakati ukurannya dulu.",
+      "infoBenar": "Kerja sama: membantu tujuan bersama tanpa mengambil alih peran orang lain.",
+      "infoSalah": "Cara cepat baik untuk hal kecil, tetapi seragam menyangkut biaya dan dipakai lama."
+    },
+    {
+      "topik": "Kepemimpinan",
+      "tingkat": "sedang",
+      "teks": "Sebagai ketua tim lomba, Anda harus memilih satu dari dua pembicara. Dimas lebih terampil, Lala sahabat Anda dan sangat ingin tampil. Anda ...",
+      "opsi": {
+        "A": "memilih Lala karena semangatnya dapat menutup kekurangan keterampilannya",
+        "B": "meminta pembina yang memilih agar hubungan Anda dengan Lala tetap terjaga",
+        "C": "membagi waktu tampil sama rata antara Dimas dan Lala",
+        "D": "memilih Dimas dan menjelaskan alasannya kepada Lala secara pribadi",
+        "E": "memilih berdasarkan uji coba singkat yang dinilai seluruh tim"
+      },
+      "skor": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "jawaban": "E",
+      "pembahasan": "Uji coba yang dinilai bersama membuat keputusan terbuka dan tidak bergantung pada hubungan pribadi Anda. Langsung memilih Dimas juga objektif, hanya saja dasarnya masih penilaian Anda sendiri.",
+      "trik": "Ada kedekatan pribadi → pakai cara menilai yang bisa dilihat semua orang.",
+      "infoBenar": "Kepemimpinan: memberi arah, memutuskan dengan alasan yang jelas, dan memikul hasilnya.",
+      "infoSalah": "Menyerahkan keputusan kepada pembina melindungi Anda, tetapi menghindari tugas seorang ketua."
+    },
+    {
+      "topik": "Stabilitas Emosi",
+      "tingkat": "sedang",
+      "teks": "Anda salah membaca jadwal sehingga tidak sempat mengikuti satu tes percobaan berbayar. Uangnya tidak kembali. Anda ...",
+      "opsi": {
+        "A": "memasang pengingat ganda untuk jadwal tes berikutnya",
+        "B": "memikirkan kesalahan itu berulang kali supaya benar-benar kapok",
+        "C": "menyalahkan panitia dan menganggap tulisan jadwalnya terlalu kecil",
+        "D": "meminta panitia mempertimbangkan jadwal susulan bagi Anda",
+        "E": "menghibur diri bahwa tes percobaan tidak memengaruhi kelulusan"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Kesalahan yang tidak bisa dibatalkan paling berguna bila diubah menjadi pencegahan. Meminta susulan layak dicoba, tetapi hasilnya di tangan orang lain dan tidak memperbaiki kebiasaan.",
+      "trik": "Yang sudah lewat: ambil pelajarannya, pasang pagarnya.",
+      "infoBenar": "Stabilitas emosi: perasaan tetap diakui, tetapi tindakan dipilih dengan tenang.",
+      "infoSalah": "Menyesali berulang-ulang terasa seperti bertanggung jawab, padahal tidak mengubah apa pun."
+    },
+    {
+      "topik": "Ketahanan Kerja",
+      "tingkat": "sedang",
+      "teks": "Selama tiga bulan Anda mendapat tugas yang sama setiap hari: mencocokkan data. Kesalahan Anda mulai bertambah. Anda ...",
+      "opsi": {
+        "A": "mendengarkan musik supaya tidak jenuh selama bekerja",
+        "B": "membuat daftar periksa dari jenis kesalahan yang sering muncul",
+        "C": "meminta dipindahkan ke tugas lain yang lebih bervariasi",
+        "D": "mengerjakan lebih lambat agar setiap data dapat diperiksa dua kali",
+        "E": "menganggapnya wajar dan meneruskan cara kerja yang sama"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Kesalahan berulang punya pola. Daftar periksa menutup pola itu sekaligus membuat pekerjaan lebih terarah. Memeriksa dua kali juga teliti, tetapi memakan waktu untuk data yang sebenarnya aman.",
+      "trik": "Salah berulang → cari polanya → buat daftar periksa.",
+      "infoBenar": "Ketahanan kerja: menyelesaikan tugas panjang atau berat dengan mengatur tenaga dan cara.",
+      "infoSalah": "Mengusir jenuh itu baik, tetapi belum tentu mengurangi kesalahan."
+    },
+    {
+      "topik": "Loyalitas & Hierarki",
+      "tingkat": "sedang",
+      "teks": "Anda anggota baru. Senior meminta Anda membelikan makan siangnya setiap hari dengan uangnya sendiri, sampai Anda sering terlambat bertugas. Anda ...",
+      "opsi": {
+        "A": "menitip pembelian kepada teman lain supaya kedua hal tetap berjalan",
+        "B": "sengaja membelikan pesanan yang salah agar ia berhenti meminta",
+        "C": "menjelaskan dengan sopan kepadanya bahwa jam tugas Anda terganggu",
+        "D": "memenuhinya sampai masa anggota baru selesai dan meminta maaf bila terlambat",
+        "E": "melaporkan senior itu kepada komandan tanpa membicarakannya terlebih dahulu"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Menghormati senior tidak berarti mengorbankan tugas resmi. Penjelasan langsung dan sopan memberi kesempatan senior untuk menyesuaikan. Menitip kepada teman hanya memindahkan beban.",
+      "trik": "Hormat pada orang, setia pada tugas.",
+      "infoBenar": "Loyalitas: menjalankan arahan yang sah, memberi masukan lewat jalur yang benar, dan tidak ikut melanggar hukum.",
+      "infoSalah": "Melapor itu hak Anda, tetapi lebih tepat ditempuh bila pembicaraan langsung tidak membuahkan hasil."
+    },
+    {
+      "topik": "Inisiatif & Pelayanan",
+      "tingkat": "sedang",
+      "teks": "Anda melihat formulir layanan sekolah memakai istilah yang membingungkan. Banyak orang tua salah mengisinya. Anda petugas magang. Anda ...",
+      "opsi": {
+        "A": "membuat contoh formulir terisi dan menempelkannya di meja layanan",
+        "B": "membantu setiap orang tua mengisi formulir supaya tidak ada yang salah",
+        "C": "mencetak formulir versi Anda sendiri untuk menggantikan yang lama",
+        "D": "menunjukkan contoh kesalahan terbanyak dan usul perbaikannya kepada petugas tetap",
+        "E": "mengembalikan formulir yang salah dan menyuruh orang tua lebih teliti membaca"
+      },
+      "skor": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "jawaban": "D",
+      "pembahasan": "Masukan dengan bukti kepada orang yang berwenang dapat memperbaiki formulirnya untuk semua orang. Contoh terisi juga banyak menolong, tetapi istilah yang membingungkan tetap ada di formulirnya.",
+      "trik": "Inisiatif yang tepat: bukti + usul + lewat orang berwenang.",
+      "infoBenar": "Inisiatif dan pelayanan: memecahkan sumber masalah orang yang dilayani, dalam batas wewenang.",
+      "infoSalah": "Mengganti formulir resmi sendiri melampaui wewenang, walaupun isinya mungkin lebih baik."
     },
     {
       "topik": "Integritas",
       "tingkat": "sedang",
-      "teks": "Hasil pengukuran praktikum Anda tidak sesuai teori. Anda...",
+      "teks": "Dalam wawancara seleksi, penguji memuji Anda karena mengira Anda ketua OSIS. Sebenarnya Anda sekretaris. Anda ...",
       "opsi": {
-        "A": "Mengulang percobaan bila waktu masih cukup, lalu melaporkan hasilnya",
-        "B": "Bertanya kepada teman apakah hasil mereka juga berbeda",
-        "C": "Membulatkan angka agar lebih mendekati teori",
-        "D": "Menyalin data teman yang sesuai teori",
-        "E": "Melaporkan data apa adanya dan membahas kemungkinan penyebab perbedaannya"
+        "A": "menjawab pertanyaan berikutnya seolah-olah Anda memang pernah menjadi ketua",
+        "B": "memberitahukannya kepada panitia setelah seluruh wawancara selesai",
+        "C": "membiarkannya karena kekeliruan itu berasal dari penguji, bukan dari Anda",
+        "D": "menjelaskan tugas-tugas sekretaris ketika nanti ditanya tentang pengalaman",
+        "E": "meluruskan saat itu juga bahwa jabatan Anda adalah sekretaris"
       },
       "skor": {
-        "E": 5,
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "jawaban": "E",
+      "pembahasan": "Membiarkan orang lain percaya pada hal keliru yang menguntungkan kita sama saja dengan tidak jujur. Semakin cepat diluruskan, semakin kecil pengaruhnya pada penilaian.",
+      "trik": "Diam yang menguntungkan diri = tidak jujur.",
+      "infoBenar": "Integritas: ucapan, catatan, dan tindakan tetap jujur, juga ketika merugikan diri sendiri atau tidak ada yang melihat.",
+      "infoSalah": "Menjelaskan tugas sekretaris bisa membuat penguji paham, tetapi tidak pasti dan menunda kejelasan."
+    },
+    {
+      "topik": "Disiplin & Tanggung Jawab",
+      "tingkat": "sedang",
+      "teks": "Aturan asrama mewajibkan lampu padam pukul 22.00. Besok ada ulangan dan Anda belum selesai belajar. Anda ...",
+      "opsi": {
+        "A": "berhenti belajar dan bangun lebih pagi untuk melanjutkan",
+        "B": "belajar dengan lampu kecil di bawah selimut supaya tidak mengganggu",
+        "C": "menyalakan lampu kamar karena ulangan lebih penting",
+        "D": "meminta izin pembina memakai ruang belajar setelah pukul 22.00 untuk malam itu",
+        "E": "mengulang materi dalam ingatan sambil berbaring, sekalipun waktu tidur berkurang"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Bangun lebih pagi memenuhi aturan dan kebutuhan belajar tanpa meminta pengecualian. Meminta izin juga cara yang benar, tetapi sebaiknya disimpan untuk keadaan yang tidak bisa diatasi sendiri.",
+      "trik": "Cari cara yang memenuhi aturan dahulu, baru minta pengecualian.",
+      "infoBenar": "Disiplin dan tanggung jawab: menepati aturan dan janji, serta mengabari lebih awal ketika ada halangan.",
+      "infoSalah": "Tidak mengganggu orang lain bukan berarti tidak melanggar aturan."
+    },
+    {
+      "topik": "Kerja Sama Tim",
+      "tingkat": "sedang",
+      "teks": "Anda dan Sita menyusun laporan bersama. Sita mengubah bagian yang Anda tulis tanpa memberi tahu, dan hasilnya memang lebih baik. Anda ...",
+      "opsi": {
+        "A": "memeriksa juga bagian Sita untuk mencari hal yang bisa Anda perbaiki",
+        "B": "mengakui perbaikannya dan mengusulkan saling berkabar ke depannya",
+        "C": "mengembalikan tulisan Anda semula dan meminta Sita menjelaskan alasannya",
+        "D": "menerimanya tanpa komentar karena yang penting laporannya menjadi lebih baik",
+        "E": "meminta pembagian tugas dibuat terpisah agar hal ini tidak terulang"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Hasil baik dan cara kerja yang baik sama-sama perlu dijaga. Diam demi hasil memang mengutamakan tim, tetapi kebiasaan mengubah tanpa kabar bisa menimbulkan masalah di kemudian hari.",
+      "trik": "Pisahkan dua hal: hasilnya dihargai, caranya dibicarakan.",
+      "infoBenar": "Kerja sama: membantu tujuan bersama tanpa mengambil alih peran orang lain.",
+      "infoSalah": "Membalas dengan mencari kekurangan Sita terlihat seperti kerja teliti, tetapi berangkat dari rasa tersinggung."
+    },
+    {
+      "topik": "Kepemimpinan",
+      "tingkat": "sedang",
+      "teks": "Anda memimpin kelompok kerja bakti. Setelah satu jam, sebagian besar anggota duduk dan bermain ponsel. Anda ...",
+      "opsi": {
+        "A": "terus bekerja dengan giat supaya anggota lain malu dan ikut bergerak",
+        "B": "menyelesaikan kerja bakti lebih awal karena tenaga anggota sudah habis",
+        "C": "membagi pekerjaan tersisa menjadi bagian kecil dengan penanggung jawab",
+        "D": "memberi waktu istirahat sepuluh menit untuk semuanya dan melanjutkan setelah itu",
+        "E": "mengumpulkan semua ponsel sampai pekerjaan dinyatakan selesai"
+      },
+      "skor": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Orang sering berhenti karena tidak jelas harus mengerjakan apa. Bagian kecil dengan nama penanggung jawab membuat kerja terarah. Memberi contoh juga baik, tetapi belum tentu dimengerti sebagai ajakan.",
+      "trik": "Kelompok lesu: perjelas siapa mengerjakan apa.",
+      "infoBenar": "Kepemimpinan: memberi arah, memutuskan dengan alasan yang jelas, dan memikul hasilnya.",
+      "infoSalah": "Mengumpulkan ponsel menghilangkan gangguan, tetapi tidak memberi arah kerja."
+    },
+    {
+      "topik": "Stabilitas Emosi",
+      "tingkat": "sedang",
+      "teks": "Dua jam sebelum tes wawancara, Anda membaca kabar bahwa pesaing terkuat Anda sudah lulus lebih dulu di jalur lain dengan nilai tinggi. Anda ...",
+      "opsi": {
+        "A": "mencari tahu cara ia menjawab wawancara agar bisa Anda tiru",
+        "B": "menenangkan diri dengan pikiran bahwa jalur yang ia ikuti lebih mudah",
+        "C": "menghubungi teman-teman untuk menanyakan pendapat mereka tentang peluang Anda",
+        "D": "menutup ponsel dan membaca kembali catatan persiapan Anda",
+        "E": "mengubah semua jawaban yang sudah Anda siapkan"
+      },
+      "skor": {
         "A": 4,
         "B": 3,
         "C": 2,
-        "D": 1
+        "D": 5,
+        "E": 1
+      },
+      "jawaban": "D",
+      "pembahasan": "Dua jam terakhir dipakai untuk hal yang masih Anda kendalikan. Meniru cara orang lain bisa memberi gagasan, tetapi waktunya sempit dan dapat mengganggu persiapan sendiri.",
+      "trik": "Sebelum tes: persempit perhatian ke hal yang bisa dikendalikan.",
+      "infoBenar": "Stabilitas emosi: perasaan tetap diakui, tetapi tindakan dipilih dengan tenang.",
+      "infoSalah": "Mengubah persiapan di saat akhir biasanya lahir dari cemas, bukan dari pertimbangan."
+    },
+    {
+      "topik": "Ketahanan Kerja",
+      "tingkat": "sedang",
+      "teks": "Kelompok Anda mendaki. Dua kilometer sebelum pos, hujan turun dan jalur licin. Sebagian ingin terus karena sudah dekat. Anda ...",
+      "opsi": {
+        "A": "membiarkan setiap orang memutuskan sendiri untuk terus atau berhenti",
+        "B": "mengirim dua orang terkuat lebih dahulu untuk mencari bantuan di pos",
+        "C": "kembali turun saat itu juga meskipun jalur turun sama licinnya",
+        "D": "terus berjalan pelan dengan jarak rapat karena pos sudah dekat",
+        "E": "mengusulkan berteduh sebentar untuk menilai jalur dan keadaan anggota"
+      },
+      "skor": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
       },
       "jawaban": "E",
-      "pembahasan": "Kejujuran ilmiah: data asli dilaporkan, perbedaan dianalisis, bukan disesuaikan."
+      "pembahasan": "Daya tahan termasuk kemampuan berhenti untuk menilai risiko. Berjalan pelan dan rapat cukup hati-hati, tetapi keputusannya diambil sebelum keadaan anggota diketahui.",
+      "trik": "Kondisi berubah: berhenti, nilai, putuskan.",
+      "infoBenar": "Ketahanan kerja: menyelesaikan tugas panjang atau berat dengan mengatur tenaga dan cara.",
+      "infoSalah": "Kata \"sudah dekat\" sering membuat orang mengabaikan bahaya."
+    },
+    {
+      "topik": "Loyalitas & Hierarki",
+      "tingkat": "sedang",
+      "teks": "Pimpinan baru menghapus kegiatan yang dulu Anda rintis. Alasannya masuk akal, tetapi Anda kecewa. Dalam rapat Anda ...",
+      "opsi": {
+        "A": "menerima keputusan itu dan menyerahkan catatan yang masih berguna",
+        "B": "bertanya kepada anggota lain siapa saja yang keberatan dengan keputusan tersebut",
+        "C": "diam dalam rapat dan menjalankan kegiatan itu secara tidak resmi",
+        "D": "menyatakan mendukung dan tidak membicarakan kegiatan itu lagi",
+        "E": "meminta waktu satu bulan untuk membuktikan bahwa kegiatan itu masih layak"
+      },
+      "skor": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "jawaban": "A",
+      "pembahasan": "Loyalitas ditujukan kepada tujuan organisasi, bukan kepada karya pribadi. Menyatakan dukungan sudah baik, tetapi pengalaman dari kegiatan itu sebaiknya tidak ikut hilang.",
+      "trik": "Keputusan sah dan masuk akal: dukung, wariskan ilmunya.",
+      "infoBenar": "Loyalitas: menjalankan arahan yang sah, memberi masukan lewat jalur yang benar, dan tidak ikut melanggar hukum.",
+      "infoSalah": "Meminta masa pembuktian wajar bila alasannya lemah. Di sini alasannya sudah Anda akui masuk akal."
+    },
+    {
+      "topik": "Inisiatif & Pelayanan",
+      "tingkat": "sedang",
+      "teks": "Seorang pengunjung tunarungu datang ke meja Anda, dan Anda tidak bisa bahasa isyarat. Anda ...",
+      "opsi": {
+        "A": "berbicara lebih pelan dengan gerak bibir yang jelas",
+        "B": "menawarkan berkomunikasi lewat tulisan di kertas atau ponsel",
+        "C": "bertanya kepada pendampingnya dan mencatat jawabannya",
+        "D": "mencari petugas lain yang mungkin bisa berbahasa isyarat",
+        "E": "mempersilakannya menunggu sampai pengunjung lain selesai dilayani"
+      },
+      "skor": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "jawaban": "B",
+      "pembahasan": "Tulisan langsung tersedia dan memungkinkan ia menyampaikan sendiri keperluannya. Mencari petugas yang bisa berbahasa isyarat juga baik, tetapi belum tentu ada dan ia harus menunggu.",
+      "trik": "Layani orangnya langsung, dengan cara yang bisa ia pakai.",
+      "infoBenar": "Inisiatif dan pelayanan: memecahkan sumber masalah orang yang dilayani, dalam batas wewenang.",
+      "infoSalah": "Bertanya kepada pendamping terasa praktis, tetapi mengabaikan orang yang sebenarnya dilayani."
     },
     {
       "topik": "Integritas",
       "tingkat": "sedang",
-      "teks": "Petugas seleksi keliru memberi Anda nilai lebih tinggi dari yang seharusnya. Anda...",
+      "teks": "Anda menemukan dompet berisi uang dan KTP di angkutan umum. Anda sedang terburu-buru ke sekolah. Anda ...",
       "opsi": {
-        "A": "Diam karena kesalahan itu bukan tanggung jawab Anda",
-        "B": "Diam dan memberi tahu teman cara memanfaatkan kesalahan serupa",
-        "C": "Memberi tahu petugas agar nilai diperbaiki",
-        "D": "Memberi tahu petugas jika ada kesempatan bertanya",
-        "E": "Menunggu dan melihat apakah petugas menyadarinya sendiri"
+        "A": "membawanya dan menghubungi pemilik sepulang sekolah melalui alamat di KTP",
+        "B": "mengambil uangnya untuk disumbangkan dan mengirimkan KTP-nya kepada pemilik",
+        "C": "menyerahkannya ke petugas terminal sambil mencatat nama petugasnya",
+        "D": "menitipkannya kepada sopir supaya dikembalikan bila pemiliknya mencari",
+        "E": "membiarkannya di kursi karena pemiliknya mungkin akan kembali mencari"
       },
       "skor": {
+        "A": 4,
+        "B": 1,
         "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
+        "D": 3,
+        "E": 2
       },
       "jawaban": "C",
-      "pembahasan": "Keuntungan dari kesalahan orang lain bukan hak kita. Seleksi yang adil dimulai dari kejujuran peserta."
+      "pembahasan": "Petugas resmi adalah tempat pertama yang akan didatangi pemilik, dan nama petugas membuat penyerahan dapat ditelusuri. Mengantar sendiri juga baik, tetapi pemilik harus menunggu dan cemas lebih lama.",
+      "trik": "Barang temuan: cepat, resmi, dan ada jejaknya.",
+      "infoBenar": "Integritas: ucapan, catatan, dan tindakan tetap jujur, juga ketika merugikan diri sendiri atau tidak ada yang melihat.",
+      "infoSalah": "Menyumbangkan uang orang lain bukan kebaikan, karena yang berhak memutuskan adalah pemiliknya."
     },
     {
       "topik": "Disiplin & Tanggung Jawab",
       "tingkat": "sedang",
-      "teks": "Anda punya jadwal lari pagi, tetapi semalam tidur larut karena menonton pertandingan. Pagi ini Anda...",
+      "teks": "Anda meminjam kamera sekolah. Saat dikembalikan, Anda melihat goresan kecil di lensa dan tidak yakin apakah itu dari Anda. Anda ...",
       "opsi": {
-        "A": "Tetap bangun dan berlatih, lalu mengatur agar tidak tidur larut lagi",
-        "B": "Berlatih dengan porsi lebih ringan agar tetap sesuai jadwal",
-        "C": "Menggeser latihan ke sore hari",
-        "D": "Melewatkan latihan dan berjanji menggantinya kapan-kapan",
-        "E": "Tidur lagi dan berhenti mengikuti jadwal minggu ini"
+        "A": "langsung menawarkan diri menanggung seluruh biaya perbaikan lensa",
+        "B": "memeriksa foto-foto lama untuk mencari tahu sejak kapan goresan itu muncul",
+        "C": "mengembalikannya tanpa menyebut goresan karena belum tentu salah Anda",
+        "D": "menyampaikan goresan itu apa adanya kepada petugas, termasuk keraguan Anda",
+        "E": "menyebut peminjam sebelumnya sebagai kemungkinan penyebab goresan itu"
       },
       "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
-      },
-      "jawaban": "A",
-      "pembahasan": "Disiplin berarti menepati komitmen walau tidak nyaman, sekaligus memperbaiki penyebabnya."
-    },
-    {
-      "topik": "Disiplin & Tanggung Jawab",
-      "tingkat": "sedang",
-      "teks": "Anda lupa mengerjakan tugas piket kelas kemarin. Anda...",
-      "opsi": {
-        "A": "Menunggu ditegur dulu baru mengerjakan",
-        "B": "Beralasan sedang sibuk",
-        "C": "Menyalahkan teman piket lain",
-        "D": "Mengakui kepada ketua kelas dan menggantinya hari ini",
-        "E": "Menggantinya hari ini tanpa banyak penjelasan"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Bertanggung jawab berarti mengakui kelalaian dan segera menebusnya."
-    },
-    {
-      "topik": "Disiplin & Tanggung Jawab",
-      "tingkat": "sedang",
-      "teks": "Anda dipercaya menyimpan perlengkapan regu, dan salah satunya hilang. Anda...",
-      "opsi": {
-        "A": "Mengatakan barang itu memang tidak pernah diserahkan",
-        "B": "Melapor kepada pembina, mencari, dan siap mengganti bila memang lalai",
-        "C": "Mencari dulu dengan teliti, lalu melapor bila tidak ketemu",
-        "D": "Meminjam barang serupa dari regu lain tanpa melapor",
-        "E": "Diam saja sampai ada yang menanyakan"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Amanah dijaga dengan keterbukaan; menyembunyikan atau berbohong memperburuk masalah."
-    },
-    {
-      "topik": "Disiplin & Tanggung Jawab",
-      "tingkat": "sedang",
-      "teks": "Batas pengumpulan berkas pendaftaran tinggal tiga hari dan masih ada dokumen yang belum lengkap. Anda...",
-      "opsi": {
-        "A": "Mengurus dokumen paling penting lebih dulu",
-        "B": "Menunggu hari terakhir karena biasanya masih sempat",
-        "C": "Meminta orang tua mengurus semuanya",
-        "D": "Mengumpulkan berkas seadanya",
-        "E": "Membuat daftar dokumen yang kurang dan mengurusnya hari ini juga"
-      },
-      "skor": {
-        "E": 5,
         "A": 4,
         "B": 3,
         "C": 2,
-        "D": 1
+        "D": 5,
+        "E": 1
       },
-      "jawaban": "E",
-      "pembahasan": "Perencanaan dan tindakan segera mencegah kegagalan administratif."
-    },
-    {
-      "topik": "Disiplin & Tanggung Jawab",
-      "tingkat": "sedang",
-      "teks": "Pelatih memberi program latihan mandiri selama libur tanpa diawasi. Anda...",
-      "opsi": {
-        "A": "Berlatih menjelang akhir libur saja",
-        "B": "Tidak berlatih karena tidak ada yang mengawasi",
-        "C": "Menjalankan program sesuai jadwal dan mencatat hasilnya",
-        "D": "Menjalankan sebagian besar program sesuai kemampuan",
-        "E": "Berlatih hanya bila sedang bersemangat"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Disiplin sejati terlihat saat tidak diawasi."
+      "jawaban": "D",
+      "pembahasan": "Petugas perlu tahu keadaan barang, termasuk bagian yang Anda sendiri tidak yakin. Menawarkan ganti rugi terdengar mulia, tetapi mendahului pemeriksaan.",
+      "trik": "Laporkan fakta, termasuk bagian yang belum pasti.",
+      "infoBenar": "Disiplin dan tanggung jawab: menepati aturan dan janji, serta mengabari lebih awal ketika ada halangan.",
+      "infoSalah": "Mencari bukti sendiri berguna, tetapi menunda laporan membuat Anda tampak menutupi."
     },
     {
       "topik": "Kerja Sama Tim",
       "tingkat": "sedang",
-      "teks": "Dalam kerja kelompok, satu anggota hampir tidak berkontribusi. Anda...",
+      "teks": "Regu Anda bertugas membersihkan aula bersama regu lain. Regu lain datang hanya separuh. Anda ...",
       "opsi": {
-        "A": "Mengajaknya bicara, menanyakan kendalanya, dan memberinya tugas yang jelas",
-        "B": "Membagi ulang tugas agar setiap orang punya bagian",
-        "C": "Mengerjakan bagiannya agar tugas cepat selesai",
-        "D": "Mengeluh kepada anggota lain",
-        "E": "Mencoret namanya dari laporan tanpa bicara"
+        "A": "mencatat nama yang tidak hadir untuk disampaikan kepada pembina",
+        "B": "menunggu anggota regu lain lengkap sambil mengerjakan bagian Anda dengan pelan",
+        "C": "mengerjakan setengah aula sesuai jatah dan meninggalkan sisanya",
+        "D": "mengerjakan semuanya dengan regu sendiri agar aula cepat bersih",
+        "E": "membagi ulang pekerjaan aula bersama semua anggota yang hadir"
       },
       "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
-      },
-      "jawaban": "A",
-      "pembahasan": "Kerja sama yang baik mencari penyebab dan melibatkan semua anggota, bukan menyingkirkan."
-    },
-    {
-      "topik": "Kerja Sama Tim",
-      "tingkat": "sedang",
-      "teks": "Ide Anda ditolak dalam rapat tim, dan tim memilih ide lain. Anda...",
-      "opsi": {
-        "A": "Ikut bekerja tetapi kurang bersemangat",
-        "B": "Bekerja setengah hati sambil menunggu ide lain gagal",
-        "C": "Menolak ikut karena merasa idenya lebih baik",
-        "D": "Mendukung keputusan tim dan bekerja sungguh-sungguh menjalankannya",
-        "E": "Menerima keputusan dan menyimpan ide untuk kesempatan lain"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Setelah keputusan diambil, anggota tim yang baik mendukung sepenuhnya."
-    },
-    {
-      "topik": "Kerja Sama Tim",
-      "tingkat": "sedang",
-      "teks": "Teman satu regu tertinggal saat lari beregu. Anda...",
-      "opsi": {
-        "A": "Meninggalkannya agar waktu pribadi tetap bagus",
-        "B": "Memberi semangat dan menyesuaikan tempo agar regu tetap bersama",
-        "C": "Memberi semangat sambil tetap menjaga tempo",
-        "D": "Terus berlari karena itu urusan masing-masing",
-        "E": "Menegurnya dengan keras di depan regu"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Dalam tugas beregu, keberhasilan dinilai dari regu, bukan individu tercepat."
-    },
-    {
-      "topik": "Kerja Sama Tim",
-      "tingkat": "sedang",
-      "teks": "Anda dan rekan berbeda pendapat tentang cara menyelesaikan tugas. Anda...",
-      "opsi": {
-        "A": "Mencoba cara rekan dulu, lalu mengevaluasi hasilnya",
-        "B": "Meminta orang lain memutuskan",
-        "C": "Tetap memakai cara sendiri tanpa memberi tahu",
-        "D": "Berdebat sampai rekan mengalah",
-        "E": "Mendiskusikan kelebihan kedua cara dan memilih yang terbaik bersama"
-      },
-      "skor": {
-        "E": 5,
-        "A": 4,
+        "A": 1,
         "B": 3,
         "C": 2,
-        "D": 1
+        "D": 4,
+        "E": 5
       },
       "jawaban": "E",
-      "pembahasan": "Perbedaan diselesaikan dengan diskusi berbasis tujuan bersama."
-    },
-    {
-      "topik": "Kerja Sama Tim",
-      "tingkat": "sedang",
-      "teks": "Tim Anda menang lomba, dan wartawan sekolah ingin mewawancarai Anda saja sebagai ketua. Anda...",
-      "opsi": {
-        "A": "Menekankan peran Anda sendiri",
-        "B": "Mengaku sebagai satu-satunya penentu kemenangan",
-        "C": "Menyampaikan bahwa kemenangan ini hasil kerja seluruh tim dan menyebut peran anggota",
-        "D": "Mengajak satu-dua anggota ikut diwawancarai",
-        "E": "Menjawab seperlunya tanpa menyebut anggota lain"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Pemimpin yang baik membagi pujian kepada tim."
+      "pembahasan": "Keadaan berubah, maka pembagian kerja disesuaikan dengan orang yang ada. Mengerjakan semua sendiri menunjukkan semangat, tetapi mengabaikan anggota regu lain yang sudah datang.",
+      "trik": "Rencana lama tidak cocok lagi → bagi ulang, mulai kerja.",
+      "infoBenar": "Kerja sama: membantu tujuan bersama tanpa mengambil alih peran orang lain.",
+      "infoSalah": "Jatah yang adil di atas kertas tidak berguna bila aulanya tetap kotor."
     },
     {
       "topik": "Kepemimpinan",
       "tingkat": "sedang",
-      "teks": "Sebagai ketua regu, dua anggota Anda bertengkar menjelang lomba. Anda...",
+      "teks": "Ketua sebelumnya punya cara kerja yang disukai anggota, tetapi lambat. Anda baru terpilih menggantikannya. Langkah awal Anda ...",
       "opsi": {
-        "A": "Memisahkan, mendengarkan keduanya, lalu mengarahkan fokus ke tujuan regu",
-        "B": "Meminta keduanya berdamai demi lomba",
-        "C": "Melaporkannya kepada pembina dan menunggu",
-        "D": "Membiarkan mereka menyelesaikan sendiri",
-        "E": "Memihak anggota yang lebih Anda sukai"
+        "A": "mempelajari cara lama bersama anggota dan menandai bagian yang memperlambat",
+        "B": "mengumumkan bahwa cara lama terbukti lambat dan harus segera ditinggalkan",
+        "C": "meminta mantan ketua tetap mengatur pekerjaan sampai Anda terbiasa",
+        "D": "mempertahankan cara lama selama satu semester untuk menjaga kenyamanan anggota",
+        "E": "menerapkan cara Anda sendiri sejak awal selagi anggota masih bersemangat"
       },
       "skor": {
         "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
       },
       "jawaban": "A",
-      "pembahasan": "Pemimpin menengahi secara adil dan mengembalikan fokus tim."
-    },
-    {
-      "topik": "Kepemimpinan",
-      "tingkat": "sedang",
-      "teks": "Rencana kegiatan yang Anda pimpin gagal karena kesalahan perhitungan Anda. Anda...",
-      "opsi": {
-        "A": "Fokus memperbaiki tanpa membahas penyebab",
-        "B": "Menyalahkan keadaan cuaca",
-        "C": "Menyalahkan anggota yang menjalankan",
-        "D": "Mengakui kesalahan di depan tim dan menyusun perbaikan bersama",
-        "E": "Mengakui kesalahan kepada pembina"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Pemimpin bertanggung jawab atas keputusannya dan belajar dari kesalahan."
-    },
-    {
-      "topik": "Kepemimpinan",
-      "tingkat": "sedang",
-      "teks": "Anggota baru di regu Anda tampak canggung dan sering diam. Anda...",
-      "opsi": {
-        "A": "Mengabaikannya karena belum berkontribusi",
-        "B": "Mengajaknya bicara, mengenalkan pada anggota lain, dan memberinya peran",
-        "C": "Memasangkannya dengan anggota senior yang ramah",
-        "D": "Membiarkannya beradaptasi sendiri",
-        "E": "Menegurnya agar lebih aktif"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Pemimpin membantu anggota baru merasa diterima dan berguna."
-    },
-    {
-      "topik": "Kepemimpinan",
-      "tingkat": "sedang",
-      "teks": "Tugas regu sangat banyak dan waktu sempit. Anda sebagai ketua...",
-      "opsi": {
-        "A": "Membagi tugas rata kepada semua anggota",
-        "B": "Mengerjakan sebagian besar tugas sendiri",
-        "C": "Menunggu arahan pembina",
-        "D": "Membiarkan anggota memilih tugas sesukanya tanpa pemantauan",
-        "E": "Membagi tugas sesuai kemampuan anggota dan memantau kemajuannya"
-      },
-      "skor": {
-        "E": 5,
-        "A": 4,
-        "B": 3,
-        "C": 2,
-        "D": 1
-      },
-      "jawaban": "E",
-      "pembahasan": "Delegasi sesuai kemampuan dan pemantauan adalah inti kepemimpinan."
-    },
-    {
-      "topik": "Kepemimpinan",
-      "tingkat": "sedang",
-      "teks": "Anggota regu meminta Anda mengizinkan mereka pulang lebih awal dari latihan wajib. Anda...",
-      "opsi": {
-        "A": "Mengizinkan semuanya asal pembina tidak tahu",
-        "B": "Ikut pulang lebih awal bersama mereka",
-        "C": "Menjelaskan alasan latihan wajib dan menawarkan solusi bila ada keperluan mendesak",
-        "D": "Menolak dengan menjelaskan aturan",
-        "E": "Mengizinkan sebagian agar tidak ribut"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Pemimpin menegakkan aturan dengan penjelasan, tetap peka pada keperluan anggota."
+      "pembahasan": "Perubahan yang dimulai dengan memahami cara lama lebih mudah diterima dan lebih tepat sasaran. Mempertahankan cara lama menjaga kenyamanan, tetapi membiarkan kelambatan yang sudah diketahui.",
+      "trik": "Pemimpin baru: pahami → tandai → ubah bersama.",
+      "infoBenar": "Kepemimpinan: memberi arah, memutuskan dengan alasan yang jelas, dan memikul hasilnya.",
+      "infoSalah": "Cepat mengubah terlihat tegas, tetapi tanpa dukungan anggota perubahan jarang bertahan."
     },
     {
       "topik": "Stabilitas Emosi",
       "tingkat": "sedang",
-      "teks": "Hasil tes fisik Anda di bawah target, sementara teman Anda lulus. Anda...",
+      "teks": "Dalam pertandingan, wasit mengambil keputusan yang menurut Anda salah dan tim Anda kebobolan. Anda kapten. Anda ...",
       "opsi": {
-        "A": "Menerima hasilnya, menganalisis kekurangan, dan menyusun latihan tambahan",
-        "B": "Merasa kecewa sebentar lalu bertanya kepada pelatih apa yang perlu diperbaiki",
-        "C": "Diam dan menghindari teman beberapa hari",
-        "D": "Merasa tes itu tidak adil",
-        "E": "Berhenti berlatih karena merasa tidak berbakat"
+        "A": "meminta tim bermain lebih keras untuk membalas ketertinggalan",
+        "B": "mengajak tim kembali bermain setelah menyampaikan keberatan sesuai aturan",
+        "C": "memprotes wasit dengan suara tinggi agar ia lebih hati-hati nanti",
+        "D": "menerima keputusan itu tanpa bicara dan langsung kembali ke posisi",
+        "E": "mengajak tim berhenti bermain sampai keputusan tersebut diubah"
       },
       "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
         "E": 1
       },
-      "jawaban": "A",
-      "pembahasan": "Kegagalan diolah menjadi rencana perbaikan."
-    },
-    {
-      "topik": "Stabilitas Emosi",
-      "tingkat": "sedang",
-      "teks": "Seseorang mengejek Anda di media sosial. Anda...",
-      "opsi": {
-        "A": "Membicarakannya dengan teman untuk melampiaskan kesal",
-        "B": "Membalas dengan sindiran",
-        "C": "Membalas dengan kata-kata kasar",
-        "D": "Tidak membalas, menyimpan bukti, dan melapor bila sudah melewati batas",
-        "E": "Mengabaikannya dan fokus pada kegiatan sendiri"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Mengendalikan emosi dan menempuh jalur yang benar lebih bijak daripada membalas."
-    },
-    {
-      "topik": "Stabilitas Emosi",
-      "tingkat": "sedang",
-      "teks": "Menjelang tes, Anda merasa sangat gugup. Anda...",
-      "opsi": {
-        "A": "Meninggalkan ruangan sebelum tes dimulai",
-        "B": "Menarik napas dalam, mengingat persiapan yang sudah dilakukan, dan fokus pada soal",
-        "C": "Berdoa dan menenangkan diri sebelum mulai",
-        "D": "Mengobrol dengan peserta lain untuk mengalihkan perhatian",
-        "E": "Terus memikirkan kemungkinan gagal"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
       "jawaban": "B",
-      "pembahasan": "Teknik napas dan fokus membantu mengendalikan kecemasan."
+      "pembahasan": "Kapten berhak menyampaikan keberatan dengan cara yang diatur, tetapi perhatian tim harus cepat kembali ke permainan. Menerima tanpa bicara juga terkendali, hanya saja hak tim tidak disampaikan.",
+      "trik": "Sampaikan sekali dengan benar, kemudian lanjut.",
+      "infoBenar": "Stabilitas emosi: perasaan tetap diakui, tetapi tindakan dipilih dengan tenang.",
+      "infoSalah": "Semangat membalas bisa terlihat positif, tetapi sering berujung pelanggaran."
     },
     {
-      "topik": "Stabilitas Emosi",
+      "topik": "Ketahanan Kerja",
       "tingkat": "sedang",
-      "teks": "Pelatih menegur Anda dengan keras di depan teman-teman. Anda...",
+      "teks": "Anda berjanji menulis jurnal latihan tiap hari. Pada minggu ketiga Anda hanya mengisi dua dari tujuh hari. Anda ...",
       "opsi": {
-        "A": "Menerima teguran walau merasa malu",
-        "B": "Diam tetapi kesal sepanjang latihan",
-        "C": "Membantah di depan teman-teman",
-        "D": "Pergi meninggalkan latihan",
-        "E": "Menerima teguran, memperbaiki kesalahan, dan bertanya bila belum jelas"
+        "A": "mengisi kembali lima hari yang kosong berdasarkan ingatan",
+        "B": "menghentikan jurnal dan memulai lagi pada awal bulan depan",
+        "C": "menulis cukup tiga baris setiap selesai makan malam",
+        "D": "meminta teman mengingatkan Anda setiap malam sampai terbiasa",
+        "E": "menggantinya dengan jurnal mingguan yang ditulis setiap hari Minggu"
       },
       "skor": {
-        "E": 5,
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "jawaban": "C",
+      "pembahasan": "Kebiasaan bertahan bila cukup kecil dan menempel pada rutinitas yang sudah ada. Mengisi hari yang kosong menunjukkan kesungguhan, tetapi catatan dari ingatan kurang akurat dan kebiasaannya belum terbentuk.",
+      "trik": "Kebiasaan goyah: perkecil dan kaitkan.",
+      "infoBenar": "Ketahanan kerja: menyelesaikan tugas panjang atau berat dengan mengatur tenaga dan cara.",
+      "infoSalah": "Diingatkan teman membantu, tetapi berhenti bekerja saat teman lupa."
+    },
+    {
+      "topik": "Loyalitas & Hierarki",
+      "tingkat": "sedang",
+      "teks": "Teman satu angkatan mengajak Anda ikut \"tradisi\" menghukum anggota baru pada malam hari. Pembina tidak tahu. Anda ...",
+      "opsi": {
+        "A": "menolak ikut dan membujuk teman-teman supaya membatalkannya",
+        "B": "tidak ikut, tetapi berjaga di dekat lokasi kalau terjadi sesuatu",
+        "C": "ikut datang agar bisa menahan teman-teman bila hukumannya berlebihan",
+        "D": "menolak ikut dan melaporkan rencana itu kepada pembina",
+        "E": "ikut karena menjaga kekompakan angkatan juga bagian dari loyalitas"
+      },
+      "skor": {
         "A": 4,
         "B": 3,
         "C": 2,
-        "D": 1
-      },
-      "jawaban": "E",
-      "pembahasan": "Teguran adalah masukan; respons dewasa adalah memperbaiki diri."
-    },
-    {
-      "topik": "Stabilitas Emosi",
-      "tingkat": "sedang",
-      "teks": "Rencana Anda berantakan karena hujan deras dan jalan banjir. Anda...",
-      "opsi": {
-        "A": "Marah dan menyalahkan orang di sekitar",
-        "B": "Membatalkan semua kegiatan hari itu tanpa kabar",
-        "C": "Menyesuaikan rencana dengan tenang dan mengabari pihak terkait",
-        "D": "Menunggu hujan reda sambil menyiapkan rencana cadangan",
-        "E": "Mengeluh tetapi tetap mengikuti keadaan"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Fleksibel dan tenang saat keadaan berubah."
-    },
-    {
-      "topik": "Ketahanan Kerja",
-      "tingkat": "sedang",
-      "teks": "Latihan fisik hari ini terasa sangat berat dan Anda ingin berhenti di tengah jalan. Anda...",
-      "opsi": {
-        "A": "Menurunkan tempo tetapi menyelesaikan latihan, lalu memulihkan diri dengan baik",
-        "B": "Menyelesaikan latihan dengan istirahat singkat di tengah",
-        "C": "Menyelesaikan setengah porsi",
-        "D": "Berhenti dan berjanji mengganti besok",
-        "E": "Berhenti dan tidak berlatih beberapa hari"
-      },
-      "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
+        "D": 5,
         "E": 1
       },
-      "jawaban": "A",
-      "pembahasan": "Ketahanan dibangun dengan menyelesaikan tugas berat secara cerdas, kecuali ada tanda cedera."
-    },
-    {
-      "topik": "Ketahanan Kerja",
-      "tingkat": "sedang",
-      "teks": "Anda harus menghafal banyak materi dalam waktu singkat. Anda...",
-      "opsi": {
-        "A": "Belajar hanya bagian yang dianggap mudah",
-        "B": "Belajar semalaman menjelang tes",
-        "C": "Menyerah karena materinya terlalu banyak",
-        "D": "Membuat jadwal belajar bertahap dan menguji diri secara rutin",
-        "E": "Belajar setiap hari meskipun tanpa jadwal tetap"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
       "jawaban": "D",
-      "pembahasan": "Belajar bertahap dan menguji diri lebih efektif daripada kebut semalam."
+      "pembahasan": "Ada risiko kekerasan, jadi orang yang berwenang harus tahu sebelum terjadi. Membujuk teman layak dihargai, tetapi bila gagal, anggota baru tetap dalam bahaya.",
+      "trik": "Keselamatan orang mengalahkan kekompakan kelompok.",
+      "infoBenar": "Loyalitas: menjalankan arahan yang sah, memberi masukan lewat jalur yang benar, dan tidak ikut melanggar hukum.",
+      "infoSalah": "Hadir untuk menahan terdengar bijak, tetapi membuat kegiatan itu tampak Anda dukung."
     },
     {
-      "topik": "Ketahanan Kerja",
+      "topik": "Inisiatif & Pelayanan",
       "tingkat": "sedang",
-      "teks": "Pekerjaan yang hampir selesai ternyata harus diulang dari awal karena ada perubahan aturan. Anda...",
+      "teks": "Anda datang lebih awal ke tempat acara. Kursi belum tertata, dan petugasnya belum tampak. Acara mulai satu jam lagi. Anda ...",
       "opsi": {
-        "A": "Menolak mengerjakan ulang",
-        "B": "Menerima perubahan dan segera mengerjakan ulang dengan rencana baru",
-        "C": "Mengerjakan ulang setelah memahami aturan baru",
-        "D": "Mengerjakan ulang sambil mengeluh",
-        "E": "Menunda karena kesal"
+        "A": "mencari tempat duduk di luar sampai ruangan siap dipakai",
+        "B": "menunggu petugas datang karena mereka lebih tahu susunannya",
+        "C": "memotret ruangan dan mengirimkannya ke grup panitia",
+        "D": "langsung menata kursi menurut perkiraan Anda agar waktu tidak terbuang",
+        "E": "menghubungi penanggung jawab dan menawarkan diri mulai menata"
       },
       "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Ketahanan kerja mencakup kemampuan beradaptasi terhadap perubahan."
-    },
-    {
-      "topik": "Ketahanan Kerja",
-      "tingkat": "sedang",
-      "teks": "Anda gagal pada seleksi tahun ini. Anda...",
-      "opsi": {
-        "A": "Beristirahat sebentar lalu mencari pilihan lain yang sesuai",
-        "B": "Menunggu motivasi muncul sendiri",
-        "C": "Menyalahkan panitia seleksi",
-        "D": "Memutuskan tidak akan mencoba lagi",
-        "E": "Mengevaluasi penyebab kegagalan dan menyiapkan diri lebih baik untuk kesempatan berikutnya"
-      },
-      "skor": {
-        "E": 5,
-        "A": 4,
+        "A": 1,
         "B": 3,
         "C": 2,
-        "D": 1
+        "D": 4,
+        "E": 5
       },
       "jawaban": "E",
-      "pembahasan": "Kegigihan: kegagalan menjadi bahan evaluasi, bukan alasan berhenti."
-    },
-    {
-      "topik": "Ketahanan Kerja",
-      "tingkat": "sedang",
-      "teks": "Anda mendapat tugas jaga malam yang membosankan. Anda...",
-      "opsi": {
-        "A": "Tidur sebentar sambil berharap tidak ada kejadian",
-        "B": "Meninggalkan pos karena merasa tidak ada yang terjadi",
-        "C": "Tetap waspada dan menjalankan tugas sesuai prosedur sampai selesai",
-        "D": "Menjalankan tugas sambil sesekali berjalan agar tidak mengantuk",
-        "E": "Menjalankan tugas sambil bermain ponsel"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Tugas rutin tetap harus dijalankan dengan penuh tanggung jawab."
-    },
-    {
-      "topik": "Loyalitas & Hierarki",
-      "tingkat": "sedang",
-      "teks": "Atasan memberi perintah yang menurut Anda kurang efektif, tetapi tidak melanggar aturan. Anda...",
-      "opsi": {
-        "A": "Melaksanakannya, lalu menyampaikan usulan perbaikan melalui jalur yang tepat",
-        "B": "Menyampaikan usulan dulu dengan sopan sebelum melaksanakan",
-        "C": "Melaksanakan dengan setengah hati",
-        "D": "Melaksanakan dengan cara sendiri tanpa memberi tahu",
-        "E": "Menolak melaksanakan"
-      },
-      "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
-      },
-      "jawaban": "A",
-      "pembahasan": "Dalam organisasi berjenjang, perintah sah dijalankan; usulan disampaikan lewat jalur yang benar."
-    },
-    {
-      "topik": "Loyalitas & Hierarki",
-      "tingkat": "sedang",
-      "teks": "Rekan kerja menceritakan keburukan atasan kepada Anda. Anda...",
-      "opsi": {
-        "A": "Ikut menanggapi sedikit agar suasana enak",
-        "B": "Ikut menambahkan cerita",
-        "C": "Menyebarkannya ke rekan lain",
-        "D": "Tidak ikut menyebarkan dan menyarankan ia menyampaikan keberatannya secara langsung atau resmi",
-        "E": "Mendengarkan tanpa menanggapi"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Loyalitas berarti menjaga nama baik organisasi dan menyelesaikan masalah lewat jalur yang benar."
-    },
-    {
-      "topik": "Loyalitas & Hierarki",
-      "tingkat": "sedang",
-      "teks": "Anda menerima dua perintah berbeda dari dua atasan untuk waktu yang sama. Anda...",
-      "opsi": {
-        "A": "Tidak mengerjakan keduanya",
-        "B": "Melapor kepada atasan langsung untuk meminta penetapan prioritas",
-        "C": "Mengerjakan perintah dari atasan yang lebih tinggi dan memberi tahu atasan lainnya",
-        "D": "Mengerjakan yang lebih mudah dahulu",
-        "E": "Memilih sendiri tanpa memberi tahu siapa pun"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Konflik perintah diselesaikan dengan komunikasi melalui rantai komando."
-    },
-    {
-      "topik": "Loyalitas & Hierarki",
-      "tingkat": "sedang",
-      "teks": "Anda diberi tahu informasi rahasia satuan. Teman dekat Anda menanyakannya. Anda...",
-      "opsi": {
-        "A": "Mengalihkan pembicaraan",
-        "B": "Memberi petunjuk samar",
-        "C": "Menceritakan sebagian dengan meminta ia merahasiakan",
-        "D": "Menceritakan semuanya karena ia teman dekat",
-        "E": "Menolak dengan sopan karena informasi itu rahasia"
-      },
-      "skor": {
-        "E": 5,
-        "A": 4,
-        "B": 3,
-        "C": 2,
-        "D": 1
-      },
-      "jawaban": "E",
-      "pembahasan": "Menjaga rahasia jabatan adalah bagian dari sumpah dan loyalitas."
-    },
-    {
-      "topik": "Loyalitas & Hierarki",
-      "tingkat": "sedang",
-      "teks": "Institusi Anda dikritik di media. Anda...",
-      "opsi": {
-        "A": "Membalas kritik di media sosial pribadi dengan emosi",
-        "B": "Ikut menjelek-jelekkan institusi",
-        "C": "Menyerahkan tanggapan kepada bagian humas dan tetap bekerja baik",
-        "D": "Membaca kritik itu sebagai bahan introspeksi",
-        "E": "Tidak peduli"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Tanggapan resmi lewat jalur yang berwenang; anggota menunjukkan kinerja."
-    },
-    {
-      "topik": "Inisiatif & Pelayanan",
-      "tingkat": "sedang",
-      "teks": "Seorang warga lanjut usia kebingungan mencari loket pelayanan. Anda...",
-      "opsi": {
-        "A": "Menghampiri, menanyakan keperluannya, dan mengantarnya ke loket yang tepat",
-        "B": "Menunjukkan arah loket dengan jelas",
-        "C": "Menyuruhnya bertanya ke petugas informasi",
-        "D": "Pura-pura tidak melihat karena sedang sibuk",
-        "E": "Menegurnya karena menghalangi jalan"
-      },
-      "skor": {
-        "A": 5,
-        "B": 4,
-        "C": 3,
-        "D": 2,
-        "E": 1
-      },
-      "jawaban": "A",
-      "pembahasan": "Pelayanan prima: proaktif dan memastikan warga terbantu."
-    },
-    {
-      "topik": "Inisiatif & Pelayanan",
-      "tingkat": "sedang",
-      "teks": "Anda melihat lampu kelas dan kipas menyala padahal kelas kosong. Anda...",
-      "opsi": {
-        "A": "Memberi tahu petugas kebersihan",
-        "B": "Membiarkannya karena bukan kelas Anda",
-        "C": "Membiarkannya dan menyalahkan kelas lain",
-        "D": "Mematikannya dan mengingatkan teman tentang hemat energi",
-        "E": "Mematikannya"
-      },
-      "skor": {
-        "D": 5,
-        "E": 4,
-        "A": 3,
-        "B": 2,
-        "C": 1
-      },
-      "jawaban": "D",
-      "pembahasan": "Inisiatif kecil menunjukkan rasa memiliki."
-    },
-    {
-      "topik": "Inisiatif & Pelayanan",
-      "tingkat": "sedang",
-      "teks": "Tugas Anda selesai lebih cepat dari jadwal. Anda...",
-      "opsi": {
-        "A": "Pulang lebih awal tanpa izin",
-        "B": "Memeriksa ulang hasilnya, lalu menawarkan bantuan kepada rekan",
-        "C": "Melaporkan hasil dan menanyakan tugas berikutnya",
-        "D": "Menunggu tugas berikutnya diberikan",
-        "E": "Bersantai sampai jam kerja habis"
-      },
-      "skor": {
-        "B": 5,
-        "C": 4,
-        "D": 3,
-        "E": 2,
-        "A": 1
-      },
-      "jawaban": "B",
-      "pembahasan": "Inisiatif: memastikan kualitas dan membantu tim."
-    },
-    {
-      "topik": "Inisiatif & Pelayanan",
-      "tingkat": "sedang",
-      "teks": "Seorang warga marah-marah karena antrean lama. Anda sebagai petugas...",
-      "opsi": {
-        "A": "Menjelaskan penyebab antrean dengan sopan",
-        "B": "Memintanya menunggu tanpa penjelasan",
-        "C": "Membalas dengan nada tinggi",
-        "D": "Mengusirnya dari ruangan",
-        "E": "Mendengarkan dengan tenang, meminta maaf atas ketidaknyamanan, dan menjelaskan langkah penyelesaian"
-      },
-      "skor": {
-        "E": 5,
-        "A": 4,
-        "B": 3,
-        "C": 2,
-        "D": 1
-      },
-      "jawaban": "E",
-      "pembahasan": "Pelayanan publik menuntut empati dan solusi, bukan konfrontasi."
-    },
-    {
-      "topik": "Inisiatif & Pelayanan",
-      "tingkat": "sedang",
-      "teks": "Anda menemukan cara kerja baru yang lebih cepat untuk tugas rutin. Anda...",
-      "opsi": {
-        "A": "Menyimpannya karena takut dianggap sok pintar",
-        "B": "Tidak peduli karena cara lama sudah cukup",
-        "C": "Mengusulkannya kepada atasan disertai contoh hasilnya",
-        "D": "Mencobanya dulu pada tugas sendiri lalu melapor",
-        "E": "Memakainya diam-diam tanpa memberi tahu"
-      },
-      "skor": {
-        "C": 5,
-        "D": 4,
-        "E": 3,
-        "A": 2,
-        "B": 1
-      },
-      "jawaban": "C",
-      "pembahasan": "Inisiatif disalurkan melalui usulan yang disertai bukti."
+      "pembahasan": "Bantuan paling berguna bila sesuai rencana, dan satu panggilan cukup untuk mengetahuinya. Langsung menata menunjukkan inisiatif, tetapi bisa harus diulang bila susunannya keliru.",
+      "trik": "Inisiatif + konfirmasi singkat = tidak kerja dua kali.",
+      "infoBenar": "Inisiatif dan pelayanan: memecahkan sumber masalah orang yang dilayani, dalam batas wewenang.",
+      "infoSalah": "Memotret ruangan memberi kabar, tetapi tidak menawarkan jalan keluar."
     }
   ]
 };

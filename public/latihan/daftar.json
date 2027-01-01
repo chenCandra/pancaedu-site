@@ -339,36 +339,36 @@
   },
   {
     "id": "psikotes-sikap-kerja-02",
-    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 2",
+    "judul": "Psikotes: Kepribadian & Sikap — Paket 1",
     "kategori": "Psikotes",
-    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "deskripsi": "40 situasi sekolah, asrama, dan tempat tugas dari 8 aspek kepribadian dan sikap. Setiap pilihan bernilai 1–5.",
     "ikon": "🧭",
     "warna": "oranye",
     "jumlahSoal": 40,
     "waktuMenit": 30,
-    "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Sikap Kerja & Kepribadian · Part 2",
+    "untuk": "Calon peserta seleksi Polri, Unhan & kedinasan",
+    "label": "Kepribadian & Sikap · Paket 1 (umum)",
     "sorotan": [
       "Nilai bertingkat 1–5",
-      "8 aspek sikap",
+      "8 aspek kepribadian dan sikap",
       "Pembahasan tiap soal"
     ],
     "path": "/latihan/psikotes-sikap-kerja-02.html"
   },
   {
     "id": "psikotes-sikap-kerja-03",
-    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 3",
+    "judul": "Psikotes: Kepribadian & Sikap — Paket 2",
     "kategori": "Psikotes",
-    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "deskripsi": "40 situasi sulit dari 8 aspek kepribadian dan sikap. Dua nilai baik sering berbenturan, jadi pilih yang paling kuat. Setiap pilihan bernilai 1–5.",
     "ikon": "🧭",
     "warna": "oranye",
     "jumlahSoal": 40,
     "waktuMenit": 30,
-    "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Sikap Kerja & Kepribadian · Part 3",
+    "untuk": "Calon peserta seleksi Polri, Unhan & kedinasan",
+    "label": "Kepribadian & Sikap · Paket 2 (dilema)",
     "sorotan": [
       "Nilai bertingkat 1–5",
-      "8 aspek sikap",
+      "Dilema dua nilai baik",
       "Pembahasan tiap soal"
     ],
     "path": "/latihan/psikotes-sikap-kerja-03.html"
