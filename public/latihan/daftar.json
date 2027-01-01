@@ -320,60 +320,6 @@
     "path": "/latihan/psikotes-sikap-kerja-03.html"
   },
   {
-    "id": "paskibra-00",
-    "judul": "Paskibra — Latihan 1",
-    "kategori": "Seleksi Paskibra",
-    "deskripsi": "Wawasan kebangsaan, sejarah proklamasi, Pancasila, UUD 1945, lambang negara, lembaga negara, dan Perpres Paskibraka.",
-    "ikon": "🦅",
-    "warna": "merah",
-    "jumlahSoal": 20,
-    "waktuMenit": 30,
-    "untuk": "Calon anggota Paskibraka",
-    "label": "Latihan 1",
-    "sorotan": [
-      "Pancasila & UUD 1945",
-      "Sejarah proklamasi",
-      "Lambang negara"
-    ],
-    "path": "/latihan/paskibra-00.html"
-  },
-  {
-    "id": "paskibra-01",
-    "judul": "Paskibra — Latihan 2",
-    "kategori": "Seleksi Paskibra",
-    "deskripsi": "Lanjutan: wawasan kebangsaan, sejarah, Pancasila, UUD 1945, lambang negara, lembaga negara, Perpres Paskibraka, dan PBB.",
-    "ikon": "🦅",
-    "warna": "merah",
-    "jumlahSoal": 20,
-    "waktuMenit": 30,
-    "untuk": "Calon anggota Paskibraka",
-    "label": "Latihan 2",
-    "sorotan": [
-      "Lembaga negara",
-      "Perpres Paskibraka",
-      "PBB"
-    ],
-    "path": "/latihan/paskibra-01.html"
-  },
-  {
-    "id": "paskibra-02",
-    "judul": "Paskibra — Latihan 3",
-    "kategori": "Seleksi Paskibra",
-    "deskripsi": "Lanjutan: proklamasi, Bendera Pusaka, lambang negara, lembaga negara, sejarah Paskibraka, formasi 17-8-45, dan PBB.",
-    "ikon": "🦅",
-    "warna": "merah",
-    "jumlahSoal": 20,
-    "waktuMenit": 30,
-    "untuk": "Calon anggota Paskibraka",
-    "label": "Latihan 3",
-    "sorotan": [
-      "Lembaga negara",
-      "Perpres Paskibraka",
-      "PBB"
-    ],
-    "path": "/latihan/paskibra-02.html"
-  },
-  {
     "id": "paskibra-simulasi-01",
     "judul": "Simulasi Seleksi Paskibraka — Paket 1",
     "kategori": "Seleksi Paskibra",

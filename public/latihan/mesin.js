@@ -1,7 +1,7 @@
 // Latihan Kenzie -- mesin kuis & beranda bersama, dipakai semua laman di
 // folder ini. Vanilla JS polos, tanpa build/library eksternal (pola sama
 // seperti public/tools/assets/katalog.js). Satu file ini dipakai dua cara:
-//   - Laman kuis (paskibra-00.html dkk) memanggil LatihanKenzie.mulaiKuis(DATA)
+//   - laman kuis (skd-01.html dkk) memanggil LatihanKenzie.mulaiKuis(DATA)
 //     setelah mesin.js dimuat, dengan DATA = window.DATA_LATIHAN dari file itu.
 //   - Beranda (index.html) memanggil LatihanKenzie.mulaiBeranda().
 //
@@ -1223,7 +1223,7 @@
       // bergantung pada pelajaran sekolah dulu, materi kelas XI-XII belakangan.
       // Jenis tes yang belum ada di daftar ini tampil paling bawah.
       var URUTAN_BELAJAR = [
-        { kategori: 'Seleksi Paskibra', warna: 'merah', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Simulasi Paket 1–5; Latihan 1–3 untuk pemanasan.' },
+        { kategori: 'Seleksi Paskibra', warna: 'merah', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Paket 1–5 berurutan.' },
         { kategori: 'Try Out SKD Kedinasan', warna: 'biru', alasan: 'Tes tertulis sekolah kedinasan & Unhan 2026. Tidak butuh materi kelas XI–XII.' },
         { kategori: 'Seleksi PKN STAN', warna: 'hijau', alasan: 'Lanjutan setelah SKD: TPA & bahasa Inggris, mirip TIU.' },
         { kategori: 'Psikotes', warna: 'oranye', alasan: 'Dipakai di kedinasan, Polri & TNI. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
