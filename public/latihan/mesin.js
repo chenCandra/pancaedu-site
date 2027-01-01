@@ -438,7 +438,7 @@
         state.bagian = dataLatihan.bagian.map(function (b) {
           var potong = dataLatihan.soal.slice(awal, awal + b.jumlah);
           urutanSoal = urutanSoal.concat(dataLatihan.acakSoal === false || b.acak === false ? potong : kocokArray(potong));
-          var info = { nama: b.nama, menit: b.menit, petunjuk: b.petunjuk, hafalan: b.hafalan, mulai: awal, akhir: awal + b.jumlah };
+          var info = { nama: b.nama, menit: b.menit, petunjuk: b.petunjuk, ambang: b.ambang, hafalan: b.hafalan, mulai: awal, akhir: awal + b.jumlah };
           awal += b.jumlah;
           return info;
         });
@@ -847,6 +847,17 @@
         nilai: nilai, benar: benar, total: total, poin: pakaiBobot ? totalPoin : null, poinMaks: pakaiBobot ? totalBobot : null, topikRingkas: topikRingkas, topikUlang: topikUlang, habisWaktu: !!habisWaktu,
       };
 
+      // Tes bertahap dengan nilai minimal per bagian (bagian[].ambang, skala 0-100),
+      // mis. seleksi Paskibraka: gugur jika salah satu bagian kurang dari batasnya.
+      if (state.bagian && state.bagian.some(function (b) { return b.ambang !== undefined; })) {
+        state.hasil.bagianRingkas = state.bagian.map(function (b) {
+          var n = 0;
+          for (var i = b.mulai; i < b.akhir; i++) if (jawabanBenar(state.soalAcak[i], state.jawabanUser[i])) n++;
+          var persen = Math.round((n / (b.akhir - b.mulai)) * 100);
+          return { nama: b.nama, benar: n, jumlah: b.akhir - b.mulai, nilai: persen, ambang: b.ambang, lolos: b.ambang === undefined || persen >= b.ambang };
+        });
+      }
+
       if (modeSkd) {
         var ab = dataLatihan.ambangBatas || {};
         var perSubtes = {};
@@ -935,6 +946,23 @@
       );
     }
 
+    function hasilBagianHtml(daftar) {
+      var lulus = daftar.every(function (x) { return x.lolos; });
+      return (
+        '<div class="hasil-nilai-wrap"><div class="skd-status ' + (lulus ? 'lolos' : 'gagal') + '">' + (lulus ? '🎉 MEMENUHI NILAI MINIMAL' : '❌ ADA BAGIAN DI BAWAH NILAI MINIMAL') + '</div></div>' +
+        '<div class="skd-grid empat">' + daftar.map(function (x) {
+          return (
+            '<div class="skd-subtes ' + (x.lolos ? 'lolos' : 'gagal') + '">' +
+            '<div class="skd-subtes-nama">' + escapeHtml(x.nama) + '</div>' +
+            '<div class="skd-subtes-skor">' + x.nilai + '</div>' +
+            '<div class="skd-subtes-ambang">' + (x.lolos ? '✓' : '✗') + ' minimal ' + x.ambang + '</div>' +
+            '<div class="skd-subtes-ambang">Benar ' + x.benar + '/' + x.jumlah + '</div>' +
+            '</div>'
+          );
+        }).join('') + '</div>'
+      );
+    }
+
     // Lolos ambang batas belum berarti lolos seleksi: peserta harus masuk peringkat
     // 3x formasi. Skor yang dilaporkan lolos peringkat kedinasan berkisar 430-480.
     var TARGET_PERINGKAT = { total: 430, TIU: 120 };
@@ -999,6 +1027,7 @@
         '<div class="hasil-ringkas-item"><div class="angka">' + h.total + '</div><div class="label">Total Soal</div></div>' +
         '</div>' +
         '</div>' +
+        (h.bagianRingkas ? hasilBagianHtml(h.bagianRingkas) : '') +
         '<h3 style="margin-top:1.5rem;margin-bottom:0.25rem;font-size:1rem">' + (h.skd ? 'Penguasaan per Topik (persen dari skor maksimal)' : 'Penguasaan per Topik') + '</h3>' +
         '<div class="topik-list">' + topikHtml + '</div>' +
         ulangHtml +
@@ -1194,17 +1223,17 @@
       // bergantung pada pelajaran sekolah dulu, materi kelas XI-XII belakangan.
       // Jenis tes yang belum ada di daftar ini tampil paling bawah.
       var URUTAN_BELAJAR = [
-        { kategori: 'Try Out SKD Kedinasan', alasan: 'Tes tertulis Unhan 2026, Akademi TNI & sekolah kedinasan. Tidak butuh materi kelas XI–XII.' },
-        { kategori: 'Psikotes', alasan: 'Dipakai di semua seleksi. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
-        { kategori: 'Seleksi TNI', alasan: 'Pancasila & wawasan kebangsaan, sejalan dengan TWK di SKD.' },
-        { kategori: 'Seleksi Paskibra', alasan: 'Selingan sesuai kegiatan Paskibra sekarang.' },
-        { kategori: 'Simulasi TOEFL ITP', alasan: 'Bahasa Inggris naik pelan-pelan; target 500+ di kelas XII.' },
-        { kategori: 'Seleksi PKN STAN', alasan: 'TPA & bahasa Inggris, mirip TIU. Kedinasan bergaji tertinggi.' },
-        { kategori: 'Simulasi TKA SMA', alasan: 'Mulai Matematika & bahasa; Fisika setelah bab gerak & gaya di sekolah.' },
-        { kategori: 'Simulasi Akademik Polri', alasan: 'Materi SMA tingkat lanjut. Kerjakan saat kelas XI.' },
+        { kategori: 'Seleksi Paskibra', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Simulasi Paket 1–5; Latihan 1–3 untuk pemanasan.' },
+        { kategori: 'Try Out SKD Kedinasan', alasan: 'Tes tertulis sekolah kedinasan & Unhan 2026. Tidak butuh materi kelas XI–XII.' },
+        { kategori: 'Seleksi PKN STAN', alasan: 'Lanjutan setelah SKD: TPA & bahasa Inggris, mirip TIU.' },
+        { kategori: 'Psikotes', alasan: 'Dipakai di kedinasan, Polri & TNI. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
+        { kategori: 'Simulasi Akademik Polri', alasan: 'Materi SMA tingkat lanjut. Mulai setelah SKD lancar.' },
         { kategori: 'Seleksi Unhan', alasan: 'Format lama (2025). Sejak 2026 Unhan memakai SKD, jadi cukup sebagai tambahan.' },
-        { kategori: 'Simulasi UTBK-SNBT', alasan: 'Cadangan bila jalur kedinasan belum lolos. Fokus mulai kelas XI–XII.' },
-        { kategori: 'Olimpiade Sains (OSN)', alasan: 'Paling sulit. Coba setelah bab gerak & gaya dikuasai.' }
+        { kategori: 'Simulasi UTBK-SNBT', alasan: 'Mulai serius di kelas XI–XII.' },
+        { kategori: 'Olimpiade Sains (OSN)', alasan: 'Latihan sampingan sejak kelas X, mulai dari bab yang sudah dipelajari.' },
+        { kategori: 'Simulasi TKA SMA', alasan: 'Latihan sampingan. Mulai Matematika & bahasa; Fisika setelah bab gerak & gaya.' },
+        { kategori: 'Simulasi TOEFL ITP', alasan: 'Bahasa Inggris naik pelan-pelan; target 500+ di kelas XII.' },
+        { kategori: 'Seleksi TNI', alasan: 'Pancasila & wawasan kebangsaan, sejalan dengan TWK di SKD.' }
       ];
       // Urutan paket di dalam satu jenis tes (yang tidak disebut: urut nama file).
       var URUTAN_PAKET = [
@@ -1255,7 +1284,7 @@
           urutan.map(function (k) { return '<button type="button" data-saring="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>'; }).join('') +
           '</div>';
       }
-      html += '<p class="urutan-catatan">📌 Disusun sesuai <strong>urutan belajar yang disarankan</strong>: kerjakan dari atas ke bawah. Tes yang butuh materi kelas XI–XII ada di bagian bawah.</p>';
+      html += '<p class="urutan-catatan">📌 Disusun sesuai <strong>urutan belajar yang disarankan</strong>: kerjakan dari atas ke bawah. Keterangan di tiap jenis tes menjelaskan kapan sebaiknya dimulai.</p>';
       html += '<div class="grid-jenis">';
       urutan.forEach(function (kat, noKat) {
         // Paket utama = simulasi utuh. Paket berjenis "sesi" hanya latihan satu

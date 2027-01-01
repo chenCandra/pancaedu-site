@@ -374,6 +374,96 @@
     "path": "/latihan/paskibra-02.html"
   },
   {
+    "id": "paskibra-simulasi-01",
+    "judul": "Simulasi Seleksi Paskibraka — Paket 1",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 50,
+    "waktuMenit": 75,
+    "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+    "label": "Simulasi · Paket 1",
+    "sorotan": [
+      "Wawasan kebangsaan 25 soal",
+      "TIU 25 soal",
+      "Batas 70 & 65"
+    ],
+    "path": "/latihan/paskibra-simulasi-01.html"
+  },
+  {
+    "id": "paskibra-simulasi-02",
+    "judul": "Simulasi Seleksi Paskibraka — Paket 2",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 50,
+    "waktuMenit": 75,
+    "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+    "label": "Simulasi · Paket 2",
+    "sorotan": [
+      "Wawasan kebangsaan 25 soal",
+      "TIU 25 soal",
+      "Batas 70 & 65"
+    ],
+    "path": "/latihan/paskibra-simulasi-02.html"
+  },
+  {
+    "id": "paskibra-simulasi-03",
+    "judul": "Simulasi Seleksi Paskibraka — Paket 3",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 50,
+    "waktuMenit": 75,
+    "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+    "label": "Simulasi · Paket 3",
+    "sorotan": [
+      "Wawasan kebangsaan 25 soal",
+      "TIU 25 soal",
+      "Batas 70 & 65"
+    ],
+    "path": "/latihan/paskibra-simulasi-03.html"
+  },
+  {
+    "id": "paskibra-simulasi-04",
+    "judul": "Simulasi Seleksi Paskibraka — Paket 4",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 50,
+    "waktuMenit": 75,
+    "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+    "label": "Simulasi · Paket 4",
+    "sorotan": [
+      "Wawasan kebangsaan 25 soal",
+      "TIU 25 soal",
+      "Batas 70 & 65"
+    ],
+    "path": "/latihan/paskibra-simulasi-04.html"
+  },
+  {
+    "id": "paskibra-simulasi-05",
+    "judul": "Simulasi Seleksi Paskibraka — Paket 5",
+    "kategori": "Seleksi Paskibra",
+    "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+    "ikon": "🦅",
+    "warna": "merah",
+    "jumlahSoal": 50,
+    "waktuMenit": 75,
+    "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+    "label": "Simulasi · Paket 5",
+    "sorotan": [
+      "Wawasan kebangsaan 25 soal",
+      "TIU 25 soal",
+      "Batas 70 & 65"
+    ],
+    "path": "/latihan/paskibra-simulasi-05.html"
+  },
+  {
     "id": "stan-tpa-tbi-01",
     "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 1",
     "kategori": "Seleksi PKN STAN",

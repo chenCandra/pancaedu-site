@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Seleksi Paskibraka — Paket 5 — Latihan Kenzie</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/latihan/gaya.css">
+<script type="application/json" id="latihan-meta">
+{
+  "label": "Simulasi · Paket 5",
+  "id": "paskibra-simulasi-05",
+  "judul": "Simulasi Seleksi Paskibraka — Paket 5",
+  "kategori": "Seleksi Paskibra",
+  "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+  "ikon": "🦅",
+  "warna": "merah",
+  "jumlahSoal": 50,
+  "waktuMenit": 75,
+  "untuk": "Calon Paskibraka kabupaten/kota & provinsi",
+  "sorotan": [
+    "Wawasan kebangsaan 25 soal",
+    "TIU 25 soal",
+    "Batas 70 & 65"
+  ]
+}
+</script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    window.DATA_LATIHAN = {
+  "id": "paskibra-simulasi-05",
+  "judul": "Simulasi Seleksi Paskibraka — Paket 5",
+  "kategori": "Seleksi Paskibra",
+  "deskripsi": "Simulasi tes tertulis seleksi Paskibraka tingkat provinsi: 25 soal Pancasila dan Wawasan Kebangsaan serta 25 soal Inteligensi Umum, dengan nilai minimal di setiap bagian.",
+  "waktuMenit": 75,
+  "formatSoal": "Pilihan ganda A–E",
+  "bagian": [
+    {
+      "nama": "Wawasan Kebangsaan",
+      "jumlah": 25,
+      "menit": 40,
+      "ambang": 70,
+      "petunjuk": "Pancasila, UUD 1945, Bhinneka Tunggal Ika, NKRI dan bela negara, serta Paskibraka. Nilai minimal 70."
+    },
+    {
+      "nama": "Inteligensi Umum (TIU)",
+      "jumlah": 25,
+      "menit": 35,
+      "ambang": 65,
+      "acak": false,
+      "petunjuk": "Logika, verbal, numerik, dan figural. Tanpa kalkulator; siapkan kertas coretan. Nilai minimal 65."
+    }
+  ],
+  "keteranganMulai": [
+    "Tes tertulis seleksi Paskibraka terdiri dari Pancasila dan Wawasan Kebangsaan (PWK) serta Tes Inteligensi Umum (TIU). Keduanya dipakai di tingkat kabupaten/kota dan provinsi.",
+    "Seleksi memakai sistem gugur: nilai tinggi di satu bagian tidak menutupi kekurangan di bagian lain.",
+    "Batas 70 (PWK) dan 65 (TIU) mengikuti Kabupaten Dharmasraya tahun 2026. Daerah lain dapat memakai batas berbeda, jadi targetkan 85 ke atas.",
+    "Jumlah soal dan waktu di sini dibuat untuk latihan, bukan angka resmi BPIP. Satu kabupaten melaporkan 20 soal wawasan kebangsaan dalam 60 menit.",
+    "Materi wawasan kebangsaan mengacu pada buku Pendidikan Pancasila kelas X, yang dirujuk dalam seleksi 2026."
+  ],
+  "soal": [
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Perhatikan dua kutipan pidato Sukarno 1 Juni 1945.\n(P) \"... bukan satu negara untuk satu golongan, walaupun golongan kaya.\"\n(Q) \"... prinsip tidak akan ada kemiskinan di dalam Indonesia merdeka.\"\n\nDasar negara yang dijelaskan kutipan P dan Q berturut-turut adalah ...",
+      "opsi": {
+        "A": "kebangsaan dan perikemanusiaan",
+        "B": "kesejahteraan sosial dan mufakat",
+        "C": "perikemanusiaan dan Ketuhanan",
+        "D": "mufakat dan perikemanusiaan",
+        "E": "mufakat dan kesejahteraan sosial"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kutipan P menjelaskan dasar mufakat atau permusyawaratan perwakilan. Kutipan Q menjelaskan dasar kesejahteraan sosial.",
+      "trik": "P: negara milik SEMUA → mufakat. Q: tidak ada KEMISKINAN → kesejahteraan.",
+      "infoBenar": "Dalam rumusan resmi, kedua dasar itu menjadi sila keempat dan kelima.",
+      "infoSalah": "Kutipan P menyebut 'golongan kaya', sehingga mudah disangka tentang kesejahteraan."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Mengapa tanggal 1 Juni, 22 Juni, dan 18 Agustus 1945 dipandang sebagai satu rangkaian kelahiran Pancasila?",
+      "opsi": {
+        "A": "Ketiganya menghasilkan rumusan yang sama persis kata demi katanya",
+        "B": "Ketiganya diselenggarakan oleh lembaga yang sama, yaitu BPUPK",
+        "C": "Rumusannya berkembang dari gagasan, kesepakatan, sampai pengesahan",
+        "D": "Setiap tanggal menghasilkan dasar negara yang berdiri sendiri",
+        "E": "Setiap tanggal membatalkan gagasan yang dihasilkan sebelumnya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Gagasan disampaikan 1 Juni, dirumuskan Panitia Sembilan 22 Juni, dan disahkan PPKI 18 Agustus 1945. Ketiganya satu proses.",
+      "trik": "GAGASAN → RUMUSAN → PENGESAHAN.",
+      "infoBenar": "Keppres Nomor 24 Tahun 2016 menetapkan 1 Juni sebagai Hari Lahir Pancasila.",
+      "infoSalah": "Rumusan berubah pada tiap tahap, tetapi perubahan itu menyempurnakan, bukan membatalkan."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Sebuah organisasi pelajar memiliki 60 anggota. Musyawarah memilih program sudah berlangsung lama. Sebanyak 31 orang mendukung program A, 29 orang program B, dan kedua kelompok mulai bersitegang. Langkah ketua yang paling bijaksana adalah ...",
+      "opsi": {
+        "A": "mencari program yang memadukan kebutuhan utama kedua kelompok",
+        "B": "menetapkan program A karena pendukungnya sudah lebih dari separuh",
+        "C": "menetapkan program B supaya kelompok kecil merasa diperhatikan",
+        "D": "membatalkan kedua program agar organisasi kembali tenang",
+        "E": "menjalankan program pilihan ketua sebagai jalan tengah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Selisihnya sangat tipis dan suasana memanas. Memadukan kebutuhan utama kedua pihak menjaga persatuan dan menghasilkan keputusan yang diterima bersama.",
+      "trik": "Selisih tipis + suasana panas → cari TITIK TEMU.",
+      "infoBenar": "'Hikmat kebijaksanaan' berarti keputusan mempertimbangkan akibat, bukan hanya jumlah suara.",
+      "infoSalah": "Suara 31 berbanding 29 sah sebagai mayoritas, tetapi hampir separuh anggota akan merasa kalah."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Nilai dasar Pancasila bersifat tetap, sedangkan penjabarannya dapat berkembang. Contoh PENJABARAN nilai yang berkembang mengikuti zaman adalah ...",
+      "opsi": {
+        "A": "pengakuan bahwa Tuhan Yang Maha Esa",
+        "B": "penghargaan terhadap martabat setiap manusia",
+        "C": "cita-cita keadilan bagi seluruh rakyat Indonesia",
+        "D": "undang-undang tentang perlindungan data pribadi",
+        "E": "kehendak untuk bersatu sebagai satu bangsa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Undang-undang adalah penjabaran nilai dasar yang dibuat sesuai kebutuhan zaman. Kebutuhan melindungi data pribadi baru muncul pada era digital.",
+      "trik": "Nilai dasar berupa GAGASAN umum. Penjabaran berupa ATURAN yang dapat diubah.",
+      "infoBenar": "Penjabaran dalam bentuk peraturan disebut nilai instrumental.",
+      "infoSalah": "Empat pilihan lain adalah isi sila itu sendiri, jadi tidak berubah mengikuti zaman."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Perhatikan kasus berikut.\nRT 05 melarang seorang warga menyewa rumah hanya karena agamanya berbeda. Ketua RT beralasan keputusan itu hasil musyawarah warga.\n\nPenilaian yang paling tepat adalah ...",
+      "opsi": {
+        "A": "keputusan itu sah karena sudah melalui musyawarah seluruh warga",
+        "B": "musyawarah tidak dapat membenarkan keputusan yang melanggar hak orang",
+        "C": "keputusan itu sah selama warga tersebut belum menjadi penduduk RT",
+        "D": "musyawarah harus diulang dengan jumlah peserta yang jauh lebih banyak",
+        "E": "musyawarah itu keliru karena hanya ketua RT yang boleh memutuskan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Sila-sila Pancasila merupakan satu kesatuan. Sila keempat tidak dapat dipakai untuk melanggar sila pertama, kedua, dan kelima.",
+      "trik": "Cara yang benar TIDAK membuat isi yang salah menjadi benar.",
+      "infoBenar": "UUD 1945 menjamin setiap orang bertempat tinggal dan bebas dari perlakuan diskriminatif.",
+      "infoSalah": "Menambah jumlah peserta tidak menyelesaikan masalah, karena isi keputusannya tetap diskriminatif."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Sukarno menjelaskan bahwa kebangsaan bukan sekadar keinginan untuk hidup bersama, melainkan juga persatuan antara manusia dan tempatnya. Kegiatan yang paling sesuai dengan makna \"persatuan antara manusia dan tempatnya\" adalah ...",
+      "opsi": {
+        "A": "membuat grup percakapan untuk alumni satu sekolah",
+        "B": "mengadakan reuni keluarga besar yang tersebar di kota",
+        "C": "menggalang petisi untuk mendukung penyanyi idola",
+        "D": "mengikuti lomba pidato tentang sejarah dunia",
+        "E": "memulihkan hutan dan sungai di daerah tempat tinggal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kebangsaan menurut Sukarno mencakup ikatan bangsa dengan tanah airnya. Merawat hutan dan sungai menunjukkan ikatan itu.",
+      "trik": "Kata kuncinya TEMPAT, yaitu tanah air.",
+      "infoBenar": "Sukarno menggambarkan tanah air itu dari ujung utara Sumatra sampai ke Irian.",
+      "infoSalah": "Grup alumni dan reuni hanya menunjukkan ikatan antarorang, tanpa unsur tanah air."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Perhatikan tindakan pemerintah berikut.\n(1) Membangun sekolah di daerah tertinggal\n(2) Membagikan sembako hanya kepada pendukung partai tertentu\n(3) Memberi subsidi kesehatan kepada keluarga miskin\n(4) Menyamakan pajak orang kaya dan orang miskin dalam jumlah rupiah yang sama\n\nTindakan yang mewujudkan sila kelima adalah ...",
+      "opsi": {
+        "A": "(1) dan (4)",
+        "B": "(2) dan (3)",
+        "C": "(1) dan (3)",
+        "D": "(3) dan (4)",
+        "E": "(1), (3), dan (4)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 1 dan 3 memperkecil kesenjangan. Nomor 2 pilih kasih, sedangkan nomor 4 membebani orang miskin lebih berat.",
+      "trik": "Uji dengan pertanyaan: kesenjangan mengecil atau membesar?",
+      "infoBenar": "Pajak penghasilan di Indonesia bertarif progresif: penghasilan lebih tinggi dikenai tarif lebih tinggi.",
+      "infoSalah": "Nomor 4 tampak adil karena sama rata, padahal beban terhadap penghasilannya sangat berbeda."
+    },
+    {
+      "topik": "PWK: Pancasila",
+      "tingkat": "sulit",
+      "teks": "Soekarni, Wikana, dan Chaeroel Saleh dikenal sebagai tokoh muda, sedangkan Achmad Soebardjo tokoh golongan tua. Peran penting Achmad Soebardjo pada 16 Agustus 1945 adalah ...",
+      "opsi": {
+        "A": "menjadi penengah dan menjemput Sukarno–Hatta dari Rengasdengklok",
+        "B": "memimpin para pemuda membawa Sukarno–Hatta keluar dari kota Jakarta",
+        "C": "mengetik naskah proklamasi yang sudah disepakati bersama",
+        "D": "membacakan naskah proklamasi di hadapan para tokoh muda",
+        "E": "menyiarkan berita proklamasi melalui kantor berita Domei"
+      },
+      "jawaban": "A",
+      "pembahasan": "Soebardjo mencapai kesepakatan dengan golongan muda, lalu menjemput Sukarno dan Hatta untuk kembali ke Jakarta.",
+      "trik": "Soebardjo = JEMBATAN antara golongan tua dan muda.",
+      "infoBenar": "Naskah proklamasi diketik oleh Sayuti Melik.",
+      "infoSalah": "Pemuda yang membawa Sukarno–Hatta ke Rengasdengklok, sedangkan Soebardjo yang menjemput mereka pulang."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Perhatikan keadaan berikut.\nUndang-undang A (2010) mengatur semua jenis sekolah. Undang-undang B (2018) khusus mengatur sekolah kedinasan. Peraturan Pemerintah C (2022) mengatur sekolah kedinasan secara berbeda dengan Undang-undang B.\n\nUntuk sekolah kedinasan, aturan yang harus dipakai adalah ...",
+      "opsi": {
+        "A": "Undang-undang A",
+        "B": "Peraturan Pemerintah C",
+        "C": "Undang-undang A dan B bersamaan",
+        "D": "Undang-undang B",
+        "E": "Peraturan Pemerintah C dan A bersamaan"
+      },
+      "jawaban": "D",
+      "pembahasan": "C gugur karena tingkatnya lebih rendah daripada B. Antara A dan B yang sederajat, B lebih khusus dan lebih baru.",
+      "trik": "Urutan pemeriksaan: TINGKAT → KHUSUS → BARU.",
+      "infoBenar": "Peraturan Pemerintah seharusnya menjalankan undang-undang, bukan menyimpanginya.",
+      "infoSalah": "C paling baru dan paling khusus, tetapi tingkatnya lebih rendah. Itulah jebakannya."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Presiden menetapkan Perppu karena keadaan genting. Setelah itu DPR bersidang. Jika DPR menyetujui Perppu tersebut, maka Perppu itu ...",
+      "opsi": {
+        "A": "menjadi Ketetapan MPR yang berlaku tetap",
+        "B": "ditetapkan menjadi undang-undang",
+        "C": "berubah menjadi Peraturan Pemerintah biasa",
+        "D": "berlaku sampai masa jabatan Presiden habis",
+        "E": "harus diuji Mahkamah Agung lebih dahulu"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pasal 22 UUD 1945: Perppu harus mendapat persetujuan DPR pada persidangan berikutnya. Jika disetujui, Perppu ditetapkan menjadi undang-undang.",
+      "trik": "SETUJU → menjadi UU. TIDAK setuju → harus dicabut.",
+      "infoBenar": "Perppu sederajat dengan undang-undang, sehingga namanya 'pengganti undang-undang'.",
+      "infoSalah": "Nama 'Peraturan Pemerintah Pengganti Undang-Undang' membuatnya sering tertukar dengan Peraturan Pemerintah."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Alinea ketiga Pembukaan UUD 1945 menyebut \"berkat rahmat Allah Yang Maha Kuasa\" dan \"keinginan luhur\". Makna gabungan kedua ungkapan itu adalah ...",
+      "opsi": {
+        "A": "kemerdekaan semata-mata pemberian tanpa perlu diperjuangkan",
+        "B": "kemerdekaan hanya ditujukan bagi orang yang taat beragama",
+        "C": "kemerdekaan diperoleh karena dukungan negara-negara lain",
+        "D": "kemerdekaan harus diikuti pembentukan negara berdasarkan agama",
+        "E": "kemerdekaan dicapai dengan landasan rohani dan kehendak bangsa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Alinea ketiga mengakui pertolongan Tuhan sekaligus dorongan luhur bangsa untuk bebas. Ada unsur rohani dan unsur usaha.",
+      "trik": "Dua ungkapan → dua unsur: RAHMAT Tuhan dan KEINGINAN manusia.",
+      "infoBenar": "Alinea kedua menggambarkan perjuangan, sedangkan alinea ketiga berisi pernyataan kemerdekaan.",
+      "infoSalah": "'Semata-mata pemberian' mengabaikan kata 'didorongkan oleh keinginan luhur'."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Polisi menangkap seseorang yang diduga mencuri. Warga lalu menyebarkan fotonya dengan tulisan \"PENCURI\" sebelum ada putusan pengadilan. Tindakan warga bertentangan dengan asas ...",
+      "opsi": {
+        "A": "persamaan hak memilih",
+        "B": "kebebasan berserikat",
+        "C": "praduga tak bersalah",
+        "D": "keterbukaan informasi",
+        "E": "pembagian kekuasaan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Setiap orang harus dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap.",
+      "trik": "'DIDUGA' belum berarti 'terbukti'.",
+      "infoBenar": "Menyebarkan tuduhan dapat membuat penyebarnya sendiri melanggar hukum.",
+      "infoSalah": "Keterbukaan informasi tidak memberi hak untuk menghakimi seseorang."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Dua bentuk pengingkaran kewajiban berikut memiliki penyebab yang berbeda.\n(P) Budi membuang sampah ke sungai karena malas, padahal tempat sampah tersedia.\n(Q) Warga kampung membuang sampah ke sungai karena truk sampah tidak pernah datang.\n\nCara penyelesaian yang paling tepat adalah ...",
+      "opsi": {
+        "A": "P dengan pembinaan dan sanksi, Q dengan perbaikan layanan sampah",
+        "B": "P dan Q dengan sanksi yang sama supaya terasa adil bagi semua",
+        "C": "P dengan penambahan tempat sampah, Q dengan denda yang lebih berat",
+        "D": "P dan Q dibiarkan karena sungai akan dibersihkan oleh petugas",
+        "E": "P dengan perbaikan layanan sampah, Q dengan pembinaan dan sanksi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Penyebab P berasal dari dalam diri (sikap), jadi perlu pembinaan dan sanksi. Penyebab Q berasal dari luar (layanan buruk), jadi layanannya yang diperbaiki.",
+      "trik": "Pisahkan penyebab: dari DALAM diri atau dari LUAR.",
+      "infoBenar": "Faktor internal misalnya sikap egois. Faktor eksternal misalnya lemahnya layanan atau penegakan aturan.",
+      "infoSalah": "Sanksi yang sama terlihat adil, tetapi tidak akan menyelesaikan masalah Q."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Jabatan hakim harus bebas dari pengaruh pihak lain. Ketentuan UUD 1945 yang mendasarinya adalah kekuasaan kehakiman merupakan kekuasaan yang ...",
+      "opsi": {
+        "A": "diawasi langsung oleh Presiden dan para menteri",
+        "B": "tunduk pada keputusan Dewan Perwakilan Rakyat",
+        "C": "dibagi antara pemerintah pusat dan daerah",
+        "D": "merdeka untuk menegakkan hukum dan keadilan",
+        "E": "diberikan kepada tokoh yang dipilih oleh rakyat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pasal 24 ayat (1): kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan.",
+      "trik": "Hakim MERDEKA dari pemerintah dan DPR.",
+      "infoBenar": "Kekuasaan itu dijalankan Mahkamah Agung beserta badan peradilan di bawahnya dan Mahkamah Konstitusi.",
+      "infoSalah": "Urusan kehakiman (yustisi) tidak diserahkan kepada pemerintah daerah."
+    },
+    {
+      "topik": "PWK: UUD 1945 dan Hukum",
+      "tingkat": "sulit",
+      "teks": "Hukum menurut bentuknya dibedakan menjadi hukum tertulis dan tidak tertulis. Contoh hukum TIDAK tertulis dalam praktik ketatanegaraan Indonesia adalah ...",
+      "opsi": {
+        "A": "pengucapan sumpah Presiden sebelum memangku jabatan",
+        "B": "pidato kenegaraan Presiden menjelang 17 Agustus",
+        "C": "pemilihan umum yang diadakan setiap lima tahun",
+        "D": "masa jabatan Presiden selama lima tahun",
+        "E": "persetujuan DPR atas rancangan undang-undang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pidato kenegaraan menjelang 17 Agustus dilakukan terus-menerus sebagai kebiasaan ketatanegaraan (konvensi), tidak diperintahkan oleh pasal UUD 1945.",
+      "trik": "KONVENSI = kebiasaan kenegaraan. Jika ada pasalnya, itu hukum tertulis.",
+      "infoBenar": "Sumpah Presiden ada dalam Pasal 9, pemilu dalam Pasal 22E, dan masa jabatan dalam Pasal 7.",
+      "infoSalah": "Kegiatan yang sangat resmi belum tentu diatur dalam pasal UUD."
+    },
+    {
+      "topik": "PWK: Bhinneka Tunggal Ika",
+      "tingkat": "sulit",
+      "teks": "Dalam sebuah regu, anggota dari daerah P terbiasa berbicara langsung, sedangkan anggota dari daerah R terbiasa menyampaikan kritik secara halus. Ketua regu sebaiknya ...",
+      "opsi": {
+        "A": "memakai cara daerah P karena lebih cepat dan jelas dipahami",
+        "B": "memakai cara daerah R karena dianggap lebih sopan oleh umum",
+        "C": "menghapus sesi kritik supaya tidak ada anggota yang tersinggung",
+        "D": "meminta anggota menyampaikan semua kritik hanya kepada ketua",
+        "E": "membahas kedua kebiasaan itu dan menyepakati cara memberi masukan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kesepakatan bersama membuat kedua kebiasaan dihargai dan kritik tetap berjalan.",
+      "trik": "Solusi terbaik: BERSAMA menentukan cara baru, bukan memenangkan satu cara.",
+      "infoBenar": "Kritik dibutuhkan regu untuk berkembang, sehingga tidak boleh dihilangkan.",
+      "infoSalah": "Menilai satu cara lebih sopan dari ukuran sendiri adalah bentuk etnosentrisme ringan."
+    },
+    {
+      "topik": "PWK: Bhinneka Tunggal Ika",
+      "tingkat": "sulit",
+      "teks": "Empat sekolah menjalankan kegiatan keberagaman berikut.\n(P) Lomba masakan yang pesertanya satu suku per kelompok\n(Q) Proyek bersih sungai dengan kelompok campuran suku dan agama\n(R) Ceramah tentang toleransi selama satu jam\n(S) Pameran foto rumah adat dari internet\n\nKegiatan yang paling besar peluangnya membangun KERJA SAMA antarkelompok adalah ...",
+      "opsi": {
+        "A": "P",
+        "B": "R",
+        "C": "Q",
+        "D": "S",
+        "E": "P dan S"
+      },
+      "jawaban": "C",
+      "pembahasan": "Pada kegiatan Q, siswa yang berbeda harus bekerja bersama untuk satu tujuan. Kegiatan lain hanya memperlihatkan atau menjelaskan perbedaan.",
+      "trik": "Cari kegiatan dengan KELOMPOK CAMPURAN dan satu tujuan.",
+      "infoBenar": "Bekerja bersama untuk tujuan yang sama terbukti lebih mendekatkan daripada sekadar saling menonton.",
+      "infoSalah": "Kegiatan P ramai dan menarik, tetapi kelompoknya justru terpisah menurut suku."
+    },
+    {
+      "topik": "PWK: Bhinneka Tunggal Ika",
+      "tingkat": "sulit",
+      "teks": "Transmigran dan penduduk asli di sebuah desa mendirikan pasar bersama. Setelah lima tahun, bahasa sehari-hari di pasar menjadi campuran, tetapi upacara adat masing-masing tetap dilaksanakan. Keadaan ini menunjukkan ...",
+      "opsi": {
+        "A": "persatuan tumbuh tanpa menghilangkan jati diri kelompok",
+        "B": "budaya penduduk asli mulai hilang karena pendatang",
+        "C": "pendatang telah meninggalkan seluruh adat asalnya",
+        "D": "kedua kelompok hidup terpisah dan jarang berhubungan",
+        "E": "salah satu kelompok menguasai kelompok yang lainnya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Bahasa campuran menunjukkan pergaulan yang erat, sedangkan upacara adat yang tetap berjalan menunjukkan jati diri tidak hilang.",
+      "trik": "Ada dua fakta. Jawaban harus cocok dengan KEDUANYA.",
+      "infoBenar": "Percampuran unsur budaya tanpa menghilangkan budaya asal disebut akulturasi.",
+      "infoSalah": "Bahasa campuran saja tidak cukup untuk menyimpulkan budaya asli hilang."
+    },
+    {
+      "topik": "PWK: Bhinneka Tunggal Ika",
+      "tingkat": "sedang",
+      "teks": "Menurut UUD 1945 Pasal 32, sikap negara terhadap bahasa daerah adalah ...",
+      "opsi": {
+        "A": "menggantinya secara bertahap dengan bahasa Indonesia di sekolah",
+        "B": "menjadikannya bahasa resmi pemerintahan di setiap provinsi",
+        "C": "menyerahkan seluruh pemeliharaannya kepada lembaga swasta",
+        "D": "menghormati dan memeliharanya sebagai kekayaan budaya nasional",
+        "E": "membatasi pemakaiannya hanya pada upacara adat tertentu"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pasal 32 ayat (2): negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+      "trik": "Bahasa INDONESIA: bahasa negara (Pasal 36). Bahasa DAERAH: dihormati dan dipelihara (Pasal 32).",
+      "infoBenar": "Ayat pertama pasal itu menugasi negara memajukan kebudayaan nasional di tengah peradaban dunia.",
+      "infoSalah": "Kedudukan bahasa Indonesia sebagai bahasa negara tidak berarti menghapus bahasa daerah."
+    },
+    {
+      "topik": "PWK: NKRI dan Bela Negara",
+      "tingkat": "sulit",
+      "teks": "Dalam sishankamrata, semua warga, wilayah, dan sumber daya disiapkan untuk menghadapi ancaman. Sifat \"kesemestaan\" paling tampak pada ...",
+      "opsi": {
+        "A": "pembelian pesawat tempur terbaru untuk memperkuat angkatan udara",
+        "B": "rumah sakit, petani, dan relawan siber yang dilibatkan sesuai keahlian",
+        "C": "penambahan jumlah prajurit di seluruh pangkalan militer perbatasan",
+        "D": "kerja sama latihan perang dengan angkatan bersenjata negara sahabat",
+        "E": "pembangunan markas komando baru yang lebih dekat dengan ibu kota"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kesemestaan berarti melibatkan seluruh komponen bangsa sesuai perannya, bukan hanya militer.",
+      "trik": "SEMESTA = semua ikut menurut kemampuannya.",
+      "infoBenar": "UU Nomor 3 Tahun 2002 menyebut sistem ini disiapkan secara dini serta diselenggarakan secara total, terpadu, terarah, dan berlanjut.",
+      "infoSalah": "Pilihan lain memperkuat TNI sebagai kekuatan utama, tetapi tidak menunjukkan pelibatan semua komponen."
+    },
+    {
+      "topik": "PWK: NKRI dan Bela Negara",
+      "tingkat": "sulit",
+      "teks": "Tabel berikut memuat keadaan empat pulau kecil berpenghuni.\nPulau K: listrik 24 jam, sekolah ada, kapal setiap hari\nPulau L: listrik 6 jam, sekolah ada, kapal seminggu sekali\nPulau M: tanpa listrik, tanpa sekolah, kapal sebulan sekali\nPulau N: listrik 24 jam, tanpa sekolah, kapal setiap hari\n\nJika hanya satu pulau yang dapat didahulukan demi pemerataan, yang dipilih adalah ...",
+      "opsi": {
+        "A": "Pulau L",
+        "B": "Pulau N",
+        "C": "Pulau K",
+        "D": "Pulau L atau N",
+        "E": "Pulau M"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pulau M kekurangan pada ketiga layanan, sehingga paling membutuhkan perhatian lebih dahulu.",
+      "trik": "Hitung jumlah KEKURANGAN tiap pulau: K 0, L 2, M 3, N 1.",
+      "infoBenar": "Pemerataan pembangunan menguatkan rasa menjadi bagian dari negara.",
+      "infoSalah": "Pulau N tidak memiliki sekolah, tetapi warganya dapat menyeberang setiap hari."
+    },
+    {
+      "topik": "PWK: NKRI dan Bela Negara",
+      "tingkat": "sulit",
+      "teks": "Seorang pelajar Indonesia di luar negeri ditanya tentang masalah korupsi di tanah air. Jawaban yang menunjukkan cinta tanah air sekaligus kejujuran adalah ...",
+      "opsi": {
+        "A": "membantah agar nama baik Indonesia tidak tercemar",
+        "B": "mengatakan semua negara lebih buruk daripada Indonesia",
+        "C": "mengakui masalahnya dan menjelaskan upaya memperbaikinya",
+        "D": "mengajak teman asingnya untuk tidak berkunjung ke Indonesia",
+        "E": "menolak berbicara karena itu urusan pemerintah saja"
+      },
+      "jawaban": "C",
+      "pembahasan": "Cinta tanah air tidak berarti menutupi kekurangan. Mengakui masalah sambil menjelaskan perbaikannya menjaga kejujuran dan martabat bangsa.",
+      "trik": "Dua syarat: JUJUR dan tetap MEMBELA secara bermartabat.",
+      "infoBenar": "Membandingkan dengan merendahkan negara lain mengarah pada chauvinisme.",
+      "infoSalah": "Membantah kenyataan membuat orang lain sulit mempercayai ucapan berikutnya."
+    },
+    {
+      "topik": "PWK: NKRI dan Bela Negara",
+      "tingkat": "sulit",
+      "teks": "Indonesia menjadi tuan rumah Konferensi Asia Afrika 1955 di Bandung. Pengaruh terpentingnya bagi dunia adalah ...",
+      "opsi": {
+        "A": "mendorong semangat kemerdekaan bangsa-bangsa terjajah",
+        "B": "membentuk persekutuan militer negara-negara Asia Afrika",
+        "C": "menetapkan satu mata uang untuk perdagangan Asia Afrika",
+        "D": "mengakhiri keanggotaan Indonesia dalam lembaga dunia",
+        "E": "membagi Asia dan Afrika menjadi dua blok kekuatan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konferensi itu menghasilkan Dasasila Bandung dan menguatkan perjuangan bangsa-bangsa Asia dan Afrika yang masih dijajah.",
+      "trik": "KAA 1955 = anti PENJAJAHAN + perdamaian.",
+      "infoBenar": "Semangat Bandung ikut melahirkan Gerakan Non-Blok pada 1961.",
+      "infoSalah": "KAA justru menghindari persekutuan militer dengan kekuatan besar."
+    },
+    {
+      "topik": "PWK: Paskibraka dan Simbol Negara",
+      "tingkat": "sulit",
+      "teks": "Bendera Merah Putih dikibarkan berdampingan dengan bendera sebuah negara sahabat pada satu upacara. Ketentuan yang tepat adalah ...",
+      "opsi": {
+        "A": "Merah Putih dibuat lebih besar karena menjadi tuan rumah",
+        "B": "bendera negara sahabat dipasang lebih tinggi sebagai tamu",
+        "C": "keduanya dipasang pada satu tiang yang sama bersusun",
+        "D": "kedua bendera berukuran seimbang dan dipasang sama tinggi",
+        "E": "bendera negara sahabat dikibarkan setelah upacara selesai"
+      },
+      "jawaban": "D",
+      "pembahasan": "Menurut UU Nomor 24 Tahun 2009, jika dua bendera negara dikibarkan bersama, ukurannya seimbang dan tiangnya sama tinggi. Merah Putih ditempatkan di sebelah kanan.",
+      "trik": "Antarnegara itu SETARA: ukuran seimbang, tinggi sama.",
+      "infoBenar": "Jika berdampingan dengan bendera organisasi, Merah Putih yang dibuat lebih besar dan dipasang lebih tinggi.",
+      "infoSalah": "Aturan 'Merah Putih lebih tinggi' berlaku terhadap bendera organisasi, bukan terhadap bendera negara lain."
+    },
+    {
+      "topik": "PWK: Paskibraka dan Simbol Negara",
+      "tingkat": "sulit",
+      "teks": "Hasil tes empat calon Paskibraka sebagai berikut.\nAyu: wawasan kebangsaan 92, TIU 60\nBima: wawasan kebangsaan 74, TIU 68\nCokro: wawasan kebangsaan 68, TIU 90\nDina: wawasan kebangsaan 80, TIU 63\n\nJika nilai minimal wawasan kebangsaan 70 dan TIU 65 dengan sistem gugur, yang melanjutkan ke tahap berikutnya adalah ...",
+      "opsi": {
+        "A": "Ayu",
+        "B": "Bima",
+        "C": "Cokro",
+        "D": "Ayu dan Bima",
+        "E": "Bima dan Dina"
+      },
+      "jawaban": "B",
+      "pembahasan": "Hanya Bima yang memenuhi kedua batas. Ayu dan Dina kurang pada TIU, sedangkan Cokro kurang pada wawasan kebangsaan.",
+      "trik": "Sistem gugur: SETIAP nilai harus lolos. Jangan melihat jumlahnya.",
+      "infoBenar": "Jumlah nilai Ayu 152 lebih besar daripada Bima 142, tetapi Ayu tetap gugur.",
+      "infoSalah": "Cokro memiliki jumlah nilai tertinggi (158), sehingga mudah disangka lolos."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Semua pemandu hafal peta kota.\nTidak ada yang hafal peta kota tersesat.\nSebagian tamu tersesat.\nSemua tamu membawa telepon.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Semua yang membawa telepon bukan pemandu",
+        "B": "Sebagian tamu adalah pemandu kota",
+        "C": "Semua pemandu kota membawa telepon masing-masing",
+        "D": "Semua yang tidak tersesat hafal peta",
+        "E": "Sebagian yang membawa telepon bukan pemandu"
+      },
+      "jawaban": "E",
+      "pembahasan": "Tamu yang tersesat tidak hafal peta, sehingga bukan pemandu. Ia membawa telepon. Jadi sebagian yang membawa telepon bukan pemandu.",
+      "trik": "Ikuti orang yang PASTI ada: tamu yang tersesat.",
+      "infoBenar": "Rantainya: tersesat → tidak hafal → bukan pemandu, lalu tamu → membawa telepon.",
+      "infoSalah": "Mengganti 'sebagian' dengan 'semua' membuat kesimpulan terlalu luas."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Enam lagu A, B, C, D, E, dan F dimainkan berurutan.\nA dimainkan tepat sebelum D.\nB dimainkan pertama atau terakhir.\nC dimainkan pada urutan ketiga.\nE dimainkan setelah D, tetapi tidak tepat setelahnya.\nF dimainkan tepat sebelum B.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "A dimainkan pada urutan kedua",
+        "B": "F dimainkan pada urutan keempat",
+        "C": "E dimainkan pada urutan keempat",
+        "D": "D dimainkan pada urutan pertama",
+        "E": "E dimainkan tepat sebelum B"
+      },
+      "jawaban": "C",
+      "pembahasan": "F tepat sebelum B, jadi B tidak mungkin pertama. B keenam dan F kelima. C ketiga, sehingga A dan D di urutan 1 dan 2. E di urutan 4, dan memang tidak tepat setelah D.",
+      "trik": "Gabungkan syarat: 'tepat sebelum B' langsung mencoret B sebagai lagu pertama.",
+      "infoBenar": "Urutannya A, D, C, E, F, B.",
+      "infoSalah": "B dan E tidak bersebelahan karena F ada di antaranya."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Jika anggaran disetujui, seragam dibeli dan pelatih ditambah.\nPelatih tidak ditambah.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Anggaran tidak disetujui",
+        "B": "Seragam tidak jadi dibeli",
+        "C": "Anggaran disetujui sebagian",
+        "D": "Seragam dibeli tanpa pelatih",
+        "E": "Pelatih lama mengundurkan diri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jika anggaran disetujui, kedua akibat harus terjadi. Salah satunya tidak terjadi, jadi anggaran tidak disetujui.",
+      "trik": "Pada 'maka Q DAN R', satu saja gagal sudah cukup untuk membatalkan P.",
+      "infoBenar": "Seragam bisa saja dibeli dengan uang dari sumber lain.",
+      "infoSalah": "'Seragam tidak dibeli' terasa wajar, tetapi tidak dipastikan oleh pernyataan."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Empat sahabat berasal dari Muaro Jambi, Bungo, Kerinci, dan Tebo. Setiap orang berasal dari daerah yang berbeda.\nRani bukan dari Bungo dan bukan dari Tebo.\nSeno berasal dari Kerinci.\nTika bukan dari Tebo.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Tika berasal dari Muaro Jambi",
+        "B": "Rani berasal dari Kerinci",
+        "C": "Ulfa berasal dari Bungo",
+        "D": "Ulfa berasal dari Tebo",
+        "E": "Rani berasal dari Tebo"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kerinci milik Seno, jadi Rani dari Muaro Jambi. Tika bukan dari Tebo, jadi dari Bungo. Ulfa dari Tebo.",
+      "trik": "Buat tabel orang × daerah, lalu beri tanda silang.",
+      "infoBenar": "Mulai dari fakta pasti: Seno dari Kerinci.",
+      "infoSalah": "Tika dari Muaro Jambi gugur karena daerah itu satu-satunya sisa untuk Rani."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Setiap orang di desa X adalah petani atau nelayan, dan ada yang menjalankan keduanya.\nSemua nelayan memiliki perahu.\nPak Karta, warga desa X, tidak memiliki perahu.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Pak Karta bukan petani",
+        "B": "Pak Karta adalah petani",
+        "C": "Semua petani tidak memiliki perahu",
+        "D": "Pak Karta bekas seorang nelayan",
+        "E": "Semua pemilik perahu adalah nelayan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pak Karta tidak memiliki perahu, jadi bukan nelayan. Warga desa X harus petani atau nelayan, jadi ia petani.",
+      "trik": "Tidak punya perahu → bukan nelayan → pasti yang SATUNYA.",
+      "infoBenar": "Petani yang juga nelayan tentu memiliki perahu, jadi petani bisa saja memiliki perahu.",
+      "infoSalah": "Kalimat 'semua nelayan memiliki perahu' tidak boleh dibalik."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Tiga kotak berlabel MERAH, PUTIH, dan CAMPUR berisi bola merah saja, putih saja, serta campuran. Semua label salah tempat.\nDari kotak berlabel CAMPUR diambil satu bola dan ternyata merah.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Kotak berlabel MERAH berisi bola campuran",
+        "B": "Kotak berlabel CAMPUR berisi bola campuran",
+        "C": "Kotak berlabel PUTIH berisi bola merah saja",
+        "D": "Kotak berlabel MERAH berisi bola merah saja",
+        "E": "Kotak berlabel PUTIH berisi bola campuran"
+      },
+      "jawaban": "E",
+      "pembahasan": "Kotak berlabel CAMPUR bukan campuran, dan bolanya merah, jadi isinya merah saja. Kotak berlabel MERAH tidak berisi merah. Kotak berlabel PUTIH tidak berisi putih, jadi berisi campuran.",
+      "trik": "Mulai dari kotak berlabel CAMPUR: isinya pasti SATU warna.",
+      "infoBenar": "Satu pengambilan bola sudah cukup untuk menentukan ketiga isi kotak.",
+      "infoSalah": "Sisa putih saja harus berada di kotak berlabel MERAH."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Lulus seleksi kabupaten adalah syarat untuk mengikuti seleksi provinsi.\nWisnu mengikuti seleksi provinsi.\nYoga lulus seleksi kabupaten.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Yoga mengikuti seleksi provinsi",
+        "B": "Wisnu lulus seleksi provinsi",
+        "C": "Wisnu lulus seleksi kabupaten",
+        "D": "Yoga tidak mengikuti seleksi provinsi",
+        "E": "Wisnu dan Yoga berasal dari kabupaten sama"
+      },
+      "jawaban": "C",
+      "pembahasan": "Siapa pun yang mengikuti seleksi provinsi pasti lulus seleksi kabupaten. Jadi Wisnu lulus. Yoga memenuhi syarat itu, tetapi belum tentu mengikuti.",
+      "trik": "SYARAT: harus ada, tetapi belum tentu cukup.",
+      "infoBenar": "'A syarat untuk B' berarti 'jika B, maka A'.",
+      "infoSalah": "Yoga paling menjebak: memenuhi satu syarat tidak berarti pasti ikut."
+    },
+    {
+      "topik": "TIU: Logika",
+      "tingkat": "sulit",
+      "teks": "Di sebuah regu, rata-rata tinggi tiga putra 172 cm dan rata-rata tinggi dua putri 166 cm.\nSeorang putri tingginya 164 cm.\n\nSimpulan yang tepat adalah ...",
+      "opsi": {
+        "A": "Rata-rata tinggi kelima anggota 169,6 cm",
+        "B": "Rata-rata tinggi kelima anggota 169 cm",
+        "C": "Putri yang lain tingginya 166 cm",
+        "D": "Semua putra lebih tinggi dari semua putri",
+        "E": "Salah satu putra tingginya tepat 172 cm"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jumlah tinggi = 3 × 172 + 2 × 166 = 516 + 332 = 848. Rata-ratanya 848 : 5 = 169,6 cm.",
+      "trik": "Rata-rata gabungan lebih dekat ke kelompok yang LEBIH BANYAK, jadi di atas 169.",
+      "infoBenar": "Putri yang lain tingginya 332 − 164 = 168 cm.",
+      "infoSalah": "169 adalah titik tengah 172 dan 166, hanya benar jika jumlah putra dan putri sama."
+    },
+    {
+      "topik": "TIU: Verbal",
+      "tingkat": "sulit",
+      "teks": "PETA : WILAYAH = ...",
+      "opsi": {
+        "A": "GLOBE : BUNDAR",
+        "B": "SKALA : UKURAN",
+        "C": "FOTO : KAMERA",
+        "D": "DENAH : BANGUNAN",
+        "E": "LUKISAN : WARNA"
+      },
+      "jawaban": "D",
+      "pembahasan": "Peta menggambarkan wilayah secara ringkas dari atas. Denah menggambarkan bangunan secara ringkas dari atas.",
+      "trik": "Kalimatnya: 'A adalah GAMBARAN dari B'.",
+      "infoBenar": "Foto dihasilkan oleh kamera, jadi hubungannya hasil dan alat.",
+      "infoSalah": "Skala berkaitan dengan peta, tetapi bukan gambaran dari ukuran."
+    },
+    {
+      "topik": "TIU: Verbal",
+      "tingkat": "sulit",
+      "teks": "HAKIM : ADIL : PUTUSAN = ...",
+      "opsi": {
+        "A": "DOKTER : SEMBUH : PASIEN",
+        "B": "JURNALIS : AKURAT : BERITA",
+        "C": "PILOT : TERBANG : PESAWAT",
+        "D": "GURU : SISWA : PELAJARAN",
+        "E": "ATLET : MENANG : LATIHAN"
+      },
+      "jawaban": "B",
+      "pembahasan": "Hakim harus bersikap adil dalam menghasilkan putusan. Jurnalis harus bersikap akurat dalam menghasilkan berita.",
+      "trik": "Polanya: PROFESI : SIFAT yang dituntut : HASIL kerjanya.",
+      "infoBenar": "Kata kedua harus kata sifat yang melekat pada cara kerja.",
+      "infoSalah": "Sembuh adalah keadaan pasien, bukan sifat kerja dokter."
+    },
+    {
+      "topik": "TIU: Verbal",
+      "tingkat": "sulit",
+      "teks": "AKAR : POHON = ...",
+      "opsi": {
+        "A": "ATAP : GENTING",
+        "B": "RODA : KENDARAAN",
+        "C": "PINTU : KAMAR",
+        "D": "DAHAN : RANTING",
+        "E": "FONDASI : RUMAH"
+      },
+      "jawaban": "E",
+      "pembahasan": "Akar adalah bagian bawah yang menopang dan mengokohkan pohon. Fondasi menopang dan mengokohkan rumah.",
+      "trik": "Bukan sekadar bagian, tetapi bagian bawah yang MENGOKOHKAN.",
+      "infoBenar": "Roda juga berada di bawah, tetapi fungsinya menggerakkan.",
+      "infoSalah": "Pintu bagian dari kamar, tetapi tidak menopang."
+    },
+    {
+      "topik": "TIU: Verbal",
+      "tingkat": "sulit",
+      "teks": "Kata yang maknanya paling dekat dengan KOMPREHENSIF adalah ...",
+      "opsi": {
+        "A": "sederhana",
+        "B": "bertahap",
+        "C": "menyeluruh",
+        "D": "mendadak",
+        "E": "bersaing"
+      },
+      "jawaban": "C",
+      "pembahasan": "Komprehensif berarti luas, lengkap, dan mencakup semuanya.",
+      "trik": "Contoh: 'laporan yang KOMPREHENSIF' memuat semua bagian penting.",
+      "infoBenar": "Lawannya adalah parsial atau sebagian.",
+      "infoSalah": "'Bersaing' muncul karena tertukar dengan kata 'kompetitif'."
+    },
+    {
+      "topik": "TIU: Verbal",
+      "tingkat": "sulit",
+      "teks": "Kata yang maknanya berlawanan dengan APRIORI adalah ...",
+      "opsi": {
+        "A": "berdasarkan bukti",
+        "B": "berprasangka",
+        "C": "terlalu cepat menilai",
+        "D": "mendahului",
+        "E": "sangat penting"
+      },
+      "jawaban": "A",
+      "pembahasan": "Apriori berarti beranggapan sebelum mengetahui keadaan yang sebenarnya. Lawannya berdasarkan bukti atau pengalaman.",
+      "trik": "Jangan APRIORI = jangan menilai sebelum melihat bukti.",
+      "infoBenar": "Dalam filsafat, lawannya disebut aposteriori.",
+      "infoSalah": "'Sangat penting' muncul karena tertukar dengan kata 'prioritas'."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Bilangan yang tepat untuk melanjutkan deret berikut adalah ...\n\n5, 11, 24, 51, 106, ...",
+      "opsi": {
+        "A": "212",
+        "B": "216",
+        "C": "161",
+        "D": "217",
+        "E": "213"
+      },
+      "jawaban": "D",
+      "pembahasan": "Setiap bilangan dikali 2 lalu ditambah 1, 2, 3, 4, dan 5. Jadi 2 × 106 + 5 = 217.",
+      "trik": "Coba kali 2 dulu: 10, 22, 48, 102. Sisanya 1, 2, 3, 4.",
+      "infoBenar": "Periksa: 2 × 51 + 4 = 106.",
+      "infoSalah": "212 lupa menambah 5, sedangkan 216 menambah 4 lagi."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Bilangan yang tepat untuk melanjutkan deret berikut adalah ...\n\n1/2, 2/3, 4/5, 7/8, 11/12, ...",
+      "opsi": {
+        "A": "15/16",
+        "B": "16/17",
+        "C": "12/13",
+        "D": "14/15",
+        "E": "17/18"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pembilangnya 1, 2, 4, 7, 11, 16 (selisih 1, 2, 3, 4, 5). Penyebutnya selalu satu lebihnya.",
+      "trik": "Kerjakan PEMBILANG saja, penyebutnya tinggal ditambah 1.",
+      "infoBenar": "Nilai pecahannya makin mendekati 1.",
+      "infoSalah": "15/16 muncul jika selisih 4 dipakai lagi."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Bilangan yang tepat untuk melanjutkan deret berikut adalah ...\n\n3, 8, 15, 24, 35, 48, ...",
+      "opsi": {
+        "A": "61",
+        "B": "59",
+        "C": "65",
+        "D": "80",
+        "E": "63"
+      },
+      "jawaban": "E",
+      "pembahasan": "Semua bilangan adalah kuadrat dikurangi 1: 4−1, 9−1, 16−1, 25−1, 36−1, 49−1, lalu 64−1 = 63.",
+      "trik": "Selisihnya 5, 7, 9, 11, 13, lalu 15.",
+      "infoBenar": "Bentuk lain: 1×3, 2×4, 3×5, 4×6, 5×7, 6×8, 7×9.",
+      "infoSalah": "61 muncul jika selisih 13 dipakai lagi."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Sebuah bak berisi air 3/5 bagian. Setelah dipakai 24 liter, isinya tinggal 1/3 bagian. Kapasitas bak itu adalah ...",
+      "opsi": {
+        "A": "60 liter",
+        "B": "72 liter",
+        "C": "90 liter",
+        "D": "40 liter",
+        "E": "120 liter"
+      },
+      "jawaban": "C",
+      "pembahasan": "Yang dipakai 3/5 − 1/3 = 9/15 − 5/15 = 4/15 bagian. Jadi kapasitasnya 24 × 15/4 = 90 liter.",
+      "trik": "4 bagian = 24 liter, jadi 1 bagian = 6 liter dan 15 bagian = 90 liter.",
+      "infoBenar": "Samakan penyebut dulu sebelum mengurangkan.",
+      "infoSalah": "40 adalah hasil 24 : 3/5, yang tidak menghitung sisa air."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Andi mengerjakan 40 soal. Jawaban benar bernilai 4, salah bernilai −1, dan kosong 0. Ia menjawab semua soal dan memperoleh nilai 110. Banyaknya jawaban benar adalah ...",
+      "opsi": {
+        "A": "30",
+        "B": "28",
+        "C": "32",
+        "D": "27",
+        "E": "25"
+      },
+      "jawaban": "A",
+      "pembahasan": "4b − (40 − b) = 110 → 5b = 150 → b = 30.",
+      "trik": "Jika semua benar nilainya 160. Setiap salah mengurangi 5. Kurang 50 berarti 10 salah.",
+      "infoBenar": "Cara pengandaian 'semua benar' tidak memerlukan persamaan.",
+      "infoSalah": "27 atau 28 muncul jika pengurangan nilai salah dilupakan: 110 : 4 = 27,5."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Tiga bus datang setiap 15, 20, dan 30 menit. Ketiganya datang bersama pukul 06.40. Mereka datang bersama berikutnya pada pukul ...",
+      "opsi": {
+        "A": "07.10",
+        "B": "07.00",
+        "C": "08.10",
+        "D": "07.40",
+        "E": "08.40"
+      },
+      "jawaban": "D",
+      "pembahasan": "KPK dari 15, 20, dan 30 adalah 60. Jadi 60 menit setelah 06.40, yaitu 07.40.",
+      "trik": "Mulai dari kelipatan bilangan TERBESAR: 30 (bukan kelipatan 20), 60 (ya).",
+      "infoBenar": "Kelipatan 30 menit belum tentu kelipatan 20 menit.",
+      "infoSalah": "07.10 hanya cocok untuk bus 15 dan 30 menit."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Sebuah persegi panjang, panjangnya ditambah 20% dan lebarnya dikurangi 20%. Luasnya ...",
+      "opsi": {
+        "A": "tetap sama",
+        "B": "berkurang 4%",
+        "C": "bertambah 4%",
+        "D": "berkurang 20%",
+        "E": "berkurang 2%"
+      },
+      "jawaban": "B",
+      "pembahasan": "1,2 × 0,8 = 0,96. Luasnya tinggal 96%, jadi berkurang 4%.",
+      "trik": "Naik dan turun dengan persen yang sama selalu menghasilkan PENURUNAN sebesar kuadratnya: 20% × 20% = 4%.",
+      "infoBenar": "Coba angka 10 × 10 = 100 menjadi 12 × 8 = 96.",
+      "infoSalah": "'Tetap sama' muncul karena +20% dan −20% dikira saling menghapus."
+    },
+    {
+      "topik": "TIU: Numerik",
+      "tingkat": "sulit",
+      "teks": "Rani membaca 1/4 buku pada hari pertama dan 2/5 dari SISANYA pada hari kedua. Halaman yang belum dibaca 90. Jumlah halaman buku itu adalah ...",
+      "opsi": {
+        "A": "180 halaman",
+        "B": "225 halaman",
+        "C": "150 halaman",
+        "D": "257 halaman",
+        "E": "200 halaman"
+      },
+      "jawaban": "E",
+      "pembahasan": "Sisa hari pertama 3/4. Sisa hari kedua 3/5 × 3/4 = 9/20. Jadi 9/20 buku = 90 halaman, dan seluruhnya 200 halaman.",
+      "trik": "Kalikan bagian yang TERSISA setiap hari: 3/4 × 3/5.",
+      "infoBenar": "Kata 'dari sisanya' berarti dikali, bukan dijumlahkan dengan pecahan sebelumnya.",
+      "infoSalah": "257 muncul jika 2/5 dianggap dari seluruh buku: 90 : 7/20."
+    },
+    {
+      "topik": "TIU: Figural",
+      "tingkat": "sulit",
+      "teks": "Gambar mana yang tepat untuk melanjutkan deret berikut?",
+      "gambar": "<svg viewBox=\"0 0 432 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><g transform=\"translate(0,0)\"><polygon points=\"40.0,14.0 58.4,21.6 66.0,40.0 58.4,58.4 40.0,66.0 21.6,58.4 14.0,40.0 21.6,21.6\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(0 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"74.0\" r=\"4.5\" fill=\"#1f2a44\"/></g><g transform=\"translate(88,0)\"><polygon points=\"40.0,14.0 60.3,23.8 65.3,45.8 51.3,63.4 28.7,63.4 14.7,45.8 19.7,23.8\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(45 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"74.0\" cy=\"40.0\" r=\"4.5\" fill=\"#1f2a44\"/></g><g transform=\"translate(176,0)\"><polygon points=\"40.0,14.0 62.5,27.0 62.5,53.0 40.0,66.0 17.5,53.0 17.5,27.0\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(90 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"6.0\" r=\"4.5\" fill=\"#1f2a44\"/></g><g transform=\"translate(264,0)\"><polygon points=\"40.0,14.0 64.7,32.0 55.3,61.0 24.7,61.0 15.3,32.0\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(135 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"6.0\" cy=\"40.0\" r=\"4.5\" fill=\"#1f2a44\"/></g><g transform=\"translate(352,0)\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#eef3ff\" stroke=\"#1d6fe0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"40\" y=\"53\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" fill=\"#1d6fe0\" font-family=\"sans-serif\">?</text></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"58.4,21.6 58.4,58.4 21.6,58.4 21.6,21.6\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"74.0\" cy=\"40.0\" r=\"4.5\" fill=\"#1f2a44\"/></svg>",
+        "B": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"58.4,21.6 58.4,58.4 21.6,58.4 21.6,21.6\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(135 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"74.0\" r=\"4.5\" fill=\"#1f2a44\"/></svg>",
+        "C": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"58.4,21.6 58.4,58.4 21.6,58.4 21.6,21.6\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"74.0\" r=\"4.5\" fill=\"#1f2a44\"/></svg>",
+        "D": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"58.4,21.6 58.4,58.4 21.6,58.4 21.6,21.6\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(225 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"74.0\" r=\"4.5\" fill=\"#1f2a44\"/></svg>",
+        "E": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"40.0,17.9 62.5,56.9 17.5,56.9\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><g transform=\"rotate(180 40 40)\"><line x1=\"40\" y1=\"55\" x2=\"40\" y2=\"28\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40,20 45.5,31 34.5,31\" fill=\"#1f2a44\"/></g><circle cx=\"40.0\" cy=\"74.0\" r=\"4.5\" fill=\"#1f2a44\"/></svg>"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jumlah sisi berkurang satu. Panah berputar 45° searah jarum jam. Titik berputar 90° berlawanan arah jarum jam.",
+      "trik": "Kerjakan tiga pola satu per satu: bentuk, panah, titik.",
+      "infoBenar": "Titik: bawah, kanan, atas, kiri, lalu bawah.",
+      "infoSalah": "Semua pilihan kecuali satu berupa segi empat, jadi panah dan titik yang menentukan."
+    },
+    {
+      "topik": "TIU: Figural",
+      "tingkat": "sulit",
+      "teks": "Hubungan gambar pertama dan kedua sama dengan hubungan gambar ketiga dan gambar yang dicari. Gambar mana yang tepat?",
+      "gambar": "<svg viewBox=\"0 0 410 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><g><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></g><text x=\"95\" y=\"50\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#1f2a44\" font-family=\"sans-serif\">:</text><g transform=\"translate(110,0)\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></g><text x=\"205\" y=\"50\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#1f2a44\" font-family=\"sans-serif\">=</text><g transform=\"translate(220,0)\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></g><text x=\"315\" y=\"50\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#1f2a44\" font-family=\"sans-serif\">:</text><g transform=\"translate(330,0)\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#eef3ff\" stroke=\"#1d6fe0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"40\" y=\"53\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" fill=\"#1d6fe0\" font-family=\"sans-serif\">?</text></g></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "B": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "C": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "D": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "E": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pola diputar 90° searah jarum jam: baris atas menjadi kolom kanan.",
+      "trik": "Lihat satu baris saja: ATAS pindah ke KANAN.",
+      "infoBenar": "Kolom kiri dibaca dari bawah ke atas menjadi baris atas dari kiri ke kanan.",
+      "infoSalah": "Cermin dan putaran tampak mirip. Ikuti satu kotak dari sudut untuk membedakannya."
+    },
+    {
+      "topik": "TIU: Figural",
+      "tingkat": "sulit",
+      "teks": "Jika gambar berikut dicerminkan atas–bawah, lalu diputar 90° searah jarum jam, gambar mana yang dihasilkan?",
+      "gambar": "<svg viewBox=\"-90 0 260 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "B": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "C": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "D": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>",
+        "E": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"6\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"29\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"29\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"29\" width=\"22\" height=\"22\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"29\" y=\"52\" width=\"22\" height=\"22\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/><rect x=\"52\" y=\"52\" width=\"22\" height=\"22\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"1.5\"/></svg>"
+      },
+      "jawaban": "D",
+      "pembahasan": "Cermin atas–bawah menukar baris atas dan bawah. Setelah itu, kolom kiri dibaca dari bawah ke atas menjadi baris atas.",
+      "trik": "Ikuti kotak ABU-ABU lebih dahulu, baru kotak hitam.",
+      "infoBenar": "Kotak tengah tidak pernah berpindah pada putaran maupun pencerminan.",
+      "infoSalah": "Berhenti setelah satu langkah menghasilkan salah satu pengecoh."
+    },
+    {
+      "topik": "TIU: Figural",
+      "tingkat": "sulit",
+      "teks": "Empat gambar mengikuti aturan yang sama. Gambar mana yang BERBEDA?",
+      "opsiGambar": true,
+      "opsi": {
+        "A": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"40.0,12.0 68.6,61.4 11.4,61.5\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><polygon points=\"40.0,26.0 52.1,33.0 52.1,47.0 40.0,54.0 27.9,47.0 27.9,33.0\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/></svg>",
+        "B": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"63.3,16.7 63.3,63.3 16.7,63.3 16.7,16.7\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><polygon points=\"40.0,28.1 52.1,49.1 27.9,49.1\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/></svg>",
+        "C": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"63.3,16.7 63.3,63.3 16.7,63.3 16.7,16.7\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><polygon points=\"40.0,26.0 49.9,30.1 54.0,40.0 49.9,49.9 40.0,54.0 30.1,49.9 26.0,40.0 30.1,30.1\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/></svg>",
+        "D": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"40.0,12.0 68.6,61.4 11.4,61.5\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><polygon points=\"40.0,26.0 52.1,33.0 52.1,47.0 40.0,54.0 27.9,47.0 27.9,33.0\" fill=\"#9aa5be\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/></svg>",
+        "E": "<svg viewBox=\"0 0 80 80\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><polygon points=\"63.3,16.7 63.3,63.3 16.7,63.3 16.7,16.7\" fill=\"#ffffff\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/><polygon points=\"40.0,26.0 49.9,30.1 54.0,40.0 49.9,49.9 40.0,54.0 30.1,49.9 26.0,40.0 30.1,30.1\" fill=\"#1f2a44\" stroke=\"#1f2a44\" stroke-width=\"2.5\"/></svg>"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pada empat gambar, jumlah sisi bentuk dalam dua kali jumlah sisi bentuk luar: 3 dan 6, atau 4 dan 8. Segi empat berisi segitiga tidak mengikuti pola itu.",
+      "trik": "Coba hubungan KALI, bukan hanya selisih.",
+      "infoBenar": "Segi empat seharusnya berisi segi delapan.",
+      "infoSalah": "Warna hitam dan abu-abu muncul bergantian dan tidak berkaitan dengan polanya."
+    }
+  ]
+};
+  </script>
+  <script src="/latihan/mesin.js"></script>
+  <script>
+    LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
+  </script>
+</body>
+</html>
