@@ -35,8 +35,10 @@
     <section class="panel-nama kartu">
       <label for="input-nama-beranda">👤 Nama kamu</label>
       <input type="text" id="input-nama-beranda" placeholder="Tulis namamu di sini" maxlength="60" autocomplete="name">
-      <p class="panel-nama-catatan">Nama &amp; nilai hanya tersimpan di perangkat ini.</p>
+      <p class="panel-nama-catatan">Nama hanya tersimpan di perangkat ini.</p>
     </section>
+
+    <section class="panel-kode kartu" id="kode-riwayat"></section>
 
     <h2 class="judul-kategori" id="pilih-latihan">🎯 Pilih Latihan</h2>
     <div id="grid-latihan" aria-live="polite">
@@ -44,6 +46,7 @@
     </div>
 
     <h2 class="judul-kategori">📊 Riwayat Nilai</h2>
+    <section class="topik-perlu kartu" id="topik-perlu" hidden></section>
     <div class="riwayat-list" id="daftar-riwayat"></div>
     <p class="pesan-kosong" id="riwayat-kosong">Belum ada riwayat latihan di perangkat ini. Yuk mulai latihan pertamamu!</p>
     <div style="text-align:center;margin-top:0.85rem">
@@ -51,7 +54,7 @@
     </div>
 
     <footer class="footer-beranda">
-      <p>Nama &amp; riwayat nilai tersimpan di perangkat ini saja (localStorage) -- tidak dikirim ke server mana pun.</p>
+      <p>Nama hanya tersimpan di perangkat ini. Nilai dikirim ke server PancaEdu hanya kalau kamu memakai kode riwayat, dan siapa pun yang tahu kodenya bisa melihat nilainya.</p>
       <a href="https://pancaedu.web.id" style="text-decoration:underline">← Kembali ke PancaEdu</a>
     </footer>
   </main>

@@ -665,3 +665,37 @@ html { scroll-behavior: smooth; }
   }
   .tata-soal .nav-nomor button { width: 2rem; height: 2rem; padding: 0; font-size: 0.75rem; }
 }
+
+/* --- Kode riwayat & topik yang perlu ditingkatkan --- */
+.panel-kode { margin-block: 0 1.5rem; display: flex; flex-direction: column; gap: 0.7rem; scroll-margin-top: 1rem; }
+.kode-judul, .kode-aktif span { margin: 0; font-family: var(--font-judul); font-weight: 700; font-size: 1rem; }
+.kode-aktif { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.kode-aktif strong {
+  font-family: var(--font-judul); font-size: 1.5rem; letter-spacing: 0.04em; color: var(--biru);
+  padding: 0.3rem 1.1rem; border: 2px dashed var(--biru); border-radius: var(--radius-kecil); background: var(--biru-lembut);
+}
+.panel-kode > .tombol { align-self: flex-start; }
+.kode-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.kode-form label { font-size: 0.875rem; font-weight: 700; }
+.kode-form input {
+  flex: 1; min-width: 9rem; font: 700 1rem var(--font-teks); text-transform: uppercase; color: var(--tinta);
+  padding: 0.6rem 1rem; border: 2px solid var(--garis); border-radius: var(--radius-tombol); background: #fff;
+}
+.kode-form input::placeholder { text-transform: none; font-weight: 400; }
+.kode-form .tombol { padding: 0.6rem 1.25rem; }
+.kode-pesan { margin: 0; font-size: 0.8125rem; font-weight: 700; color: var(--benar); }
+.kode-pesan.galat { color: var(--salah); }
+.kode-pesan:empty { display: none; }
+.kode-mulai { margin: 0.6rem 0 0; font-size: 0.8125rem; color: var(--tinta-lembut); }
+.kode-mulai a { color: var(--biru); font-weight: 700; text-decoration: underline; }
+.topik-perlu { margin-bottom: 1rem; }
+.topik-perlu[hidden] { display: none; }
+.topik-perlu h3 { font-size: 1rem; margin: 0 0 0.5rem; }
+.topik-perlu ul { list-style: none; margin: 0; padding: 0; }
+.topik-perlu li { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.5rem 0; border-bottom: 1px solid var(--garis); font-size: 0.9rem; }
+.topik-perlu li small { display: block; color: var(--tinta-faint); font-size: 0.75rem; }
+.topik-perlu li em { font-style: normal; font-weight: 800; font-size: 0.8125rem; color: var(--salah); text-align: right; }
+.topik-perlu p { margin: 0.6rem 0 0; font-size: 0.75rem; color: var(--tinta-faint); }
+.riwayat-item-ke { font-size: 0.75rem; color: var(--tinta-lembut); }
+.riwayat-item-ke .naik { color: var(--benar); }
+.riwayat-item-ke .turun { color: var(--salah); }
