@@ -320,6 +320,24 @@
     "path": "/latihan/psikotes-kraepelin-01.html"
   },
   {
+    "id": "psikotes-polri-01",
+    "judul": "Simulasi Psikotes Polri — Paket 1",
+    "kategori": "Psikotes",
+    "deskripsi": "Tiga bagian dalam satu tes: kecerdasan (100 soal), kepribadian (48 situasi), dan kecermatan (10 kolom). Susunannya mengikuti tes psikologi tahap I Polri.",
+    "ikon": "👮",
+    "warna": "oranye",
+    "jumlahSoal": 148,
+    "waktuMenit": 140,
+    "untuk": "Calon Akpol, Bintara & Tamtama Polri",
+    "label": "Simulasi Psikotes Polri · Paket 1",
+    "sorotan": [
+      "Kecerdasan 100 soal",
+      "Kepribadian 48 situasi",
+      "Kecermatan 10 kolom"
+    ],
+    "path": "/latihan/psikotes-polri-01.html"
+  },
+  {
     "id": "psikotes-sikap-kerja-01",
     "judul": "Psikotes: Sikap Kerja — Paket 1",
     "kategori": "Psikotes",

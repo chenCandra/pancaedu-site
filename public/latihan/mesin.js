@@ -480,6 +480,7 @@
       state.idxSekarang = 0;
       state.jawabanUser = {};
       state.raguUser = {};
+      state.kecermatan = null;
       window.addEventListener('beforeunload', konfirmasiKeluar);
       // Tes daya ingat: tampilkan bahan hafalan dulu (dataLatihan.hafalan =
       // { judul, teks, detik }); bahan hilang saat soal dimulai.
@@ -507,7 +508,7 @@
       window.scrollTo(0, 0);
       elApp.innerHTML =
         '<div class="kontainer"><div class="mulai-kartu kartu">' +
-        '<span class="kategori-badge">Bagian ' + (k + 1) + ' dari ' + state.bagian.length + '</span>' +
+        '<span class="kategori-badge">Bagian ' + (k + 1) + ' dari ' + jumlahBagian() + '</span>' +
         '<h1>' + escapeHtml(b.nama) + '</h1>' +
         '<div class="info-baris"><span>📝 ' + (b.akhir - b.mulai) + ' soal</span><span>⏱️ ' + String(b.menit).replace('.', ',') + ' menit</span>' + (b.hafalan ? '<span>🧠 + hafalan ' + Math.round((b.hafalan.detik || 180) / 60) + ' menit</span>' : '') + '</div>' +
         (b.petunjuk ? '<div class="contoh-kecermatan"><p>' + escapeHtml(b.petunjuk) + '</p></div>' : '') +
@@ -529,9 +530,37 @@
       state.timerId = setInterval(tikTimer, 500);
     }
 
+    // dataLatihan.kecermatan = { nama, kolom, detik, petunjuk, target }: bagian penutup
+    // berupa tes kecermatan (laman harus memuat kecermatan.js), mis. Simulasi Psikotes Polri.
+    // Nilai akhir = rata-rata nilai semua bagian, dibandingkan dengan dataLatihan.nilaiLulus.
+    function jumlahBagian() { return state.bagian.length + (dataLatihan.kecermatan ? 1 : 0); }
+
     function akhiriBagianAtauKuis(habisWaktu) {
       if (state.bagian && state.bagianIdx < state.bagian.length - 1) mulaiBagian(state.bagianIdx + 1);
+      else if (state.bagian && dataLatihan.kecermatan) mulaiBagianKecermatan();
       else selesaikanKuis(habisWaktu);
+    }
+
+    function mulaiBagianKecermatan() {
+      clearInterval(state.timerId);
+      var kc = dataLatihan.kecermatan;
+      window.scrollTo(0, 0);
+      elApp.innerHTML =
+        '<div class="kontainer"><div class="mulai-kartu kartu">' +
+        '<span class="kategori-badge">Bagian ' + jumlahBagian() + ' dari ' + jumlahBagian() + '</span>' +
+        '<h1>' + escapeHtml(kc.nama) + '</h1>' +
+        '<div class="info-baris"><span>🧮 ' + kc.kolom + ' kolom</span><span>⏱️ ' + kc.detik + ' detik per kolom</span></div>' +
+        '<div class="contoh-kecermatan"><p>' + escapeHtml(kc.petunjuk) + '</p></div>' +
+        '<p class="petunjuk-tipe">Kolom berikutnya langsung muncul saat waktu kolom habis. Tes ini berjalan tanpa jeda.</p>' +
+        '<button type="button" class="tombol tombol-besar" id="btn-mulai-bagian">▶️ Mulai Bagian ' + jumlahBagian() + '</button>' +
+        '</div></div>';
+      document.getElementById('btn-mulai-bagian').addEventListener('click', function () {
+        window.TesKecermatan.mulai({
+          id: dataLatihan.id, judul: kc.nama, kategori: dataLatihan.kategori, deskripsi: '',
+          jumlahKolom: kc.kolom, detikPerKolom: kc.detik, jenis: 'campuran',
+          lanjut: function (hasil) { state.kecermatan = hasil; selesaikanKuis(false); },
+        });
+      });
     }
 
     function renderHafalan(hf, lanjut) {
@@ -666,7 +695,7 @@
         '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + (soal.opsiBesar ? ' opsi-besar' : '') + '">' + opsiHtml + '</div>' +
         '<div class="baris-aksi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-ragu">' + (state.raguUser[i] ? '🚩 Batal Tandai' : '🚩 Tandai Ragu-ragu') + '</button>' +
-        '<button type="button" class="tombol-merah tombol" id="btn-selesai">' + (bg && state.bagianIdx < state.bagian.length - 1 ? '⏭️ Selesai Bagian' : '✅ Selesai') + '</button>' +
+        '<button type="button" class="tombol-merah tombol" id="btn-selesai">' + (bg && state.bagianIdx < jumlahBagian() - 1 ? '⏭️ Selesai Bagian' : '✅ Selesai') + '</button>' +
         '</div>' +
         '<div class="baris-navigasi-soal">' +
         '<button type="button" class="tombol-luar tombol" id="btn-prev"' + (i === navMulai ? ' disabled' : '') + '>← Sebelumnya</button>' +
@@ -777,7 +806,7 @@
       var terjawab = state.soalAcak.filter(function (s, k) { return k >= dariM && k < sampaiM && sudahDijawab(s, state.jawabanUser[k]); }).length;
       var belum = total - terjawab;
       var raguJumlah = Object.keys(state.raguUser).filter(function (k) { return state.raguUser[k] && k >= dariM && k < sampaiM; }).length;
-      var lanjutBagian = bg && state.bagianIdx < state.bagian.length - 1;
+      var lanjutBagian = bg && state.bagianIdx < jumlahBagian() - 1;
       return (
         '<div class="overlay-modal" id="modal-konfirmasi">' +
         '<div class="modal-kartu">' +
@@ -858,6 +887,34 @@
           var persen = Math.round((n / (b.akhir - b.mulai)) * 100);
           return { nama: b.nama, benar: n, jumlah: b.akhir - b.mulai, nilai: persen, ambang: b.ambang, lolos: b.ambang === undefined || persen >= b.ambang };
         });
+      }
+
+      if (state.kecermatan) {
+        var kcm = state.kecermatan, target = dataLatihan.kecermatan.target || 40;
+        // Jawaban salah mengurangi jawaban benar supaya menekan tombol asal tidak menaikkan nilai.
+        var bersih = Math.max(0, kcm.benar - (kcm.dijawab - kcm.benar)) / kcm.kolom;
+        var bagianNilai = state.bagian.map(function (b) {
+          var p = 0;
+          for (var i = b.mulai; i < b.akhir; i++) {
+            var sl = state.soalAcak[i];
+            p += sl.skor ? skorSoal(sl, state.jawabanUser[i]) / 5 : (jawabanBenar(sl, state.jawabanUser[i]) ? 1 : 0);
+          }
+          var terisi = 0;
+          for (var j = b.mulai; j < b.akhir; j++) if (sudahDijawab(state.soalAcak[j], state.jawabanUser[j])) terisi++;
+          return { nama: b.nama, nilai: Math.round((p / (b.akhir - b.mulai)) * 100), ket: 'Dijawab ' + terisi + '/' + (b.akhir - b.mulai) };
+        });
+        bagianNilai.push({
+          nama: dataLatihan.kecermatan.nama, nilai: Math.min(100, Math.round((bersih / target) * 100)),
+          ket: 'Benar ' + angkaTampil(Math.round((kcm.benar / kcm.kolom) * 10) / 10) + ' per kolom · teliti ' + kcm.ketelitian + '% · tahan ' + kcm.ketahanan + '%',
+        });
+        nilai = Math.round(bagianNilai.reduce(function (a, x) { return a + x.nilai; }, 0) / bagianNilai.length);
+        topikRingkas.push({ topik: dataLatihan.kecermatan.nama, benar: kcm.benar, total: kcm.dijawab, persen: bagianNilai[bagianNilai.length - 1].nilai });
+        topikRingkas.sort(function (a, b) { return a.persen - b.persen; });
+        topikUlang = topikRingkas.filter(function (t) { return t.persen < AMBANG_PERLU_ULANG; });
+        state.hasil.nilai = nilai;
+        state.hasil.topikRingkas = topikRingkas;
+        state.hasil.topikUlang = topikUlang;
+        state.hasil.gabungan = { daftar: bagianNilai, lulus: nilai >= dataLatihan.nilaiLulus, minimal: dataLatihan.nilaiLulus };
       }
 
       if (modeSkd) {
@@ -965,6 +1022,22 @@
       );
     }
 
+    function hasilGabunganHtml(g) {
+      return (
+        '<div class="hasil-nilai-wrap"><div class="skd-status ' + (g.lulus ? 'lolos' : 'gagal') + '">' + (g.lulus ? '🎉 NILAI AKHIR MENCAPAI ' : '❌ NILAI AKHIR DI BAWAH ') + g.minimal + '</div></div>' +
+        '<div class="skd-grid gabungan">' + g.daftar.map(function (x) {
+          return (
+            '<div class="skd-subtes ' + (x.nilai >= g.minimal ? 'lolos' : 'gagal') + '">' +
+            '<div class="skd-subtes-nama">' + escapeHtml(x.nama) + '</div>' +
+            '<div class="skd-subtes-skor">' + x.nilai + '</div>' +
+            '<div class="skd-subtes-ambang">' + escapeHtml(x.ket) + '</div>' +
+            '</div>'
+          );
+        }).join('') + '</div>' +
+        (dataLatihan.catatanNilai ? '<p class="catatan-skd">' + escapeHtml(dataLatihan.catatanNilai) + '</p>' : '')
+      );
+    }
+
     // Lolos ambang batas belum berarti lolos seleksi: peserta harus masuk peringkat
     // 3x formasi. Skor yang dilaporkan lolos peringkat kedinasan berkisar 430-480.
     var TARGET_PERINGKAT = { total: 430, TIU: 120 };
@@ -1024,12 +1097,13 @@
         '<div class="hasil-nilai-label">Nilai kamu di &ldquo;' + escapeHtml(dataLatihan.judul) + '&rdquo;</div>' +
         (h.poin !== null && h.poin !== undefined ? '<p class="hasil-poin">Skor ' + escapeHtml(angkaTampil(Math.round(h.poin * 10) / 10)) + ' dari ' + escapeHtml(angkaTampil(h.poinMaks)) + ' poin</p>' : '') +
         '<div class="hasil-ringkas">' +
-        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--benar)">' + h.benar + '</div><div class="label">' + (bertingkat ? 'Pilihan terbaik' : 'Benar') + '</div></div>' +
-        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--salah)">' + (h.total - h.benar) + '</div><div class="label">' + (bertingkat ? 'Pilihan lain' : 'Salah') + '</div></div>' +
+        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--benar)">' + h.benar + '</div><div class="label">' + (bertingkat ? 'Pilihan terbaik' : h.gabungan ? 'Jawaban terbaik' : 'Benar') + '</div></div>' +
+        '<div class="hasil-ringkas-item"><div class="angka" style="color:var(--salah)">' + (h.total - h.benar) + '</div><div class="label">' + (bertingkat ? 'Pilihan lain' : h.gabungan ? 'Lainnya' : 'Salah') + '</div></div>' +
         '<div class="hasil-ringkas-item"><div class="angka">' + h.total + '</div><div class="label">Total Soal</div></div>' +
         '</div>' +
         '</div>' +
         (h.bagianRingkas ? hasilBagianHtml(h.bagianRingkas) : '') +
+        (h.gabungan ? hasilGabunganHtml(h.gabungan) : '') +
         '<h3 style="margin-top:1.5rem;margin-bottom:0.25rem;font-size:1rem">' + (h.skd ? 'Penguasaan per Topik (persen dari skor maksimal)' : 'Penguasaan per Topik') + '</h3>' +
         '<div class="topik-list">' + topikHtml + '</div>' +
         ulangHtml +
@@ -1240,7 +1314,7 @@
       // Urutan paket di dalam satu jenis tes (yang tidak disebut: urut nama file).
       var URUTAN_PAKET = [
         'paskibra-simulasi-01', 'paskibra-simulasi-02', 'paskibra-simulasi-03', 'paskibra-simulasi-04', 'paskibra-simulasi-05',
-        'psikotes-sikap-kerja-01', 'psikotes-ist-lengkap-01', 'psikotes-iq-01', 'psikotes-kecermatan-01', 'psikotes-kraepelin-01',
+        'psikotes-sikap-kerja-01', 'psikotes-polri-01', 'psikotes-ist-lengkap-01', 'psikotes-iq-01', 'psikotes-kecermatan-01', 'psikotes-kraepelin-01',
         'psikotes-gambar-01', 'psikotes-sikap-kerja-02', 'psikotes-ist-lengkap-02', 'psikotes-iq-02', 'psikotes-gambar-02',
         'tka-matematika-01', 'tka-bahasa-indonesia-01', 'tka-bahasa-inggris-01',
         'tka-matematika-02', 'tka-bahasa-indonesia-02', 'tka-bahasa-inggris-02',

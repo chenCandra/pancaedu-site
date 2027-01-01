@@ -838,3 +838,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   *, *::before, *::after { transition-duration: 0.01ms !important; }
   .paket-baris:hover, .tombol:hover { transform: none; }
 }
+
+/* Hasil tes gabungan (mis. Simulasi Psikotes Polri): tiga kartu muat di layar HP */
+.skd-grid.gabungan { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.skd-grid.gabungan .skd-subtes { min-width: 0; padding-left: 0.35rem; padding-right: 0.35rem; overflow-wrap: anywhere; }
+.skd-grid.gabungan .skd-subtes-nama { font-size: 0.8125rem; overflow-wrap: normal; }

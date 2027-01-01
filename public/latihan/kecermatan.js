@@ -39,7 +39,17 @@
 
     var st = null;
 
-    renderMulai();
+    // cfg.lanjut(hasil): dipakai sebagai bagian dari tes lain (lihat dataLatihan.kecermatan di
+    // mesin.js), jadi tanpa layar mulai, tanpa layar hasil, dan riwayat dicatat tes induknya.
+    if (cfg.lanjut) mulaiTes(U.namaTersimpan(), cfg.jenis || 'angka');
+    else renderMulai();
+
+    function mulaiTes(nama, jenis) {
+      st = { nama: nama, jenis: jenis, kolom: 0, hasil: [], selesai: false };
+      window.addEventListener('beforeunload', cegahKeluar);
+      document.addEventListener('keydown', tekanTombol);
+      mulaiKolom();
+    }
 
     function renderMulai() {
       elApp.innerHTML =
@@ -69,10 +79,7 @@
         if (!nama) { window.alert('Tulis namamu dulu ya, biar hasilnya bisa dicatat.'); return; }
         U.simpanNama(nama);
         var jenis = document.getElementById('jenis-kecermatan').value;
-        st = { nama: nama, jenis: jenis, kolom: 0, hasil: [], selesai: false };
-        window.addEventListener('beforeunload', cegahKeluar);
-        document.addEventListener('keydown', tekanTombol);
-        mulaiKolom();
+        mulaiTes(nama, jenis);
       });
     }
 
@@ -185,6 +192,10 @@
       var awal = h.slice(0, n3).reduce(function (n, x) { return n + x.benar; }, 0) / n3;
       var akhir = h.slice(-n3).reduce(function (n, x) { return n + x.benar; }, 0) / n3;
       var ketahanan = awal ? Math.round((akhir / awal) * 100) : 0;
+      if (cfg.lanjut) {
+        cfg.lanjut({ kolom: h.length, dijawab: totalJawab, benar: totalBenar, kecepatan: kecepatan, ketelitian: ketelitian, ketahanan: ketahanan });
+        return;
+      }
       var maksBar = Math.max.apply(null, h.map(function (x) { return x.dijawab; }).concat([1]));
 
       function predikat(v, batasBaik, batasCukup) { return v >= batasBaik ? 'baik' : (v >= batasCukup ? 'sedang' : 'kurang'); }
