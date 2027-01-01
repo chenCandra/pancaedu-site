@@ -31,6 +31,8 @@
 
   var KUNCI_NAMA = 'latihanKenzie_nama';
   var KUNCI_RIWAYAT = 'latihanKenzie_riwayat';
+  var KUNCI_KODE = 'latihanKenzie_kode';
+  var MAKS_RIWAYAT = 300;
   var WAKTU_DEFAULT_DETIK = 30 * 60;
   var AMBANG_PERLU_ULANG = 70; // persen -- topik di bawah ini masuk daftar "perlu diulang"
 
@@ -102,8 +104,64 @@
   function tambahRiwayat(entri) {
     var r = riwayatTersimpan();
     r.unshift(entri);
-    if (r.length > 100) r = r.slice(0, 100);
+    if (r.length > MAKS_RIWAYAT) r = r.slice(0, MAKS_RIWAYAT);
     simpanLS(KUNCI_RIWAYAT, r);
+    if (kodeTersimpan()) sinkronRiwayat().catch(function () { /* dikirim ulang saat beranda dibuka */ });
+  }
+
+  // ---------- Riwayat lintas perangkat (kode mis. MANGGA-35) ----------
+  // Riwayat selalu disimpan di perangkat dulu. Kalau ada kode, entri yang belum
+  // terkirim (r.awan !== kode) dikirim ke server, lalu riwayat dari perangkat
+  // lain digabungkan. Nama peserta TIDAK pernah dikirim.
+  function kodeTersimpan() {
+    return (ambilLS(KUNCI_KODE, '') || '').toString();
+  }
+
+  function kirimRiwayat(isi) {
+    return fetch('/api/latihan/riwayat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(isi),
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (d) {
+        if (!res.ok) throw new Error(d.error || 'Server belum bisa dihubungi.');
+        return d;
+      });
+    });
+  }
+
+  function kunciEntri(r) {
+    var t = Date.parse(r.tanggal);
+    return r.id + '|' + (isNaN(t) ? r.tanggal : t);
+  }
+
+  function sinkronRiwayat(kodeBaru) {
+    var kode = kodeBaru || kodeTersimpan();
+    var antre = riwayatTersimpan().filter(function (r) { return r.awan !== kode; }).map(function (r) {
+      var salinan = {};
+      Object.keys(r).forEach(function (k) { if (k !== 'nama' && k !== 'awan') salinan[k] = r[k]; });
+      return salinan;
+    });
+    function kirimPotongan() {
+      return kirimRiwayat({ kode: kode, entri: antre.splice(0, 50) }).then(function (d) {
+        return antre.length ? kirimPotongan() : d;
+      });
+    }
+    return kirimPotongan().then(function (d) {
+      // Baca ulang: bisa saja ada hasil baru yang masuk selama pengiriman
+      var gabung = {}, lokal = riwayatTersimpan();
+      (d.riwayat || []).forEach(function (r) { r.awan = d.kode; gabung[kunciEntri(r)] = r; });
+      lokal.forEach(function (r) {
+        var k = kunciEntri(r);
+        if (gabung[k]) gabung[k].nama = r.nama;
+        else gabung[k] = r;
+      });
+      var semua = Object.keys(gabung).map(function (k) { return gabung[k]; });
+      semua.sort(function (a, b) { return Date.parse(b.tanggal) - Date.parse(a.tanggal); });
+      simpanLS(KUNCI_RIWAYAT, semua.slice(0, MAKS_RIWAYAT));
+      simpanLS(KUNCI_KODE, d.kode);
+      return d.kode;
+    });
   }
 
   // ====================================================================
@@ -325,6 +383,9 @@
         '<div class="bidang-nama">' +
         '<label for="input-nama-mulai">Nama kamu</label>' +
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + namaAwal + '" maxlength="60">' +
+        '<p class="kode-mulai">🔑 ' + (kodeTersimpan()
+          ? 'Nilai disimpan ke kode <strong>' + escapeHtml(kodeTersimpan()) + '</strong>'
+          : 'Nilai hanya disimpan di perangkat ini. <a href="/latihan/#kode-riwayat">Buat atau isi kodemu</a>') + '</p>' +
         '</div>' +
         '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Latihan</button>' +
         '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : (dataLatihan.acakSoal === false ? 'Urutan soal mengikuti format tes asli.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.')) + '</p>' +
@@ -833,6 +894,7 @@
         benar: benar,
         total: total,
         topikUlang: topikUlang.map(function (t) { return t.topik; }),
+        topik: topikRingkas.map(function (t) { return [t.topik, t.persen]; }),
         skd: modeSkd || undefined,
         maks: modeSkd ? state.hasil.maks : undefined,
         lulus: modeSkd ? state.hasil.lulus : undefined,
@@ -1076,18 +1138,23 @@
     var elRiwayat = document.getElementById('daftar-riwayat');
     var elRiwayatKosong = document.getElementById('riwayat-kosong');
     var elHapusRiwayat = document.getElementById('btn-hapus-riwayat');
+    var elKode = document.getElementById('kode-riwayat');
+    var elTopik = document.getElementById('topik-perlu');
+    var daftarTes = null, tampilSemua = false;
 
     if (elInputNama) {
       elInputNama.value = namaTersimpan();
       elInputNama.addEventListener('input', function () {
         simpanNama(elInputNama.value);
+        var elPemilik = document.getElementById('kode-pemilik');
+        if (elPemilik) elPemilik.textContent = labelKode();
       });
     }
 
     if (elGrid) {
       fetch('/latihan/daftar.json')
         .then(function (res) { return res.json(); })
-        .then(function (daftar) { renderDaftar(daftar); })
+        .then(function (daftar) { daftarTes = daftar; renderDaftar(daftar); })
         .catch(function (err) {
           elGrid.innerHTML = '<p class="pesan-error">Gagal memuat daftar latihan. Coba muat ulang halaman ini.</p>';
           console.error('Gagal memuat daftar.json:', err);
@@ -1255,27 +1322,139 @@
       if (elRiwayatKosong) elRiwayatKosong.hidden = true;
       if (elHapusRiwayat) elHapusRiwayat.hidden = false;
 
-      elRiwayat.innerHTML = riwayat.slice(0, 20).map(function (r) {
+      // Percobaan ke berapa untuk tes yang sama, dihitung dari yang paling lama
+      var hitung = {}, sebelum = {};
+      riwayat.slice().reverse().forEach(function (r) {
+        hitung[r.id] = (hitung[r.id] || 0) + 1;
+        r.ke = hitung[r.id];
+        r.selisih = sebelum[r.id] === undefined ? null : r.nilai - sebelum[r.id];
+        sebelum[r.id] = r.nilai;
+      });
+      elRiwayat.innerHTML = riwayat.slice(0, tampilSemua ? riwayat.length : 20).map(function (r) {
         var kelas = r.kelas ? r.kelas : r.skd ? (r.lulus ? 'tinggi' : 'rendah') : (r.nilai >= 80 ? 'tinggi' : (r.nilai >= 60 ? 'sedang' : 'rendah'));
         return (
           '<div class="riwayat-item">' +
           '<div class="riwayat-item-info">' +
           '<div class="riwayat-item-judul">' + escapeHtml(r.judul) + '</div>' +
-          '<div class="riwayat-item-tanggal">' + escapeHtml(r.nama || '') + ' &middot; ' + formatTanggal(r.tanggal) + (r.rincian ? ' &middot; ' + escapeHtml(r.rincian) : '') + '</div>' +
+          '<div class="riwayat-item-tanggal">' + (r.nama ? escapeHtml(r.nama) + ' &middot; ' : '') + formatTanggal(r.tanggal) + (r.rincian ? ' &middot; ' + escapeHtml(r.rincian) : '') + '</div>' +
+          '<div class="riwayat-item-ke">Percobaan ke-' + r.ke + (r.selisih === null ? '' : r.selisih > 0 ? ' &middot; <b class="naik">▲ naik ' + r.selisih + '</b>' : r.selisih < 0 ? ' &middot; <b class="turun">▼ turun ' + (-r.selisih) + '</b>' : ' &middot; nilai tetap') + '</div>' +
           '</div>' +
           '<span class="riwayat-item-nilai ' + kelas + '">' + r.nilai + '</span>' +
           '</div>'
         );
-      }).join('');
+      }).join('') + (!tampilSemua && riwayat.length > 20 ? '<button type="button" class="tombol-luar tombol" id="btn-riwayat-semua">Tampilkan semua (' + riwayat.length + ')</button>' : '');
+      var elSemua = document.getElementById('btn-riwayat-semua');
+      if (elSemua) elSemua.addEventListener('click', function () { tampilSemua = true; renderRiwayat(); });
+    }
+
+    // Topik di bawah ambang pada percobaan TERAKHIR tiap tes, jadi topik yang
+    // sudah membaik hilang sendiri dari daftar ini.
+    function renderTopik() {
+      if (!elTopik) return;
+      var sudah = {}, topik = {};
+      riwayatTersimpan().forEach(function (r) {
+        if (sudah[r.id]) return;
+        sudah[r.id] = true;
+        var persen = {};
+        (r.topik || []).forEach(function (t) { persen[t[0]] = t[1]; });
+        (r.topikUlang || []).forEach(function (nama) {
+          var k = (r.kategori || '') + '|' + nama;
+          if (!topik[k]) topik[k] = { nama: nama, kategori: r.kategori || '', tes: 0, jumlah: 0, n: 0 };
+          topik[k].tes++;
+          if (persen[nama] !== undefined) { topik[k].jumlah += persen[nama]; topik[k].n++; }
+        });
+      });
+      var urut = Object.keys(topik).map(function (k) { return topik[k]; });
+      urut.forEach(function (t) { t.persen = t.n ? Math.round(t.jumlah / t.n) : null; });
+      urut.sort(function (a, b) { return b.tes - a.tes || (a.persen === null ? 101 : a.persen) - (b.persen === null ? 101 : b.persen); });
+      elTopik.hidden = urut.length === 0;
+      elTopik.innerHTML = urut.length === 0 ? '' : '<h3>📌 Topik yang perlu ditingkatkan</h3><ul>' + urut.slice(0, 8).map(function (t) {
+        return '<li><span><strong>' + escapeHtml(t.nama) + '</strong><small>' + escapeHtml(t.kategori) + '</small></span><em>' +
+          (t.persen === null ? '' : t.persen + '%') + (t.tes > 1 ? (t.persen === null ? '' : ' &middot; ') + 'lemah di ' + t.tes + ' tes' : '') + '</em></li>';
+      }).join('') + '</ul><p>Dihitung dari percobaan terakhir setiap tes. Topik hilang dari daftar ini setelah nilainya mencapai ' + AMBANG_PERLU_ULANG + '%.</p>';
+    }
+
+    function renderSemua() {
+      renderRiwayat();
+      renderTopik();
+      if (daftarTes) renderDaftar(daftarTes);
+    }
+
+    function labelKode() {
+      var nama = namaTersimpan();
+      return nama ? '🔑 Kode ' + nama : '🔑 Kode kamu';
+    }
+
+    function renderKode(pesan, galat) {
+      if (!elKode) return;
+      var kode = kodeTersimpan();
+      var formKode = '<form class="kode-form" id="form-kode"><label for="input-kode">' + (kode ? 'Bukan kamu? Isi kode lain' : '1. Sudah pernah punya kode? Isi di sini') + '</label>' +
+        '<input type="text" id="input-kode" placeholder="Contoh: MANGGA-35" maxlength="20" autocomplete="off" autocapitalize="characters">' +
+        '<button type="submit" class="' + (kode ? 'tombol-luar ' : '') + 'tombol">' + (kode ? 'Pakai' : 'Masuk') + '</button></form>';
+      elKode.innerHTML = (kode
+        ? '<div class="kode-aktif"><span id="kode-pemilik">' + escapeHtml(labelKode()) + '</span><strong>' + escapeHtml(kode) + '</strong></div>' +
+          '<p class="panel-nama-catatan">Di perangkat ini kamu langsung masuk tanpa mengetik kode lagi. Di HP atau laptop lain, cukup isi kode ini. <strong>Jangan membuat kode baru</strong>, supaya riwayatmu tidak terpisah. Catat kodenya supaya tidak lupa.</p>' +
+          formKode
+        : formKode +
+          '<p class="panel-nama-catatan">Kode lama berlaku di semua HP dan laptop. Semua nilaimu akan muncul.</p>' +
+          '<div class="kode-baru"><span>2. Baru pertama kali?</span><button type="button" class="tombol-luar tombol" id="btn-kode-baru">🔑 Buat kode saya</button></div>' +
+          '<p class="panel-nama-catatan">Satu orang cukup membuat kode <strong>satu kali</strong> untuk semua tes. Nilai yang sudah ada di perangkat ini ikut masuk. Namamu hanya disimpan di perangkat ini.</p>') +
+        '<p class="kode-pesan' + (galat ? ' galat' : '') + '" role="status">' + escapeHtml(pesan || '') + '</p>';
+      function jalankan(janji, sukses) {
+        elKode.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
+        janji.then(function () { renderSemua(); renderKode(sukses); })
+          .catch(function (e) { renderKode(e instanceof TypeError ? 'Tidak ada sambungan internet. Coba lagi.' : e.message, true); });
+      }
+      var elBaru = document.getElementById('btn-kode-baru');
+      if (elBaru) elBaru.addEventListener('click', function () {
+        if (!namaTersimpan()) {
+          renderKode('Tulis namamu dulu di atas, lalu tekan tombol ini lagi.', true);
+          if (elInputNama) elInputNama.focus();
+          return;
+        }
+        if (!window.confirm('Apakah ini pertama kalinya kamu membuat kode?\n\nKalau SUDAH pernah punya kode, tekan Batal lalu isi kode lamamu. Kode baru akan memulai riwayat yang terpisah.\n\nTekan OK kalau memang belum pernah punya kode.')) {
+          renderKode('Isi kode lamamu di kolom nomor 1. Kalau lupa, lihat di perangkat yang pernah kamu pakai.');
+          document.getElementById('input-kode').focus();
+          return;
+        }
+        jalankan(kirimRiwayat({ baru: true }).then(function (d) { return sinkronRiwayat(d.kode); }), 'Kode berhasil dibuat. Catat kodenya ya!');
+      });
+      document.getElementById('form-kode').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var isi = document.getElementById('input-kode').value.trim();
+        if (!isi) return;
+        var lama = kodeTersimpan();
+        if (lama && isi.toUpperCase().replace(/[^A-Z0-9]/g, '') !== lama.replace('-', '')) {
+          if (!window.confirm('Ganti dari ' + lama + ' ke kode lain? Daftar di perangkat ini akan diganti dengan riwayat kode itu. Nilai di ' + lama + ' tetap tersimpan.')) return;
+          // Simpan dulu sisa nilai ke kode lama, lalu kosongkan supaya dua riwayat tidak tercampur
+          jalankan(kirimRiwayat({ kode: isi, entri: [] }).then(function () { return sinkronRiwayat(); }).then(function () {
+            simpanLS(KUNCI_RIWAYAT, []);
+            return sinkronRiwayat(isi);
+          }), 'Kode sudah diganti.');
+          return;
+        }
+        jalankan(sinkronRiwayat(isi), 'Kode tersambung. Semua nilai sudah digabungkan.');
+      });
     }
 
     renderRiwayat();
+    renderTopik();
+    renderKode();
+    if (kodeTersimpan()) {
+      sinkronRiwayat().then(function () { renderSemua(); renderKode('Riwayat sudah terbaru.'); })
+        .catch(function () { renderKode('Belum tersambung ke server. Nilai baru tetap aman di perangkat ini dan dikirim nanti.', true); });
+    }
 
     if (elHapusRiwayat) {
       elHapusRiwayat.addEventListener('click', function () {
-        if (window.confirm('Hapus semua riwayat nilai di perangkat ini?')) {
+        var kode = kodeTersimpan();
+        if (window.confirm(kode
+          ? 'Hapus riwayat dan lepas kode dari perangkat ini? Nilai yang sudah terkirim tetap tersimpan di kode ' + kode + '. Catat dulu kodenya.'
+          : 'Hapus semua riwayat nilai di perangkat ini?')) {
           simpanLS(KUNCI_RIWAYAT, []);
-          renderRiwayat();
+          simpanLS(KUNCI_KODE, '');
+          renderSemua();
+          renderKode();
         }
       });
     }
