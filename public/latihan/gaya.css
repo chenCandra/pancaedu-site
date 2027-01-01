@@ -347,13 +347,19 @@ footer.footer-beranda { text-align: center; padding-block: 2.5rem 3rem; color: v
 }
 .pembahasan-item.benar .pembahasan-status { background: var(--benar-lembut); color: var(--benar); }
 .pembahasan-item.salah .pembahasan-status { background: var(--salah-lembut); color: var(--salah); }
-.pembahasan-soal { font-weight: 700; margin-bottom: 0.6rem; }
+.pembahasan-soal { font-weight: 700; margin-bottom: 0.6rem; white-space: pre-line; }
 .pembahasan-opsi { font-size: 0.875rem; margin-bottom: 0.2rem; }
 .pembahasan-opsi.jawaban-benar { color: var(--benar); font-weight: 700; }
 .pembahasan-opsi.jawaban-salah-dipilih { color: var(--salah); font-weight: 700; text-decoration: line-through; }
 .pembahasan-blok { margin-top: 0.7rem; font-size: 0.875rem; }
 .pembahasan-blok strong { display: block; margin-bottom: 0.2rem; color: var(--tinta); }
-.pembahasan-blok p { margin: 0; color: var(--tinta-lembut); }
+.pembahasan-blok p { margin: 0; color: var(--tinta-lembut); white-space: pre-line; }
+.pembahasan-info { padding: 0.75rem 0.9rem; border-radius: var(--radius-kecil); background: var(--ragu-lembut); }
+.pembahasan-item.benar .pembahasan-info { background: var(--benar-lembut); }
+.soal-tabel-wrap { overflow-x: auto; margin-bottom: 1.25rem; }
+.soal-tabel { border-collapse: collapse; margin-inline: auto; }
+.soal-tabel th, .soal-tabel td { border: 2px solid var(--garis); padding: 0.5rem 1rem; text-align: center; font-weight: 700; }
+.soal-tabel th { background: var(--kertas-alt); font-size: 0.875rem; }
 
 @media (max-width: 26rem) {
   .kontainer { padding-inline: 0.9rem; }

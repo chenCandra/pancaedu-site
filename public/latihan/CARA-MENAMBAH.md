@@ -108,6 +108,11 @@ Selain pilihan ganda biasa, `mesin.js` mendukung (lihat contoh di
   `pernyataan: [{ teks: "...", benar: true }, ...]` dan opsional
   `label: ["Sesuai", "Tidak sesuai"]`.
 - `stimulus: "..."` -- bacaan/tabel di atas soal (baris baru tetap tampil).
+- `tabel: [["Kelas", "Nilai"], ["X", 80]]` -- tabel di bawah teks soal.
+- `analogi`, `infoBenar`, `infoSalah` -- tambahan di pembahasan; dua yang terakhir
+  tampil sesuai jawaban siswa.
+- Jaga panjang opsi: kunci (atau opsi poin 5) tidak boleh sering menjadi yang
+  terpanjang. Dalam satu latihan, sebarkan merata dari terpanjang sampai terpendek.
 - `{A|kata}` di teks soal -- bagian bergaris bawah berlabel A (soal
   Written Expression TOEFL).
 - Di `DATA_LATIHAN`: `acakSoal: false` (urutan soal tetap),

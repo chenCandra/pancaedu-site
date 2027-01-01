@@ -127,6 +127,10 @@
   // Field opsional lain:
   //   bobot    : poin soal (default 1); nilai akhir = poin didapat / poin total
   //   stimulus : teks bacaan/data yang ditampilkan di atas soal (soal grup)
+  //   tabel    : [["Kelas", "Nilai"], ["X", 80], ...] tampil di bawah teks soal;
+  //              baris pertama jadi judul kolom kalau semuanya teks tanpa simbol gambar
+  //   analogi  : perumpamaan sederhana, tampil di pembahasan
+  //   infoBenar / infoSalah : catatan tambahan di pembahasan, sesuai hasil jawaban
   //   Di teks soal/stimulus, tulis {A|kata} untuk bagian bergaris bawah
   //   berlabel A (dipakai soal Written Expression TOEFL).
   // Di DATA_LATIHAN: acakSoal: false agar urutan soal tidak diacak
@@ -141,6 +145,14 @@
   // soal.opsiGambar = true berarti setiap opsi berisi string SVG.
   function gambarHtml(soal) {
     return soal.gambar ? '<div class="soal-gambar">' + soal.gambar + '</div>' : '';
+  }
+  function tabelHtml(soal) {
+    if (!soal.tabel) return '';
+    var berjudul = soal.tabelJudul !== false && soal.tabel[0].every(function (x) { return typeof x === 'string' && /[A-Za-z0-9]/.test(x); });
+    return '<div class="soal-tabel-wrap"><table class="soal-tabel">' + soal.tabel.map(function (baris, i) {
+      var tag = berjudul && i === 0 ? 'th' : 'td';
+      return '<tr>' + baris.map(function (x) { return '<' + tag + '>' + escapeHtml(String(x)) + '</' + tag + '>'; }).join('') + '</tr>';
+    }).join('') + '</table></div>';
   }
   function opsiIsiHtml(soal, h) {
     return soal.opsiGambar ? '<span class="opsi-gambar">' + soal.opsi[h] + '</span>' : teksSoalHtml(soal.opsi[h]);
@@ -174,6 +186,7 @@
 
   function jawabanBenar(soal, j) {
     if (!sudahDijawab(soal, j)) return false;
+    if (soal.skor) return soal.skor[j] === 5;
     if (soal.tipe === 'isian') {
       var v = angkaIsian(j);
       return !isNaN(v) && Math.abs(v - soal.jawaban) <= toleransiIsian(soal);
@@ -576,7 +589,7 @@
         '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (bg ? ' &middot; ' + escapeHtml(bg.nama) : '') + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
         stimulusHtml(soal) +
         audioHtml(soal) +
-        '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' +
+        '<div class="soal-teks">' + teksSoalHtml(soal.teks) + '</div>' + tabelHtml(soal) +
         gambarHtml(soal) +
         (petunjukTipe ? '<p class="petunjuk-tipe">' + petunjukTipe + '</p>' : '') +
         '<div class="opsi-list' + (soal.opsiGambar ? ' opsi-list-gambar' : '') + (soal.opsiBesar ? ' opsi-besar' : '') + '">' + opsiHtml + '</div>' +
@@ -988,6 +1001,9 @@
         if (soal.audio) blokTambahan += '<details class="audio-naskah-review"><summary>📜 Naskah audio</summary><div class="audio-naskah">' + naskahHtml(soal.audio) + '</div></details>';
         if (soal.pembahasan) blokTambahan += '<div class="pembahasan-blok"><strong>💡 Pembahasan</strong><p>' + escapeHtml(soal.pembahasan) + '</p></div>';
         if (soal.trik) blokTambahan += '<div class="pembahasan-blok"><strong>⚡ Trik Cepat</strong><p>' + escapeHtml(soal.trik) + '</p></div>';
+        if (soal.analogi) blokTambahan += '<div class="pembahasan-blok"><strong>🧩 Bayangkan Begini</strong><p>' + escapeHtml(soal.analogi) + '</p></div>';
+        var info = benar ? soal.infoBenar : soal.infoSalah;
+        if (info) blokTambahan += '<div class="pembahasan-blok pembahasan-info"><strong>' + (benar ? '🌟 Sudah Tepat! Info Tambahan' : soal.skor ? '🔧 Biar Dapat Poin 5' : '🔧 Biar Lain Kali Benar') + '</strong><p>' + escapeHtml(info) + '</p></div>';
         if (soal.jebakan) blokTambahan += '<div class="pembahasan-blok"><strong>⚠️ Jebakan Umum</strong><p>' + escapeHtml(soal.jebakan) + '</p></div>';
 
         return (
@@ -995,6 +1011,7 @@
           '<span class="pembahasan-status">' + status + (modeSkd && soal.subtes ? ' · ' + escapeHtml(soal.subtes) : '') + '</span>' +
           (soal.stimulus && (i === 0 || state.soalAcak[i - 1].stimulus !== soal.stimulus) ? stimulusHtml(soal) : '') +
           '<div class="pembahasan-soal">' + (i + 1) + '. ' + teksSoalHtml(soal.teks) + '</div>' +
+          tabelHtml(soal) +
           gambarHtml(soal) +
           opsiHtml +
           blokTambahan +
