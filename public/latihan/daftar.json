@@ -267,18 +267,18 @@
   },
   {
     "id": "psikotes-sikap-kerja-01",
-    "judul": "Psikotes: Sikap Kerja & Kepribadian — Part 1",
+    "judul": "Psikotes: Sikap Kerja — Paket 1",
     "kategori": "Psikotes",
-    "deskripsi": "40 situasi kerja dan kehidupan taruna. Setiap pilihan bernilai 1–5 seperti TKP, lengkap dengan pembahasan sikap yang diharapkan.",
+    "deskripsi": "48 situasi sesuai aspek Tes Psikologi PKN STAN 2026: ketahanan mental, pengendalian emosi, tanggung jawab, keyakinan akademik, motivasi, dan kegigihan. Setiap pilihan bernilai 1–5.",
     "ikon": "🧭",
     "warna": "oranye",
-    "jumlahSoal": 40,
-    "waktuMenit": 30,
-    "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Sikap Kerja & Kepribadian · Part 1",
+    "jumlahSoal": 48,
+    "waktuMenit": 36,
+    "untuk": "Calon mahasiswa PKN STAN, kedinasan, Polri & Unhan",
+    "label": "Sikap Kerja · Paket 1 (kisi-kisi STAN)",
     "sorotan": [
       "Nilai bertingkat 1–5",
-      "8 aspek sikap",
+      "6 aspek resmi STAN",
       "Pembahasan tiap soal"
     ],
     "path": "/latihan/psikotes-sikap-kerja-01.html"
