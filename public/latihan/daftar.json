@@ -413,19 +413,55 @@
     "id": "stan-tpa-tbi-03",
     "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 3",
     "kategori": "Seleksi PKN STAN",
-    "deskripsi": "Simulasi utuh Seleksi Lanjutan PKN STAN: TPA 90 soal (verbal, numerik, logika) 90 menit, lalu TBI 50 soal (structure, vocabulary, reading) 60 menit.",
+    "deskripsi": "Simulasi TPA dan TBI sesuai materi Seleksi Lanjutan PKN STAN 2026: Verbal 40, Numerik 40, Figural 40, Structure & Written Expression 20, dan Reading 30 soal. Setiap bagian punya waktu sendiri.",
     "ikon": "🏛️",
     "warna": "hijau",
-    "jumlahSoal": 140,
-    "waktuMenit": 150,
+    "jumlahSoal": 170,
+    "waktuMenit": 166,
     "untuk": "Calon mahasiswa PKN STAN",
     "label": "Paket 3 · TPA + TBI",
     "sorotan": [
-      "TPA 90 soal · 90 menit",
-      "TBI 50 soal · 60 menit",
+      "TPA 120 soal · 120 menit",
+      "TBI 50 soal · 46 menit",
       "Waktu per bagian"
     ],
     "path": "/latihan/stan-tpa-tbi-03.html"
+  },
+  {
+    "id": "stan-tpa-tbi-04",
+    "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 4",
+    "kategori": "Seleksi PKN STAN",
+    "deskripsi": "Simulasi TPA dan TBI sesuai materi Seleksi Lanjutan PKN STAN 2026: Verbal 40, Numerik 40, Figural 40, Structure & Written Expression 20, dan Reading 30 soal. Setiap bagian punya waktu sendiri.",
+    "ikon": "🏛️",
+    "warna": "hijau",
+    "jumlahSoal": 170,
+    "waktuMenit": 166,
+    "untuk": "Calon mahasiswa PKN STAN",
+    "label": "Paket 4 · TPA + TBI",
+    "sorotan": [
+      "TPA 120 soal · 120 menit",
+      "TBI 50 soal · 46 menit",
+      "Waktu per bagian"
+    ],
+    "path": "/latihan/stan-tpa-tbi-04.html"
+  },
+  {
+    "id": "stan-tpa-tbi-05",
+    "judul": "Simulasi Seleksi PKN STAN: TPA + TBI — Paket 5",
+    "kategori": "Seleksi PKN STAN",
+    "deskripsi": "Simulasi TPA dan TBI sesuai materi Seleksi Lanjutan PKN STAN 2026: Verbal 40, Numerik 40, Figural 40, Structure & Written Expression 20, dan Reading 30 soal. Setiap bagian punya waktu sendiri.",
+    "ikon": "🏛️",
+    "warna": "hijau",
+    "jumlahSoal": 170,
+    "waktuMenit": 166,
+    "untuk": "Calon mahasiswa PKN STAN",
+    "label": "Paket 5 · TPA + TBI",
+    "sorotan": [
+      "TPA 120 soal · 120 menit",
+      "TBI 50 soal · 46 menit",
+      "Waktu per bagian"
+    ],
+    "path": "/latihan/stan-tpa-tbi-05.html"
   },
   {
     "id": "tni-mental-ideologi-01",
