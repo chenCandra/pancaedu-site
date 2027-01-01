@@ -1074,24 +1074,5 @@
       "Format CAT BKN 110/100'"
     ],
     "path": "/latihan/skd-05.html"
-  },
-  {
-    "id": "skd-06",
-    "judul": "Try Out SKD Kedinasan — Paket 6 (Tingkat Seleksi)",
-    "kategori": "Try Out SKD Kedinasan",
-    "deskripsi": "Simulasi SKD tingkat seleksi: TWK 30, TIU 35, TKP 45 soal dalam 100 menit. Sekitar 1/3 soal sulit, TWK berbentuk kasus (HOTS), dan TIU multi-langkah. Lolos ambang batas belum cukup: targetkan total 430+ agar aman di peringkat.",
-    "ikon": "🎖️",
-    "warna": "merah",
-    "jumlahSoal": 110,
-    "waktuMenit": 100,
-    "untuk": "Calon peserta kedinasan, Unhan & Akademi TNI (TKD CAT BKN)",
-    "label": "Paket 6 · Sulit",
-    "sorotan": [
-      "Tingkat seleksi (sulit)",
-      "TWK kasus/HOTS",
-      "Target peringkat 430+",
-      "Format CAT BKN 110/100'"
-    ],
-    "path": "/latihan/skd-06.html"
   }
 ]
