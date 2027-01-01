@@ -624,7 +624,7 @@
           '<p class="isian-cek" id="isian-cek" aria-live="polite"></p>';
       } else {
         var majemuk = soal.tipe === 'majemuk';
-        if (majemuk) petunjukTipe = 'Pilih SEMUA jawaban yang benar (bisa lebih dari satu).';
+        if (majemuk) petunjukTipe = soal.pilihTepat ? 'Pilih tepat ' + soal.pilihTepat + ' jawaban. Ketuk lagi untuk membatalkan.' : 'Pilih SEMUA jawaban yang benar (bisa lebih dari satu).';
         ['A', 'B', 'C', 'D', 'E'].forEach(function (h) {
           if (soal.opsi[h] === undefined) return;
           var terpilih = majemuk ? (hurufDijawab || []).indexOf(h) !== -1 : hurufDijawab === h;
@@ -699,6 +699,8 @@
             var arr = (state.jawabanUser[i] || []).slice();
             var pos = arr.indexOf(h);
             if (pos === -1) arr.push(h); else arr.splice(pos, 1);
+            // soal "pilih tepat N": pilihan berlebih menggantikan pilihan paling awal
+            if (soal.pilihTepat && arr.length > soal.pilihTepat) arr.shift();
             if (arr.length) state.jawabanUser[i] = arr; else delete state.jawabanUser[i];
           } else {
             state.jawabanUser[i] = h;
@@ -1226,7 +1228,7 @@
         { kategori: 'Seleksi Paskibra', warna: 'merah', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Paket 1–5 berurutan.' },
         { kategori: 'Try Out SKD Kedinasan', warna: 'biru', alasan: 'Tes tertulis sekolah kedinasan & Unhan 2026. Tidak butuh materi kelas XI–XII.' },
         { kategori: 'Seleksi PKN STAN', warna: 'hijau', alasan: 'Lanjutan setelah SKD: TPA & bahasa Inggris, mirip TIU.' },
-        { kategori: 'Psikotes', warna: 'oranye', alasan: 'Dipakai di kedinasan, Polri & TNI. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
+        { kategori: 'Psikotes', warna: 'oranye', alasan: 'Ada di seleksi STAN, Unhan, Polri & TNI. Mulai dari Sikap Kerja Paket 1, lalu Tes IQ, kecermatan, dan Kraepelin.' },
         { kategori: 'Simulasi Akademik Polri', warna: 'indigo', alasan: 'Materi SMA tingkat lanjut. Mulai setelah SKD lancar.' },
         { kategori: 'Seleksi Unhan', warna: 'teal', alasan: 'Format lama (2025). Sejak 2026 Unhan memakai SKD, jadi cukup sebagai tambahan.' },
         { kategori: 'Simulasi UTBK-SNBT', warna: 'ungu', alasan: 'Mulai serius di kelas XI–XII.' },
@@ -1238,12 +1240,12 @@
       // Urutan paket di dalam satu jenis tes (yang tidak disebut: urut nama file).
       var URUTAN_PAKET = [
         'paskibra-simulasi-01', 'paskibra-simulasi-02', 'paskibra-simulasi-03', 'paskibra-simulasi-04', 'paskibra-simulasi-05',
-        'psikotes-kecermatan-01', 'psikotes-ist-lengkap-01', 'psikotes-kraepelin-01', 'psikotes-gambar-01', 'psikotes-sikap-kerja-01',
-        'psikotes-ist-lengkap-02', 'psikotes-gambar-02', 'psikotes-sikap-kerja-02',
+        'psikotes-sikap-kerja-01', 'psikotes-ist-lengkap-01', 'psikotes-iq-01', 'psikotes-kecermatan-01', 'psikotes-kraepelin-01',
+        'psikotes-gambar-01', 'psikotes-sikap-kerja-02', 'psikotes-ist-lengkap-02', 'psikotes-iq-02', 'psikotes-gambar-02',
         'tka-matematika-01', 'tka-bahasa-indonesia-01', 'tka-bahasa-inggris-01',
         'tka-matematika-02', 'tka-bahasa-indonesia-02', 'tka-bahasa-inggris-02',
         'tka-fisika-01', 'tka-fisika-02',
-        'psikotes-ist-lengkap-03', 'psikotes-gambar-03', 'psikotes-sikap-kerja-03',
+        'psikotes-sikap-kerja-03', 'psikotes-ist-lengkap-03', 'psikotes-iq-03', 'psikotes-gambar-03',
         'tka-matematika-03', 'tka-bahasa-indonesia-03', 'tka-bahasa-inggris-03', 'tka-fisika-03'
       ];
       function posisi(daftarUrut, nilai) {

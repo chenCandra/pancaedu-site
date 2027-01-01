@@ -133,6 +133,60 @@
     "path": "/latihan/psikotes-gambar-03.html"
   },
   {
+    "id": "psikotes-iq-01",
+    "judul": "Tes IQ Bergambar — Paket 1",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi tes IQ bergambar: bagian gaya CFIT (deret, klasifikasi, kotak pola, letak titik) dan gaya Raven (36 pola yang makin sulit). Hasilnya jumlah benar, bukan angka IQ.",
+    "ikon": "🧩",
+    "warna": "oranye",
+    "jumlahSoal": 86,
+    "waktuMenit": 53,
+    "untuk": "Calon kadet Unhan, kedinasan, TNI & Polri",
+    "label": "Tes IQ Bergambar · Paket 1",
+    "sorotan": [
+      "Gaya CFIT 50 soal",
+      "Gaya Raven 36 soal",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-iq-01.html"
+  },
+  {
+    "id": "psikotes-iq-02",
+    "judul": "Tes IQ Bergambar — Paket 2",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi tes IQ bergambar: bagian gaya CFIT (deret, klasifikasi, kotak pola, letak titik) dan gaya Raven (36 pola yang makin sulit). Hasilnya jumlah benar, bukan angka IQ.",
+    "ikon": "🧩",
+    "warna": "oranye",
+    "jumlahSoal": 86,
+    "waktuMenit": 53,
+    "untuk": "Calon kadet Unhan, kedinasan, TNI & Polri",
+    "label": "Tes IQ Bergambar · Paket 2",
+    "sorotan": [
+      "Gaya CFIT 50 soal",
+      "Gaya Raven 36 soal",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-iq-02.html"
+  },
+  {
+    "id": "psikotes-iq-03",
+    "judul": "Tes IQ Bergambar — Paket 3",
+    "kategori": "Psikotes",
+    "deskripsi": "Simulasi tes IQ bergambar: bagian gaya CFIT (deret, klasifikasi, kotak pola, letak titik) dan gaya Raven (36 pola yang makin sulit). Hasilnya jumlah benar, bukan angka IQ.",
+    "ikon": "🧩",
+    "warna": "oranye",
+    "jumlahSoal": 86,
+    "waktuMenit": 53,
+    "untuk": "Calon kadet Unhan, kedinasan, TNI & Polri",
+    "label": "Tes IQ Bergambar · Paket 3",
+    "sorotan": [
+      "Gaya CFIT 50 soal",
+      "Gaya Raven 36 soal",
+      "Pembahasan tiap soal"
+    ],
+    "path": "/latihan/psikotes-iq-03.html"
+  },
+  {
     "id": "psikotes-ist-lengkap-01",
     "judul": "Simulasi Tes Kecerdasan (gaya IST) Lengkap — Paket 1",
     "kategori": "Psikotes",
@@ -142,7 +196,7 @@
     "jumlahSoal": 176,
     "waktuMenit": 72,
     "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Paket 1 · IST Lengkap 9 subtes",
+    "label": "Tes IQ (IST) · Paket 1",
     "sorotan": [
       "176 soal · 9 subtes",
       "Waktu per subtes",
@@ -160,7 +214,7 @@
     "jumlahSoal": 176,
     "waktuMenit": 72,
     "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Paket 2 · IST Lengkap 9 subtes",
+    "label": "Tes IQ (IST) · Paket 2",
     "sorotan": [
       "176 soal · 9 subtes",
       "Waktu per subtes",
@@ -178,7 +232,7 @@
     "jumlahSoal": 176,
     "waktuMenit": 72,
     "untuk": "Calon taruna, TNI, Polri & kedinasan",
-    "label": "Paket 3 · IST Lengkap 9 subtes",
+    "label": "Tes IQ (IST) · Paket 3",
     "sorotan": [
       "176 soal · 9 subtes",
       "Waktu per subtes",
