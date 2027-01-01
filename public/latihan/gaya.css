@@ -701,3 +701,139 @@ html { scroll-behavior: smooth; }
 .riwayat-item-ke { font-size: 0.75rem; color: var(--tinta-lembut); }
 .riwayat-item-ke .naik { color: var(--benar); }
 .riwayat-item-ke .turun { color: var(--salah); }
+
+/* ==================================================================
+   TAMPILAN KACA
+   Lapisan tampilan di atas gaya dasar: latar berwarna lembut, kartu
+   tembus pandang, dan satu warna aksen per jenis tes. Hanya mengubah
+   warna & bentuk, bukan susunan laman kuis.
+   Blur (backdrop-filter) hanya dipakai pada bagian yang benar-benar
+   dilewati isi laman (header kuis, modal) supaya tetap ringan di HP.
+   Kartu lain cukup tembus pandang karena latarnya sendiri sudah halus.
+   Soal & opsi sengaja hampir putih agar mudah dibaca.
+   ================================================================== */
+:root {
+  --tinta-faint: #6a6785;
+  --benar: #147a3a; --salah: #c62828;
+  --garis: #e1ddf1;
+  --kaca: rgba(255, 255, 255, 0.66);
+  --kaca-pekat: rgba(255, 255, 255, 0.9);
+  --kaca-tepi: rgba(255, 255, 255, 0.95);
+  --bayangan: 0 8px 26px rgba(52, 46, 110, 0.1);
+  --bayangan-kuat: 0 18px 40px rgba(52, 46, 110, 0.2);
+  --aksen: var(--biru); --aksen-tua: #174ea6; --aksen-rgb: 29, 111, 224;
+}
+.warna-merah  { --aksen: #e23b3b; --aksen-tua: #b91c1c; --aksen-rgb: 226, 59, 59; }
+.warna-biru   { --aksen: #1d6fe0; --aksen-tua: #174ea6; --aksen-rgb: 29, 111, 224; }
+.warna-hijau  { --aksen: #16a34a; --aksen-tua: #116932; --aksen-rgb: 22, 163, 74; }
+.warna-ungu   { --aksen: #8b3ddb; --aksen-tua: #6b21a8; --aksen-rgb: 139, 61, 219; }
+.warna-oranye { --aksen: #f2760a; --aksen-tua: #a8440a; --aksen-rgb: 242, 118, 10; }
+.warna-teal   { --aksen: #0891b2; --aksen-tua: #0b5f75; --aksen-rgb: 8, 145, 178; }
+.warna-pink   { --aksen: #db2f77; --aksen-tua: #a31650; --aksen-rgb: 219, 47, 119; }
+.warna-indigo { --aksen: #4f5bd5; --aksen-tua: #3730a3; --aksen-rgb: 79, 91, 213; }
+
+/* Latar: dulu lingkaran hias tertutup warna latar body, jadi tidak terlihat. */
+html { background: #eef1fd; }
+body { background: transparent; }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(38rem 30rem at 0% 0%, rgba(96, 150, 255, 0.42), transparent 70%),
+    radial-gradient(32rem 28rem at 100% 18%, rgba(255, 176, 120, 0.36), transparent 70%),
+    radial-gradient(36rem 32rem at 90% 88%, rgba(190, 130, 255, 0.36), transparent 70%),
+    radial-gradient(34rem 30rem at 5% 95%, rgba(90, 214, 200, 0.34), transparent 70%),
+    linear-gradient(160deg, #eef3ff, #f8f2ff);
+}
+.bentuk-dekor { display: none; }
+
+.kartu, .langkah li, .riwayat-item, .kartu-jenis, .pembahasan-item {
+  background: var(--kaca); border: 1px solid var(--kaca-tepi); box-shadow: var(--bayangan);
+}
+.pesan-kosong { background: var(--kaca); border: 1px solid var(--kaca-tepi); }
+.layar .kartu, #app .kartu, .pembahasan-item { background: var(--kaca-pekat); }
+.pembahasan-item.salah { border-left: 5px solid var(--salah); }
+.pembahasan-item.benar { border-left: 5px solid var(--benar); }
+.judul-kategori { font-size: 1.3rem; }
+footer.footer-beranda { color: var(--tinta-lembut); }
+
+/* --- Tombol --- */
+.tombol:not(.tombol-luar):not(.hero-cta) { background: linear-gradient(135deg, #2f7ff0, #1a57bd); }
+.tombol-hijau:not(.tombol-luar) { background: linear-gradient(135deg, #178a43, #116932) !important; }
+.tombol-merah:not(.tombol-luar) { background: linear-gradient(135deg, #dc3535, #b91c1c) !important; }
+.tombol-luar { background: var(--kaca-pekat); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--biru); outline-offset: 2px; }
+
+/* --- Hero --- */
+.hero {
+  position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.35);
+  background:
+    radial-gradient(22rem 16rem at 100% 0%, rgba(255, 173, 102, 0.5), transparent 70%),
+    radial-gradient(22rem 18rem at 0% 100%, rgba(45, 212, 191, 0.42), transparent 70%),
+    linear-gradient(135deg, #1b2f7e 0%, #2456c4 52%, #5a35b5 100%);
+}
+.hero-stat { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 30rem; margin-inline: auto; }
+.hero-stat span {
+  display: flex; flex-direction: column; padding: 0.65rem 0.4rem; border-radius: var(--radius-sedang);
+  font-size: 0.8125rem; background: rgba(255, 255, 255, 0.15); border-color: rgba(255, 255, 255, 0.35);
+}
+.hero-stat strong { font-size: 1.45rem; line-height: 1.15; }
+
+/* --- Langkah pemakaian & filter --- */
+.langkah-no { background: linear-gradient(135deg, #2f7ff0, #5a35b5); color: #fff; }
+.filter-kategori button { background: var(--kaca); border: 1px solid var(--kaca-tepi); box-shadow: 0 2px 8px rgba(52, 46, 110, 0.07); padding: 0.5rem 1rem; }
+.filter-kategori button.aktif { background: linear-gradient(135deg, #2f7ff0, #1a57bd); border-color: transparent; color: #fff; }
+.urutan-catatan { background: rgba(255, 243, 207, 0.8); border: 1px solid rgba(245, 179, 1, 0.35); }
+
+/* --- Kartu jenis tes --- */
+.beranda-lebar { max-width: 66rem; }
+.grid-jenis { gap: 1.15rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); align-items: start; }
+.kartu-jenis {
+  position: relative; overflow: hidden; padding: 1.25rem; border-radius: 24px; border-top: 1px solid var(--kaca-tepi);
+  background: linear-gradient(165deg, rgba(var(--aksen-rgb), 0.2) 0, rgba(255, 255, 255, 0.72) 9.5rem);
+}
+.kartu-jenis.kartu-unggulan { background: linear-gradient(165deg, rgba(var(--aksen-rgb), 0.26) 0, rgba(255, 255, 255, 0.74) 13rem); }
+.kartu-jenis .urutan-label { margin-bottom: 0; }
+.kartu-jenis .urutan-no { background: rgba(255, 255, 255, 0.85); color: var(--aksen-tua); }
+.kartu-jenis .kartu-latihan-ikon {
+  width: 3.25rem; height: 3.25rem; border-radius: 18px; font-size: 1.75rem;
+  background: rgba(255, 255, 255, 0.85); border: 1px solid #fff; box-shadow: 0 6px 16px rgba(var(--aksen-rgb), 0.28);
+}
+.kartu-jenis-jumlah { background: rgba(255, 255, 255, 0.85); color: var(--aksen-tua); }
+.kartu-jenis .urutan-alasan { margin: 0; }
+.kartu-jenis .progres-track { margin-top: 0; background: rgba(var(--aksen-rgb), 0.16); }
+.kartu-jenis .progres-isi { background: linear-gradient(90deg, var(--aksen), var(--aksen-tua)); }
+.paket-baris { background: rgba(255, 255, 255, 0.78); border-color: #fff; border-radius: 16px; box-shadow: 0 2px 8px rgba(52, 46, 110, 0.06); transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+.paket-baris:hover { background: #fff; border-color: rgba(var(--aksen-rgb), 0.55); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(var(--aksen-rgb), 0.18); }
+.paket-centang { background: rgba(var(--aksen-rgb), 0.13); color: var(--aksen-tua); }
+.kartu-jenis .paket-mulai { padding: 0.4rem 0.9rem; }
+.kartu-jenis .paket-sudah .paket-mulai { background: #fff !important; }
+.paket-sudah .paket-centang, .paket-status.sudah { color: #116932; }
+@media (min-width: 52rem) {
+  .kartu-unggulan .paket-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+}
+
+/* Aturan lama per warna lebih spesifik, jadi disamakan di sini. */
+.grid-jenis .kartu-jenis[class*="warna-"] { border-top-color: var(--kaca-tepi); }
+.grid-jenis .kartu-jenis[class*="warna-"] .paket-mulai { background: var(--aksen-tua); }
+
+/* --- Laman kuis --- */
+.timer-kuis { white-space: nowrap; flex-shrink: 0; }
+.topik-item .nama-topik { flex: 0 1 55%; min-width: 0; }
+.topik-bar-track { background: #e4e1f2; min-width: 3rem; }
+.header-kuis { background: rgba(244, 245, 254, 0.95); border-bottom-color: rgba(255, 255, 255, 0.9); box-shadow: 0 6px 18px rgba(52, 46, 110, 0.08); }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .header-kuis { background: rgba(244, 245, 254, 0.78); -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  .overlay-modal { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+}
+.timer-kuis:not(.waspada):not(.kritis) { background: #fff; }
+.progres-track { background: rgba(29, 111, 224, 0.15); }
+.progres-isi { background: linear-gradient(90deg, #2f7ff0, #7a45d6); }
+.opsi-item:hover { box-shadow: 0 4px 14px rgba(29, 111, 224, 0.12); }
+.opsi-item.terpilih { box-shadow: 0 4px 16px rgba(29, 111, 224, 0.2); }
+@media (min-width: 60rem) { .tata-soal .nav-nomor { background: var(--kaca-pekat); border-color: var(--kaca-tepi); box-shadow: var(--bayangan); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+  .paket-baris:hover, .tombol:hover { transform: none; }
+}

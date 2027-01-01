@@ -1223,20 +1223,21 @@
       // bergantung pada pelajaran sekolah dulu, materi kelas XI-XII belakangan.
       // Jenis tes yang belum ada di daftar ini tampil paling bawah.
       var URUTAN_BELAJAR = [
-        { kategori: 'Seleksi Paskibra', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Simulasi Paket 1–5; Latihan 1–3 untuk pemanasan.' },
-        { kategori: 'Try Out SKD Kedinasan', alasan: 'Tes tertulis sekolah kedinasan & Unhan 2026. Tidak butuh materi kelas XI–XII.' },
-        { kategori: 'Seleksi PKN STAN', alasan: 'Lanjutan setelah SKD: TPA & bahasa Inggris, mirip TIU.' },
-        { kategori: 'Psikotes', alasan: 'Dipakai di kedinasan, Polri & TNI. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
-        { kategori: 'Simulasi Akademik Polri', alasan: 'Materi SMA tingkat lanjut. Mulai setelah SKD lancar.' },
-        { kategori: 'Seleksi Unhan', alasan: 'Format lama (2025). Sejak 2026 Unhan memakai SKD, jadi cukup sebagai tambahan.' },
-        { kategori: 'Simulasi UTBK-SNBT', alasan: 'Mulai serius di kelas XI–XII.' },
-        { kategori: 'Olimpiade Sains (OSN)', alasan: 'Latihan sampingan sejak kelas X, mulai dari bab yang sudah dipelajari.' },
-        { kategori: 'Simulasi TKA SMA', alasan: 'Latihan sampingan. Mulai Matematika & bahasa; Fisika setelah bab gerak & gaya.' },
-        { kategori: 'Simulasi TOEFL ITP', alasan: 'Bahasa Inggris naik pelan-pelan; target 500+ di kelas XII.' },
-        { kategori: 'Seleksi TNI', alasan: 'Pancasila & wawasan kebangsaan, sejalan dengan TWK di SKD.' }
+        { kategori: 'Seleksi Paskibra', warna: 'merah', alasan: 'Seleksi kabupaten/kota biasanya awal tahun. Kerjakan Simulasi Paket 1–5; Latihan 1–3 untuk pemanasan.' },
+        { kategori: 'Try Out SKD Kedinasan', warna: 'biru', alasan: 'Tes tertulis sekolah kedinasan & Unhan 2026. Tidak butuh materi kelas XI–XII.' },
+        { kategori: 'Seleksi PKN STAN', warna: 'hijau', alasan: 'Lanjutan setelah SKD: TPA & bahasa Inggris, mirip TIU.' },
+        { kategori: 'Psikotes', warna: 'oranye', alasan: 'Dipakai di kedinasan, Polri & TNI. Mulai dari kecermatan & IST, lalu Kraepelin, gambar, sikap kerja.' },
+        { kategori: 'Simulasi Akademik Polri', warna: 'indigo', alasan: 'Materi SMA tingkat lanjut. Mulai setelah SKD lancar.' },
+        { kategori: 'Seleksi Unhan', warna: 'teal', alasan: 'Format lama (2025). Sejak 2026 Unhan memakai SKD, jadi cukup sebagai tambahan.' },
+        { kategori: 'Simulasi UTBK-SNBT', warna: 'ungu', alasan: 'Mulai serius di kelas XI–XII.' },
+        { kategori: 'Olimpiade Sains (OSN)', warna: 'pink', alasan: 'Latihan sampingan sejak kelas X, mulai dari bab yang sudah dipelajari.' },
+        { kategori: 'Simulasi TKA SMA', warna: 'oranye', alasan: 'Latihan sampingan. Mulai Matematika & bahasa; Fisika setelah bab gerak & gaya.' },
+        { kategori: 'Simulasi TOEFL ITP', warna: 'biru', alasan: 'Bahasa Inggris naik pelan-pelan; target 500+ di kelas XII.' },
+        { kategori: 'Seleksi TNI', warna: 'hijau', alasan: 'Pancasila & wawasan kebangsaan, sejalan dengan TWK di SKD.' }
       ];
       // Urutan paket di dalam satu jenis tes (yang tidak disebut: urut nama file).
       var URUTAN_PAKET = [
+        'paskibra-simulasi-01', 'paskibra-simulasi-02', 'paskibra-simulasi-03', 'paskibra-simulasi-04', 'paskibra-simulasi-05',
         'psikotes-kecermatan-01', 'psikotes-ist-lengkap-01', 'psikotes-kraepelin-01', 'psikotes-gambar-01', 'psikotes-sikap-kerja-01',
         'psikotes-ist-lengkap-02', 'psikotes-gambar-02', 'psikotes-sikap-kerja-02',
         'tka-matematika-01', 'tka-bahasa-indonesia-01', 'tka-bahasa-inggris-01',
@@ -1250,8 +1251,8 @@
         return i === -1 ? daftarUrut.length : i;
       }
       var namaUrutan = URUTAN_BELAJAR.map(function (u) { return u.kategori; });
-      var alasanUrutan = {};
-      URUTAN_BELAJAR.forEach(function (u) { alasanUrutan[u.kategori] = u.alasan; });
+      var alasanUrutan = {}, warnaUrutan = {};
+      URUTAN_BELAJAR.forEach(function (u) { alasanUrutan[u.kategori] = u.alasan; warnaUrutan[u.kategori] = u.warna; });
       urutan.sort(function (a, b) { return posisi(namaUrutan, a) - posisi(namaUrutan, b); });
       Object.keys(grup).forEach(function (kat) {
         grup[kat] = grup[kat].map(function (x, i) { return { x: x, i: i }; })
@@ -1261,14 +1262,14 @@
 
       var BATAS_TAMPIL = 5; // paket berikutnya disembunyikan di balik tombol "Lihat semua"
 
-      function barisPaket(item, k) {
+      function barisPaket(item, k, batas) {
         var r = terakhir[item.id];
         var status = r
           ? '<span class="paket-status sudah">Nilai terakhir ' + escapeHtml(nilaiRingkas(r)) + (kali[item.id] > 1 ? ' · ' + kali[item.id] + '×' : '') + '</span>'
           : '<span class="paket-status">Belum dikerjakan</span>';
         var label = item.label || (item.judul.indexOf(' — ') !== -1 ? item.judul.split(' — ').pop() : item.judul);
         return (
-          '<a class="paket-baris' + (r ? ' paket-sudah' : '') + '" href="' + item.path + '"' + (k >= BATAS_TAMPIL ? ' data-lebih hidden' : '') + '>' +
+          '<a class="paket-baris' + (r ? ' paket-sudah' : '') + '" href="' + item.path + '"' + (k >= (batas || BATAS_TAMPIL) ? ' data-lebih hidden' : '') + '>' +
           '<span class="paket-centang" aria-hidden="true">' + (r ? '✓' : (k + 1)) + '</span>' +
           '<span class="paket-info"><strong>' + escapeHtml(label) + '</strong>' +
           '<small>📝 ' + item.jumlahSoal + ' ' + escapeHtml(item.satuanSoal || 'soal') + ' · ⏱️ ' + item.waktuMenit + ' menit</small>' + status + '</span>' +
@@ -1298,8 +1299,9 @@
         var selesai = isi.filter(function (x) { return terakhir[x.id]; }).length;
         var persen = Math.round((selesai / isi.length) * 100);
         var unggulan = noKat === 0;
+        var batas = unggulan ? BATAS_TAMPIL + 1 : BATAS_TAMPIL; // kartu unggulan 2 kolom: jumlah genap
         html +=
-          '<section class="kartu-jenis warna-' + escapeHtml(contoh.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" data-kategori="' + escapeHtml(kat) + '">' +
+          '<section class="kartu-jenis warna-' + escapeHtml(warnaUrutan[kat] || contoh.warna || 'biru') + (unggulan ? ' kartu-unggulan' : '') + '" data-kategori="' + escapeHtml(kat) + '">' +
           '<div class="urutan-label"><span class="urutan-no">Langkah ' + (noKat + 1) + '</span>' +
           (noKat === 0 ? '<span class="urutan-mulai">⭐ Mulai di sini</span>' : '') + '</div>' +
           '<div class="kartu-jenis-kepala">' +
@@ -1313,8 +1315,8 @@
           '<div class="kartu-jenis-progres" title="Paket yang sudah dikerjakan di perangkat ini">' +
           '<div class="progres-track"><div class="progres-isi" style="width:' + persen + '%"></div></div>' +
           '<small>' + selesai + ' dari ' + isi.length + ' paket sudah dikerjakan</small></div>' +
-          '<div class="paket-list">' + isi.map(barisPaket).join('') + '</div>' +
-          (isi.length > BATAS_TAMPIL ? '<button type="button" class="tombol-luar tombol paket-lebih" data-buka>Lihat semua ' + isi.length + ' paket ↓</button>' : '') +
+          '<div class="paket-list">' + isi.map(function (x, k) { return barisPaket(x, k, batas); }).join('') + '</div>' +
+          (isi.length > batas ? '<button type="button" class="tombol-luar tombol paket-lebih" data-buka>Lihat semua ' + isi.length + ' paket ↓</button>' : '') +
           (isiSesi.length ? '<details class="paket-sesi"><summary>🧩 Latihan per sesi (' + isiSesi.length + ') <small>bukan paket lengkap</small></summary>' +
             '<div class="paket-list">' + isiSesi.map(function (x, k) { return barisPaket(x, k).replace(' data-lebih hidden', ''); }).join('') + '</div></details>' : '') +
           '</section>';
