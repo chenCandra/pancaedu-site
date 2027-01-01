@@ -667,8 +667,8 @@ html { scroll-behavior: smooth; }
 }
 
 /* --- Kode riwayat & topik yang perlu ditingkatkan --- */
-.panel-kode { margin-block: 0 1.5rem; display: flex; flex-direction: column; gap: 0.7rem; scroll-margin-top: 1rem; }
-.kode-judul, .kode-aktif span { margin: 0; font-family: var(--font-judul); font-weight: 700; font-size: 1rem; }
+.panel-kode { flex-basis: 100%; min-width: 0; display: flex; flex-direction: column; gap: 0.7rem; scroll-margin-top: 1rem; }
+.kode-aktif span { margin: 0; font-family: var(--font-judul); font-weight: 700; font-size: 1rem; }
 .kode-aktif { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; }
 .kode-aktif strong {
   font-family: var(--font-judul); font-size: 1.5rem; letter-spacing: 0.04em; color: var(--biru);

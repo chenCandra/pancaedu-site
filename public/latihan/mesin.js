@@ -385,7 +385,7 @@
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + namaAwal + '" maxlength="60">' +
         '<p class="kode-mulai">🔑 ' + (kodeTersimpan()
           ? 'Nilai disimpan ke kode <strong>' + escapeHtml(kodeTersimpan()) + '</strong>'
-          : 'Nilai hanya disimpan di perangkat ini. <a href="/latihan/#kode-riwayat">Buat atau isi kode riwayat</a>') + '</p>' +
+          : 'Nilai hanya disimpan di perangkat ini. <a href="/latihan/#kode-riwayat">Buat atau isi kodemu</a>') + '</p>' +
         '</div>' +
         '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Latihan</button>' +
         '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : (dataLatihan.acakSoal === false ? 'Urutan soal mengikuti format tes asli.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.')) + '</p>' +
@@ -1146,6 +1146,8 @@
       elInputNama.value = namaTersimpan();
       elInputNama.addEventListener('input', function () {
         simpanNama(elInputNama.value);
+        var elPemilik = document.getElementById('kode-pemilik');
+        if (elPemilik) elPemilik.textContent = labelKode();
       });
     }
 
@@ -1378,16 +1380,20 @@
       if (daftarTes) renderDaftar(daftarTes);
     }
 
+    function labelKode() {
+      var nama = namaTersimpan();
+      return nama ? '🔑 Kode ' + nama : '🔑 Kode kamu';
+    }
+
     function renderKode(pesan, galat) {
       if (!elKode) return;
       var kode = kodeTersimpan();
       elKode.innerHTML = (kode
-        ? '<div class="kode-aktif"><span>🔑 Kode riwayat kamu</span><strong>' + escapeHtml(kode) + '</strong></div>' +
-          '<p class="panel-nama-catatan">Catat kode ini. Di HP atau laptop lain, buka halaman ini lalu isi kode yang sama untuk melihat semua nilai.</p>'
-        : '<p class="kode-judul">🔑 Simpan riwayat dengan kode</p>' +
-          '<p class="panel-nama-catatan">Dengan kode, nilaimu bisa dibuka dari HP atau laptop mana pun. Nilai yang sudah ada di perangkat ini ikut masuk.</p>' +
-          '<button type="button" class="tombol" id="btn-kode-baru">Buat kode baru</button>') +
-        '<form class="kode-form" id="form-kode"><label for="input-kode">' + (kode ? 'Ganti ke kode lain' : 'Sudah punya kode?') + '</label>' +
+        ? '<div class="kode-aktif"><span id="kode-pemilik">' + escapeHtml(labelKode()) + '</span><strong>' + escapeHtml(kode) + '</strong></div>' +
+          '<p class="panel-nama-catatan">Di perangkat ini kamu langsung masuk tanpa mengetik kode lagi. Di HP atau laptop lain, isi kode ini untuk melihat semua nilaimu. Catat kodenya supaya tidak lupa.</p>'
+        : '<button type="button" class="tombol" id="btn-kode-baru">🔑 Buat kode saya</button>' +
+          '<p class="panel-nama-catatan">Satu orang cukup satu kode untuk semua tes. Nilai yang sudah ada di perangkat ini ikut masuk. Namamu hanya disimpan di perangkat ini.</p>') +
+        '<form class="kode-form" id="form-kode"><label for="input-kode">' + (kode ? 'Bukan kamu? Isi kode lain' : 'Sudah punya kode?') + '</label>' +
         '<input type="text" id="input-kode" placeholder="Contoh: MANGGA-35" maxlength="20" autocomplete="off" autocapitalize="characters">' +
         '<button type="submit" class="tombol-luar tombol">Pakai</button></form>' +
         '<p class="kode-pesan' + (galat ? ' galat' : '') + '" role="status">' + escapeHtml(pesan || '') + '</p>';
@@ -1398,7 +1404,12 @@
       }
       var elBaru = document.getElementById('btn-kode-baru');
       if (elBaru) elBaru.addEventListener('click', function () {
-        jalankan(kirimRiwayat({ baru: true }).then(function (d) { return sinkronRiwayat(d.kode); }), 'Kode berhasil dibuat. Nilai di perangkat ini sudah disimpan.');
+        if (!namaTersimpan()) {
+          renderKode('Tulis namamu dulu di atas, lalu tekan tombol ini lagi.', true);
+          if (elInputNama) elInputNama.focus();
+          return;
+        }
+        jalankan(kirimRiwayat({ baru: true }).then(function (d) { return sinkronRiwayat(d.kode); }), 'Kode berhasil dibuat. Catat kodenya ya!');
       });
       document.getElementById('form-kode').addEventListener('submit', function (e) {
         e.preventDefault();
