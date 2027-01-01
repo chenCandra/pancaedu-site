@@ -683,6 +683,8 @@ html { scroll-behavior: smooth; }
 }
 .kode-form input::placeholder { text-transform: none; font-weight: 400; }
 .kode-form .tombol { padding: 0.6rem 1.25rem; }
+.kode-form label { flex-basis: 100%; }
+.kode-baru { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding-top: 0.8rem; border-top: 1px dashed var(--garis); font-size: 0.875rem; font-weight: 700; }
 .kode-pesan { margin: 0; font-size: 0.8125rem; font-weight: 700; color: var(--benar); }
 .kode-pesan.galat { color: var(--salah); }
 .kode-pesan:empty { display: none; }

@@ -1388,14 +1388,17 @@
     function renderKode(pesan, galat) {
       if (!elKode) return;
       var kode = kodeTersimpan();
+      var formKode = '<form class="kode-form" id="form-kode"><label for="input-kode">' + (kode ? 'Bukan kamu? Isi kode lain' : '1. Sudah pernah punya kode? Isi di sini') + '</label>' +
+        '<input type="text" id="input-kode" placeholder="Contoh: MANGGA-35" maxlength="20" autocomplete="off" autocapitalize="characters">' +
+        '<button type="submit" class="' + (kode ? 'tombol-luar ' : '') + 'tombol">' + (kode ? 'Pakai' : 'Masuk') + '</button></form>';
       elKode.innerHTML = (kode
         ? '<div class="kode-aktif"><span id="kode-pemilik">' + escapeHtml(labelKode()) + '</span><strong>' + escapeHtml(kode) + '</strong></div>' +
-          '<p class="panel-nama-catatan">Di perangkat ini kamu langsung masuk tanpa mengetik kode lagi. Di HP atau laptop lain, isi kode ini untuk melihat semua nilaimu. Catat kodenya supaya tidak lupa.</p>'
-        : '<button type="button" class="tombol" id="btn-kode-baru">🔑 Buat kode saya</button>' +
-          '<p class="panel-nama-catatan">Satu orang cukup satu kode untuk semua tes. Nilai yang sudah ada di perangkat ini ikut masuk. Namamu hanya disimpan di perangkat ini.</p>') +
-        '<form class="kode-form" id="form-kode"><label for="input-kode">' + (kode ? 'Bukan kamu? Isi kode lain' : 'Sudah punya kode?') + '</label>' +
-        '<input type="text" id="input-kode" placeholder="Contoh: MANGGA-35" maxlength="20" autocomplete="off" autocapitalize="characters">' +
-        '<button type="submit" class="tombol-luar tombol">Pakai</button></form>' +
+          '<p class="panel-nama-catatan">Di perangkat ini kamu langsung masuk tanpa mengetik kode lagi. Di HP atau laptop lain, cukup isi kode ini. <strong>Jangan membuat kode baru</strong>, supaya riwayatmu tidak terpisah. Catat kodenya supaya tidak lupa.</p>' +
+          formKode
+        : formKode +
+          '<p class="panel-nama-catatan">Kode lama berlaku di semua HP dan laptop. Semua nilaimu akan muncul.</p>' +
+          '<div class="kode-baru"><span>2. Baru pertama kali?</span><button type="button" class="tombol-luar tombol" id="btn-kode-baru">🔑 Buat kode saya</button></div>' +
+          '<p class="panel-nama-catatan">Satu orang cukup membuat kode <strong>satu kali</strong> untuk semua tes. Nilai yang sudah ada di perangkat ini ikut masuk. Namamu hanya disimpan di perangkat ini.</p>') +
         '<p class="kode-pesan' + (galat ? ' galat' : '') + '" role="status">' + escapeHtml(pesan || '') + '</p>';
       function jalankan(janji, sukses) {
         elKode.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
@@ -1407,6 +1410,11 @@
         if (!namaTersimpan()) {
           renderKode('Tulis namamu dulu di atas, lalu tekan tombol ini lagi.', true);
           if (elInputNama) elInputNama.focus();
+          return;
+        }
+        if (!window.confirm('Apakah ini pertama kalinya kamu membuat kode?\n\nKalau SUDAH pernah punya kode, tekan Batal lalu isi kode lamamu. Kode baru akan memulai riwayat yang terpisah.\n\nTekan OK kalau memang belum pernah punya kode.')) {
+          renderKode('Isi kode lamamu di kolom nomor 1. Kalau lupa, lihat di perangkat yang pernah kamu pakai.');
+          document.getElementById('input-kode').focus();
           return;
         }
         jalankan(kirimRiwayat({ baru: true }).then(function (d) { return sinkronRiwayat(d.kode); }), 'Kode berhasil dibuat. Catat kodenya ya!');
