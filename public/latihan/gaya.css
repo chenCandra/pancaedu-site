@@ -641,3 +641,27 @@ html { scroll-behavior: smooth; }
 .urutan-no { background: var(--biru-lembut); color: var(--biru); }
 .urutan-mulai { background: var(--kuning); color: #3a2a00; }
 .urutan-alasan { font-size: 0.8125rem; color: var(--tinta-lembut); margin: 0.5rem 0 0; line-height: 1.5; }
+
+/* --- Daftar nomor soal: di samping pada layar lebar, bisa dilipat di HP --- */
+.nav-lipat { display: none; }
+@media (max-width: 59.99rem) {
+  .bisa-lipat .nav-lipat {
+    display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; width: 100%;
+    margin-bottom: 0.9rem; padding: 0.7rem 1rem; cursor: pointer;
+    border: 2px solid var(--garis); border-radius: var(--radius-sedang); background: #fff;
+    color: var(--tinta); font: 700 0.9375rem var(--font-teks);
+  }
+  .nav-lipat span { color: var(--tinta-lembut); font-size: 0.8125rem; }
+  .bisa-lipat:not(.buka) .nav-nomor { display: none; }
+}
+@media (min-width: 60rem) {
+  .kontainer-soal { max-width: 70rem; }
+  .tata-soal { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 1.25rem; align-items: start; }
+  .tata-soal .nav-panel { grid-column: 2; grid-row: 1; position: sticky; top: 6.5rem; }
+  .tata-soal > .kartu { grid-column: 1; grid-row: 1; min-width: 0; }
+  .tata-soal .nav-nomor {
+    max-height: calc(100vh - 8rem); overflow-y: auto; margin-bottom: 0; padding: 0.9rem;
+    border: 1px solid var(--garis); border-radius: var(--radius-sedang); background: #fff;
+  }
+  .tata-soal .nav-nomor button { width: 2rem; height: 2rem; padding: 0; font-size: 0.75rem; }
+}

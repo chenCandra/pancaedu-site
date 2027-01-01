@@ -575,16 +575,26 @@
         });
       }
 
+      // Daftar nomor: panel samping di layar lebar. Di HP, daftar panjang
+      // (> 30 soal) dilipat supaya soal langsung terlihat.
+      var panelLama = elApp.querySelector('.nav-nomor');
+      var gulirNav = panelLama ? panelLama.scrollTop : 0;
+      var jumlahNav = navAkhir - navMulai, terjawabNav = 0;
+      for (var t = navMulai; t < navAkhir; t++) if (sudahDijawab(state.soalAcak[t], state.jawabanUser[t])) terjawabNav++;
+
       elApp.innerHTML =
-        '<div class="header-kuis"><div class="kontainer">' +
+        '<div class="header-kuis"><div class="kontainer kontainer-soal">' +
         '<div class="header-kuis-baris">' +
         '<strong>' + escapeHtml(dataLatihan.judul) + '</strong>' +
         '<span class="timer-kuis" id="timer-kuis">⏱️ ' + formatWaktu(state.waktuSisaDetik) + '</span>' +
         '</div>' +
         '<div class="progres-track"><div class="progres-isi" style="width:' + Math.round(((i + 1) / total) * 100) + '%"></div></div>' +
         '</div></div>' +
-        '<div class="kontainer">' +
+        '<div class="kontainer kontainer-soal tata-soal">' +
+        '<div class="nav-panel' + (jumlahNav > 30 ? ' bisa-lipat' : '') + (state.navBuka ? ' buka' : '') + '">' +
+        '<button type="button" class="nav-lipat" id="btn-nav-lipat" aria-expanded="' + !!state.navBuka + '">📋 Daftar soal <span>' + terjawabNav + ' dari ' + jumlahNav + ' terjawab</span></button>' +
         '<div class="nav-nomor">' + navHtml + '</div>' +
+        '</div>' +
         '<div class="kartu">' +
         '<span class="soal-nomor-label">Soal ' + (i + 1) + ' dari ' + total + (bg ? ' &middot; ' + escapeHtml(bg.nama) : '') + (modeSkd && soal.subtes ? ' &middot; ' + escapeHtml(soal.subtes) + ' (' + NAMA_SUBTES[soal.subtes] + ')' : '') + '</span>' +
         stimulusHtml(soal) +
@@ -606,6 +616,20 @@
         modalKonfirmasiHtml();
 
       perbaruiTimerTampilan();
+
+      var elNav = elApp.querySelector('.nav-nomor');
+      elNav.scrollTop = gulirNav;
+      var elAktif = elNav.querySelector('.aktif');
+      if (elAktif && elNav.scrollHeight > elNav.clientHeight) {
+        var kotakNav = elNav.getBoundingClientRect(), kotakAktif = elAktif.getBoundingClientRect();
+        if (kotakAktif.top < kotakNav.top + 8) elNav.scrollTop -= kotakNav.top + 40 - kotakAktif.top;
+        else if (kotakAktif.bottom > kotakNav.bottom - 8) elNav.scrollTop += kotakAktif.bottom - kotakNav.bottom + 40;
+      }
+      document.getElementById('btn-nav-lipat').addEventListener('click', function () {
+        state.navBuka = !state.navBuka;
+        elApp.querySelector('.nav-panel').classList.toggle('buka', state.navBuka);
+        this.setAttribute('aria-expanded', String(state.navBuka));
+      });
 
       elApp.querySelectorAll('.opsi-item').forEach(function (el) {
         var pilihOpsi = function () {
@@ -660,6 +684,7 @@
       elApp.querySelectorAll('[data-goto]').forEach(function (el) {
         el.addEventListener('click', function () {
           state.idxSekarang = parseInt(el.getAttribute('data-goto'), 10);
+          state.navBuka = false;
           renderSoal();
         });
       });
