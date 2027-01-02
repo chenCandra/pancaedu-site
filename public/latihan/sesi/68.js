@@ -1,0 +1,53 @@
+Belajar.isi(68, {
+  versi: 1,
+  judul: 'Nasionalisme dan bela negara dalam kasus',
+  materi: [
+    { judul: 'Cinta tanpa merendahkan', isi: [
+      '<div class="umpama"><b>Umpama:</b> kamu sayang pada keluargamu. Kamu membantu di rumah dan menjaga nama baiknya. Untuk itu kamu tidak perlu menghina keluarga tetangga.</div>',
+      '<table class="tb"><tr><th>Istilah</th><th>Isinya</th></tr><tr><td><b>Nasionalisme</b></td><td>cinta bangsa sendiri dan menghormati bangsa lain</td></tr><tr><td><b>Chauvinisme</b></td><td>menganggap bangsa sendiri paling hebat, yang lain rendah</td></tr><tr><td><b>Primordialisme</b></td><td>mendahulukan suku, daerah, atau golongan sendiri</td></tr></table>',
+    ] },
+    { judul: 'Lima nilai dasar bela negara', isi: [
+      '<p>Undang-Undang Nomor 23 Tahun 2019 menyebut lima nilai:</p>',
+      '<table class="tb"><tr><th>Nilai</th><th>Contohnya</th></tr><tr><td>cinta tanah air</td><td>merawat alam dan budaya</td></tr><tr><td>sadar berbangsa dan bernegara</td><td>taat aturan, rukun</td></tr><tr><td>setia pada Pancasila</td><td>menolak paham yang ingin menggantinya</td></tr><tr><td>rela berkorban</td><td>memberi waktu dan tenaga</td></tr><tr><td>kemampuan awal</td><td>tubuh sehat, mental kuat</td></tr></table>',
+    ] },
+    { judul: 'Bela negara bukan hanya senjata', isi: [
+      '<p>Pasal 27 ayat (3) UUD 1945: <b>setiap warga negara berhak dan wajib</b> ikut serta dalam upaya pembelaan negara. Jadi bukan hanya tentara.</p>',
+      '<p>Menurut UU Nomor 3 Tahun 2002, caranya ada empat: pendidikan kewarganegaraan, pelatihan dasar kemiliteran, menjadi prajurit TNI, dan <b>pengabdian sesuai dengan profesi</b>.</p>',
+      '<p>Dokter yang menolong korban bencana dan ahli komputer yang menjaga data negara termasuk yang keempat.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Tim Indonesia kalah karena keputusan wasit yang dianggap keliru. Di media sosial, banyak orang menghina negara asal wasit itu. Apa sikap yang paling mencerminkan nasionalisme?',
+    langkah: ['Tanya: apakah tujuannya untuk bangsa? Membela tim sendiri, <b>ya</b>.', 'Tanya: apakah caranya benar? Menghina negara lain <b>tidak</b>. Itu sudah mendekati chauvinisme.', 'Tanya: apakah ada hasil nyatanya? Marah-marah tidak mengubah apa pun.', 'Jadi sikap yang tepat: tetap mendukung tim, menyampaikan keberatan lewat <b>jalur resmi</b>, dan tidak menghina siapa pun.'],
+  },
+  trik: {
+    judul: 'Tiga saringan: untuk siapa, caranya, hasilnya',
+    cepat: '<ol><li><b>Untuk siapa?</b> Hanya untuk diri atau kelompok sendiri → coret.</li><li><b>Caranya?</b> Menghina, menyerang, atau melanggar aturan → coret.</li><li><b>Hasilnya?</b> Hanya ramai atau hanya simbol → kalah dari yang nyata.</li></ol>',
+    kenapa: 'Soal seperti ini biasanya berisi pilihan yang terdengar bersemangat. Semangatnya benar, tetapi caranya keliru.',
+    batas: 'Upacara dan simbol tetap penting. Simbol kalah hanya kalau ada pilihan lain yang <b>menyelesaikan masalahnya</b>.',
+  },
+  latihan: [
+    { t: 'Dani menolak belajar bahasa asing. Katanya, "Bangsa lain lebih rendah daripada bangsa kita. Merekalah yang harus belajar dari kita." Sikap Dani disebut ...', o: ['chauvinisme', ['nasionalisme', 'Nasionalisme tetap menghormati bangsa lain.'], ['primordialisme', 'Ini mendahulukan suku atau golongan sendiri di dalam satu bangsa.'], ['individualisme', 'Ini mementingkan diri sendiri, bukan bangsanya.']],
+      biasa: 'Dani menganggap bangsanya paling tinggi dan merendahkan yang lain.', cepat: 'Ada kata "lebih rendah" untuk bangsa lain → chauvinisme.' },
+    { t: 'Setelah gempa besar, sekelompok perawat meninggalkan kotanya selama sebulan untuk merawat korban di daerah bencana. Menurut UU Nomor 3 Tahun 2002, tindakan mereka adalah ...', o: ['bela negara melalui profesinya', ['bela negara, tetapi hanya bila ditemani tentara', 'Undang-undang tidak mensyaratkan itu.'], ['kegiatan sosial yang tidak berkaitan dengan bela negara', 'Penjelasan undang-undangnya justru menyebut bencana alam.'], ['pelatihan dasar kemiliteran', 'Mereka merawat korban, bukan berlatih kemiliteran.']],
+      biasa: 'Bela negara dapat dilakukan lewat pengabdian sesuai dengan profesi, termasuk menanggulangi akibat bencana.', cepat: 'Ahli yang memakai keahliannya untuk negara = profesi.' },
+    { t: 'Raka berolahraga teratur, tidur cukup, dan belajar pertolongan pertama. Ia ingin siap bila suatu saat negara membutuhkannya. Nilai dasar bela negara yang paling terlihat adalah ...', o: ['kemampuan awal bela negara', ['setia pada Pancasila sebagai ideologi negara', 'Tidak ada hal tentang ideologi dalam cerita itu.'], ['rela berkorban untuk bangsa dan negara', 'Ia sedang menyiapkan diri, belum mengorbankan sesuatu untuk orang lain.'], ['sadar berbangsa dan bernegara', 'Ini tampak dari ketaatan dan kerukunan, bukan dari kesiapan tubuh.']],
+      biasa: 'Tubuh yang sehat dan keterampilan dasar adalah bekal sebelum bertindak. Itulah kemampuan awal.', cepat: 'Kata "siap" → kemampuan awal.' },
+    { t: 'Beredar video yang mengatakan bahwa sebuah pulau Indonesia "sudah dijual" ke negara lain. Teman-temanmu marah. Kamu mengelola akun media sosial OSIS. Tindakan yang terbaik adalah ...', o: ['memeriksa kabar itu, lalu membagikan penjelasan resminya', ['segera membagikan video itu supaya semua siswa ikut waspada', 'Kalau kabarnya bohong, kamu ikut menyebarkannya.'], ['mengajak pengikut akun OSIS mengirim protes ke warga negara itu', 'Warga biasa diserang karena kabar yang belum tentu benar.'], ['membiarkannya, karena urusan pulau adalah tugas pemerintah', 'Kabar bohong terus menyebar, padahal kamu bisa membantu.']],
+      biasa: 'Tujuannya melindungi negara, caranya benar, dan hasilnya nyata: teman-temanmu mendapat informasi yang tepat.', cepat: 'Semangat saja tidak cukup. Saringan kedua: caranya.' },
+    { t: 'Seorang insinyur Indonesia bekerja di luar negeri. Setiap tahun ia pulang untuk melatih guru SMK di kampungnya tanpa dibayar. Penilaian yang paling tepat adalah ...', o: ['ia tetap nasionalis, karena ilmunya dipakai untuk bangsanya', ['ia kurang nasionalis, karena memilih bekerja untuk negara lain', 'Tempat bekerja tidak menentukan cinta tanah air.'], ['ia nasionalis hanya kalau berhenti dari pekerjaannya di luar negeri', 'Tidak perlu. Sumbangannya sudah nyata.'], ['ia nasionalis, karena penghasilannya lebih besar daripada di Indonesia', 'Besar penghasilan tidak berkaitan dengan nasionalisme.']],
+      biasa: 'Nasionalisme diukur dari sikap dan sumbangannya, bukan dari alamatnya.', cepat: 'Cari alasan yang menyebut manfaat bagi bangsa.' },
+    { t: 'Larutan gula 10% sebanyak 300 gram ditambah 200 gram air. Kadar gulanya menjadi ...', o: ['6%', ['5%', 'Ini berlaku kalau airnya ditambah 300 gram.'], ['8%', 'Gulanya 30 gram. Periksa: 30 dari 500.'], ['15%', 'Ditambah air, kadarnya pasti turun.']],
+      biasa: 'Gulanya 10% × 300 = 30 gram. Campurannya 500 gram. 30 : 500 = 6%.', cepat: 'Massanya menjadi 5/3 kali, jadi kadarnya 3/5 × 10% = 6%.' },
+    { t: 'Bagian bergaris bawah yang harus diperbaiki adalah ...\n\n{Neither} of the two answers {are} {correct} according {to} the key.', o: ['are', ['Neither', 'Neither of dipakai untuk dua hal. Sudah tepat.'], ['correct', 'Kata sifat setelah to be. Sudah tepat.'], ['to', 'According to adalah pasangan tetap. Sudah tepat.']],
+      biasa: 'Dalam bahasa Inggris formal, neither of diikuti kata kerja tunggal: Neither of the two answers is correct.', cepat: 'Coret "of the two answers". Neither → tunggal → is.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Di sebuah desa perbatasan, warga biasa berbelanja ke negara tetangga karena pasarnya lebih dekat. Seorang guru lalu mendirikan koperasi yang menjual barang buatan Indonesia dengan harga wajar. Setiap Sabtu ia mengajar anak-anak tentang sejarah desa mereka. Ia tidak pernah melarang warga menyeberang.',
+    t: 'Tentukan benar atau salah setiap pernyataan.',
+    p: [['Warga yang berbelanja ke negara tetangga pasti tidak cinta tanah air.', false, 'Alasannya jarak, bukan sikap terhadap negara. Kata "pasti" terlalu kuat.'],
+      ['Yang dilakukan guru itu dapat disebut bela negara tanpa senjata.', true, 'Ia memakai keahliannya untuk menguatkan ekonomi dan kesadaran warga di perbatasan.'],
+      ['Menurut UUD 1945, kewajiban membela negara hanya berlaku bagi TNI dan Polri.', false, 'Pasal 27 ayat (3): setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.']],
+    biasa: 'Guru itu tidak menyalahkan warga. Ia menyelesaikan penyebabnya: barang yang jauh dan pengetahuan yang kurang.' },
+  ingat: ['Cinta bangsa sendiri, hormati bangsa lain.', 'Bela negara: hak dan kewajiban setiap warga.', 'Untuk siapa? Caranya? Hasilnya?'],
+});

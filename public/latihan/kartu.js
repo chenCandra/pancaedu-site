@@ -139,6 +139,12 @@ window.DAFTAR_SESI = [
   { n: 64, ikon: '🚩', judul: 'Barisan aritmetika', ket: 'Jumlah = banyak × tengah' },
   { n: 65, ikon: '🪧', judul: 'Inggris: kata penghubung', ket: 'Beri tanda + dan −',
     tryout: { judul: 'Try Out 13: Akademik Polri Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/polri-akademik-02' } },
+  { n: 66, ikon: '🛣️', judul: 'Perjalanan dua tahap', ket: 'Jarak dan waktu dijumlahkan, laju tidak' },
+  { n: 67, ikon: '🧿', judul: 'Ketidaksamaan gambar: dua aturan', ket: 'Tulis pasangannya, cari tiga lawan satu' },
+  { n: 68, ikon: '🎖️', judul: 'Nasionalisme dan bela negara', ket: 'Untuk siapa, caranya, hasilnya' },
+  { n: 69, ikon: '📦', judul: 'Volume dan perbesaran', ket: 'Panjang k, luas k², isi k³' },
+  { n: 70, ikon: '🏹', judul: 'Silogisme tiga pernyataan', ket: 'Panah, titik berangkat, jalan',
+    tryout: { judul: 'Try Out 14: SKD Paket 4', ket: 'Sebaiknya hari Minggu', url: '/tryout/skd-04' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -793,5 +799,55 @@ window.KARTU_INGAT = (function () {
     ['She is not only smart ___ kind.', 'but also', ['and also', 'or also', 'so also'], 'Not only → but also.'],
     ['I will not go ___ you come with me.', 'unless', ['because', 'so that', 'and'], 'Unless = kecuali kalau.'],
     ['He whispered ___ nobody would hear him.', 'so that', ['in order to', 'because of', 'even though'], 'Supaya + kalimat.']] },
+  { id: 's66-rata', sesi: 66, nama: 'Laju rata-rata', v: [
+    ['1 jam dengan 30 km/jam, lalu 2 jam dengan 60 km/jam. Rata-ratanya ... km/jam', '50', ['45', '40', '75'], '150 km dalam 3 jam.'],
+    ['Pergi 20 km/jam, pulang 30 km/jam, jaraknya sama. Rata-ratanya ... km/jam', '24', ['25', '26', '22'], 'Umpamakan 60 km: 3 jam + 2 jam. 120 : 5.'],
+    ['Separuh waktunya 50 km/jam, separuh lagi 70 km/jam. Rata-ratanya ... km/jam', '60', ['58', '62', '65'], 'Waktunya sama, jadi tepat di tengah.'],
+    ['Jarak setiap bagiannya sama. Laju rata-rata selalu condong ke laju yang ...', 'lebih lambat', ['lebih cepat', 'terakhir dipakai', 'pertama dipakai'], 'Di bagian yang lambat waktunya lebih lama.']] },
+  { id: 's66-kejar', sesi: 66, nama: 'Mengejar dan mengandaikan', v: [
+    ['Motor 40 km/jam berangkat 1 jam lebih dulu. Mobil 60 km/jam menyusul. Tersusul setelah mobil berjalan ... jam', '2', ['1', '3', '1,5'], 'Jarak awal 40, selisih laju 20.'],
+    ['170 km ditempuh 3 jam, sebagian 50 dan sebagian 70 km/jam. Lama yang 70 km/jam adalah ... jam', '1', ['2', '1,5', '0,5'], 'Andaikan semuanya 50: 150. Kurang 20, dibagi 20.'],
+    ['Berangkat 09.00, istirahat 45 menit, tiba 13.00. Lama bergerak ...', '3 jam 15 menit', ['3 jam 45 menit', '4 jam 45 menit', '3 jam 25 menit'], '4 jam dikurangi 45 menit.'],
+    ['80 km harus ditempuh 2 jam. 20 km pertama memakan 1 jam. Laju sisanya harus ... km/jam', '60', ['40', '80', '50'], 'Sisa 60 km dalam 1 jam.']] },
+  { id: 's67-pasangan', sesi: 67, nama: 'Periksa pasangannya', v: [
+    ['Yang berbeda dari tiga lainnya adalah ...', '7 dan 16', ['6 dan 13', '3 dan 7', '8 dan 17'], 'Yang lain: kali 2, lalu tambah 1.'],
+    ['Yang berbeda dari tiga lainnya adalah ...', '(5, 6)', ['(2, 8)', '(3, 7)', '(4, 6)'], 'Yang lain berjumlah 10.'],
+    ['Pasangan huruf yang berbeda dari tiga lainnya adalah ...', 'T dan X', ['F dan I', 'K dan N', 'P dan S'], 'Yang lain berjarak 3 huruf. T ke X berjarak 4.'],
+    ['Dua gambar berwarna biru dan dua gambar berwarna putih. Ciri warna itu ...', 'umpan, cari ciri lain', ['menunjuk gambar biru', 'menunjuk gambar putih', 'pasti aturan utamanya'], 'Dua lawan dua tidak menunjuk siapa pun.']] },
+  { id: 's67-gambar', sesi: 67, nama: 'Yang berbeda: dua ciri', v: [
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.petak(1, 5)), [u(G.petak(1, 0)), u(G.petak(8, 7)), u(G.petak(6, 7))], 'Yang lain: biru dan kuning sebaris.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.petak(8, 5)), [u(G.petak(0, 1)), u(G.petak(3, 4)), u(G.petak(7, 8))], 'Yang lain: kuning tepat di kanan biru.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.jarum(270, 2)), [u(G.jarum(90, 1)), u(G.jarum(180, 2)), u(G.jarum(0, 4))], 'Titik = banyak seperempat putaran ke kanan. 270° seharusnya 3.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.petak(1, 3)), [u(G.petak(0, 8)), u(G.petak(6, 2)), u(G.petak(8, 0))], 'Yang lain berseberangan lewat kotak tengah.']] },
+  { id: 's68-istilah', sesi: 68, nama: 'Istilah cinta bangsa', v: [
+    ['Menganggap bangsa sendiri paling hebat dan merendahkan bangsa lain disebut ...', 'chauvinisme', ['nasionalisme', 'primordialisme', 'patriotisme'], 'Nasionalisme tetap menghormati bangsa lain.'],
+    ['Ketua kelas hanya memilih panitia dari sukunya sendiri. Sikap itu disebut ...', 'primordialisme', ['chauvinisme', 'nasionalisme', 'individualisme'], 'Mendahulukan suku atau golongan sendiri.'],
+    ['Menurut Pasal 27 ayat (3) UUD 1945, yang berhak dan wajib membela negara adalah ...', 'setiap warga negara', ['anggota TNI dan Polri', 'warga yang sudah dewasa', 'pegawai pemerintah'], 'Setiap, tanpa kecuali.'],
+    ['Dokter yang menolong korban bencana melakukan bela negara lewat ...', 'profesinya', ['pelatihan militer', 'pendidikan kewarganegaraan', 'dinas keprajuritan'], 'Pengabdian sesuai dengan profesi.']] },
+  { id: 's68-saring', sesi: 68, nama: 'Tiga saringan', v: [
+    ['Atlet negara lain menang atas atlet kita. Sikap yang paling mencerminkan nasionalisme adalah ...', 'mendukung atlet kita dan menghargai pemenangnya', ['mengatakan bahwa lawannya pasti berbuat curang', 'berhenti menonton pertandingan sampai kita menang', 'mengejek negara asal pemenang di media sosial'], 'Cinta bangsa sendiri tanpa merendahkan yang lain.'],
+    ['Semangatnya benar, tetapi caranya menghina orang lain. Pilihan seperti itu ...', 'dicoret', ['dipilih', 'dipilih bila paling tegas', 'dianggap setengah benar'], 'Saringan kedua: caranya.'],
+    ['Warga bersepakat merawat kebun mangrove yang melindungi pantai desanya. Nilai bela negara yang paling tampak adalah ...', 'cinta tanah air', ['kemampuan awal', 'setia pada Pancasila', 'kesiapan kemiliteran'], 'Merawat alam Indonesia.'],
+    ['Ada kabar bahwa negara lain menghina lambang negara kita. Langkah pertama yang tepat adalah ...', 'memeriksa kebenarannya', ['membagikannya', 'membalas hinaannya', 'memboikot produknya'], 'Periksa dulu, baru bertindak.']] },
+  { id: 's69-pangkat', sesi: 69, nama: 'k, k², k³', v: [
+    ['Semua rusuk kubus dikali 4. Isinya menjadi ... kali', '64', ['16', '12', '4'], '4³.'],
+    ['Isi kubus menjadi 27 kali. Luas permukaannya menjadi ... kali', '9', ['27', '3', '18'], 'Rusuk 3 kali, luas 3².'],
+    ['Jari-jari tabung dikali 3, tingginya tetap. Isinya menjadi ... kali', '9', ['3', '27', '6'], 'Hanya dua arah yang membesar.'],
+    ['Patung padat dibuat dua kali lebih tinggi dengan bentuk dan bahan yang sama. Beratnya menjadi ... kali', '8', ['2', '4', '6'], 'Berat mengikuti isi: 2³.']] },
+  { id: 's69-liter', sesi: 69, nama: 'Isi dan liter', v: [
+    ['Balok 40 cm × 50 cm × 20 cm berisi ... liter', '40', ['4', '400', '110'], 'Dalam desimeter: 4 × 5 × 2.'],
+    ['1 m³ sama dengan ... liter', '1.000', ['100', '10', '10.000'], '10 × 10 × 10 desimeter.'],
+    ['Alas bak 2.000 cm². Setelah batu dimasukkan, air naik 3 cm. Volume batu ... liter', '6', ['60', '0,6', '1,5'], '2.000 × 3 = 6.000 cm³.'],
+    ['Kubus 3 × 3 × 3 dicat luarnya, lalu dipotong menjadi 27 kubus kecil. Yang tidak terkena cat ada ...', '1', ['3', '9', '7'], 'Hanya yang di tengah: (3 − 2)³.']] },
+  { id: 's70-hanya', sesi: 70, nama: 'Kata "hanya"', v: [
+    ['"Hanya anggota yang boleh meminjam." Rudi meminjam. Jadi, Rudi ...', 'pasti anggota', ['mungkin anggota', 'bukan anggota', 'belum tentu boleh'], 'Meminjam → anggota.'],
+    ['"Hanya anggota yang boleh meminjam." Sari seorang anggota. Jadi, Sari ...', 'belum tentu meminjam', ['pasti meminjam', 'pasti tidak meminjam', 'bukan peminjam'], 'Boleh belum berarti melakukannya.'],
+    ['"Tidak ada P yang Q" sama artinya dengan ...', 'semua P bukan Q', ['sebagian P bukan Q', 'semua Q adalah P', 'sebagian P adalah Q'], 'P → bukan Q.'],
+    ['"Hanya Q yang boleh P." Panahnya ...', 'P → Q', ['Q → P', 'Q → bukan P', 'P → bukan Q'], 'Yang melakukan P pasti Q.']] },
+  { id: 's70-rantai', sesi: 70, nama: 'Tiga pernyataan', v: [
+    ['P → Q. Q → R. S → R. R tidak terjadi. Yang pasti ...', 'P dan S tidak terjadi', ['P tidak terjadi, S belum pasti', 'S tidak terjadi, P belum pasti', 'hanya Q yang tidak terjadi'], 'Semua pangkal panah ke R gugur.'],
+    ['Semua P adalah Q. Sebagian Q adalah R. Hubungan P dan R ...', 'belum dapat dipastikan', ['sebagian P adalah R', 'semua P adalah R', 'tidak ada P yang R'], '"Sebagian" di tengah memutus rantai.'],
+    ['Sebagian X adalah P. Semua P adalah Q. Tidak ada Q yang R. Jadi ...', 'sebagian X bukan R', ['semua X bukan R', 'sebagian X adalah R', 'belum ada yang pasti'], 'X → P → Q → bukan R.'],
+    ['Tepat satu dari P, Q, atau R yang benar. Q salah. Jika P maka T. T tidak terjadi. Jadi ...', 'R benar', ['P benar', 'ketiganya salah', 'belum pasti'], 'P gugur, Q gugur.']] },
   ];
 })();
