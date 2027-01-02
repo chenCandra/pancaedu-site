@@ -1,0 +1,51 @@
+Belajar.isi(33, {
+  versi: 1,
+  judul: 'Fakta dan opini',
+  materi: [
+    { judul: 'Meteran dan lidah', isi: [
+      '<div class="umpama"><b>Umpama:</b> "Meja ini panjangnya 2 meter" bisa diperiksa dengan meteran, dan hasilnya sama untuk semua orang. "Sup ini enak" hanya bisa dirasakan lidah masing-masing. Yang pertama <b>fakta</b>, yang kedua <b>opini</b>.</div>',
+      '<ul><li><b>Fakta:</b> sudah terjadi atau memang ada, dan dapat dibuktikan.</li><li><b>Opini:</b> penilaian, dugaan, harapan, atau saran seseorang.</li></ul>',
+    ] },
+    { judul: 'Tanda-tanda opini', isi: [
+      '<table class="tb"><tr><th>Jenis</th><th>Kata yang sering muncul</th></tr><tr><td>Penilaian</td><td>indah, mahal, terbaik, kurang layak</td></tr><tr><td>Saran</td><td>sebaiknya, seharusnya, perlu</td></tr><tr><td>Dugaan</td><td>mungkin, tampaknya, akan</td></tr></table>',
+      '<p>Opini yang baik bukan opini tanpa alasan. Opini menjadi kuat bila didukung <b>fakta yang berkaitan</b>.</p>',
+    ] },
+    { judul: 'Dua penyamaran', isi: [
+      '<ul><li><b>Opini yang membawa angka.</b> "Harga Rp20.000 itu terlalu mahal." Angkanya fakta, tetapi "terlalu mahal" adalah penilaian.</li><li><b>Kutipan.</b> "Menurut pelatih, tim kita akan menang." Yang dapat dibuktikan hanya bahwa pelatih <b>berkata begitu</b>. Kemenangannya belum terjadi.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: '(1) Perpustakaan itu dibuka tahun 2021. (2) Koleksinya 12.000 buku. (3) Ruang bacanya sangat nyaman. (4) Jam bukanya seharusnya diperpanjang.\n\nKalimat mana saja yang berisi opini?',
+    langkah: ['Kalimat 1: tahunnya bisa diperiksa di catatan. Fakta.', 'Kalimat 2: bukunya bisa dihitung. Fakta.', 'Kalimat 3: "sangat nyaman" adalah penilaian. Orang lain bisa merasa biasa saja. Opini.', 'Kalimat 4: "seharusnya" adalah saran. Opini. Jadi jawabannya <b>(3) dan (4)</b>.'],
+  },
+  trik: {
+    judul: 'Tanya: "Dengan apa aku memeriksanya?"',
+    cepat: '<ol><li>Bisa dijawab dengan alat, catatan, atau dihitung? <b>Fakta.</b></li><li>Jawabannya "tergantung orangnya" atau "tunggu saja nanti"? <b>Opini.</b></li><li>Kalimatnya campuran? Satu kata penilaian sudah membuatnya opini.</li></ol>',
+    kenapa: 'Fakta tidak berubah walaupun orang yang memeriksa berganti. Opini bisa berubah.',
+    batas: 'Jangan menilai dari ada tidaknya angka, dan jangan menilai dari setuju atau tidaknya kamu. Kata "akan" juga tidak selalu opini: "Rapat akan dimulai pukul 09.00" adalah jadwal yang bisa diperiksa di undangannya.',
+  },
+  latihan: [
+    { t: 'Kalimat yang berisi fakta adalah ...', o: ['Jembatan itu selesai dibangun pada tahun 2019.', ['Jembatan itu merupakan jembatan terindah di Jambi.', '"Terindah" adalah penilaian.'], ['Jembatan itu seharusnya dibangun lebih lebar.', '"Seharusnya" menandai saran.'], ['Jembatan itu akan membuat warga makin makmur.', 'Ini dugaan tentang masa depan.']],
+      biasa: 'Tahun selesainya bisa diperiksa di catatan pembangunan.', cepat: 'Dengan apa diperiksa? Dengan dokumen.' },
+    { t: 'Kalimat yang berisi opini adalah ...', o: ['Tiket Rp20.000 terlalu mahal bagi pelajar.', ['Harga tiket naik dari Rp15.000 ke Rp20.000.', 'Kedua harga itu bisa diperiksa.'], ['Sebanyak 320 tiket terjual pada hari pertama.', 'Jumlahnya bisa dihitung.'], ['Tiket dijual mulai pukul 08.00 di pintu timur.', 'Jam dan tempatnya bisa diperiksa.']],
+      biasa: 'Keempatnya memuat angka. Hanya satu yang memuat penilaian, yaitu "terlalu mahal".', cepat: 'Abaikan angkanya, cari kata penilaiannya.' },
+    { t: '(1) Sungai Batanghari mengalir melewati Kota Jambi. (2) Di tepinya terdapat Jembatan Gentala Arasy. (3) Pemandangan sorenya tidak tertandingi. (4) Pemerintah sebaiknya menambah taman di sana.\n\nKalimat yang berisi opini adalah ...', o: ['(3) dan (4)', ['hanya (3)', 'Kalimat 4 berisi saran. Saran juga opini.'], ['hanya (4)', '"Tidak tertandingi" adalah penilaian.'], ['(2) dan (3)', 'Keberadaan jembatan bisa dilihat langsung.']],
+      biasa: 'Kalimat 1 dan 2 bisa dibuktikan di peta. Kalimat 3 penilaian, kalimat 4 saran.', cepat: 'Tandai katanya: "tidak tertandingi" dan "sebaiknya".' },
+    { t: 'Pendapat: "Kantin sekolah perlu menyediakan air minum isi ulang."\nFakta yang paling mendukung pendapat itu adalah ...', o: ['Sampah botol plastik di sekolah 90 kg sebulan.', ['Air minum isi ulang jauh lebih segar rasanya.', 'Ini penilaian, bukan fakta.'], ['Kantin sekolah buka dari pukul 07.00 sampai 14.00.', 'Ini fakta, tetapi tidak berkaitan dengan pendapatnya.'], ['Semua siswa pasti senang dengan air isi ulang.', 'Ini dugaan.']],
+      biasa: 'Pendukung yang kuat harus lolos dua uji: bisa dibuktikan dan berkaitan. Banyaknya sampah botol memenuhi keduanya.', cepat: 'Coret yang opini, lalu coret yang tidak nyambung.' },
+    { t: 'Sebuah berita menulis: "Menurut Kepala Dinas, jalan itu akan selesai sebelum Agustus."\nJika beritanya benar, yang sudah pasti adalah ...', o: ['Kepala Dinas menyampaikan perkiraan itu', ['Jalan itu akan selesai sebelum Agustus', 'Itu isi perkiraannya. Belum terjadi.'], ['Jalan itu sudah mulai dapat dilalui warga', 'Tidak disebutkan.'], ['Pembangunan jalan itu berjalan lancar', 'Tidak disebutkan. Ini tebakan kita sendiri.']],
+      biasa: 'Berita itu melaporkan ucapan. Ucapannya sudah terjadi, isinya belum.', cepat: '"Menurut ..." → yang pasti hanya ucapannya.' },
+    { t: 'Jika x = 7/15 dan y = 0,48, maka ...', o: ['x < y', ['x > y', '7/15 = 0,466..., lebih kecil dari 0,48.'], ['x = y', 'Keduanya berdekatan, tetapi tidak sama.'], ['x + y > 1', 'Keduanya kurang dari setengah, jadi jumlahnya kurang dari 1.']],
+      biasa: '7/15 = 0,466..., sedangkan y = 0,48.', cepat: '0,48 × 15 = 7,2, lebih dari 7.' },
+    { t: '3, 20, 6, 17, 12, 14, ...\nBilangan berikutnya adalah ...', o: ['24', ['11', 'Ini suku sesudahnya. Giliran deret pertama dulu.'], ['18', 'Deret pertama dikali 2, bukan ditambah 6.'], ['28', 'Deret pertama 3, 6, 12. Dikali 2 lagi.']],
+      biasa: 'Dua deret berselang: 3, 6, 12, 24 (dikali 2) dan 20, 17, 14 (dikurangi 3).', cepat: 'Naik turun → lompat satu.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Iklan: "Minuman Segar+ sudah terjual 2 juta botol sejak Maret. Rasanya paling nikmat di kelasnya. Gulanya hanya 12 gram per botol, sedangkan Merek B 15 gram per botol. Minumlah setiap hari agar tubuhmu selalu bugar!"',
+    t: 'Tentukan benar atau salah setiap pernyataan.',
+    p: [['Jumlah botol yang terjual dapat diperiksa kebenarannya.', true, 'Ada catatan penjualannya. Karena ini iklan, angkanya memang pantas diperiksa.'],
+      ['Iklan itu membuktikan bahwa Segar+ membuat tubuh bugar.', false, 'Itu hanya ajakan. Tidak ada bukti yang disebutkan.'],
+      ['Menurut iklan, gula per botol Segar+ 20% lebih sedikit daripada Merek B.', true, 'Selisihnya 3 gram dari 15 gram, yaitu 1/5 = 20%.']],
+    biasa: 'Iklan mencampur fakta dengan opini supaya opininya ikut terasa benar. Pisahkan satu per satu.' },
+  ingat: ['Tanya: dengan apa aku memeriksanya?', 'Ada angka belum tentu fakta.', 'Kutipan: yang pasti hanya ucapannya.'],
+});

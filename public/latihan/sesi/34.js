@@ -1,0 +1,50 @@
+Belajar.isi(34, {
+  versi: 1,
+  judul: 'Kerja bersama',
+  materi: [
+    { judul: 'Hitung bagian per jam', isi: [
+      '<div class="umpama"><b>Umpama:</b> dua keran mengisi satu bak. Keran besar penuh dalam 3 jam, keran kecil 6 jam. Kalau keduanya dibuka, baknya pasti penuh <b>lebih cepat dari 3 jam</b>. Jadi jawaban seperti 4,5 atau 9 langsung bisa dicoret.</div>',
+      '<p>Waktunya tidak boleh dijumlahkan. Yang dijumlahkan adalah <b>hasil setiap jam</b>.</p>',
+      '<p class="rumus">1/3 + 1/6 = 1/2 bak per jam → 2 jam</p>',
+    ] },
+    { judul: 'Hindari pecahan: pakai potongan', isi: [
+      '<p>Umpamakan pekerjaannya terdiri dari beberapa potong. Pilih angka yang habis dibagi semua waktunya (KPK).</p>',
+      '<table class="tb"><tr><th></th><th>Sendirian</th><th>Dari 6 potong, per jam</th></tr><tr><td>Keran besar</td><td>3 jam</td><td>2 potong</td></tr><tr><td>Keran kecil</td><td>6 jam</td><td>1 potong</td></tr><tr><td><b>Bersama</b></td><td><b>2 jam</b></td><td><b>3 potong</b></td></tr></table>',
+    ] },
+    { judul: 'Yang melawan dan yang terlambat', isi: [
+      '<ul><li><b>Bak bocor:</b> bocornya <b>dikurangkan</b>, karena membuang hasil kerja.</li><li><b>Ada yang datang terlambat:</b> hitung dulu potongan yang sudah selesai, lalu bagi <b>sisanya</b> dengan kecepatan bersama.</li><li><b>Semua orang sama kuat:</b> pakai orang-hari dari Sesi 24. 12 orang × 20 hari = 240 orang-hari.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Ani dapat mengecat pagar sendirian dalam 10 jam, Budi dalam 15 jam. Ani mulai sendirian selama 5 jam, lalu Budi ikut membantu. Berapa jam lagi pagar selesai?',
+    langkah: ['KPK 10 dan 15 adalah 30. Umpamakan pagarnya <b>30 potong</b>.', 'Ani 3 potong per jam, Budi 2 potong per jam.', 'Lima jam pertama Ani menyelesaikan 15 potong. Sisanya <b>15 potong</b>.', 'Bersama: 3 + 2 = 5 potong per jam. 15 : 5 = <b>3 jam lagi</b>.'],
+  },
+  trik: {
+    judul: 'Dua pekerja: kali dibagi jumlah',
+    cepat: '<p class="rumus">a × b : (a + b)</p><p>6 jam dan 3 jam: 18 : 9 = <b>2 jam</b>. Kalau keduanya sama cepat, hasilnya tinggal setengah.</p>',
+    kenapa: '1/a + 1/b = (a + b)/(a × b). Itu bagian per jam, jadi waktunya dibalik.',
+    batas: 'Hanya untuk <b>dua</b> pekerja yang mulai dan selesai bersama. Untuk tiga pekerja, ada yang terlambat, atau ada yang bocor, kembali ke potongan.',
+  },
+  latihan: [
+    { t: 'Keran A mengisi bak dalam 20 menit, keran B dalam 30 menit. Jika keduanya dibuka bersama, bak penuh dalam ... menit', o: ['12', ['25', 'Waktunya tidak dirata-ratakan. Berdua harus lebih cepat dari 20 menit.'], ['50', 'Waktunya tidak dijumlahkan.'], ['10', 'Dalam 10 menit baru 5/6 bak terisi.']],
+      biasa: 'Umpamakan bak 60 liter. A 3 liter dan B 2 liter per menit. 60 : 5 = 12.', cepat: '20 × 30 : 50 = 12.' },
+    { t: 'Tiga mesin dapat menyelesaikan satu pesanan sendirian dalam 6 jam, 8 jam, dan 24 jam. Jika ketiganya bekerja bersama, pesanan selesai dalam ... jam', o: ['3', ['4', 'Dalam 4 jam mereka sudah menghasilkan lebih dari satu pesanan.'], ['6', 'Ini mesin tercepat sendirian. Bertiga harus lebih cepat.'], ['2', 'Dalam 2 jam baru dua pertiga yang selesai.']],
+      biasa: 'Umpamakan 24 potong: 4 + 3 + 1 = 8 potong per jam. 24 : 8 = 3.', cepat: 'Tiga pekerja → langsung potongan, jangan a × b : (a + b).' },
+    { t: 'Sebuah keran mengisi bak kosong sampai penuh dalam 4 jam. Kebocoran di dasar bak dapat mengosongkan bak penuh dalam 12 jam. Jika keran dibuka saat bak kosong dan bocor, bak penuh dalam ... jam', o: ['6', ['3', 'Bocornya ikut ditambahkan. Seharusnya dikurangkan.'], ['8', 'Waktunya tidak dikurangkan langsung.'], ['5', 'Dalam 5 jam, air yang tersisa baru 10 dari 12 bagian.']],
+      biasa: 'Umpamakan 12 bagian. Masuk 3, bocor 1, jadi bertambah 2 bagian per jam. 12 : 2 = 6.', cepat: 'Ada bocor → pasti lebih lama dari 4 jam.' },
+    { t: 'Bersama-sama, Ali dan Beni menyelesaikan pekerjaan dalam 6 hari. Ali sendirian memerlukan 10 hari. Beni sendirian memerlukan ... hari', o: ['15', ['4', 'Beni sendirian tidak mungkin lebih cepat daripada berdua.'], ['16', 'Waktunya tidak dijumlahkan.'], ['12', 'Kalau 12 hari, berdua hanya perlu kira-kira 5,5 hari.']],
+      biasa: 'Umpamakan 30 potong. Berdua 5 per hari, Ali 3 per hari, jadi Beni 2 per hari. 30 : 2 = 15.', cepat: 'Potongan bersama dikurangi potongan Ali.' },
+    { t: 'Sebuah pekerjaan direncanakan selesai oleh 12 orang dalam 20 hari. Setelah 5 hari, datang 3 orang tambahan. Semua orang sama kuat. Dari awal sampai selesai, pekerjaan itu memakan waktu ... hari', o: ['17', ['12', 'Ini hanya lamanya setelah orang tambahan datang.'], ['16', 'Ini bila 15 orang bekerja sejak hari pertama.'], ['15', 'Sisanya 180 orang-hari dikerjakan 15 orang, bukan selesai dalam 10 hari.']],
+      biasa: 'Seluruhnya 240 orang-hari. Terpakai 60, sisa 180. 180 : 15 = 12 hari. Ditambah 5 hari pertama: 17.', cepat: 'Sisa 12 × 15 dikerjakan 15 orang, jadi 12 hari. Jangan lupa 5 hari pertama.' },
+    { t: 'Kalimat yang berisi opini adalah ...', o: ['Lapangan itu kurang layak untuk latihan.', ['Lapangan itu seluas 2.400 meter persegi.', 'Luasnya bisa diukur.'], ['Lapangan itu dipakai setiap hari Jumat.', 'Pemakaiannya bisa diperiksa di jadwal.'], ['Lapangan itu berada di sebelah barat.', 'Letaknya bisa dilihat di peta.']],
+      biasa: '"Kurang layak" adalah penilaian.', cepat: 'Dengan apa aku memeriksanya?' },
+    { t: 'Harga sepatu Rp80.000 naik 25%, lalu turun 20%. Harganya sekarang ...', o: ['Rp80.000', ['Rp84.000', 'Persennya tidak boleh dikurangkan langsung. Dasarnya sudah berubah.'], ['Rp76.000', 'Hitung bertahap: naik dulu, lalu turun dari harga baru.'], ['Rp64.000', 'Kenaikannya belum dihitung.']],
+      biasa: '80.000 × 1,25 = 100.000. Lalu × 0,8 = 80.000.', cepat: 'Naik 1/4, kembali dengan turun 1/5.' },
+  ],
+  nyata: { stimulus: 'Sekolah harus mencetak 3.000 lembar soal. Pukul 08.00 hanya mesin A yang menyala. Mesin B baru bisa dipakai 15 menit kemudian, lalu keduanya bekerja bersama sampai selesai.',
+    tabel: [['Mesin', 'Lembar per menit'], ['A', '40'], ['B', '60']],
+    t: 'Semua lembar selesai dicetak pada pukul ...',
+    o: ['08.39', ['08.24', '24 menit itu dihitung sejak mesin B menyala.'], ['08.30', 'Ini bila kedua mesin menyala sejak pukul 08.00.'], ['08.40', 'Dalam 15 menit mesin A mencetak 600 lembar, jadi sisanya 2.400, bukan 2.500.']],
+    biasa: '15 menit pertama: 15 × 40 = 600 lembar. Sisa 2.400. Bersama 100 per menit: 24 menit. 15 + 24 = 39 menit.', cepat: 'Selesaikan dulu bagian yang sendirian, lalu bagi sisanya.' },
+  ingat: ['Yang dijumlahkan hasil per jam, bukan waktunya.', 'Pilih KPK sebagai jumlah potongan.', 'Berdua pasti lebih cepat dari yang tercepat.'],
+});

@@ -1,0 +1,52 @@
+Belajar.isi(35, {
+  versi: 1,
+  judul: 'Silogisme dua langkah',
+  materi: [
+    { judul: 'Menyambung gerbong', isi: [
+      '<div class="umpama"><b>Umpama:</b> setiap kalimat adalah gerbong dengan pengait di ujungnya. Gerbong "hujan → basah" bisa disambung dengan "basah → licin", karena pengaitnya sama: <b>basah</b>. Setelah tersambung, kamu bisa berjalan dari hujan sampai licin.</div>',
+      '<p class="rumus">hujan → basah → licin</p>',
+      '<p>Kalimat "semua" juga gerbong. "Semua atlet bangun pagi" berarti atlet → bangun pagi.</p>',
+    ] },
+    { judul: 'Maju dan mundur', isi: [
+      '<table class="tb"><tr><th>Yang diketahui</th><th>Yang pasti</th></tr><tr><td>hujan</td><td>licin</td></tr><tr><td>tidak licin</td><td>tidak hujan</td></tr><tr><td>licin</td><td>belum pasti</td></tr><tr><td>tidak hujan</td><td>belum pasti</td></tr></table>',
+      '<p>Aturannya sama dengan Sesi 9, hanya keretanya lebih panjang. <b>Maju apa adanya, mundur membawa "tidak".</b></p>',
+    ] },
+    { judul: 'Hati-hati dengan "sebagian"', isi: [
+      '<ul><li>"Sebagian pelajar atlet" + "semua atlet bangun pagi" → <b>sebagian pelajar bangun pagi</b>. Boleh, karena setelah sampai di "atlet" jalannya berlaku untuk semua.</li><li>"Sebagian pelajar atlet" + "sebagian atlet berkacamata" → <b>tidak ada kesimpulan</b>. Atlet yang dimaksud bisa orang yang berbeda.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Jika Dimas rutin berlatih, napasnya kuat.\nJika napasnya kuat, ia lulus tes lari.\nDimas tidak lulus tes lari.\n\nApa kesimpulannya?',
+    langkah: ['Ubah menjadi kereta: <b>rutin → kuat → lulus</b>.', 'Yang diketahui: <b>tidak lulus</b>. Letaknya di ujung belakang, jadi kita mundur.', 'Mundur satu gerbong: tidak lulus → napasnya tidak kuat.', 'Mundur satu lagi: napasnya tidak kuat → <b>Dimas tidak rutin berlatih</b>.'],
+  },
+  trik: {
+    judul: 'Tulis huruf dan panah',
+    cepat: '<ol><li>Singkat setiap kalimat: R → K, K → L.</li><li>Sambung di huruf yang sama: R → K → L.</li><li>Ada pilihan "atau"? Coret yang tidak mungkin, yang tersisa pasti benar.</li><li>Tandai yang diketahui, lalu jalan maju atau mundur.</li></ol>',
+    kenapa: 'Cerita yang panjang membuat kita tergoda memakai pengetahuan sendiri. Huruf tidak punya cerita, jadi yang tersisa hanya logikanya.',
+    batas: '"Semua A adalah B" tidak bisa dibalik menjadi "semua B adalah A". Dan "<b>hanya</b> anggota yang boleh masuk" berarti masuk → anggota, bukan anggota → masuk.',
+  },
+  latihan: [
+    { t: 'Jika hujan turun, lapangan basah.\nJika lapangan basah, latihan dipindah ke aula.\nKesimpulan yang pasti adalah ...', o: ['Jika latihan tidak dipindah ke aula, hujan tidak turun', ['Jika latihan dipindah ke aula, hujan pasti turun', 'Latihan bisa dipindah karena sebab lain.'], ['Jika hujan tidak turun, latihan tidak dipindah ke aula', 'Lapangan bisa basah karena disiram.'], ['Jika lapangan basah, hujan pasti turun', 'Ini membalik kalimat pertama.']],
+      biasa: 'Hujan → basah → aula. Mundur membawa "tidak": tidak ke aula → tidak hujan.', cepat: 'H → B → A. Yang pasti: H → A, atau tidak A → tidak H.' },
+    { t: 'Semua anggota tim inti lulus tes fisik.\nSemua yang lulus tes fisik mendapat kaus biru.\nSebagian siswa kelas X adalah anggota tim inti.\nKesimpulan yang pasti adalah ...', o: ['Sebagian siswa kelas X mendapat kaus biru', ['Semua siswa kelas X mendapat kaus biru', 'Yang anggota tim inti hanya sebagian.'], ['Semua yang berkaus biru anggota tim inti', 'Ini membalik arah panahnya.'], ['Sebagian siswa kelas X tidak lulus tes fisik', 'Mungkin, tetapi tidak dipastikan.']],
+      biasa: 'Tim inti → lulus → kaus biru. Siswa kelas X yang anggota tim inti ikut sampai ke kaus biru.', cepat: 'Diawali "sebagian", diakhiri "sebagian".' },
+    { t: 'Semua dokumen rahasia disimpan di lemari besi.\nIsi lemari besi tidak boleh dibawa pulang.\nSebagian surat masuk adalah dokumen rahasia.\nKesimpulan yang pasti adalah ...', o: ['Sebagian surat masuk tidak boleh dibawa pulang', ['Semua surat masuk tidak boleh dibawa pulang', 'Yang termasuk dokumen rahasia hanya sebagian.'], ['Sebagian surat masuk boleh dibawa pulang', 'Surat yang tidak rahasia belum diketahui aturannya.'], ['Semua isi lemari besi adalah surat masuk', 'Ini membalik arah panahnya.']],
+      biasa: 'Rahasia → lemari besi → tidak boleh dibawa pulang. Sebagian surat masuk ikut jalur itu.', cepat: 'Hati-hati: "sebagian tidak boleh" bukan berarti "sebagian lain boleh".' },
+    { t: 'Rapat diadakan hari Senin atau Selasa.\nJika rapat hari Senin, Bu Rita tidak hadir.\nTernyata Bu Rita hadir di rapat itu.\nKesimpulannya adalah ...', o: ['Rapat diadakan hari Selasa', ['Rapat diadakan hari Senin', 'Kalau Senin, Bu Rita tidak hadir.'], ['Rapat itu tidak jadi diadakan', 'Bu Rita hadir, jadi rapatnya ada.'], ['Harinya belum dapat dipastikan', 'Bisa. Salah satu harinya sudah tercoret.']],
+      biasa: 'Bu Rita hadir, jadi bukan Senin. Pilihan yang tersisa Selasa.', cepat: 'Mundur untuk mencoret, lalu ambil sisanya.' },
+    { t: 'Semua peserta berkacamata wajib periksa mata.\nWawan wajib periksa mata.\nSeseorang menyimpulkan: "Wawan berkacamata." Kesimpulan itu ...', o: ['belum pasti, sebab peserta lain mungkin juga wajib', ['pasti benar, sebab kalimat pertama memakai kata "semua"', '"Semua" berlaku untuk yang berkacamata, bukan untuk semua yang periksa mata.'], ['pasti salah, sebab Wawan tidak disebut berkacamata', 'Tidak disebut belum berarti tidak.'], ['pasti benar, sebab hanya itu alasan periksa mata', 'Teksnya tidak berkata "hanya".']],
+      biasa: 'Berkacamata → wajib periksa. Yang diketahui ada di ujung belakang tanpa kata "tidak", jadi tidak bisa mundur.', cepat: 'Tahu ujung belakang tanpa "tidak" → belum pasti.' },
+    { t: 'Pompa A mengosongkan kolam dalam 12 jam, pompa B dalam 6 jam. Jika keduanya bekerja bersama, kolam kosong dalam ... jam', o: ['4', ['9', 'Waktunya tidak dirata-ratakan.'], ['18', 'Waktunya tidak dijumlahkan.'], ['3', 'Dalam 3 jam baru tiga perempat kolam yang kosong.']],
+      biasa: 'Umpamakan 12 bagian: 1 + 2 = 3 bagian per jam. 12 : 3 = 4.', cepat: '12 × 6 : 18 = 4.' },
+    { t: 'One of the boys ___ late for training yesterday.', o: ['was', ['were', 'Pelakunya one, bukan boys.'], ['is', 'Yesterday menunjuk ke masa lalu.'], ['are', 'Yesterday menunjuk ke masa lalu, dan pelakunya satu.']],
+      biasa: 'Pelakunya one, jadi tunggal. Yesterday berarti lampau. Jadi was.', cepat: 'Coret "of the boys", lalu lihat penanda waktunya.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Aturan seleksi:\n1. Peserta tanpa kartu tidak boleh masuk ruang tes.\n2. Tes tulis hanya dapat diikuti di dalam ruang tes.\n3. Hanya peserta tes tulis yang dipanggil wawancara.\n\nSemua aturan dijalankan. Sinta dipanggil wawancara.',
+    t: 'Tentukan apakah setiap pernyataan pasti benar (Benar) atau tidak (Salah).',
+    p: [['Sinta membawa kartu.', true, 'Wawancara → tes tulis → ruang tes → membawa kartu.'],
+      ['Semua peserta tes tulis dipanggil wawancara.', false, '"Hanya peserta tes tulis yang dipanggil" bukan berarti semuanya dipanggil.'],
+      ['Peserta tanpa kartu tidak dipanggil wawancara.', true, 'Tanpa kartu → tidak masuk → tidak ikut tes tulis → tidak dipanggil.']],
+    biasa: 'Keretanya: wawancara → tes tulis → ruang tes → kartu. Maju boleh, mundur membawa "tidak".' },
+  ingat: ['Sambung gerbong di kata yang sama.', 'Maju apa adanya, mundur membawa "tidak".', 'Dua kali "sebagian" → tidak ada kesimpulan.'],
+});

@@ -1,0 +1,50 @@
+Belajar.isi(31, {
+  versi: 1,
+  judul: 'Menaksir dan membandingkan',
+  materi: [
+    { judul: 'Cari angka yang ramah', isi: [
+      '<div class="umpama"><b>Umpama:</b> di kasir, kamu tidak menghitung Rp19.800 + Rp30.150 sampai rupiah terakhir. Cukup "sekitar lima puluh ribu", dan kamu sudah tahu uangmu cukup atau tidak.</div>',
+      '<p>Ganti angka yang rumit dengan tetangganya yang mudah:</p>',
+      '<table class="tb"><tr><th>Angka</th><th>Anggap saja</th></tr><tr><td>0,49</td><td>½</td></tr><tr><td>0,26</td><td>¼</td></tr><tr><td>0,124</td><td>⅛</td></tr><tr><td>34%</td><td>⅓</td></tr><tr><td>1.988</td><td>2.000</td></tr></table>',
+    ] },
+    { judul: 'Meleset ke mana?', isi: [
+      '<ul><li><b>Kali:</b> kedua angka dinaikkan, taksirannya <b>terlalu besar</b>. Satu naik dan satu turun, melesetnya saling menutupi.</li><li><b>Bagi:</b> pembaginya dinaikkan, hasilnya justru <b>terlalu kecil</b>. Kue dibagi ke lebih banyak orang.</li></ul>',
+      '<p>Membagi dengan angka di bawah 1 membuat hasilnya <b>membesar</b>: 10 : 0,5 = 20.</p>',
+    ] },
+    { judul: 'Membandingkan pecahan', isi: [
+      '<ol><li><b>Pakai patokan ½.</b> 5/9 lebih dari setengah, 6/13 kurang dari setengah. Selesai.</li><li><b>Lihat kurangnya dari 1.</b> 11/12 kurang 1/12, 7/8 kurang 1/8. Yang kurangnya lebih sedikit adalah yang lebih besar.</li><li><b>Kali silang</b> bila keduanya berdekatan.</li></ol>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Hasil 4.985 × 0,249 yang tepat adalah ...\n\n(1.241,265 / 1.251,235 / 124,1265 / 1.412,65)',
+    langkah: ['Cari angka ramahnya: 5.000 × ¼ = <b>1.250</b>.', 'Coret yang jauh: 124,1265 dan 1.412,65.', 'Meleset ke mana? Kedua angka tadi <b>dinaikkan</b>, jadi hasil aslinya di bawah 1.250.', 'Yang tersisa dan berada di bawah 1.250 hanya <b>1.241,265</b>. Tanpa mengalikan panjang.'],
+  },
+  trik: {
+    judul: 'Kali silang: 5/8 atau 7/11?',
+    cepat: '<ol><li>Kalikan atas kiri dengan bawah kanan: 5 × 11 = <b>55</b>. Tulis di atas 5/8.</li><li>Kalikan atas kanan dengan bawah kiri: 7 × 8 = <b>56</b>. Tulis di atas 7/11.</li><li>56 lebih besar, jadi <b>7/11</b> lebih besar.</li></ol>',
+    kenapa: 'Itu sama dengan menyamakan penyebut menjadi 88: 55/88 melawan 56/88. Penyebutnya sama, jadi cukup bandingkan atasnya.',
+    batas: 'Sebelum menaksir, lihat jarak antarpilihan. Pilihannya 100, 400, 900? Taksir saja. Pilihannya 396, 398, 400? Taksiran hanya untuk memeriksa, hitung yang sebenarnya.',
+  },
+  latihan: [
+    { t: 'Hasil 0,49 × 812 paling dekat dengan ...', o: ['400', ['40', 'Setengah dari 800 bukan 40.'], ['320', 'Ini 0,4 × 800. Padahal 0,49 hampir setengah.'], ['480', 'Ini lebih dari setengah. 0,49 kurang dari setengah.']],
+      biasa: '0,49 hampir ½ dan 812 hampir 800. ½ × 800 = 400. Hasil persisnya 397,88.', cepat: '0,49 → setengah.' },
+    { t: 'Hasil 1.988 : 0,51 paling dekat dengan ...', o: ['3.900', ['1.000', 'Ini hasil kali, bukan hasil bagi.'], ['390', 'Periksa nilai tempatnya: 2.000 : ½ = 4.000.'], ['2.500', 'Membagi dengan setengah berarti menjadi dua kali.']],
+      biasa: '2.000 : ½ = 4.000. Pembaginya sedikit lebih besar dari ½, jadi hasilnya sedikit di bawah 4.000.', cepat: 'Dibagi ½ = dikali 2.' },
+    { t: 'Pecahan yang nilainya terbesar adalah ...', o: ['7/11', ['5/8', 'Kali silang dengan 7/11: 55 melawan 56.'], ['3/5', 'Nilainya 0,6. Ada yang lebih besar.'], ['8/13', 'Kali silang dengan 5/8: 64 melawan 65.']],
+      biasa: '7/11 = 0,636..., 5/8 = 0,625, 8/13 = 0,615..., dan 3/5 = 0,6.', cepat: 'Tandingkan dua-dua dengan kali silang. Yang menang maju.' },
+    { t: 'Urutan dari yang terkecil adalah ...', o: ['4/9; 0,45; 47%; 9/19', ['0,45; 4/9; 47%; 9/19', '4/9 = 0,444..., lebih kecil dari 0,45.'], ['4/9; 0,45; 9/19; 47%', '9/19 = 0,473..., lebih besar dari 47%.'], ['9/19; 47%; 0,45; 4/9', 'Ini urutan dari yang terbesar.']],
+      biasa: '4/9 = 0,444...; 0,45; 47% = 0,47; 9/19 = 0,473...', cepat: '9/19 hampir 9/18, jadi paling dekat ke setengah dan paling besar.' },
+    { t: 'Jika x = 31% dari 298 dan y = 29,8 × 3,1, maka ...', o: ['x = y', ['x > y', 'Bandingkan letak komanya: 0,31 × 298 dan 3,1 × 29,8.'], ['x < y', '31% = 0,31. Dari 3,1 ke 0,31 dibagi 10, dari 29,8 ke 298 dikali 10.'], ['x = 10y', 'Satu angka dibagi 10, tetapi angka lainnya dikali 10.']],
+      biasa: 'x = 0,31 × 298 = 92,38 dan y = 92,38.', cepat: 'Satu dibagi 10, satu dikali 10: hasilnya tetap. Tidak perlu dihitung.' },
+    { t: 'Motor menempuh 24 km dalam 40 menit. Kecepatannya adalah ... km/jam', o: ['36', ['60', 'Ini berlaku bila 1 km ditempuh dalam 1 menit.'], ['16', 'Ini 24 × 2/3. Waktunya membagi, bukan mengali.'], ['32', 'Dalam 20 menit ia menempuh 12 km. Satu jam ada tiga kali 20 menit.']],
+      biasa: '40 menit = 2/3 jam. 24 : 2/3 = 36.', cepat: '20 menit 12 km, jadi 60 menit 36 km.' },
+    { t: 'Rina and Dewi ___ best friends since 2019.', o: ['have been', ['are', 'Ada since, jadi perlu has atau have.'], ['were', 'Mereka masih bersahabat sampai sekarang.'], ['has been', 'Pelakunya dua orang, jadi memakai have.']],
+      biasa: 'Since 2019 berarti dimulai dulu dan berlanjut sampai sekarang. Pelakunya dua orang.', cepat: 'Since → jejak kaki. Rina and Dewi = they.' },
+  ],
+  nyata: { stimulus: 'Panitia membawa uang Rp400.000 untuk belanja berikut. Bendahara menaksir dengan membulatkan semua harga ke atas, lalu memperoleh Rp362.000.',
+    tabel: [['Barang', 'Jumlah', 'Harga satuan'], ['Air mineral', '4 dus', 'Rp19.500'], ['Roti', '48 buah', 'Rp4.900'], ['Pita', '21 meter', 'Rp1.950']],
+    t: 'Simpulan yang paling tepat dari taksiran itu adalah ...',
+    o: ['Uangnya pasti cukup, karena belanja aslinya di bawah taksiran', ['Uangnya belum tentu cukup, karena taksiran bisa saja meleset ke atas', 'Semua harga dibulatkan ke atas, jadi belanja aslinya tidak mungkin melebihi taksiran.'], ['Uang yang tersisa nanti tepat Rp38.000, yaitu 400.000 − 362.000', 'Itu sisa menurut taksiran. Sisa aslinya lebih banyak.'], ['Uangnya kurang, karena harga aslinya lebih tinggi dari taksiran', 'Terbalik. Harganya dinaikkan saat ditaksir, jadi harga aslinya lebih rendah.']],
+    biasa: '4 × 20.000 + 48 × 5.000 + 21 × 2.000 = 362.000. Belanja aslinya 78.000 + 235.200 + 40.950 = 354.150.', cepat: 'Ingin memastikan uang cukup? Bulatkan harga ke atas.' },
+  ingat: ['Taksir dulu, baru hitung.', 'Kedua pengali dinaikkan → taksiran terlalu besar.', 'Pecahan berdekatan → kali silang.'],
+});

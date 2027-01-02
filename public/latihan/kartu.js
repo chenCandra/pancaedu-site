@@ -38,6 +38,11 @@ window.GAMBAR = (function () {
       return '<svg class="gb" viewBox="-1 0 302 64" role="img" aria-label="Gambar 1 berbanding gambar 2 sama dengan gambar 3 berbanding tanda tanya">' + bingkai(a, 0) + tanda(70, ':') + bingkai(b, 80) + tanda(150, '=') + bingkai(c, 160) + tanda(230, ':') +
         bingkai('<text x="30" y="40" font-size="28" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">?</text>', 240) + '</svg>';
     },
+    // matriks 3 x 3: a berisi 8 gambar, kotak terakhir bertanda tanya
+    matriks: function (a) {
+      var s = a.concat('<text x="30" y="40" font-size="28" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">?</text>').map(function (x, i) { return '<g transform="translate(0 ' + Math.floor(i / 3) * 64 + ')">' + bingkai(x, i % 3 * 64) + '</g>'; }).join('');
+      return '<svg class="gb" viewBox="-42 0 272 192" role="img" aria-label="Matriks gambar tiga baris tiga kolom, kotak kanan bawah kosong">' + s + '</svg>';
+    },
     ubin: function (isi) { return '<svg viewBox="0 0 60 64" role="img" aria-label="pilihan gambar">' + bingkai(isi, 0) + '</svg>'; },
     deret: function (a, tanpaTanya) {
       var n = a.length + (tanpaTanya ? 0 : 1);
@@ -83,6 +88,12 @@ window.DAFTAR_SESI = [
   { n: 29, ikon: '🚌', judul: 'Jarak, waktu, kecepatan', ket: 'Mendekat dijumlahkan, mengejar dikurangkan' },
   { n: 30, ikon: '⏳', judul: 'Inggris: waktu kejadian', ket: 'Foto lama atau jejak kaki?',
     tryout: { judul: 'Try Out 6: SKD Paket 1', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-01' } },
+  { n: 31, ikon: '🎯', judul: 'Menaksir dan membandingkan', ket: 'Angka ramah dulu, hitung belakangan' },
+  { n: 32, ikon: '🔳', judul: 'Matriks gambar', ket: 'Siapa yang belum hadir di baris ini?' },
+  { n: 33, ikon: '📏', judul: 'Fakta dan opini', ket: 'Dengan apa aku memeriksanya?' },
+  { n: 34, ikon: '🚰', judul: 'Kerja bersama', ket: 'Jumlahkan hasil per jam, bukan waktunya' },
+  { n: 35, ikon: '🚃', judul: 'Silogisme dua langkah', ket: 'Menyambung gerbong di kata yang sama',
+    tryout: { judul: 'Try Out 7: TKA Matematika Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/tka-matematika-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -387,5 +398,55 @@ window.KARTU_INGAT = (function () {
     ['While she ___ home, she saw an accident.', 'was walking', ['walks', 'is walking', 'has walked'], 'Kejadian panjang di masa lalu.'],
     ['The match ___ before we reached the stadium, so we missed it.', 'had ended', ['has ended', 'ends', 'will end'], 'Yang lebih dulu selesai dari dua kejadian lampau memakai had.'],
     ['He worked here for two years. Now he lives in Bali. Artinya, ia ...', 'sudah tidak bekerja di sini', ['masih bekerja di sini', 'akan bekerja di sini', 'baru mulai bekerja di sini'], 'Worked, tanpa has: sudah selesai.']] },
+  { id: 's31-taksir', sesi: 31, nama: 'Angka yang ramah', v: [
+    ['Hasil 0,26 × 796 paling dekat dengan ...', '200', ['20', '260', '160'], '0,26 hampir ¼. ¼ × 800 = 200.'],
+    ['Dibandingkan dengan 5.020, hasil 5.020 : 0,98 adalah ...', 'sedikit lebih besar', ['sedikit lebih kecil', 'tepat sama besar', 'jauh lebih kecil'], 'Membagi dengan angka di bawah 1 membuat hasilnya membesar.'],
+    ['√80 berada di antara ...', '8 dan 9', ['7 dan 8', '9 dan 10', '39 dan 41'], '64 < 80 < 81.'],
+    ['Panitia ingin yakin uangnya cukup. Saat menaksir, semua harga sebaiknya dibulatkan ...', 'ke atas', ['ke bawah', 'ke yang terdekat', 'bebas'], 'Kalau taksiran yang terlalu besar saja cukup, belanja aslinya pasti cukup.']] },
+  { id: 's31-banding', sesi: 31, nama: 'Membandingkan pecahan', v: [
+    ['Pecahan yang terbesar adalah ...', '5/9', ['4/9', '6/13', '7/15'], 'Hanya 5/9 yang lebih dari setengah.'],
+    ['Pecahan yang terbesar adalah ...', '11/12', ['9/10', '7/8', '5/6'], 'Kurangnya dari 1 paling sedikit, yaitu 1/12.'],
+    ['Pernyataan yang benar adalah ...', '3/7 > 5/12', ['3/7 < 5/12', '3/7 = 5/12', '3/7 > 1/2'], 'Kali silang: 3 × 12 = 36 dan 5 × 7 = 35.'],
+    ['Nilai yang paling dekat dengan setengah adalah ...', '10/21', ['4/9', '5/8', '3/5'], '10/21 hampir 10/20. Selisihnya hanya sekitar 0,02.']] },
+  { id: 's32-baris', sesi: 32, nama: 'Baris 1, uji baris 2', v: [
+    ['Gambar yang mengisi kotak bertanda tanya adalah ...', u(G.panah(0)), [u(G.panah(90)), u(G.panah(180)), u(G.panah(270))], 'Setiap langkah ke kanan berputar 90° searah jarum jam.', G.matriks([0, 90, 180, 90, 180, 270, 180, 270].map(G.panah))],
+    ['Gambar yang mengisi kotak bertanda tanya adalah ...', u(G.titik(5)), [u(G.titik(4)), u(G.titik(6)), u(G.titik(3))], 'Setiap langkah ke kanan bertambah satu titik.', G.matriks([1, 2, 3, 2, 3, 4, 3, 4].map(G.titik))],
+    ['Baris 1: 3, 5, 8. Baris 2: 2, 7, 9. Baris 3: 6, 4, ...', '10', ['2', '24', '11'], 'Angka pertama + angka kedua = angka ketiga.'],
+    ['Baris 1: 2, 2, 4. Baris 2: 3, 5, 15. Baris 3: 4, 3, ...', '12', ['7', '16', '9'], 'Baris 1 bisa ditambah atau dikali. Baris 2 memutuskan: dikali.']] },
+  { id: 's32-rata', sesi: 32, nama: 'Siapa yang belum hadir?', v: [
+    ['Gambar yang mengisi kotak bertanda tanya adalah ...', u(G.bangun(4)), [u(G.bangun(3)), u(G.bangun(0)), u(G.bangun(5))], 'Setiap baris memuat persegi, lingkaran, dan segitiga.', G.matriks([4, 0, 3, 3, 4, 0, 0, 3].map(function (n) { return G.bangun(n); }))],
+    ['Gambar yang mengisi kotak bertanda tanya adalah ...', u(G.jarum(90, 1)), [u(G.jarum(90, 3)), u(G.jarum(0, 1)), u(G.jarum(270, 2))], 'Baris ketiga belum punya jarum ke kanan dan 1 titik.', G.matriks([[0, 1], [90, 2], [270, 3], [90, 3], [270, 1], [0, 2], [270, 2], [0, 3]].map(function (x) { return G.jarum(x[0], x[1]); }))],
+    ['Gambar yang mengisi kotak bertanda tanya adalah ...', u(G.bangun(0, false, 3)), [u(G.bangun(0, false, 4)), u(G.bangun(3, false, 0)), u(G.bangun(4, false, 3))], 'Baris menentukan bangun luar, kolom menentukan bangun dalam.', G.matriks([[3, 0], [3, 4], [3, 3], [4, 0], [4, 4], [4, 3], [0, 0], [0, 4]].map(function (x) { return G.bangun(x[0], false, x[1]); }))],
+    ['Setiap baris memuat A, B, dan C satu kali, begitu juga setiap kolom. Baris 1: A B C. Baris 2: C A B. Baris 3 adalah ...', 'B C A', ['C B A', 'B A C', 'A C B'], 'Kolom 1 sudah punya A dan C, jadi baris 3 diawali B. Kolom 2 sudah punya B dan A, jadi C.']] },
+  { id: 's33-periksa', sesi: 33, nama: 'Dengan apa diperiksa?', v: [
+    ['Kalimat yang berisi opini adalah ...', 'Kota itu nyaman.', ['Kota itu punya dua terminal.', 'Kota itu berdiri tahun 1950.', 'Kota itu dilalui sungai.'], '"Nyaman" adalah penilaian.'],
+    ['Kalimat yang berisi fakta adalah ...', 'Lomba itu diikuti 24 regu.', ['Lomba itu sangat seru.', 'Lomba itu sebaiknya diulang.', 'Lomba itu pantas dipuji.'], 'Jumlah regu bisa dihitung.'],
+    ['Kata yang membuat "Film 95 menit itu membosankan" menjadi opini adalah ...', 'membosankan', ['film', '95 menit', 'itu'], 'Durasinya bisa diukur, rasa bosan tidak.'],
+    ['"Hanya 12 siswa yang hadir." Kata yang menyisipkan penilaian adalah ...', 'hanya', ['12', 'siswa', 'hadir'], '"Hanya" memberi kesan sedikit. Angkanya sendiri fakta.']] },
+  { id: 's33-kutip', sesi: 33, nama: 'Kutipan dan bukti', v: [
+    ['"Menurut pelatih, tim kita akan menang." Yang sudah pasti adalah ...', 'pelatih berkata begitu', ['tim kita akan menang', 'tim kita paling kuat', 'tim lawan lebih lemah'], 'Ucapannya sudah terjadi, isinya belum.'],
+    ['Fakta yang mendukung "Jalan ini perlu lampu" adalah ...', 'Ada 9 kecelakaan malam tahun lalu.', ['Jalan ini menyeramkan pada malam hari.', 'Jalan ini seharusnya lebih lebar.', 'Jalan ini diaspal pada tahun 2021.'], 'Bisa dibuktikan dan berkaitan dengan lampu.'],
+    ['Kalimat yang berisi saran adalah ...', 'Sebaiknya kita berangkat pagi.', ['Kita berangkat pukul 05.00.', 'Kemarin kita tiba terlambat.', 'Bus berangkat setiap pagi.'], '"Sebaiknya" menandai saran, dan saran termasuk opini.'],
+    ['"Harga beras naik 5%. Ini sangat memberatkan." Yang berisi opini adalah ...', 'kalimat kedua', ['kalimat pertama', 'kedua kalimat', 'tidak ada'], 'Kenaikannya bisa diperiksa. "Sangat memberatkan" adalah penilaian.']] },
+  { id: 's34-bersama', sesi: 34, nama: 'Jumlahkan hasil per jam', v: [
+    ['Sendirian, Ani perlu 6 jam dan Budi 3 jam. Bersama-sama mereka perlu ... jam', '2', ['4,5', '9', '3'], '6 × 3 : 9 = 2.'],
+    ['Dua keran sama besar. Satu keran mengisi bak dalam 10 menit. Kedua keran bersama: ... menit', '5', ['10', '20', '15'], 'Sama cepat, jadi waktunya setengah.'],
+    ['Dalam satu jam Ani menyelesaikan 1/4 pekerjaan dan Budi 1/6. Bersama-sama, dalam satu jam selesai ...', '5/12', ['1/10', '1/5', '1/24'], '3/12 + 2/12 = 5/12.'],
+    ['Tiga pompa mengisi kolam sendirian dalam 6, 10, dan 15 jam. Bersama-sama: ... jam', '3', ['5', '6', '31'], '30 potong: 5 + 3 + 2 = 10 per jam.']] },
+  { id: 's34-sisa', sesi: 34, nama: 'Bocor, mundur, terlambat', v: [
+    ['Berdua selesai dalam 4 jam. Ani sendirian 6 jam. Budi sendirian ... jam', '12', ['2', '10', '5'], '12 potong: berdua 3, Ani 2, jadi Budi 1 per jam.'],
+    ['Keran mengisi bak dalam 6 jam, bocornya mengosongkan dalam 12 jam. Bak penuh dalam ... jam', '12', ['4', '6', '18'], '12 bagian: masuk 2, keluar 1, bertambah 1 per jam.'],
+    ['8 orang selesai dalam 15 hari. Kalau 10 orang, selesai dalam ... hari', '12', ['13', '17', '10'], '8 × 15 = 120 orang-hari. 120 : 10 = 12.'],
+    ['Ani 10 jam dan Budi 15 jam bila sendirian. Ani bekerja 5 jam sendiri, lalu Budi ikut. Selesai ... jam kemudian', '3', ['6', '5', '8'], '30 potong: sisa 15, bersama 5 per jam.']] },
+  { id: 's35-rantai', sesi: 35, nama: 'Menyambung gerbong', v: [
+    ['Semua A adalah B. Semua B adalah C. Jadi ...', 'semua A adalah C', ['semua C adalah A', 'sebagian A bukan C', 'semua B adalah A'], 'A → B → C.'],
+    ['Jika P maka Q. Jika Q maka R. P terjadi. Jadi ...', 'R terjadi', ['R belum pasti', 'hanya Q terjadi', 'Q tidak terjadi'], 'P → Q → R, jalan maju.'],
+    ['Sebagian pelajar adalah atlet. Semua atlet bangun pagi. Jadi ...', 'sebagian pelajar bangun pagi', ['semua pelajar bangun pagi', 'semua atlet adalah pelajar', 'sebagian atlet bangun siang'], 'Pelajar yang atlet pasti bangun pagi.'],
+    ['Sebagian A adalah B. Sebagian B adalah C. Hubungan A dan C ...', 'belum dapat dipastikan', ['sebagian A adalah C', 'tidak ada A yang C', 'sebagian A bukan C'], 'Dua kali "sebagian" tidak bisa disambung.']] },
+  { id: 's35-mundur', sesi: 35, nama: 'Mundur membawa "tidak"', v: [
+    ['Jika P maka Q. Jika Q maka R. R tidak terjadi. Jadi ...', 'P tidak terjadi', ['P pasti terjadi', 'Q pasti terjadi', 'P belum pasti'], 'Tidak R → tidak Q → tidak P.'],
+    ['A atau B benar. Ternyata A salah. Jika B maka C. Jadi ...', 'C benar', ['C salah', 'B salah', 'C belum pasti'], 'A tercoret, jadi B benar, lalu C benar.'],
+    ['Jika rajin, lulus. Jika lulus, dapat hadiah. Tono dapat hadiah. Jadi, Tono ...', 'belum tentu rajin', ['pasti rajin', 'pasti tidak rajin', 'pasti tidak lulus'], 'Hadiah bisa datang dari sebab lain.'],
+    ['Hanya anggota yang boleh masuk. Hanya yang masuk mendapat buku. Rudi mendapat buku. Jadi, Rudi ...', 'seorang anggota', ['bukan anggota', 'belum tentu anggota', 'tidak jadi masuk'], 'Mendapat buku → masuk → anggota.']] },
   ];
 })();
