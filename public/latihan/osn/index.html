@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSN Fisika — Latihan Kenzie</title>
+<meta name="description" content="Jalur OSN Fisika setiap Sabtu: gagasan, contoh, petunjuk bertahap, dan soal isian.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tryout/gaya.css">
+<link rel="stylesheet" href="/latihan/belajar.css">
+</head>
+<body>
+  <div class="bentuk-dekor" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <main class="kontainer">
+    <header class="hero hanya-beranda">
+      <p class="hero-eyebrow">⚛️ Latihan Kenzie · Sabtu</p>
+      <h1>OSN Fisika</h1>
+      <p class="hero-lead">Siapkan kertas dan pensil. Soalnya berbentuk isian seperti OSN tingkat kabupaten, jadi jawabannya tidak bisa ditebak.</p>
+    </header>
+
+    <div id="belajar"><p class="pesan-kosong">Memuat sesi...</p></div>
+
+    <section class="panel-nama kartu hanya-beranda" style="margin-top:1.5rem">
+      <label for="input-nama-beranda">👤 Nama kamu</label>
+      <input type="text" id="input-nama-beranda" placeholder="Tulis namamu di sini" maxlength="60" autocomplete="name">
+      <div class="panel-kode" id="kode-riwayat"></div>
+    </section>
+
+    <footer class="footer-beranda hanya-beranda">
+      <p>Kemajuan tersimpan di perangkat ini. Isi kode yang sama dengan Try Out supaya bisa dilanjutkan di HP atau laptop lain.</p>
+      <a href="/latihan/" style="text-decoration:underline">🌙 Kembali ke Latihan Malam</a>
+    </footer>
+  </main>
+
+  <script src="/tryout/mesin.js"></script>
+  <script src="/latihan/belajar.js"></script>
+  <script src="/latihan/osn/kartu.js"></script>
+  <script>
+    Belajar.mulai(window.DAFTAR_SESI, window.KARTU_INGAT, {
+      awalan: 'latihan-osn-', folder: '/latihan/osn/sesi/', draf: 'latihanKenzie_osnAktif',
+      sebutan: 'OSN Sesi', judul: 'OSN Fisika Sesi', lama: 'Sekitar 60 sampai 90 menit', malam: 'hari ini', nyata: 'Tantangan OSN',
+      tamat: 'Sambil menunggu, ulangi sesi dengan nilai terendah.',
+    });
+    LatihanKenzie.mulaiBeranda();
+  </script>
+</body>
+</html>

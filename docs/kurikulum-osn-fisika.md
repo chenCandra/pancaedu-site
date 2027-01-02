@@ -1,6 +1,6 @@
 # Kurikulum jalur OSN Fisika (Sabtu)
 
-Disusun 2 Januari 2027. Status: usulan, menunggu persetujuan. Minggu dipakai Try Out, jadi jalur ini hanya hari Sabtu, 60-90 menit.
+Disusun 2 Januari 2027. Status: disetujui 2 Januari 2027. Laman di /latihan/osn/ (folder public/latihan/osn). Minggu dipakai Try Out, jadi jalur ini hanya hari Sabtu, 60-90 menit.
 
 ## 1. Aturan yang dipakai
 

@@ -1421,7 +1421,7 @@
 
     // Sesi laman /latihan memakai riwayat yang sama, tetapi bukan nilai try out.
     function riwayatTes() {
-      return riwayatTersimpan().filter(function (r) { return !/^latihan-sesi-/.test(r.id); });
+      return riwayatTersimpan().filter(function (r) { return !/^latihan-(sesi|osn)-/.test(r.id); });
     }
 
     function renderRiwayat() {

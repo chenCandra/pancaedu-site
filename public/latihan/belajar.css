@@ -77,3 +77,13 @@ button.opsi-item:disabled { cursor: default; opacity: 1; }
 .opsi-kotak .opsi-teks { flex: 1; padding: 0; }
 .opsi-kotak svg { display: block; width: 100%; max-width: 5rem; margin: 0 auto; }
 .tb th, .tb td { overflow-wrap: normal; word-break: normal; }
+.isian label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
+.isian input { width: 100%; box-sizing: border-box; min-height: 3rem; padding: 0.6rem 0.9rem; margin-bottom: 0.8rem; border: 2px solid var(--garis); border-radius: var(--radius-sedang); background: #fff; color: var(--tinta); font: inherit; font-size: 1.15rem; font-weight: 700; }
+.isian input:focus-visible { outline: 3px solid var(--biru); outline-offset: 1px; }
+.minta-petunjuk { border: 0; background: var(--kuning-lembut); color: var(--tinta); font: inherit; font-weight: 700; border-radius: 99px; padding: 0.55rem 1rem; margin-bottom: 1rem; cursor: pointer; }
+.petunjuk:empty { display: none; }
+.petunjuk { background: var(--kuning-lembut); border-radius: var(--radius-kecil); padding: 0.7rem 1rem 0.7rem 2rem !important; }
+.rumus { text-align: center; font-weight: 700; font-size: 1.1rem; background: var(--kertas-alt); border-radius: var(--radius-kecil); padding: 0.6rem 0.8rem; }
+.jalur { display: flex; align-items: center; gap: 0.9rem; margin-top: 1rem; padding: 1rem; text-decoration: none; color: var(--tinta); }
+.jalur b { display: block; }
+.jalur small { color: var(--tinta-lembut); }
