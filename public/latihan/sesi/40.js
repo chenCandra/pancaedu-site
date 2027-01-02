@@ -1,0 +1,52 @@
+Belajar.isi(40, {
+  versi: 1,
+  judul: 'Jadwal dan syarat',
+  materi: [
+    { judul: 'Syarat itu penjaga pintu', isi: [
+      '<div class="umpama"><b>Umpama:</b> di sebuah gedung ada tiga penjaga. Masing-masing hanya memeriksa satu hal: kartu, sepatu, dan waktu. Kamu baru boleh masuk kalau lolos dari <b>semua</b> penjaga.</div>',
+      '<p>Jawaban soal syarat juga begitu. Melanggar satu syarat saja sudah gugur, walaupun syarat yang lain terpenuhi.</p>',
+    ] },
+    { judul: 'Terjemahkan syaratnya', isi: [
+      '<table class="tb"><tr><th>Syarat</th><th>Catatan singkat</th></tr><tr><td>A tepat sehari sebelum B</td><td>tempelkan: AB</td></tr><tr><td>A lebih awal daripada B</td><td>A ... B, boleh berjarak</td></tr><tr><td>Jika A ikut, B juga ikut</td><td>A → B</td></tr><tr><td>C dan D tidak boleh bersama</td><td>paling banyak salah satu</td></tr></table>',
+      '<p>"Jika A ikut, B juga ikut" <b>tidak</b> melarang B ikut sendirian.</p>',
+    ] },
+    { judul: 'Bagi menjadi beberapa keadaan', isi: [
+      '<p>Kalau petunjuknya belum menentukan, jangan menebak. Cari syarat yang pilihannya <b>paling sedikit</b>, lalu tulis setiap keadaannya.</p>',
+      '<p>Contoh: pasangan AB harus bersebelahan, sedangkan Rabu sudah terisi. Tempatnya tinggal dua: Senin-Selasa atau Kamis-Jumat. Kerjakan satu per satu.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Piket Senin sampai Kamis diisi Ayu, Beni, Cici, dan Doni, masing-masing sehari.\n• Beni piket hari Selasa.\n• Ayu tepat sehari sebelum Doni.\n\nSiapa yang piket hari Senin?',
+    langkah: ['Yang pasti dulu: Selasa <b>Beni</b>.', 'Ayu dan Doni harus menempel. Senin-Selasa tidak bisa, Selasa-Rabu juga tidak bisa.', 'Sisanya hanya Rabu-Kamis: Rabu <b>Ayu</b>, Kamis <b>Doni</b>.', 'Yang tersisa hari Senin: <b>Cici</b>.'],
+  },
+  trik: {
+    judul: 'Satu syarat, coret pilihan',
+    cepat: '<p>Untuk pertanyaan "Susunan mana yang memenuhi syarat?":</p><ol><li>Ambil <b>satu syarat</b>, periksa <b>semua pilihan</b>, lalu coret yang melanggar.</li><li>Ambil syarat berikutnya, periksa yang tersisa.</li><li>Berhenti bila tinggal satu.</li></ol>',
+    kenapa: 'Kamu tidak perlu menyusun jadwalnya sendiri. Pembuat soal sudah menyusunkan empat jadwal, tugasmu hanya menjadi penjaga pintu.',
+    batas: 'Perhatikan kata tanyanya. <b>"Pasti"</b>: benar di semua keadaan. <b>"Mungkin"</b>: cukup benar di satu keadaan. <b>"Kecuali"</b>: cari yang melanggar.',
+  },
+  latihan: [
+    { stimulus: 'Latihan Senin sampai Jumat diisi basket, lari, panahan, renang, dan silat, masing-masing sehari.\n• Panahan hari Rabu.\n• Lari tepat sehari sebelum renang.\n• Silat tidak hari Jumat.',
+      t: 'Urutan Senin sampai Jumat yang memenuhi semua syarat adalah ...', o: ['lari, renang, panahan, silat, basket', ['renang, lari, panahan, silat, basket', 'Lari harus sebelum renang.'], ['lari, renang, panahan, basket, silat', 'Silat tidak boleh hari Jumat.'], ['silat, panahan, basket, lari, renang', 'Panahan harus hari Rabu.']],
+      biasa: 'Periksa syarat demi syarat. Setiap pilihan yang salah melanggar tepat satu syarat.', cepat: 'Panahan Rabu? Coret satu. Lari sebelum renang? Coret satu. Silat bukan Jumat? Coret satu.' },
+    { stimulus: 'Latihan Senin sampai Jumat diisi basket, lari, panahan, renang, dan silat, masing-masing sehari.\n• Panahan hari Rabu.\n• Lari tepat sehari sebelum renang.\n• Silat tidak hari Jumat.',
+      t: 'Jika basket hari Senin, latihan hari Selasa adalah ...', o: ['silat', ['lari', 'Renang harus sehari sesudahnya, padahal Rabu sudah diisi panahan.'], ['renang', 'Lari harus hari Senin, padahal Senin diisi basket.'], ['panahan', 'Panahan hari Rabu.']],
+      biasa: 'Basket Senin dan panahan Rabu. Lari dan renang harus menempel, jadi Kamis dan Jumat. Sisanya Selasa untuk silat.', cepat: 'Yang menempel dulu: lari-renang hanya muat di Kamis-Jumat.' },
+    { t: 'Tiga orang dipilih dari Ani, Budi, Citra, Dedi, dan Eka.\n• Eka harus dipilih.\n• Jika Ani dipilih, Budi juga dipilih.\n• Citra dan Dedi tidak boleh bersama.\nBanyak susunan tim yang mungkin adalah ...', o: ['3', ['6', 'Ini semua pasangan dari empat orang, sebelum syaratnya dipakai.'], ['5', 'Baru pasangan Citra-Dedi yang dicoret.'], ['4', 'Ani-Citra dan Ani-Dedi dua-duanya harus dicoret, karena tanpa Budi.']],
+      biasa: 'Eka pasti, jadi pilih dua lagi dari empat orang: Ani-Budi, Budi-Citra, dan Budi-Dedi. Yang lain melanggar syarat.', cepat: 'Tulis keenam pasangannya, lalu coret: AC, AD, CD.' },
+    { t: 'Rapat 30 menit harus dihadiri guru, kepala sekolah, dan pelatih. Waktu luang mereka:\n• Guru: 08.00-11.00\n• Kepala sekolah: 09.20-11.00\n• Pelatih: 07.30-09.45 dan 10.15-12.00\nRapat paling awal dapat dimulai pukul ...', o: ['10.15', ['09.20', 'Pelatih hanya luang sampai 09.45, jadi baru 25 menit.'], ['09.45', 'Pada pukul itu pelatih tidak luang lagi.'], ['10.30', 'Bisa, tetapi bukan yang paling awal.']],
+      biasa: 'Waktu luang bersama: 09.20-09.45 (25 menit) dan 10.15-11.00 (45 menit). Yang cukup untuk 30 menit hanya yang kedua.', cepat: 'Gambar tiga garis waktu, lalu cari bagian yang tertutup ketiganya.' },
+    { t: 'Deni, Fajar, Gita, dan Hadi piket Senin sampai Kamis, masing-masing sehari.\n• Deni tidak piket hari Senin.\n• Fajar lebih awal daripada Gita.\n• Hadi tepat sehari sesudah Gita.\nPernyataan yang pasti benar adalah ...', o: ['Fajar piket hari Senin', ['Gita piket hari Rabu', 'Mungkin, tetapi Gita juga bisa hari Selasa.'], ['Hadi piket hari Kamis', 'Mungkin, tetapi Hadi juga bisa hari Rabu.'], ['Deni piket hari Selasa', 'Mungkin, tetapi Deni juga bisa hari Kamis.']],
+      biasa: 'Ada dua susunan: Fajar-Deni-Gita-Hadi dan Fajar-Gita-Hadi-Deni. Yang sama di keduanya hanya Fajar hari Senin.', cepat: 'Siapa yang bisa hari Senin? Bukan Deni, Gita, atau Hadi. Tinggal Fajar.' },
+    { t: 'Jika 37,5% dari sebuah bilangan adalah 45, maka 62,5% dari bilangan itu adalah ...', o: ['75', ['120', 'Ini bilangan utuhnya.'], ['27', 'Terbalik. 62,5% harus lebih besar dari 45.'], ['60', 'Ini baru 4/8, yaitu setengahnya.']],
+      biasa: '37,5% = 3/8. Jadi 1/8 = 15, dan 5/8 = 75.', cepat: '3 bagian = 45 → 5 bagian = 75.' },
+    { t: 'Kalimat yang efektif adalah ...', o: ['Peserta lomba diminta berkumpul di lapangan pagi ini.', ['Bagi peserta lomba diminta berkumpul di lapangan.', 'Kata "bagi" membuat kalimat ini kehilangan pelakunya.'], ['Para peserta-peserta lomba diminta berkumpul pagi ini.', '"Para" sudah berarti banyak. Katanya tidak perlu diulang.'], ['Peserta lomba diminta agar supaya berkumpul pagi ini.', '"Agar" dan "supaya" artinya sama. Pakai satu saja.']],
+      biasa: 'Pelakunya jelas (peserta lomba) dan tidak ada kata yang berlebihan.', cepat: 'Tanya: siapa pelakunya? Lalu cari kata yang kembar artinya.' },
+  ],
+  nyata: { stimulus: 'Pendaftaran seleksi ditutup pukul 08.00. Dari terminal, Bayu masih harus berjalan kaki 30 menit ke tempat pendaftaran. Uang untuk ongkos busnya paling banyak Rp30.000.',
+    tabel: [['Bus', 'Tiba di terminal', 'Ongkos'], ['A', '07.10', 'Rp35.000'], ['B', '07.25', 'Rp28.000'], ['C', '07.35', 'Rp25.000'], ['D', '07.50', 'Rp20.000']],
+    t: 'Bus yang dapat dipilih Bayu adalah ...',
+    o: ['Bus B saja', ['Bus A dan B', 'Ongkos Bus A melebihi uangnya.'], ['Bus B dan C', 'Dengan Bus C, Bayu baru sampai pukul 08.05.'], ['Bus D saja', 'Memang paling murah, tetapi ia baru sampai pukul 08.20.']],
+    biasa: 'Bayu harus tiba di terminal paling lambat 07.30: tersisa A dan B. Ongkosnya paling banyak Rp30.000: tersisa B.', cepat: 'Hitung mundur dari 08.00, lalu coret baris demi baris.' },
+  ingat: ['Melanggar satu syarat saja sudah gugur.', 'Ambil satu syarat, coret semua pilihan yang melanggar.', 'Mulai dari syarat yang pilihannya paling sedikit.'],
+});

@@ -94,6 +94,12 @@ window.DAFTAR_SESI = [
   { n: 34, ikon: '🚰', judul: 'Kerja bersama', ket: 'Jumlahkan hasil per jam, bukan waktunya' },
   { n: 35, ikon: '🚃', judul: 'Silogisme dua langkah', ket: 'Menyambung gerbong di kata yang sama',
     tryout: { judul: 'Try Out 7: TKA Matematika Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/tka-matematika-01' } },
+  { n: 36, ikon: '📦', judul: 'Persamaan dari cerita', ket: 'Kotak yang belum dibuka di atas timbangan' },
+  { n: 37, ikon: '🔄', judul: 'Putaran dan cermin', ket: 'Ikuti satu titik, periksa titik kedua' },
+  { n: 38, ikon: '🚦', judul: 'Inggris: gagasan utama', ket: 'Mencari rambu however di tengah bacaan' },
+  { n: 39, ikon: '🥛', judul: 'Rata-rata, median, data gabungan', ket: 'Meratakan air di lima gelas' },
+  { n: 40, ikon: '🗓️', judul: 'Jadwal dan syarat', ket: 'Lolos dari semua penjaga pintu',
+    tryout: { judul: 'Try Out 8: SKD Paket 2', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-02' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -448,5 +454,55 @@ window.KARTU_INGAT = (function () {
     ['A atau B benar. Ternyata A salah. Jika B maka C. Jadi ...', 'C benar', ['C salah', 'B salah', 'C belum pasti'], 'A tercoret, jadi B benar, lalu C benar.'],
     ['Jika rajin, lulus. Jika lulus, dapat hadiah. Tono dapat hadiah. Jadi, Tono ...', 'belum tentu rajin', ['pasti rajin', 'pasti tidak rajin', 'pasti tidak lulus'], 'Hadiah bisa datang dari sebab lain.'],
     ['Hanya anggota yang boleh masuk. Hanya yang masuk mendapat buku. Rudi mendapat buku. Jadi, Rudi ...', 'seorang anggota', ['bukan anggota', 'belum tentu anggota', 'tidak jadi masuk'], 'Mendapat buku → masuk → anggota.']] },
+  { id: 's36-terjemah', sesi: 36, nama: 'Cerita menjadi persamaan', v: [
+    ['"Tiga kurangnya dari dua kali x" ditulis ...', '2x − 3', ['3 − 2x', '2(x − 3)', '3x − 2'], 'Dua kali x dulu, lalu dikurangi 3.'],
+    ['Dua kali sebuah bilangan ditambah 9 sama dengan 31. Bilangan itu adalah ...', '11', ['20', '22', '13'], '31 − 9 = 22, lalu dibagi 2.'],
+    ['Umur Ali 5 tahun lebih tua daripada Beni. Jumlah umur mereka 29. Umur Beni ... tahun', '12', ['17', '14', '24'], '29 − 5 = 24, lalu dibagi 2.'],
+    ['Sekarang jumlah umur tiga bersaudara 30 tahun. Empat tahun lagi jumlahnya ... tahun', '42', ['34', '38', '46'], 'Ketiganya bertambah 4 tahun: 30 + 12.']] },
+  { id: 's36-andai', sesi: 36, nama: 'Andaikan semuanya sama', v: [
+    ['Ada 10 kendaraan, motor dan mobil. Rodanya 28. Banyak mobil ...', '4', ['6', '7', '8'], 'Semua motor: 20 roda. Kurang 8, dibagi 2 = 4.'],
+    ['Kandang berisi 20 ekor ayam dan kambing. Kakinya 56. Banyak ayam ...', '12', ['8', '14', '10'], 'Semua ayam: 40 kaki. Kurang 16, jadi 8 kambing dan 12 ayam.'],
+    ['Uang Rp70.000 terdiri dari 10 lembar lima ribuan dan sepuluh ribuan. Banyak sepuluh ribuan ... lembar', '4', ['6', '5', '7'], 'Semua lima ribuan: 50.000. Kurang 20.000, dibagi 5.000 = 4.'],
+    ['Benar bernilai 5, salah bernilai −2. Dari 20 soal yang dijawab semua, nilainya 65. Jawaban yang salah ada ...', '5', ['15', '7', '13'], 'Semua benar: 100. Kurang 35. Setiap salah menurunkan 7.']] },
+  { id: 's37-putar', sesi: 37, nama: 'Ikuti satu titik', v: [
+    ['Titik di pojok kiri atas diputar 180°. Sekarang ia berada di ...', 'kanan bawah', ['kanan atas', 'kiri bawah', 'kiri atas'], 'Atas-bawah dan kiri-kanan bertukar.'],
+    ['Titik di pojok kiri bawah diputar 90° searah jarum jam. Sekarang ia berada di ...', 'kiri atas', ['kanan bawah', 'kanan atas', 'kiri bawah'], 'Jarum jam bergerak dari bawah ke kiri, lalu ke atas.'],
+    ['Gambar yang merupakan hasil putaran gambar ini adalah ...', u(G.f(135)), [u(G.f(135, true)), u(G.f(45, true)), u(G.f(0, true))], 'Hanya satu yang masih huruf F biasa bila ditegakkan. Yang lain tercermin.', G.deret([G.f(0)], true).replace('viewBox="-1 0 62 64"', 'viewBox="-121 0 302 64"')],
+    ['Menghadap timur, lalu hadap kiri (90°), balik kanan (180°), dan serong kanan (45°). Sekarang menghadap ...', 'barat daya', ['tenggara', 'barat laut', 'timur laut'], 'Timur → utara → selatan → barat daya.']] },
+  { id: 's37-cermin', sesi: 37, nama: 'Cermin menukar satu arah', v: [
+    ['Panah menunjuk ke kiri atas. Di cermin tegak di sampingnya, panah itu tampak menunjuk ke ...', 'kanan atas', ['kiri bawah', 'kanan bawah', 'kiri atas'], 'Hanya kiri dan kanan yang bertukar.'],
+    ['Burung di atas danau terbang miring ke kanan atas. Pantulannya di air tampak bergerak ke ...', 'kanan bawah', ['kiri atas', 'kiri bawah', 'kanan atas'], 'Air hanya menukar atas dan bawah.'],
+    ['Dicermin dengan cermin tegak, lalu dengan cermin datar. Hasilnya sama dengan ...', 'diputar 180°', ['diputar 90°', 'gambar semula', 'dicermin sekali'], 'Kiri-kanan dan atas-bawah sama-sama bertukar.'],
+    ['Jam tanpa angka di cermin tampak menunjukkan pukul 02.15. Waktu sebenarnya pukul ...', '09.45', ['10.45', '09.15', '10.15'], '11.60 − 2.15 = 9.45.']] },
+  { id: 's38-rambu', sesi: 38, nama: 'Rambu dalam bacaan Inggris', v: [
+    ['Kata yang menandakan arah bacaan berbelok adalah ...', 'however', ['for example', 'because', 'also'], 'However berarti namun. Yang penting biasanya ada sesudahnya.'],
+    ['Kata yang menandakan kesimpulan akan menyusul adalah ...', 'therefore', ['although', 'for example', 'since'], 'Therefore berarti oleh karena itu.'],
+    ['"He used to live in Jambi." Artinya, sekarang ia ...', 'tidak lagi tinggal di Jambi', ['masih tinggal di Jambi', 'akan pindah ke Jambi', 'baru pindah ke Jambi'], 'Used to berarti dulu begitu, sekarang tidak lagi.'],
+    ['"The test starts at 7 instead of 8." Tesnya dimulai pukul ...', '7', ['8', '7 atau 8', '9'], 'Instead of 8 berarti bukan pukul 8.']] },
+  { id: 's38-tujuan', sesi: 38, nama: 'Tujuan dan payung', v: [
+    ['"What is the text mainly about?" menanyakan ...', 'gagasan utama', ['tujuan penulis', 'arti sebuah kata', 'sumber bacaan'], 'Mainly about berarti terutama tentang apa.'],
+    ['"The library will be closed on Friday." Tujuan kalimat ini adalah to ...', 'announce', ['complain', 'persuade', 'apologize'], 'Announce berarti mengumumkan.'],
+    ['"Try our new bread today. You will love it!" Tujuan kalimat ini adalah to ...', 'persuade', ['explain', 'complain', 'warn'], 'Persuade berarti membujuk.'],
+    ['Many people fear bats. However, bats eat insects and help farmers. Gagasan utamanya adalah ...', 'Bats are helpful', ['People fear bats', 'Bats fear people', 'Farmers eat insects'], 'Pesannya ada sesudah However.']] },
+  { id: 's39-jumlah', sesi: 39, nama: 'Jumlah = rata-rata × banyak', v: [
+    ['Rata-rata 78, 82, 80, dan 84 adalah ...', '81', ['80', '82', '83'], 'Dari 80: −2 + 2 + 0 + 4 = 4. 4 : 4 = 1.'],
+    ['Rata-rata 5 bilangan adalah 12. Jika satu bilangan dibuang, rata-ratanya 11. Bilangan yang dibuang adalah ...', '16', ['12', '13', '17'], '60 − 44 = 16.'],
+    ['Setiap nilai di kelas ditambah 5. Rata-ratanya ...', 'naik 5', ['tetap', 'naik 5 kali lipat', 'tergantung banyak siswa'], 'Semua naik sama banyak, jadi rata-ratanya ikut naik 5.'],
+    ['Rata-rata 9 siswa 70. Siswa kesepuluh membuat rata-ratanya 72. Nilai siswa kesepuluh adalah ...', '90', ['74', '72', '88'], '72 untuk dirinya, ditambah 2 × 9 = 18.']] },
+  { id: 's39-gabung', sesi: 39, nama: 'Median dan gabungan', v: [
+    ['Median dari 9, 2, 7, 4, 4 adalah ...', '4', ['7', '5,2', '9'], 'Urutkan: 2, 4, 4, 7, 9.'],
+    ['10 siswa rata-ratanya 60 dan 40 siswa rata-ratanya 80. Rata-rata gabungannya ...', '76', ['70', '64', '78'], '(600 + 3.200) : 50 = 76, lebih dekat ke 80.'],
+    ['Data: 4, 5, 5, 6, 60. Jika 60 diganti 600, yang tidak berubah adalah ...', 'median', ['rata-rata', 'jumlah', 'selisih terbesar'], 'Yang di tengah tetap 5.'],
+    ['Rata-rata kelas A 60, kelas B 90, dan gabungannya 70. Perbandingan banyak siswa A dan B adalah ...', '2 : 1', ['1 : 2', '1 : 1', '3 : 2'], 'Jarak ke seberang: A 90 − 70 = 20, B 70 − 60 = 10.']] },
+  { id: 's40-coret', sesi: 40, nama: 'Syarat mencoret', v: [
+    ['P, Q, R tampil berurutan. Q tidak pertama dan tidak terakhir. R lebih awal daripada P. Urutannya adalah ...', 'R, Q, P', ['P, Q, R', 'Q, R, P', 'R, P, Q'], 'Q pasti di tengah, lalu R di depan.'],
+    ['"Jika Ani ikut, Budi ikut." Yang melanggar syarat itu adalah ...', 'Ani ikut tanpa Budi', ['Budi ikut tanpa Ani', 'keduanya ikut', 'keduanya tidak ikut'], 'Syarat itu tidak melarang Budi ikut sendirian.'],
+    ['Dua wakil dipilih dari A, B, C, D. A dan B tidak boleh bersama. Banyak pasangan yang mungkin adalah ...', '5', ['6', '4', '3'], 'Ada 6 pasangan, dicoret satu: AB.'],
+    ['Empat hari: Senin sampai Kamis. X tepat sehari sebelum Y. Z hari Selasa. X piket hari ...', 'Rabu', ['Senin', 'Kamis', 'Selasa'], 'Yang masih bersebelahan hanya Rabu dan Kamis.']] },
+  { id: 's40-waktu', sesi: 40, nama: 'Hitung mundur dan waktu bersama', v: [
+    ['Harus tiba pukul 07.00. Perjalanan 45 menit, bersiap 30 menit. Paling lambat bangun pukul ...', '05.45', ['06.15', '05.30', '06.30'], '75 menit sebelum 07.00.'],
+    ['Ani luang 08.00-10.00, Budi 09.15-11.00. Waktu luang bersamanya ... menit', '45', ['60', '75', '120'], '09.15 sampai 10.00.'],
+    ['Bus berangkat tiap 20 menit mulai 06.00. Dimas sampai di halte pukul 06.50. Ia menunggu ... menit', '10', ['20', '30', '15'], 'Bus berikutnya pukul 07.00.'],
+    ['Lampu A berkedip tiap 6 detik, lampu B tiap 8 detik. Baru saja keduanya berkedip bersama. Mereka berkedip bersama lagi setelah ... detik', '24', ['48', '14', '12'], 'Kelipatan persekutuan terkecil 6 dan 8 adalah 24.']] },
   ];
 })();
