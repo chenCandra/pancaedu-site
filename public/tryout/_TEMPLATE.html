@@ -2,7 +2,7 @@
 <!--
   TEMPLATE LATIHAN KENZIE -- salin file ini jadi latihan baru.
 
-  CARA PAKAI (lihat juga public/latihan/CARA-MENAMBAH.md):
+  CARA PAKAI (lihat juga public/tryout/CARA-MENAMBAH.md):
   1. Salin (copy-paste) file ini dengan nama baru, pola: "<kategori>-<nomor>.html"
      mis. "matematika-01.html", "paskibra-02.html". Gunakan huruf kecil &
      tanda hubung saja (tanpa spasi), SAMA PERSIS dengan field "id" di bawah.
@@ -13,9 +13,9 @@
      (dibaca browser saat latihan dikerjakan, boleh ada komentar JS biasa).
   3. Isi array `soal` dengan 20 soal (atau sesuaikan "jumlahSoal" di kedua
      tempat kalau jumlahnya beda).
-  4. Jalankan `npm run build` (atau `node scripts/generate-latihan-daftar.mjs`
+  4. Jalankan `npm run build` (atau `node scripts/generate-tryout-daftar.mjs`
      saja kalau cuma mau tes lokal cepat) -- file baru otomatis muncul di
-     daftar.json, lalu otomatis muncul di beranda /latihan/.
+     daftar.json, lalu otomatis muncul di beranda /tryout/.
   5. Hapus komentar panjang ini (boleh disisakan komentar pendek per soal
      kalau perlu) sebelum commit, supaya file latihan final tetap ringkas.
 -->
@@ -23,14 +23,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>[GANTI INI: Judul Latihan] — Latihan Kenzie</title>
+<title>[GANTI INI: Judul Latihan] — Try Out Kenzie</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/latihan/gaya.css">
+<link rel="stylesheet" href="/tryout/gaya.css">
 
 <!--
   Blok JSON di bawah ini WAJIB JSON murni (tanpa komentar, tanpa trailing
-  comma) -- HANYA ini yang dibaca scripts/generate-latihan-daftar.mjs saat
+  comma) -- HANYA ini yang dibaca scripts/generate-tryout-daftar.mjs saat
   build untuk menyusun daftar.json. Field "id" HARUS SAMA PERSIS dengan
   nama file ini (tanpa ".html").
 -->
@@ -101,7 +101,7 @@
       ]
     };
   </script>
-  <script src="/latihan/mesin.js"></script>
+  <script src="/tryout/mesin.js"></script>
   <script>
     LatihanKenzie.mulaiKuis(window.DATA_LATIHAN);
   </script>

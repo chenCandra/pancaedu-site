@@ -8,8 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "fetch-top-viewed": "node scripts/fetch-top-viewed.mjs",
-    "build": "node scripts/generate-latihan-daftar.mjs && astro build",
-    "latihan:daftar": "node scripts/generate-latihan-daftar.mjs",
+    "build": "node scripts/generate-tryout-daftar.mjs && astro build",
+    "tryout:daftar": "node scripts/generate-tryout-daftar.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "npm run build && wrangler deploy",

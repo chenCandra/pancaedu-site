@@ -1,0 +1,9 @@
+# Alamat ditulis huruf kecil; ejaan lain tetap sampai.
+/TryOut /tryout/ 302
+/TryOut/* /tryout/:splat 302
+/Tryout /tryout/ 302
+/Tryout/* /tryout/:splat 302
+# Alamat lama (sampai Januari 2027). Sengaja 302, bukan 301: /latihan akan
+# dipakai lagi untuk laman belajar. Hapus dua baris ini ketika laman itu ada.
+/latihan /tryout/ 302
+/latihan/* /tryout/:splat 302

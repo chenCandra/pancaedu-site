@@ -3,7 +3,7 @@
 Latihan Kenzie dirancang supaya menambah latihan baru itu gampang: **cukup
 taruh satu file HTML baru di folder ini, lalu push** -- tidak perlu edit
 `daftar.json` secara manual, karena file itu dibuat ULANG OTOMATIS setiap
-kali proyek di-build (lihat `scripts/generate-latihan-daftar.mjs`, dipanggil
+kali proyek di-build (lihat `scripts/generate-tryout-daftar.mjs`, dipanggil
 dari `npm run build` di `package.json`).
 
 ## Langkah singkat
@@ -32,10 +32,10 @@ dari `npm run build` di `package.json`).
    dimulai.
 
 4. **Cek dulu sebelum push.** Jalankan salah satu dari ini di terminal,
-   dari folder utama proyek (bukan dari dalam folder `public/latihan/`):
+   dari folder utama proyek (bukan dari dalam folder `public/tryout/`):
 
    ```
-   node scripts/generate-latihan-daftar.mjs
+   node scripts/generate-tryout-daftar.mjs
    ```
 
    Kalau ada kesalahan (field kosong, `id` tidak cocok nama file, JSON
@@ -44,7 +44,7 @@ dari `npm run build` di `package.json`).
    diperbaiki. Kesalahan yang sama juga akan menghentikan `npm run build`
    (dan deploy), jadi lebih baik ketahuan di langkah ini.
 
-5. **Jalankan `astro dev` lalu buka `/latihan/`** untuk memastikan latihan
+5. **Jalankan `astro dev` lalu buka `/tryout/`** untuk memastikan latihan
    barumu muncul di beranda dan bisa dikerjakan sampai selesai (termasuk
    cek di ukuran layar HP).
 

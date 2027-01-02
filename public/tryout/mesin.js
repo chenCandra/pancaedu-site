@@ -385,9 +385,9 @@
         '<input type="text" id="input-nama-mulai" placeholder="Tulis namamu di sini" value="' + namaAwal + '" maxlength="60">' +
         '<p class="kode-mulai">🔑 ' + (kodeTersimpan()
           ? 'Nilai disimpan ke kode <strong>' + escapeHtml(kodeTersimpan()) + '</strong>'
-          : 'Nilai hanya disimpan di perangkat ini. <a href="/latihan/#kode-riwayat">Buat atau isi kodemu</a>') + '</p>' +
+          : 'Nilai hanya disimpan di perangkat ini. <a href="/tryout/#kode-riwayat">Buat atau isi kodemu</a>') + '</p>' +
         '</div>' +
-        '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Latihan</button>' +
+        '<button class="tombol tombol-besar" id="btn-mulai-kuis">🚀 Mulai Try Out</button>' +
         '<p style="margin-top:0.85rem;font-size:0.8125rem;color:var(--tinta-faint)">' + (modeSkd ? 'Soal diacak di dalam tiap subtes (TWK &rarr; TIU &rarr; TKP), pilihan jawaban juga diacak.' : (dataLatihan.acakSoal === false ? 'Urutan soal mengikuti format tes asli.' : 'Urutan soal &amp; pilihan jawaban akan diacak setiap kamu mulai.')) + '</p>' +
         '</div>' +
         '</div>';
@@ -1112,8 +1112,8 @@
         '<button type="button" class="tombol tombol-hijau" id="btn-kirim-wa">💬 Kirim ke WhatsApp</button>' +
         '</div>' +
         '<div class="baris-aksi-hasil">' +
-        '<button type="button" class="tombol-luar tombol" id="btn-ulangi">🔁 Ulangi Latihan</button>' +
-        '<a class="tombol-luar tombol" href="/latihan/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
+        '<button type="button" class="tombol-luar tombol" id="btn-ulangi">🔁 Ulangi Try Out</button>' +
+        '<a class="tombol-luar tombol" href="/tryout/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
         '</div>' +
         '</div>' +
         '</div>';
@@ -1126,7 +1126,7 @@
     function kirimWhatsApp() {
       var h = state.hasil;
       var nama = state.namaPeserta || namaTersimpan() || '(tanpa nama)';
-      var teks = 'Hasil Latihan Kenzie\n';
+      var teks = 'Hasil Try Out Kenzie\n';
       teks += 'Nama: ' + nama + '\n';
       teks += 'Latihan: ' + dataLatihan.judul + ' (' + dataLatihan.kategori + ')\n';
       if (h.skd) {
@@ -1221,7 +1221,7 @@
         (itemHtml || '<p class="pesan-kosong">Tidak ada soal yang salah. Mantap!</p>') +
         '<div class="baris-aksi-hasil">' +
         '<button type="button" class="tombol-luar tombol" id="btn-kembali-hasil">← Kembali ke Hasil</button>' +
-        '<a class="tombol tombol-hijau" href="/latihan/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
+        '<a class="tombol tombol-hijau" href="/tryout/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
         '</div>' +
         '</div>';
 
@@ -1257,18 +1257,18 @@
     }
 
     if (elGrid) {
-      fetch('/latihan/daftar.json')
+      fetch('/tryout/daftar.json')
         .then(function (res) { return res.json(); })
         .then(function (daftar) { daftarTes = daftar; renderDaftar(daftar); })
         .catch(function (err) {
-          elGrid.innerHTML = '<p class="pesan-error">Gagal memuat daftar latihan. Coba muat ulang halaman ini.</p>';
+          elGrid.innerHTML = '<p class="pesan-error">Gagal memuat daftar try out. Coba muat ulang halaman ini.</p>';
           console.error('Gagal memuat daftar.json:', err);
         });
     }
 
     function renderDaftar(daftar) {
       if (!Array.isArray(daftar) || daftar.length === 0) {
-        elGrid.innerHTML = '<p class="pesan-kosong">Belum ada latihan yang tersedia.</p>';
+        elGrid.innerHTML = '<p class="pesan-kosong">Belum ada try out yang tersedia.</p>';
         return;
       }
       // Ringkasan riwayat per latihan: nilai terakhir & berapa kali dikerjakan

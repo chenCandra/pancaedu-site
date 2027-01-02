@@ -219,7 +219,7 @@
         'Panitia tidak mengumumkan batas nilai resmi, jadi bandingkan dengan latihanmu sebelumnya.</div>' +
         '<div class="baris-aksi-hasil">' +
         '<button type="button" class="tombol" id="btn-ulangi">🔁 Ulangi</button>' +
-        '<a class="tombol-luar tombol" href="/latihan/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
+        '<a class="tombol-luar tombol" href="/tryout/" style="text-decoration:none">🏠 Kembali ke Beranda</a>' +
         '</div></div></div>';
       document.getElementById('btn-ulangi').addEventListener('click', renderMulai);
       window.scrollTo(0, 0);
