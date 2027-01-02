@@ -1,0 +1,50 @@
+Belajar.isi(63, {
+  versi: 1,
+  judul: 'TKP: jejaring kerja dan sosial budaya',
+  materi: [
+    { judul: 'Jejaring kerja: perahu dayung', isi: [
+      '<div class="umpama"><b>Umpama:</b> di perahu dayung, pendayung terkuat yang mendayung semaunya justru membuat perahu berputar. Perahu melaju karena dayungnya <b>seirama</b>.</div>',
+      '<p>Jejaring kerja menilai caramu membangun hubungan, berbagi informasi, dan bekerja bersama. Dua sikap yang sama-sama kurang baik:</p>',
+      '<ul><li><b>Mengambil alih semuanya.</b> Terdengar hebat, tetapi kerja samanya hilang.</li><li><b>Diam dan menghindar.</b> Terdengar sopan, tetapi masalahnya tetap ada.</li></ul>',
+    ] },
+    { judul: 'Sosial budaya: tamu yang baik', isi: [
+      '<div class="umpama"><b>Umpama:</b> bertamu ke rumah orang. Kamu melihat dulu: sepatunya dilepas atau tidak? Kalau ragu, kamu bertanya. Kamu tidak mengatur ulang perabotnya.</div>',
+      '<p>Urutannya: <b>amati, tanyakan, sesuaikan</b>. Menyesuaikan diri tidak berarti membuang keyakinanmu. Kamu boleh menolak dengan sopan, sambil menjelaskan alasannya.</p>',
+    ] },
+    { judul: 'Tangga kerja sama', isi: [
+      '<p>Dari yang nilainya diperkirakan rendah ke tinggi:</p>',
+      '<ol><li>Menyalahkan atau menjauhi.</li><li>Diam saja, menunggu orang lain bertindak.</li><li>Menyelesaikannya sendirian.</li><li>Membicarakannya baik-baik.</li><li>Membicarakannya <b>dan menyepakati langkah bersama</b>.</li></ol>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Dalam tim penyusun laporan, seorang anggota selalu menolak pendapatmu di rapat. Apa yang kamu lakukan?',
+    langkah: ['Apa masalahnya? Kerja sama terganggu, dan sebabnya belum kamu ketahui.', '"Mengalah saja" membuat rapat tenang, tetapi sebabnya tidak pernah selesai.', '"Membalas dengan bukti di depan semua" mungkin benar, tetapi memperuncing.', 'Yang terbaik: <b>mengajaknya bicara berdua, menanyakan keberatannya, lalu menyepakati cara berdiskusi</b>.'],
+  },
+  trik: {
+    judul: 'L-A-T: Langsung, Ajak, Tujuan',
+    cepat: '<ol><li><b>L</b>angsung: bicarakan dengan <b>orangnya</b>, bukan dengan orang lain tentang dia.</li><li><b>A</b>jak: apakah ia dilibatkan, atau kamu memutuskan sendiri?</li><li><b>T</b>ujuan: apakah semuanya kembali ke tujuan bersama?</li></ol><p>Gabungkan dengan S-A-T dari Sesi 53 untuk soal pelayanan.</p>',
+    kenapa: 'Soal jejaring kerja dan sosial budaya hampir selalu berisi hubungan yang terganggu. Jawaban terbaik memperbaiki hubungan dan pekerjaannya sekaligus.',
+    batas: 'Kalau kejadiannya berupa <b>pelanggaran berat</b>, misalnya kekerasan atau korupsi, bicara berdua saja tidak cukup. Laporkan lewat jalur resmi. Kunci resmi TKP tidak diumumkan, jadi pegang alasannya.',
+  },
+  latihan: [
+    { t: 'Tugas kelompok harus dikumpulkan besok. Seorang rekan belum menyerahkan bagiannya dan sulit dihubungi sejak kemarin. Sikapmu yang terbaik adalah ...', o: ['menemuinya untuk menanyakan kendalanya, lalu membagi ulang sisa tugasnya', ['mengerjakan sendiri seluruh bagiannya malam itu juga agar tugasnya pasti selesai', 'Tugasnya selesai, tetapi ia tidak dilibatkan dan kendalanya tidak diketahui.'], ['melaporkannya kepada atasan agar ia diberi teguran hari itu juga', 'Terlalu cepat. Sebabnya belum kamu tanyakan.'], ['mengumpulkan tugas apa adanya, lalu menjelaskan siapa yang terlambat', 'Menyalahkan, dan tujuan bersama tidak tercapai.']],
+      biasa: 'Menemuinya menjelaskan sebabnya. Membagi ulang membuat tugas selesai tanpa membuang kerja samanya.', cepat: 'L: ditemui. A: ikut dibagi. T: selesai besok.' },
+    { t: 'Kamu baru ditempatkan di daerah yang bahasanya belum kamu pahami. Saat rapat, warga lebih banyak diam. Sikapmu yang terbaik adalah ...', o: ['mempelajari sapaan setempat dan meminta tokoh warga menjembatani', ['meminta semua warga memakai bahasa Indonesia agar rapatnya berjalan lancar', 'Semua beban penyesuaian ada pada warga.'], ['menyelesaikan rapat secepatnya karena warga tampak setuju', 'Diam belum tentu setuju.'], ['mengganti rapat dengan pengumuman tertulis di balai desa', 'Warga semakin tidak punya kesempatan berbicara.']],
+      biasa: 'Kamu menyesuaikan diri lebih dulu, dan tokoh warga membantu suara mereka terdengar.', cepat: 'Amati, tanyakan, sesuaikan. Mulailah dari dirimu.' },
+    { t: 'Dua rekan berdebat keras dalam rapat persiapan acara. Keduanya mempertahankan usulnya masing-masing. Sikapmu yang terbaik adalah ...', o: ['merangkum kesamaan usul mereka, lalu mengajak menilai dari tujuan acara', ['mendukung usul rekan yang lebih berpengalaman supaya rapat cepat selesai', 'Pengalaman belum tentu membuat usulnya lebih cocok, dan yang lain merasa disisihkan.'], ['menunggu sampai keduanya lelah, lalu menawarkan usulmu sendiri', 'Membiarkan ketegangan, dan menambah usul ketiga.'], ['meminta keduanya keluar ruangan sampai mereka bisa lebih tenang', 'Mempermalukan, dan rapatnya kehilangan dua usul.']],
+      biasa: 'Kesamaan menurunkan ketegangan. Tujuan acara menjadi ukuran yang adil untuk kedua usul.', cepat: 'T: kembalikan ke tujuan bersama.' },
+    { t: 'Kamu memerlukan data dari bagian lain, tetapi petugasnya enggan memberikannya. Datanya tidak rahasia. Sikapmu yang terbaik adalah ...', o: ['menjelaskan kegunaannya, lalu menawarkan hasilnya untuk bagian mereka', ['meminta atasanmu menekan bagian itu supaya datanya segera diberikan', 'Bisa berhasil, tetapi hubungan kerjanya rusak. Ini langkah terakhir, bukan pertama.'], ['memakai data lama yang masih kamu punya supaya tidak perlu merepotkan mereka', 'Hasil kerjamu menjadi kurang tepat.'], ['meminta teman dekatmu di bagian itu menyalinkannya secara diam-diam', 'Melewati jalur yang benar dan merusak kepercayaan.']],
+      biasa: 'Menjelaskan kegunaan menjawab keraguannya. Berbagi hasil membuat kerja sama menguntungkan keduanya.', cepat: 'Jejaring yang baik: dua pihak sama-sama mendapat manfaat.' },
+    { t: 'Di asrama, teman sekamarmu dari daerah lain bangun pukul tiga untuk beribadah dan menyalakan lampu besar, sehingga tidurmu terganggu. Sikapmu yang terbaik adalah ...', o: ['membicarakannya berdua, lalu menyepakati memakai lampu kecil', ['menahannya saja, karena ibadah tidak boleh dipersoalkan orang lain', 'Yang dibicarakan adalah lampunya, bukan ibadahnya. Memendam membuat masalah menumpuk.'], ['meminta pengurus memindahkanmu ke kamar lain secepat mungkin', 'Menghindar. Ia bahkan belum tahu kamu terganggu.'], ['memintanya beribadah di luar kamar selama kamu masih tidur', 'Kebutuhannya tidak dihargai.']],
+      biasa: 'Ibadahnya tetap berjalan, tidurmu tidak terganggu, dan keduanya ikut menyepakati.', cepat: 'L: berdua. A: sepakat. T: sama-sama nyaman.' },
+    { t: '1/3, 1/2, 3/5, 2/3, ...\nBilangan berikutnya adalah ...', o: ['5/7', ['3/4', 'Ini 6/8, bilangan sesudahnya lagi.'], ['4/5', 'Atasnya harus 5, dan bawahnya 7.'], ['5/6', 'Bawahnya selalu lebih 2 dari atasnya.']],
+      biasa: 'Bentuk aslinya 1/3, 2/4, 3/5, 4/6. Berikutnya 5/7.', cepat: 'Lepas kostumnya: bawah = atas + 2.' },
+    { t: 'Larutan gula 40% seberat 150 g ditambah 50 g air. Kadarnya sekarang adalah ...', o: ['30%', ['20%', 'Ini kalau larutan dan airnya sama banyak.'], ['35%', 'Periksa: 35% × 200 = 70 g, padahal gulanya 60 g.'], ['40%', 'Ditambah air, kadarnya pasti turun.']],
+      biasa: 'Gulanya tetap 60 g. Beratnya menjadi 200 g. 60 : 200 = 30%.', cepat: 'Berat menjadi 4/3 kali, kadar menjadi 3/4 kali.' },
+  ],
+  nyata: { stimulus: 'Di grup percakapan kantor, seorang rekan membagikan lelucon tentang suku tertentu. Beberapa orang tertawa. Rekanmu yang berasal dari suku itu hanya membaca dan tidak membalas.',
+    t: 'Tindakan yang terbaik adalah ...',
+    o: ['mengingatkan pengirimnya secara pribadi, lalu menyapa rekan yang tersinggung', ['membalas di grup bahwa leluconnya keterlaluan dan pengirimnya pantas dikeluarkan', 'Niatnya membela, tetapi mempermalukan dan memperpanjang keributan.'], ['mengirim lelucon lain supaya topiknya berganti dan suasananya cair', 'Masalahnya hanya tertutup, dan rekanmu tetap terluka.'], ['membiarkannya, karena grup itu bukan saluran resmi milik kantor', 'Hubungan kerja tetap rusak, di mana pun leluconnya dikirim.']],
+    biasa: 'Pengirimnya mendapat kesempatan menyadari dan memperbaiki. Rekan yang tersinggung tahu bahwa ia dihargai. Kalau terulang, sampaikan kepada atasan.', cepat: 'L: bicara dengan orangnya. T: hubungan tim pulih.' },
+  ingat: ['L-A-T: Langsung, Ajak, Tujuan.', 'Jangan mengambil alih semua, jangan pula diam.', 'Amati, tanyakan, sesuaikan.'],
+});

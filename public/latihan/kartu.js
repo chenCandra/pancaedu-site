@@ -133,6 +133,12 @@ window.DAFTAR_SESI = [
   { n: 59, ikon: '🧪', judul: 'Campuran dan larutan', ket: 'Hitung gulanya, bukan persennya' },
   { n: 60, ikon: '🔧', judul: 'Inggris: mencari kesalahan', ket: 'Empat pos pemeriksaan',
     tryout: { judul: 'Try Out 12: STAN TPA dan TBI Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/stan-tpa-tbi-01' } },
+  { n: 61, ikon: '🎭', judul: 'Deret yang menyamar', ket: 'Lepas kostumnya dulu' },
+  { n: 62, ikon: '🧭', judul: 'Bacaan panjang: menyimpulkan', ket: 'Tunjuk kalimatnya, periksa kekuatannya' },
+  { n: 63, ikon: '🚣', judul: 'TKP: jejaring kerja dan sosial budaya', ket: 'Langsung, Ajak, Tujuan' },
+  { n: 64, ikon: '🚩', judul: 'Barisan aritmetika', ket: 'Jumlah = banyak × tengah' },
+  { n: 65, ikon: '🪧', judul: 'Inggris: kata penghubung', ket: 'Beri tanda + dan −',
+    tryout: { judul: 'Try Out 13: Akademik Polri Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/polri-akademik-02' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -737,5 +743,55 @@ window.KARTU_INGAT = (function () {
     ['There is not ___ time left.', 'much', ['many', 'few', 'a number of'], 'Waktu di sini tidak bisa dihitung.'],
     ['Only a ___ students failed the test.', 'few', ['little', 'much', 'less'], 'Students bisa dihitung.'],
     ['The driver stopped the car ___.', 'suddenly', ['sudden', 'suddenness', 'more sudden'], 'Menerangkan stopped → -ly.']] },
+  { id: 's61-kostum', sesi: 61, nama: 'Lepas kostumnya', v: [
+    ['1/4, 2/5, 1/2, 4/7, ...\nBerikutnya ...', '5/8', ['5/7', '3/5', '6/8'], '1/4, 2/5, 3/6, 4/7, 5/8.'],
+    ['0, 3, 8, 15, 24, ...\nBerikutnya ...', '35', ['33', '36', '34'], 'Kuadrat kurang 1.'],
+    ['2, 9, 28, 65, ...\nBerikutnya ...', '126', ['125', '102', '124'], 'Kubik lebih 1: 125 + 1.'],
+    ['50% ; 0,6 ; 7/10 ; ...\nBerikutnya ...', '4/5', ['3/4', '90%', '0,75'], 'Persepuluhan: 5, 6, 7, lalu 8.']] },
+  { id: 's61-huruf', sesi: 61, nama: 'Huruf dan kali', v: [
+    ['Dengan E-J-O-T, huruf ke-17 adalah ...', 'Q', ['P', 'R', 'S'], 'O = 15, P = 16, Q = 17.'],
+    ['E, G, J, N, ...\nBerikutnya ...', 'S', ['R', 'Q', 'T'], '5, 7, 10, 14, lalu + 5 = 19.'],
+    ['1, 3, 3, 9, 27, ...\nBerikutnya ...', '243', ['81', '54', '36'], 'Hasil kali dua bilangan sebelumnya: 9 × 27.'],
+    ['2, 3, 5, 7, 11, 13, ...\nBerikutnya ...', '17', ['15', '19', '14'], 'Bilangan prima.']] },
+  { id: 's62-lompat', sesi: 62, nama: 'Tiga lompatan', v: [
+    ['Teks: "Sebagian peserta pulang lebih awal." Simpulan yang aman adalah ...', 'ada peserta yang pulang lebih awal', ['semua peserta pulang lebih awal', 'acaranya membosankan bagi peserta', 'peserta yang bertahan lebih sedikit'], 'Jangan mengubah kekuatan katanya.'],
+    ['Penjualan es naik, dan pada bulan yang sama kasus flu turun. Simpulan "es mencegah flu" keliru karena ...', 'bersamaan belum tentu menjadi sebab', ['es tidak pernah dijual di apotek atau klinik', 'datanya hanya diambil dari satu bulan saja', 'flu tidak dapat dihitung jumlahnya'], 'Keduanya mungkin karena cuaca panas.'],
+    ['Rata-rata nilai kelas 80. Yang pasti benar adalah ...', 'jumlah nilainya 80 × banyak siswa', ['separuh siswa nilainya di atas 80', 'ada siswa yang nilainya tepat 80', 'nilai terendahnya dekat dengan 80'], 'Rata-rata tidak menceritakan sebarannya.'],
+    ['Saat menghadapi bacaan panjang, yang dibaca lebih dulu adalah ...', 'pertanyaannya', ['kalimat terakhirnya', 'semua angkanya', 'paragraf terpanjangnya'], 'Pertanyaan adalah toko tujuanmu.']] },
+  { id: 's62-kuat', sesi: 62, nama: 'Menguatkan atau melemahkan', v: [
+    ['Pernyataan: "Berkat poster, siswa lebih rajin membuang sampah." Yang paling melemahkan adalah ...', 'jumlah tempat sampah juga ditambah', ['posternya dibuat oleh siswa kelas X', 'sebagian siswa menyukai posternya', 'posternya dipasang di tiga tempat'], 'Ada penjelasan lain.'],
+    ['Dari 400 pembeli, 25% pembeli baru. 60% pembeli baru tahu dari iklan. Banyaknya ... orang', '60', ['240', '100', '40'], '25% × 400 = 100, lalu 60%-nya.'],
+    ['Kata yang membuat simpulan paling sulit dibenarkan adalah ...', 'selalu', ['sering', 'sebagian', 'mungkin'], 'Satu pengecualian sudah menggugurkannya.'],
+    ['Tersisa dua pilihan yang sama-sama nyambung dengan teks. Pilih yang ...', 'lebih hati-hati', ['lebih panjang', 'lebih meyakinkan', 'lebih umum'], 'Simpulan hanya boleh satu langkah dari teks.']] },
+  { id: 's63-lat', sesi: 63, nama: 'Langsung, Ajak, Tujuan', v: [
+    ['Rekanmu sering terlambat ke rapat tim. Langkah pertama yang terbaik adalah ...', 'menanyakan kendalanya secara langsung', ['membahasnya dulu dengan anggota tim lain', 'memulai semua rapat tanpa dirinya', 'melaporkannya supaya ia diganti'], 'L: bicara dengan orangnya.'],
+    ['Usulmu kalah dalam musyawarah tim. Sikap terbaik adalah ...', 'ikut menyukseskan keputusan bersama', ['menjalankan usulmu untuk bagianmu sendiri', 'mengusulkan rapat ulang sampai diterima', 'bekerja seperlunya karena bukan usulmu'], 'T: tujuan bersama.'],
+    ['Mengerjakan semua tugas tim sendirian biasanya bukan jawaban terbaik, sebab ...', 'rekan tim tidak dilibatkan', ['hasilnya pasti kurang baik', 'atasan tidak akan mengetahuinya', 'tugasnya menjadi terlalu mudah'], 'A: ajak.'],
+    ['Kamu melihat rekan memukul anggota lain. Langkah yang tepat adalah ...', 'menghentikannya dan melapor secara resmi', ['mengajaknya bicara berdua saja pada lain waktu', 'menunggu korban melapor sendiri', 'meminta keduanya melupakannya'], 'Pelanggaran berat tidak cukup dibicarakan berdua.']] },
+  { id: 's63-tamu', sesi: 63, nama: 'Amati, tanyakan, sesuaikan', v: [
+    ['Kamu disuguhi makanan yang tidak boleh kamu makan menurut keyakinanmu. Sikap terbaik adalah ...', 'menolak dengan sopan dan menjelaskan alasannya', ['memakannya sedikit supaya tuan rumah senang', 'menerimanya, lalu membuangnya diam-diam', 'pulang lebih awal supaya tidak ditawari lagi'], 'Menyesuaikan diri tidak berarti membuang keyakinan.'],
+    ['Saat baru tiba di daerah dengan adat yang asing, langkah pertama adalah ...', 'mengamati dan bertanya', ['memperkenalkan kebiasaanmu', 'meminta aturan adat tertulis', 'menunggu sampai ditegur'], 'Amati, tanyakan, sesuaikan.'],
+    ['Warga diam saat dimintai pendapat di rapat. Itu berarti ...', 'belum tentu setuju', ['setuju dengan usulnya', 'menolak secara halus', 'tidak peduli'], 'Cari cara lain agar mereka dapat berbicara.'],
+    ['Tim lomba berisi orang dari lima daerah. Cara membagi tugas yang terbaik adalah menurut ...', 'kemampuan dan kesepakatan', ['daerah asal masing-masing', 'urutan usia dari yang tertua', 'kedekatan dengan ketua tim'], 'Yang dipakai kemampuannya, bukan asalnya.']] },
+  { id: 's64-langkah', sesi: 64, nama: 'Hitung langkahnya', v: [
+    ['7, 11, 15, ... Suku ke-21 adalah ...', '87', ['91', '84', '83'], '7 + 20 × 4.'],
+    ['Suku ke-2 adalah 9 dan suku ke-5 adalah 21. Bedanya ...', '4', ['3', '12', '6'], '3 langkah naik 12.'],
+    ['Banyak bilangan pada 5, 8, 11, ..., 62 adalah ...', '20', ['19', '21', '57'], '57 : 3 = 19 langkah, lalu + 1.'],
+    ['Pagar lurus 30 m, tiangnya setiap 3 m, kedua ujungnya bertiang. Banyak tiang ...', '11', ['10', '9', '12'], 'Tiang = jarak + 1.']] },
+  { id: 's64-tengah', sesi: 64, nama: 'Jumlah = banyak × tengah', v: [
+    ['Tujuh bilangan bulat berurutan berjumlah 140. Yang terkecil adalah ...', '17', ['20', '14', '23'], 'Tengah 20, mundur 3.'],
+    ['1 + 2 + 3 + ... + 40 = ...', '820', ['800', '1.640', '780'], '40 × 20,5.'],
+    ['Suku ke-6 adalah 15. Jumlah 11 suku pertamanya ...', '165', ['150', '90', '180'], 'Suku ke-6 tepat di tengah: 11 × 15.'],
+    ['1 + 3 + 5 + ... + 19 = ...', '100', ['90', '200', '110'], '10 bilangan ganjil pertama = 10².']] },
+  { id: 's65-rambu', sesi: 65, nama: 'Tanda + dan −', v: [
+    ['He was tired; ___, he finished the race.', 'however', ['therefore', 'moreover', 'otherwise'], '− lalu + → putar balik.'],
+    ['Wear a helmet; ___, you may get hurt.', 'otherwise', ['however', 'for example', 'moreover'], 'Kalau tidak begitu, kamu bisa terluka.'],
+    ['The hotel is clean and cheap; ___, it is close to the beach.', 'in addition', ['however', 'otherwise', 'as a result'], '+ lalu +, tambahan.'],
+    ['Sales fell sharply; ___, two shops had to close.', 'as a result', ['however', 'for example', 'in contrast'], '− lalu −, akibat.']] },
+  { id: 's65-pasangan', sesi: 65, nama: 'Pasangan yang setia', v: [
+    ['You can take either the bus ___ the train.', 'or', ['and', 'nor', 'but'], 'Either → or.'],
+    ['She is not only smart ___ kind.', 'but also', ['and also', 'or also', 'so also'], 'Not only → but also.'],
+    ['I will not go ___ you come with me.', 'unless', ['because', 'so that', 'and'], 'Unless = kecuali kalau.'],
+    ['He whispered ___ nobody would hear him.', 'so that', ['in order to', 'because of', 'even though'], 'Supaya + kalimat.']] },
   ];
 })();
