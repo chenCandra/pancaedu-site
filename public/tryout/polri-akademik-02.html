@@ -13,18 +13,18 @@
   "label": "Paket 2",
   "judul": "Simulasi Tes Akademik Polri — Paket 2",
   "kategori": "Simulasi Akademik Polri",
-  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
+  "deskripsi": "Lima bagian berwaktu: pengetahuan umum, wawasan kebangsaan, penalaran numerik, bahasa Inggris, dan bahasa Indonesia. Cakupannya mengikuti pengumuman penerimaan Polri 2026.",
   "ikon": "👮",
   "warna": "biru",
-  "waktuMenit": 90,
+  "waktuMenit": 115,
   "untuk": "Calon Akpol, Bintara & Tamtama Polri",
   "sorotan": [
-    "Pengetahuan Umum",
-    "Wawasan Kebangsaan",
+    "UU Kepolisian 2026",
+    "KUHP dan KUHAP baru",
     "Penalaran Numerik",
-    "Bahasa Inggris"
+    "Dua bahasa"
   ],
-  "jumlahSoal": 100
+  "jumlahSoal": 115
 }
 </script>
 </head>
@@ -32,1430 +32,2033 @@
   <div id="app"></div>
 
   <script>
-    // Cakupan materi dari pengumuman dan pemberitaan seleksi Polri; soal disusun sendiri, bukan salinan soal resmi.
+    // Cakupan materi dari pengumuman penerimaan Polri 2026; soal disusun sendiri, bukan salinan soal resmi.
     window.DATA_LATIHAN = {
-  "id": "polri-akademik-02",
-  "judul": "Simulasi Tes Akademik Polri — Paket 2",
-  "kategori": "Simulasi Akademik Polri",
-  "deskripsi": "100 soal dalam 90 menit: pengetahuan umum, wawasan kebangsaan, penalaran numerik, dan bahasa Inggris (masing-masing 25 soal), sistem CAT.",
-  "waktuMenit": 90,
-  "acakSoal": false,
-  "formatSoal": "Pilihan ganda A–E",
-  "keteranganMulai": [
-    "Materi mengikuti cakupan tes akademik Polri: pengetahuan umum (termasuk seputar Polri), wawasan kebangsaan, penalaran numerik, dan bahasa Inggris.",
-    "Soal 1–25 Pengetahuan Umum, 26–50 Wawasan Kebangsaan, 51–75 Penalaran Numerik, 76–100 Bahasa Inggris. Nilai tiap materi tampil di hasil.",
-    "Polri tidak mempublikasikan jumlah soal dan waktu resmi per materi, dan rinciannya bisa berbeda antar-panitia daerah. Komposisi 4 × 25 soal dalam 90 menit di sini adalah simulasi latihan.",
-    "Pada seleksi Akpol 2026, bobot TPA dan bahasa Inggris masing-masing 30% dari nilai akhir. Bahasa Inggris jangan dianggap remeh."
-  ],
-  "soal": [
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Kepolisian Daerah (Polda) di tingkat provinsi dipimpin oleh seorang ...",
-      "opsi": {
-        "A": "Kapolda",
-        "B": "Kapolres",
-        "C": "Kapolsek",
-        "D": "Kapolri",
-        "E": "Pangdam"
-      },
-      "jawaban": "A",
-      "pembahasan": "Polda dipimpin Kapolda. Kapolres memimpin Polres (kabupaten/kota), Kapolsek memimpin Polsek (kecamatan). Pangdam adalah pimpinan Kodam (TNI AD)."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Satuan kepolisian yang berada di tingkat kecamatan disebut ...",
-      "opsi": {
-        "A": "Polsek",
-        "B": "Polres",
-        "C": "Polda",
-        "D": "Mabes Polri",
-        "E": "Koramil"
-      },
-      "jawaban": "A",
-      "pembahasan": "Polsek (Kepolisian Sektor) berada di tingkat kecamatan. Koramil adalah satuan TNI AD."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Pedoman kerja anggota Polri yang berisi empat janji dalam melaksanakan tugas disebut ...",
-      "opsi": {
-        "A": "Catur Prasetya",
-        "B": "Tribrata",
-        "C": "Sapta Marga",
-        "D": "Sumpah Prajurit",
-        "E": "Panca Darma"
-      },
-      "jawaban": "A",
-      "pembahasan": "Catur Prasetya adalah pedoman kerja Polri; Tribrata pedoman hidup Polri; Sapta Marga dan Sumpah Prajurit milik TNI."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Pangkat terendah golongan perwira tinggi di Polri adalah ...",
-      "opsi": {
-        "A": "Brigadir Jenderal Polisi",
-        "B": "Komisaris Besar Polisi",
-        "C": "Inspektur Jenderal Polisi",
-        "D": "Ajun Komisaris Besar Polisi",
-        "E": "Komisaris Jenderal Polisi"
-      },
-      "jawaban": "A",
-      "pembahasan": "Perwira tinggi Polri: Brigjen Pol, Irjen Pol, Komjen Pol, Jenderal Pol. Kombes Pol adalah perwira menengah tertinggi."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Pangkat terendah golongan bintara di Polri adalah ...",
-      "opsi": {
-        "A": "Brigadir Polisi Dua (Bripda)",
-        "B": "Bhayangkara Dua (Bharada)",
-        "C": "Inspektur Polisi Dua (Ipda)",
-        "D": "Brigadir Polisi (Brigpol)",
-        "E": "Ajun Inspektur Polisi Dua (Aipda)"
-      },
-      "jawaban": "A",
-      "pembahasan": "Bintara Polri dimulai dari Bripda. Bharada adalah tamtama; Ipda adalah perwira pertama."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Buku Pemilik Kendaraan Bermotor (BPKB) diterbitkan oleh ...",
-      "opsi": {
-        "A": "Polri",
-        "B": "Kementerian Perhubungan",
-        "C": "Dinas Pendapatan Daerah",
-        "D": "Jasa Raharja",
-        "E": "Kementerian Dalam Negeri"
-      },
-      "jawaban": "A",
-      "pembahasan": "BPKB diterbitkan Polri melalui unit registrasi dan identifikasi kendaraan bermotor."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Ibu kota Provinsi Papua Barat Daya adalah ...",
-      "opsi": {
-        "A": "Sorong",
-        "B": "Manokwari",
-        "C": "Jayapura",
-        "D": "Nabire",
-        "E": "Merauke"
-      },
-      "jawaban": "A",
-      "pembahasan": "Papua Barat Daya (dibentuk 2022) beribu kota di Sorong. Manokwari ibu kota Papua Barat, Nabire ibu kota Papua Tengah, Merauke ibu kota Papua Selatan."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Sungai terpanjang di Indonesia adalah ...",
-      "opsi": {
-        "A": "Kapuas",
-        "B": "Mahakam",
-        "C": "Musi",
-        "D": "Bengawan Solo",
-        "E": "Barito"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sungai Kapuas di Kalimantan Barat (±1.143 km) adalah sungai terpanjang di Indonesia."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Letusan gunung api pada tahun 1815 yang berdampak pada iklim dunia terjadi di Gunung ...",
-      "opsi": {
-        "A": "Tambora",
-        "B": "Krakatau",
-        "C": "Merapi",
-        "D": "Kelud",
-        "E": "Agung"
-      },
-      "jawaban": "A",
-      "pembahasan": "Letusan Tambora (Sumbawa, NTB) tahun 1815 menyebabkan \"tahun tanpa musim panas\" 1816. Krakatau meletus besar tahun 1883."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Ibu Kota Nusantara (IKN) terletak di Provinsi ...",
-      "opsi": {
-        "A": "Kalimantan Timur",
-        "B": "Kalimantan Selatan",
-        "C": "Kalimantan Tengah",
-        "D": "Kalimantan Barat",
-        "E": "Kalimantan Utara"
-      },
-      "jawaban": "A",
-      "pembahasan": "IKN berada di Kabupaten Penajam Paser Utara dan Kutai Kartanegara, Kalimantan Timur."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Pahlawan nasional perempuan dari Aceh yang memimpin perlawanan setelah suaminya, Teuku Umar, gugur adalah ...",
-      "opsi": {
-        "A": "Cut Nyak Dien",
-        "B": "R.A. Kartini",
-        "C": "Dewi Sartika",
-        "D": "Martha Christina Tiahahu",
-        "E": "Nyi Ageng Serang"
-      },
-      "jawaban": "A",
-      "pembahasan": "Cut Nyak Dien melanjutkan perang melawan Belanda setelah Teuku Umar gugur pada 1899."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Organisasi Budi Utomo, yang hari berdirinya diperingati sebagai Hari Kebangkitan Nasional, berdiri pada ...",
-      "opsi": {
-        "A": "20 Mei 1908",
-        "B": "28 Oktober 1928",
-        "C": "2 Mei 1889",
-        "D": "10 November 1945",
-        "E": "1 Juni 1945"
-      },
-      "jawaban": "A",
-      "pembahasan": "Budi Utomo berdiri 20 Mei 1908."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Kota tempat Pertempuran 10 November 1945 yang diperingati sebagai Hari Pahlawan adalah ...",
-      "opsi": {
-        "A": "Surabaya",
-        "B": "Bandung",
-        "C": "Semarang",
-        "D": "Ambarawa",
-        "E": "Medan"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pertempuran 10 November terjadi di Surabaya."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Markas besar Perserikatan Bangsa-Bangsa (PBB) berada di kota ...",
-      "opsi": {
-        "A": "New York",
-        "B": "Jenewa",
-        "C": "Paris",
-        "D": "Den Haag",
-        "E": "Washington, D.C."
-      },
-      "jawaban": "A",
-      "pembahasan": "Markas besar PBB di New York; Jenewa dan Wina menjadi kantor PBB lainnya; Den Haag tempat Mahkamah Internasional."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Benua terluas di dunia adalah ...",
-      "opsi": {
-        "A": "Asia",
-        "B": "Afrika",
-        "C": "Amerika",
-        "D": "Eropa",
-        "E": "Australia"
-      },
-      "jawaban": "A",
-      "pembahasan": "Asia adalah benua terluas (±44 juta km²)."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Satuan SI untuk energi adalah ...",
-      "opsi": {
-        "A": "joule",
-        "B": "watt",
-        "C": "newton",
-        "D": "pascal",
-        "E": "kalori"
-      },
-      "jawaban": "A",
-      "pembahasan": "Joule adalah satuan energi; watt untuk daya, newton untuk gaya, pascal untuk tekanan."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Gas yang paling banyak terdapat di atmosfer bumi adalah ...",
-      "opsi": {
-        "A": "nitrogen",
-        "B": "oksigen",
-        "C": "karbon dioksida",
-        "D": "argon",
-        "E": "hidrogen"
-      },
-      "jawaban": "A",
-      "pembahasan": "Nitrogen sekitar 78%, oksigen sekitar 21%."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Organ tubuh yang menghasilkan hormon insulin adalah ...",
-      "opsi": {
-        "A": "pankreas",
-        "B": "hati",
-        "C": "ginjal",
-        "D": "lambung",
-        "E": "limpa"
-      },
-      "jawaban": "A",
-      "pembahasan": "Insulin dihasilkan sel beta pada pulau Langerhans di pankreas."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Lembaga negara yang memeriksa pengelolaan dan tanggung jawab keuangan negara adalah ...",
-      "opsi": {
-        "A": "Badan Pemeriksa Keuangan (BPK)",
-        "B": "Bank Indonesia",
-        "C": "Otoritas Jasa Keuangan (OJK)",
-        "D": "Kementerian Keuangan",
-        "E": "Komisi Yudisial"
-      },
-      "jawaban": "A",
-      "pembahasan": "BPK diatur dalam Pasal 23E UUD 1945."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Mata uang resmi negara Malaysia adalah ...",
-      "opsi": {
-        "A": "ringgit",
-        "B": "dolar",
-        "C": "baht",
-        "D": "peso",
-        "E": "rupee"
-      },
-      "jawaban": "A",
-      "pembahasan": "Malaysia memakai ringgit; Thailand baht; Filipina peso."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "mudah",
-      "teks": "Candi Buddha terbesar di dunia yang terletak di Magelang, Jawa Tengah, adalah ...",
-      "opsi": {
-        "A": "Borobudur",
-        "B": "Prambanan",
-        "C": "Mendut",
-        "D": "Muara Takus",
-        "E": "Penataran"
-      },
-      "jawaban": "A",
-      "pembahasan": "Borobudur adalah candi Buddha terbesar di dunia. Prambanan adalah candi Hindu."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Sinyal \"darurat\" internasional yang dipakai kapal dan pesawat melalui radio suara adalah ...",
-      "opsi": {
-        "A": "Mayday",
-        "B": "Roger",
-        "C": "Over",
-        "D": "Copy",
-        "E": "Affirmative"
-      },
-      "jawaban": "A",
-      "pembahasan": "Mayday diucapkan tiga kali sebagai panggilan darurat. Roger dan copy berarti pesan diterima."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Peristiwa yang menjadi latar penetapan Hari Lalu Lintas Bhayangkara setiap 22 September adalah ...",
-      "opsi": {
-        "A": "pembentukan Korps Lalu Lintas Polri pada 22 September 1955",
-        "B": "diterbitkannya UU Lalu Lintas pertama",
-        "C": "pembukaan jalan tol pertama",
-        "D": "pengenalan SIM elektronik",
-        "E": "peresmian rambu lalu lintas nasional"
-      },
-      "jawaban": "A",
-      "pembahasan": "Hari Lalu Lintas Bhayangkara diperingati setiap 22 September, merujuk pada pembentukan Polisi Lalu Lintas pada 22 September 1955."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sedang",
-      "teks": "Undang-undang yang mengatur lalu lintas dan angkutan jalan di Indonesia adalah ...",
-      "opsi": {
-        "A": "UU Nomor 22 Tahun 2009",
-        "B": "UU Nomor 2 Tahun 2002",
-        "C": "UU Nomor 34 Tahun 2004",
-        "D": "UU Nomor 11 Tahun 2008",
-        "E": "UU Nomor 3 Tahun 2022"
-      },
-      "jawaban": "A",
-      "pembahasan": "UU 22/2009 tentang LLAJ. UU 2/2002 tentang Polri, UU 34/2004 tentang TNI, UU 11/2008 tentang ITE, UU 3/2022 tentang IKN."
-    },
-    {
-      "topik": "Pengetahuan Umum",
-      "tingkat": "sulit",
-      "teks": "Seorang pengendara sepeda motor di bawah umur yang belum memiliki SIM melanggar aturan karena usia minimal untuk SIM C adalah ...",
-      "opsi": {
-        "A": "17 tahun",
-        "B": "16 tahun",
-        "C": "18 tahun",
-        "D": "15 tahun",
-        "E": "21 tahun"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 81 UU 22/2009: usia minimal 17 tahun untuk SIM A, C, dan D."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Rumusan tujuan negara Indonesia tercantum dalam Pembukaan UUD 1945 alinea ...",
-      "opsi": {
-        "A": "keempat",
-        "B": "pertama",
-        "C": "kedua",
-        "D": "ketiga",
-        "E": "kelima"
-      },
-      "jawaban": "A",
-      "pembahasan": "Alinea keempat memuat tujuan negara dan dasar negara Pancasila."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Lambang sila keempat Pancasila adalah ...",
-      "opsi": {
-        "A": "kepala banteng",
-        "B": "pohon beringin",
-        "C": "rantai emas",
-        "D": "padi dan kapas",
-        "E": "bintang"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sila 1 bintang, sila 2 rantai, sila 3 pohon beringin, sila 4 kepala banteng, sila 5 padi dan kapas."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
-      "opsi": {
-        "A": "1 ayat (2)",
-        "B": "1 ayat (3)",
-        "C": "2 ayat (1)",
-        "D": "3 ayat (1)",
-        "E": "27 ayat (1)"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 1 ayat (2). Ayat (3) tentang negara hukum."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Pasal 27 ayat (1) UUD 1945 menyatakan bahwa segala warga negara bersamaan kedudukannya di dalam ...",
-      "opsi": {
-        "A": "hukum dan pemerintahan",
-        "B": "agama dan kepercayaan",
-        "C": "ekonomi dan sosial",
-        "D": "pendidikan dan kebudayaan",
-        "E": "pertahanan dan keamanan"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 27 ayat (1): bersamaan kedudukannya di dalam hukum dan pemerintahan."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Jaminan kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut agamanya tercantum dalam UUD 1945 Pasal ...",
-      "opsi": {
-        "A": "29 ayat (2)",
-        "B": "28 ayat (1)",
-        "C": "31 ayat (1)",
-        "D": "30 ayat (1)",
-        "E": "33 ayat (3)"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 29 ayat (2)."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Ketentuan ini tercantum dalam UUD 1945 Pasal ...",
-      "opsi": {
-        "A": "33 ayat (3)",
-        "B": "33 ayat (1)",
-        "C": "34 ayat (1)",
-        "D": "31 ayat (2)",
-        "E": "23 ayat (1)"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 33 ayat (3)."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Menurut Pasal 30 ayat (3) UUD 1945, Tentara Nasional Indonesia terdiri atas ...",
-      "opsi": {
-        "A": "Angkatan Darat, Angkatan Laut, dan Angkatan Udara",
-        "B": "Angkatan Darat, Angkatan Laut, dan Kepolisian",
-        "C": "Angkatan Darat dan rakyat",
-        "D": "Kepolisian dan rakyat semesta",
-        "E": "Angkatan Darat, Angkatan Udara, dan Brimob"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 30 ayat (3). Polri diatur terpisah dalam ayat (4)."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar adalah ...",
-      "opsi": {
-        "A": "MPR",
-        "B": "DPR",
-        "C": "Presiden",
-        "D": "Mahkamah Konstitusi",
-        "E": "DPD"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 3 ayat (1) UUD 1945."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Menurut Pasal 7 UUD 1945, presiden dan wakil presiden memegang jabatan selama ...",
-      "opsi": {
-        "A": "lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan",
-        "B": "lima tahun dan dapat dipilih kembali tanpa batas",
-        "C": "empat tahun dan dapat dipilih kembali dua kali",
-        "D": "tujuh tahun tanpa dapat dipilih kembali",
-        "E": "lima tahun dan dapat dipilih kembali dua kali"
-      },
-      "jawaban": "A",
-      "pembahasan": "Bunyi Pasal 7 hasil amandemen pertama."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Pancasila sebagai ideologi terbuka berarti ...",
-      "opsi": {
-        "A": "nilai dasarnya tetap, tetapi penjabarannya dapat berkembang sesuai zaman",
-        "B": "nilai dasarnya dapat diganti sesuai kebutuhan",
-        "C": "Pancasila terbuka untuk digantikan ideologi lain",
-        "D": "Pancasila hanya berlaku bagi kelompok tertentu",
-        "E": "Pancasila tidak memiliki nilai dasar"
-      },
-      "jawaban": "A",
-      "pembahasan": "Ideologi terbuka: nilai dasar tetap, nilai instrumental dan praksis dapat menyesuaikan perkembangan zaman."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Rumusan sila pertama dalam Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\" dan disahkan pada ...",
-      "opsi": {
-        "A": "18 Agustus 1945",
-        "B": "22 Juni 1945",
-        "C": "1 Juni 1945",
-        "D": "17 Agustus 1945",
-        "E": "29 Mei 1945"
-      },
-      "jawaban": "A",
-      "pembahasan": "Perubahan disahkan dalam sidang PPKI 18 Agustus 1945. Piagam Jakarta disusun 22 Juni 1945."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Hak asasi yang tidak dapat dikurangi dalam keadaan apa pun menurut Pasal 28I ayat (1) UUD 1945, antara lain ...",
-      "opsi": {
-        "A": "hak untuk hidup",
-        "B": "hak untuk berdagang",
-        "C": "hak untuk mendirikan partai",
-        "D": "hak untuk memilih pekerjaan",
-        "E": "hak untuk bepergian ke luar negeri"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 28I ayat (1) menyebut antara lain hak untuk hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Integrasi nasional adalah ...",
-      "opsi": {
-        "A": "penyatuan berbagai kelompok sosial dan budaya ke dalam satu kesatuan bangsa",
-        "B": "pemisahan daerah dari pemerintah pusat",
-        "C": "penyeragaman budaya seluruh daerah",
-        "D": "penghapusan bahasa daerah",
-        "E": "pemindahan penduduk ke pulau lain"
-      },
-      "jawaban": "A",
-      "pembahasan": "Integrasi bukan penyeragaman, melainkan penyatuan dalam keberagaman."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Berikut yang termasuk ancaman militer terhadap kedaulatan negara adalah ...",
-      "opsi": {
-        "A": "agresi bersenjata oleh negara lain",
-        "B": "peredaran narkoba",
-        "C": "penyebaran hoaks",
-        "D": "krisis ekonomi",
-        "E": "bencana alam"
-      },
-      "jawaban": "A",
-      "pembahasan": "Ancaman militer memakai kekuatan bersenjata terorganisasi; yang lain termasuk ancaman nonmiliter."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Ikrar Sumpah Pemuda dibacakan pada penutupan ...",
-      "opsi": {
-        "A": "Kongres Pemuda II tahun 1928",
-        "B": "Kongres Pemuda I tahun 1926",
-        "C": "sidang BPUPKI",
-        "D": "sidang PPKI",
-        "E": "Konferensi Meja Bundar"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sumpah Pemuda diikrarkan pada Kongres Pemuda II, 28 Oktober 1928."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Sikap yang sesuai dengan sila ketiga Pancasila adalah ...",
-      "opsi": {
-        "A": "menempatkan persatuan dan kepentingan bangsa di atas kepentingan pribadi atau golongan",
-        "B": "memaksakan pendapat dalam musyawarah",
-        "C": "membeda-bedakan teman berdasarkan suku",
-        "D": "hanya bergaul dengan teman satu daerah",
-        "E": "mengutamakan kepentingan kelompok sendiri"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sila ketiga: Persatuan Indonesia."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Pengambilan keputusan melalui musyawarah untuk mencapai mufakat merupakan pengamalan sila ...",
-      "opsi": {
-        "A": "keempat",
-        "B": "pertama",
-        "C": "kedua",
-        "D": "ketiga",
-        "E": "kelima"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Contoh pengamalan sila kelima Pancasila adalah ...",
-      "opsi": {
-        "A": "menghormati hak orang lain dan tidak bergaya hidup mewah",
-        "B": "beribadah tepat waktu",
-        "C": "memakai produk dalam negeri karena cinta tanah air",
-        "D": "memilih ketua kelas dengan voting",
-        "E": "menolong korban bencana tanpa membedakan agama"
-      },
-      "jawaban": "A",
-      "pembahasan": "Sila kelima menekankan keadilan sosial: menghormati hak orang lain dan menghindari pemborosan."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Lembaga yang berwenang memutus perselisihan tentang hasil pemilihan umum adalah ...",
-      "opsi": {
-        "A": "Mahkamah Konstitusi",
-        "B": "Mahkamah Agung",
-        "C": "Komisi Pemilihan Umum",
-        "D": "Badan Pengawas Pemilu",
-        "E": "DPR"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasal 24C ayat (1) UUD 1945."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "mudah",
-      "teks": "Bendera Pusaka Sang Merah Putih yang dikibarkan pada 17 Agustus 1945 dijahit oleh ...",
-      "opsi": {
-        "A": "Fatmawati",
-        "B": "S.K. Trimurti",
-        "C": "R.A. Kartini",
-        "D": "Dewi Sartika",
-        "E": "Rasuna Said"
-      },
-      "jawaban": "A",
-      "pembahasan": "Bendera Pusaka dijahit oleh Ibu Fatmawati."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan undang-undang atau kebijakan pemerintah yang diduga bertentangan dengan peraturan disebut hak ...",
-      "opsi": {
-        "A": "angket",
-        "B": "interpelasi",
-        "C": "menyatakan pendapat",
-        "D": "budget",
-        "E": "imunitas"
-      },
-      "jawaban": "A",
-      "pembahasan": "Hak angket = hak penyelidikan. Interpelasi = hak meminta keterangan."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Prinsip politik luar negeri Indonesia ditegaskan Mohammad Hatta dalam pidato \"Mendayung di Antara Dua Karang\" tahun 1948. Prinsip itu adalah ...",
-      "opsi": {
-        "A": "bebas aktif",
-        "B": "nonblok pasif",
-        "C": "netral mutlak",
-        "D": "pro-Barat",
-        "E": "pro-Timur"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pidato Hatta 2 September 1948 melahirkan prinsip bebas aktif."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sedang",
-      "teks": "Semangat kebangsaan yang mendahulukan kepentingan bangsa dan rela berkorban untuk negara disebut ...",
-      "opsi": {
-        "A": "patriotisme",
-        "B": "chauvinisme",
-        "C": "primordialisme",
-        "D": "etnosentrisme",
-        "E": "individualisme"
-      },
-      "jawaban": "A",
-      "pembahasan": "Patriotisme = rela berkorban demi bangsa. Chauvinisme = cinta bangsa berlebihan yang merendahkan bangsa lain."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sulit",
-      "teks": "Seorang anggota Polri mendapati kerabatnya sendiri melanggar lalu lintas di pos yang ia jaga. Sikap yang paling sesuai dengan nilai Pancasila dan kode etik adalah ...",
-      "opsi": {
-        "A": "menindak sesuai prosedur seperti pelanggar lain",
-        "B": "membiarkannya pergi karena keluarga",
-        "C": "menegur tanpa tindakan agar tidak malu",
-        "D": "meminta rekan lain yang menindak supaya tidak terlibat sama sekali, lalu pergi",
-        "E": "menyuruhnya membayar langsung kepadanya"
-      },
-      "jawaban": "A",
-      "pembahasan": "Kesamaan kedudukan di depan hukum (Pasal 27) dan profesionalisme menuntut perlakuan yang sama tanpa pilih kasih."
-    },
-    {
-      "topik": "Wawasan Kebangsaan",
-      "tingkat": "sulit",
-      "teks": "Di media sosial beredar pesan bernada SARA yang memancing permusuhan antarwarga. Tindakan yang paling tepat sebagai warga negara adalah ...",
-      "opsi": {
-        "A": "tidak menyebarkannya, memeriksa kebenarannya, dan melaporkannya melalui kanal resmi",
-        "B": "membagikannya agar orang lain waspada",
-        "C": "membalas dengan komentar yang lebih keras",
-        "D": "mengabaikan saja tanpa melakukan apa pun",
-        "E": "menambahkan pendapat pribadi lalu menyebarkan"
-      },
-      "jawaban": "A",
-      "pembahasan": "Menjaga persatuan: memutus penyebaran, verifikasi, dan melapor."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Bilangan berikutnya dari deret 4, 7, 13, 25, 49, ... adalah",
-      "opsi": {
-        "A": "97",
-        "B": "98",
-        "C": "73",
-        "D": "96",
-        "E": "81"
-      },
-      "jawaban": "A",
-      "pembahasan": "Setiap suku × 2 − 1: 49 × 2 − 1 = 97."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Bilangan berikutnya dari deret 1, 3, 6, 10, 15, ... adalah",
-      "opsi": {
-        "A": "21",
-        "B": "20",
-        "C": "22",
-        "D": "18",
-        "E": "25"
-      },
-      "jawaban": "A",
-      "pembahasan": "Selisih 2, 3, 4, 5, berikutnya +6: 21."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Bilangan berikutnya dari deret 100, 95, 85, 70, 50, ... adalah",
-      "opsi": {
-        "A": "25",
-        "B": "30",
-        "C": "20",
-        "D": "35",
-        "E": "45"
-      },
-      "jawaban": "A",
-      "pembahasan": "Selisih −5, −10, −15, −20, berikutnya −25: 25."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Bilangan berikutnya dari deret 2, 4, 12, 48, ... adalah",
-      "opsi": {
-        "A": "240",
-        "B": "96",
-        "C": "192",
-        "D": "144",
-        "E": "288"
-      },
-      "jawaban": "A",
-      "pembahasan": "Dikali 2, 3, 4, berikutnya × 5: 240."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Bilangan berikutnya dari deret 3, 5, 9, 15, 23, ... adalah",
-      "opsi": {
-        "A": "33",
-        "B": "31",
-        "C": "35",
-        "D": "29",
-        "E": "32"
-      },
-      "jawaban": "A",
-      "pembahasan": "Selisih 2, 4, 6, 8, berikutnya +10: 33."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Bilangan berikutnya dari deret 6, 11, 9, 14, 12, ... adalah",
-      "opsi": {
-        "A": "17",
-        "B": "10",
-        "C": "15",
-        "D": "19",
-        "E": "16"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pola +5, −2 bergantian: 12 + 5 = 17."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "40% dari 350 adalah ...",
-      "opsi": {
-        "A": "140",
-        "B": "120",
-        "C": "150",
-        "D": "175",
-        "E": "210"
-      },
-      "jawaban": "A",
-      "pembahasan": "0,4 × 350 = 140."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Hasil dari 1,25 × 0,8 adalah ...",
-      "opsi": {
-        "A": "1",
-        "B": "0,1",
-        "C": "10",
-        "D": "1,05",
-        "E": "0,9"
-      },
-      "jawaban": "A",
-      "pembahasan": "1,25 × 0,8 = 1."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Hasil dari 5/6 − 1/4 adalah ...",
-      "opsi": {
-        "A": "7/12",
-        "B": "4/10",
-        "C": "1/2",
-        "D": "2/3",
-        "E": "5/12"
-      },
-      "jawaban": "A",
-      "pembahasan": "10/12 − 3/12 = 7/12."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Harga sepasang sepatu dinas Rp150.000 naik 12%. Harga barunya adalah ...",
-      "opsi": {
-        "A": "Rp168.000",
-        "B": "Rp162.000",
-        "C": "Rp180.000",
-        "D": "Rp165.000",
-        "E": "Rp132.000"
-      },
-      "jawaban": "A",
-      "pembahasan": "150.000 × 1,12 = 168.000."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Sebuah bus menempuh jarak 210 km dalam 3 jam 30 menit. Kecepatan rata-ratanya adalah ...",
-      "opsi": {
-        "A": "60 km/jam",
-        "B": "70 km/jam",
-        "C": "65 km/jam",
-        "D": "55 km/jam",
-        "E": "75 km/jam"
-      },
-      "jawaban": "A",
-      "pembahasan": "210 : 3,5 = 60 km/jam."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Rata-rata nilai 8 siswa adalah 75. Jika seorang siswa dengan nilai 61 keluar, rata-rata 7 siswa sisanya adalah ...",
-      "opsi": {
-        "A": "77",
-        "B": "76",
-        "C": "78",
-        "D": "74",
-        "E": "75"
-      },
-      "jawaban": "A",
-      "pembahasan": "(8 × 75 − 61) : 7 = 539 : 7 = 77."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Perbandingan uang Adi dan Budi 2 : 5. Selisih uang mereka Rp45.000. Jumlah uang mereka adalah ...",
-      "opsi": {
-        "A": "Rp105.000",
-        "B": "Rp90.000",
-        "C": "Rp75.000",
-        "D": "Rp120.000",
-        "E": "Rp135.000"
-      },
-      "jawaban": "A",
-      "pembahasan": "Selisih 3 bagian = 45.000 → 1 bagian 15.000; jumlah 7 bagian = 105.000."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Sebuah pekerjaan dapat diselesaikan 9 orang dalam 12 hari. Jika dikerjakan 12 orang, pekerjaan itu selesai dalam ...",
-      "opsi": {
-        "A": "9 hari",
-        "B": "16 hari",
-        "C": "8 hari",
-        "D": "10 hari",
-        "E": "15 hari"
-      },
-      "jawaban": "A",
-      "pembahasan": "9 × 12 = 108 hari-orang; 108 : 12 = 9 hari."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Jika 3x − 2y = 4 dan x + y = 8, nilai 2x + y adalah ...",
-      "opsi": {
-        "A": "12",
-        "B": "10",
-        "C": "14",
-        "D": "16",
-        "E": "8"
-      },
-      "jawaban": "A",
-      "pembahasan": "Dari x + y = 8: y = 8 − x → 3x − 16 + 2x = 4 → x = 4, y = 4. Jadi 2x + y = 12."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Nilai dari 4³ − 2⁴ adalah ...",
-      "opsi": {
-        "A": "48",
-        "B": "56",
-        "C": "8",
-        "D": "60",
-        "E": "32"
-      },
-      "jawaban": "A",
-      "pembahasan": "64 − 16 = 48."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Nilai dari √225 − √49 adalah ...",
-      "opsi": {
-        "A": "8",
-        "B": "12",
-        "C": "22",
-        "D": "6",
-        "E": "13"
-      },
-      "jawaban": "A",
-      "pembahasan": "15 − 7 = 8."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Luas taman berbentuk lingkaran dengan jari-jari 14 m (π = 22/7) adalah ...",
-      "opsi": {
-        "A": "616 m²",
-        "B": "88 m²",
-        "C": "308 m²",
-        "D": "1.232 m²",
-        "E": "196 m²"
-      },
-      "jawaban": "A",
-      "pembahasan": "22/7 × 14 × 14 = 616."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Piket malam dimulai pukul 22.50 dan berlangsung 3 jam 25 menit. Piket berakhir pukul ...",
-      "opsi": {
-        "A": "02.15",
-        "B": "01.15",
-        "C": "02.25",
-        "D": "01.75",
-        "E": "03.15"
-      },
-      "jawaban": "A",
-      "pembahasan": "22.50 + 3.25 = 25.75 → 26.15 → pukul 02.15."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Uang Rp3.000.000 ditabung dengan bunga tunggal 8% per tahun. Besar bunga setelah 9 bulan adalah ...",
-      "opsi": {
-        "A": "Rp180.000",
-        "B": "Rp240.000",
-        "C": "Rp160.000",
-        "D": "Rp216.000",
-        "E": "Rp200.000"
-      },
-      "jawaban": "A",
-      "pembahasan": "3.000.000 × 8% × 9/12 = 180.000."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Dari 60 personel, 3/5 mengikuti pelatihan menembak. Banyak personel yang tidak mengikuti pelatihan adalah ...",
-      "opsi": {
-        "A": "24",
-        "B": "36",
-        "C": "20",
-        "D": "30",
-        "E": "40"
-      },
-      "jawaban": "A",
-      "pembahasan": "60 − 36 = 24."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "mudah",
-      "teks": "Harga 5 buku Rp42.500. Harga 8 buku yang sama adalah ...",
-      "opsi": {
-        "A": "Rp68.000",
-        "B": "Rp64.000",
-        "C": "Rp72.000",
-        "D": "Rp85.000",
-        "E": "Rp66.500"
-      },
-      "jawaban": "A",
-      "pembahasan": "42.500 : 5 = 8.500; × 8 = 68.000."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sedang",
-      "teks": "Dari 10 kartu bernomor 1 sampai 10 diambil satu kartu secara acak. Peluang terambil kartu bernomor kelipatan 3 adalah ...",
-      "opsi": {
-        "A": "3/10",
-        "B": "1/3",
-        "C": "1/5",
-        "D": "2/5",
-        "E": "1/10"
-      },
-      "jawaban": "A",
-      "pembahasan": "Kelipatan 3: 3, 6, 9 → 3/10."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sulit",
-      "teks": "Kota A dan B berjarak 300 km. Pukul 08.00 mobil dari A melaju ke B dengan 70 km/jam dan mobil dari B melaju ke A dengan 80 km/jam. Kedua mobil berpapasan pukul ...",
-      "opsi": {
-        "A": "10.00",
-        "B": "09.30",
-        "C": "10.30",
-        "D": "11.00",
-        "E": "09.45"
-      },
-      "jawaban": "A",
-      "pembahasan": "Kecepatan gabungan 150 km/jam; 300 : 150 = 2 jam → 10.00."
-    },
-    {
-      "topik": "Penalaran Numerik",
-      "tingkat": "sulit",
-      "teks": "Sebuah barang dijual Rp84.000 dengan keuntungan 20%. Harga belinya adalah ...",
-      "opsi": {
-        "A": "Rp70.000",
-        "B": "Rp67.200",
-        "C": "Rp64.000",
-        "D": "Rp72.000",
-        "E": "Rp100.800"
-      },
-      "jawaban": "A",
-      "pembahasan": "Harga jual = 120% harga beli → 84.000 : 1,2 = 70.000."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "She ___ to work by bus every day.",
-      "opsi": {
-        "A": "goes",
-        "B": "go",
-        "C": "going",
-        "D": "gone",
-        "E": "is go"
-      },
-      "jawaban": "A",
-      "pembahasan": "Simple present, subjek orang ketiga tunggal: goes."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "While I ___ dinner, the phone rang.",
-      "opsi": {
-        "A": "was cooking",
-        "B": "cooked",
-        "C": "am cooking",
-        "D": "cook",
-        "E": "have cooked"
-      },
-      "jawaban": "A",
-      "pembahasan": "Past continuous untuk kegiatan yang sedang berlangsung ketika kejadian lain terjadi."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "If it rains tomorrow, we ___ the ceremony indoors.",
-      "opsi": {
-        "A": "will hold",
-        "B": "would hold",
-        "C": "held",
-        "D": "had held",
-        "E": "hold"
-      },
-      "jawaban": "A",
-      "pembahasan": "Conditional tipe 1: If + present, will + V1."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The new police station ___ next year.",
-      "opsi": {
-        "A": "will be built",
-        "B": "will build",
-        "C": "is building",
-        "D": "built",
-        "E": "has built"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pasif bentuk future: will be + V3."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "He has been working here ___ five years.",
-      "opsi": {
-        "A": "for",
-        "B": "since",
-        "C": "during",
-        "D": "in",
-        "E": "at"
-      },
-      "jawaban": "A",
-      "pembahasan": "\"For\" + rentang waktu."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sulit",
-      "teks": "Either the captain or the officers ___ responsible for the mistake.",
-      "opsi": {
-        "A": "are",
-        "B": "is",
-        "C": "was",
-        "D": "has",
-        "E": "be"
-      },
-      "jawaban": "A",
-      "pembahasan": "Either…or: kata kerja mengikuti subjek terdekat (officers, jamak)."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "This is the house ___ the suspect was arrested.",
-      "opsi": {
-        "A": "where",
-        "B": "which",
-        "C": "who",
-        "D": "whose",
-        "E": "when"
-      },
-      "jawaban": "A",
-      "pembahasan": "Kata ganti relatif untuk tempat: where."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "I am interested ___ joining the police force.",
-      "opsi": {
-        "A": "in",
-        "B": "on",
-        "C": "at",
-        "D": "for",
-        "E": "with"
-      },
-      "jawaban": "A",
-      "pembahasan": "Interested in + V-ing."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "This is ___ book I have ever read.",
-      "opsi": {
-        "A": "the most interesting",
-        "B": "more interesting",
-        "C": "the more interesting",
-        "D": "most interesting",
-        "E": "interestinger"
-      },
-      "jawaban": "A",
-      "pembahasan": "Superlatif kata sifat panjang: the most + adj."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "When I arrived, the briefing ___ already started.",
-      "opsi": {
-        "A": "had",
-        "B": "has",
-        "C": "have",
-        "D": "was",
-        "E": "is"
-      },
-      "jawaban": "A",
-      "pembahasan": "Past perfect: had + V3 untuk kejadian yang lebih dulu di masa lampau."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sulit",
-      "teks": "Do you know what time ___?",
-      "opsi": {
-        "A": "the training starts",
-        "B": "does the training start",
-        "C": "starts the training",
-        "D": "the training does start",
-        "E": "is the training start"
-      },
-      "jawaban": "A",
-      "pembahasan": "Pertanyaan tidak langsung (embedded question) memakai susunan kalimat berita: subject + verb."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The officer asked me ___ my driving licence.",
-      "opsi": {
-        "A": "to show",
-        "B": "show",
-        "C": "showing",
-        "D": "showed",
-        "E": "to showing"
-      },
-      "jawaban": "A",
-      "pembahasan": "Ask someone + to infinitive."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "The word \"brave\" is closest in meaning to ...",
-      "opsi": {
-        "A": "courageous",
-        "B": "afraid",
-        "C": "lazy",
-        "D": "careless",
-        "E": "polite"
-      },
-      "jawaban": "A",
-      "pembahasan": "Brave = berani = courageous."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "The opposite of \"guilty\" is ...",
-      "opsi": {
-        "A": "innocent",
-        "B": "wrong",
-        "C": "angry",
-        "D": "sorry",
-        "E": "responsible"
-      },
-      "jawaban": "A",
-      "pembahasan": "Guilty (bersalah) ↔ innocent (tidak bersalah)."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "\"The officer arrested the suspect.\" The word \"arrested\" means ...",
-      "opsi": {
-        "A": "menangkap",
-        "B": "menolong",
-        "C": "melepaskan",
-        "D": "menanyai",
-        "E": "mengikuti"
-      },
-      "jawaban": "A",
-      "pembahasan": "Arrest = menangkap."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The police set up a ___ to check drivers' documents.",
-      "opsi": {
-        "A": "checkpoint",
-        "B": "checklist",
-        "C": "checkout",
-        "D": "check-in",
-        "E": "checkmate"
-      },
-      "jawaban": "A",
-      "pembahasan": "Checkpoint = pos pemeriksaan."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The word \"reluctant\" is closest in meaning to ...",
-      "opsi": {
-        "A": "unwilling",
-        "B": "eager",
-        "C": "ready",
-        "D": "happy",
-        "E": "able"
-      },
-      "jawaban": "A",
-      "pembahasan": "Reluctant = enggan."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The word \"prevent\" means ...",
-      "opsi": {
-        "A": "to stop something from happening",
-        "B": "to make something happen",
-        "C": "to repeat something",
-        "D": "to report something",
-        "E": "to forget something"
-      },
-      "jawaban": "A",
-      "pembahasan": "Prevent = mencegah."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "What is the main idea of the text?",
-      "opsi": {
-        "A": "How to protect yourself from online fraud",
-        "B": "How banks send OTP codes",
-        "C": "The history of online shopping",
-        "D": "Why couriers deliver packages late",
-        "E": "How to become a police investigator"
-      },
-      "jawaban": "A",
-      "pembahasan": "Seluruh teks membahas modus penipuan daring dan cara melindungi diri.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "mudah",
-      "teks": "According to the text, criminals often pretend to be ...",
-      "opsi": {
-        "A": "bank staff, couriers, or relatives",
-        "B": "police officers only",
-        "C": "teachers and students",
-        "D": "government ministers",
-        "E": "doctors and nurses"
-      },
-      "jawaban": "A",
-      "pembahasan": "Paragraf 1, kalimat kedua.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "What rule do the police advise the public to follow?",
-      "opsi": {
-        "A": "Never share an OTP with anyone",
-        "B": "Always click links from couriers",
-        "C": "Transfer money quickly when asked",
-        "D": "Share the OTP only with bank staff",
-        "E": "Reply to every message"
-      },
-      "jawaban": "A",
-      "pembahasan": "Paragraf 2: never share an OTP with anyone, including people who claim to work for a bank.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "The word \"urgently\" in paragraph 1 is closest in meaning to ...",
-      "opsi": {
-        "A": "immediately",
-        "B": "slowly",
-        "C": "carefully",
-        "D": "secretly",
-        "E": "rarely"
-      },
-      "jawaban": "A",
-      "pembahasan": "Urgently = segera, mendesak.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sedang",
-      "teks": "What should people do if a message creates panic?",
-      "opsi": {
-        "A": "Stop and check through official channels",
-        "B": "Transfer the money first",
-        "C": "Forward it to friends",
-        "D": "Delete their bank account",
-        "E": "Call the sender back immediately"
-      },
-      "jawaban": "A",
-      "pembahasan": "Paragraf 2, kalimat terakhir.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sulit",
-      "teks": "Why should victims report fraud as soon as possible?",
-      "opsi": {
-        "A": "Investigators can trace and possibly block the money sooner",
-        "B": "The bank will give them a new phone",
-        "C": "The criminals will return the money themselves",
-        "D": "Reports are only accepted on the same day",
-        "E": "The OTP will expire"
-      },
-      "jawaban": "A",
-      "pembahasan": "Paragraf 3: laporan cepat memudahkan pelacakan dan pemblokiran rekening.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    },
-    {
-      "topik": "Bahasa Inggris",
-      "tingkat": "sulit",
-      "teks": "It can be inferred from the text that a message asking for an OTP and claiming to be from a bank is ...",
-      "opsi": {
-        "A": "most likely a fraud",
-        "B": "always safe to answer",
-        "C": "a normal bank procedure",
-        "D": "sent by the police",
-        "E": "a delivery notice"
-      },
-      "jawaban": "A",
-      "pembahasan": "\"Real banks never ask for this code,\" jadi pesan seperti itu hampir pasti penipuan.",
-      "stimulus": "Read the text to answer the questions.\n\nStaying Safe from Online Fraud\n\nOnline fraud has become one of the fastest-growing crimes in Indonesia. Criminals often pretend to be bank staff, delivery couriers, or even relatives in trouble. They send messages asking victims to click a link, share a one-time password (OTP), or transfer money urgently.\n\nThe police advise the public to follow a simple rule: never share an OTP with anyone, including people who claim to work for a bank. Real banks never ask for this code. If a message creates a sense of panic or urgency, people should stop and check the information through official channels before taking any action.\n\nVictims of online fraud are encouraged to report the case to the police as soon as possible. Quick reports make it easier for investigators to trace the money and, in some cases, block the criminals' bank accounts before the money is withdrawn."
-    }
-  ]
+ "id": "polri-akademik-02",
+ "judul": "Simulasi Tes Akademik Polri — Paket 2",
+ "kategori": "Simulasi Akademik Polri",
+ "deskripsi": "Lima bagian berwaktu: pengetahuan umum, wawasan kebangsaan, penalaran numerik, bahasa Inggris, dan bahasa Indonesia. Cakupannya mengikuti pengumuman penerimaan Polri 2026.",
+ "waktuMenit": 115,
+ "formatSoal": "Pilihan ganda A–E",
+ "bagian": [
+  {
+   "nama": "Pengetahuan Umum",
+   "jumlah": 25,
+   "menit": 20,
+   "acak": false,
+   "petunjuk": "Termasuk UU Kepolisian hasil perubahan 2026, hukum pidana dan acara pidana yang baru, sains, geografi, ekonomi, dan sejarah."
+  },
+  {
+   "nama": "Wawasan Kebangsaan",
+   "jumlah": 25,
+   "menit": 20,
+   "acak": false,
+   "petunjuk": "Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, Wawasan Nusantara, dan Kewarganegaraan."
+  },
+  {
+   "nama": "Penalaran Numerik",
+   "jumlah": 25,
+   "menit": 35,
+   "acak": false,
+   "petunjuk": "Siapkan kertas coretan. Kalkulator tidak boleh dipakai. Rata-rata tersedia 84 detik per soal."
+  },
+  {
+   "nama": "Bahasa Inggris",
+   "jumlah": 20,
+   "menit": 20,
+   "acak": false,
+   "petunjuk": "Diujikan pada jalur Bintara, dan pada Akpol di tingkat pusat."
+  },
+  {
+   "nama": "Bahasa Indonesia",
+   "jumlah": 20,
+   "menit": 20,
+   "acak": false,
+   "petunjuk": "Diujikan pada jalur Akpol tingkat daerah dan Tamtama."
+  }
+ ],
+ "keteranganMulai": [
+  "Bintara diuji Bahasa Inggris. Akpol tingkat daerah dan Tamtama diuji Bahasa Indonesia. Paket ini memuat keduanya agar siap untuk semua jalur.",
+  "Polri tidak mengumumkan jumlah soal dan waktunya. Angka di paket ini disusun sendiri untuk latihan.",
+  "Soal hukum memakai UU Nomor 5 Tahun 2026 tentang Kepolisian, serta KUHP dan KUHAP baru yang berlaku sejak 2 Januari 2026.",
+  "Siapkan waktu sekitar 1 jam 55 menit. Jeda hanya boleh diambil di antara bagian."
+ ],
+ "soal": [
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "sedang",
+   "teks": "Seorang anggota Polri aktif ditawari beberapa jabatan di luar Polri. Menurut UU Nomor 5 Tahun 2026, jabatan yang paling berkaitan dengan fungsi kepolisian adalah jabatan di ...",
+   "opsi": {
+    "A": "perusahaan angkutan milik keluarganya",
+    "B": "lembaga penelitian bahasa dan sastra",
+    "C": "lembaga penanggulangan narkotika",
+    "D": "kepengurusan partai politik di daerah",
+    "E": "kementerian yang mengurus pertanian"
+   },
+   "jawaban": "C",
+   "pembahasan": "Pasal 28A membolehkan anggota Polri mengisi jabatan di luar Polri bila berkaitan dengan fungsi kepolisian: keamanan dan ketertiban, pelindungan dan pelayanan masyarakat, serta penegakan hukum. Penjelasannya menyebut penanggulangan narkotika sebagai contoh.",
+   "trik": "Tanya: apakah lembaga itu ikut menegakkan hukum atau menjaga keamanan?",
+   "infoBenar": "Di luar bidang itu, pengisian jabatan harus didahului permintaan dari kementerian atau lembaga yang membutuhkan keahliannya, atau penugasan Presiden.",
+   "infoSalah": "Polri harus netral, sehingga kepengurusan partai politik justru dilarang."
+  },
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "mudah",
+   "teks": "Seorang anggota Polri tidak masuk dinas selama enam minggu berturut-turut tanpa alasan. Menurut UU Nomor 5 Tahun 2026, ia ...",
+   "opsi": {
+    "A": "harus dipensiunkan lebih awal dengan hormat",
+    "B": "baru dapat ditindak setelah absen satu tahun",
+    "C": "hanya dapat dipindahkan ke daerah lain yang lebih jauh",
+    "D": "otomatis dijatuhi pidana penjara oleh Kapolri",
+    "E": "dapat diberhentikan tidak dengan hormat"
+   },
+   "jawaban": "E",
+   "pembahasan": "Melalaikan kewajiban selama satu bulan atau lebih secara terus-menerus adalah salah satu alasan pemberhentian tidak dengan hormat (Pasal 30 ayat (3) huruf c).",
+   "trik": "Bandingkan enam minggu dengan batas satu bulan.",
+   "infoBenar": "Dua alasan lainnya: dipidana berdasarkan putusan yang berkekuatan hukum tetap, dan melanggar sumpah atau janji jabatan.",
+   "infoSalah": "Yang menjatuhkan pidana adalah pengadilan, bukan Kapolri."
+  },
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "sedang",
+   "teks": "Seorang warga melaporkan petugas yang diduga menyalahgunakan wewenang. Fungsi di dalam Polri yang dibentuk untuk mengawasi perilaku anggotanya adalah ...",
+   "opsi": {
+    "A": "profesi dan pengamanan",
+    "B": "pembinaan masyarakat",
+    "C": "laboratorium forensik",
+    "D": "kedokteran kepolisian",
+    "E": "pengaturan lalu lintas"
+   },
+   "jawaban": "A",
+   "pembahasan": "Pasal 19A ayat (2) menyebut sistem pengawasan melalui fungsi inspektorat, pengawasan penyidikan, serta profesi dan pengamanan.",
+   "trik": "Kata \"profesi\" berkaitan dengan etika anggotanya.",
+   "infoBenar": "Masyarakat mengenalnya sebagai Propam.",
+   "infoSalah": "Kedokteran dan laboratorium membantu mengungkap perkara, bukan mengawasi anggota."
+  },
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "sulit",
+   "teks": "Penyidik pegawai negeri sipil di bidang kehutanan sedang menangani kasus pembalakan liar. Hubungan Polri dengan penyidik itu adalah ...",
+   "opsi": {
+    "A": "mengambil alih semua perkaranya sejak hari pertama",
+    "B": "tidak berhubungan, karena kementeriannya berbeda",
+    "C": "menunggu perintah dari penyidik kehutanan tersebut",
+    "D": "memberikan koordinasi, pengawasan, dan pembinaan teknis",
+    "E": "menilai kembali putusan pengadilan atas perkara kehutanan itu"
+   },
+   "jawaban": "D",
+   "pembahasan": "Pasal 14 ayat (1) huruf f menugaskan Polri melakukan koordinasi, pengawasan, dan pembinaan teknis terhadap kepolisian khusus dan penyidik pegawai negeri sipil.",
+   "trik": "Cari hubungan yang berupa pembinaan, bukan pengambilalihan.",
+   "infoBenar": "Undang-undang tetap menghormati kewenangan penyidik lain yang punya dasar hukum sendiri.",
+   "infoSalah": "Menilai putusan pengadilan adalah urusan pengadilan yang lebih tinggi."
+  },
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "sedang",
+   "teks": "Pada tahun 2000 Polri dipisahkan dari TNI. Alasan yang paling sesuai dengan pemisahan itu adalah ...",
+   "opsi": {
+    "A": "setiap provinsi ingin membentuk kepolisiannya sendiri",
+    "B": "tugas pertahanan berbeda dengan tugas keamanan dalam masyarakat",
+    "C": "kepolisian tidak lagi diperlukan pada masa damai",
+    "D": "jumlah anggota kepolisian sudah melebihi jumlah tentara",
+    "E": "tentara mengambil alih penyidikan tindak pidana umum"
+   },
+   "jawaban": "B",
+   "pembahasan": "Ketetapan MPR Nomor VI/MPR/2000 memisahkan keduanya. TNI berperan dalam pertahanan, sedangkan Polri dalam keamanan dan ketertiban masyarakat.",
+   "trik": "Cocokkan dengan Pasal 30 UUD 1945: dua ayat, dua peran.",
+   "infoBenar": "Peran masing-masing dirinci dalam Ketetapan MPR Nomor VII/MPR/2000.",
+   "infoSalah": "Polri tetap satu kepolisian nasional, bukan milik tiap provinsi."
+  },
+  {
+   "topik": "PU: UU Kepolisian",
+   "tingkat": "mudah",
+   "teks": "Dalam sebulan terjadi lima pencurian motor di tempat parkir yang sama, semuanya antara pukul 18.00 dan 20.00. Tindakan yang paling bersifat pencegahan adalah ...",
+   "opsi": {
+    "A": "menyita semua motor yang diparkir tanpa surat di tempat itu",
+    "B": "mengumumkan nama warga yang dicurigai melalui pengeras suara",
+    "C": "mempercepat sidang pelaku pencurian yang sudah tertangkap sebelumnya",
+    "D": "menunggu laporan berikutnya supaya pola kejahatannya lebih jelas",
+    "E": "menambah patroli pada jam itu dan membenahi lampu bersama pengelola"
+   },
+   "jawaban": "E",
+   "pembahasan": "Pencegahan berarti bertindak sebelum kejadian. Patroli pada jam rawan dan penerangan mengurangi kesempatan pelaku.",
+   "trik": "Coret semua yang baru bergerak setelah kejahatan terjadi.",
+   "infoBenar": "Kejahatan memerlukan niat dan kesempatan. Patroli mengurangi kesempatannya.",
+   "infoSalah": "Mengumumkan nama orang yang baru dicurigai melanggar asas praduga tak bersalah."
+  },
+  {
+   "topik": "PU: Hukum Acara & Pidana",
+   "tingkat": "sedang",
+   "teks": "Warga menangkap seorang pencuri yang sedang membawa lari sepeda. Menurut KUHAP yang baru, yang harus dilakukan warga adalah ...",
+   "opsi": {
+    "A": "segera menyerahkan pelaku dan barang buktinya kepada penyidik",
+    "B": "menahannya di balai desa sampai pemilik sepeda datang dan memaafkannya",
+    "C": "menyimpan sepedanya sampai pengadilan selesai bersidang",
+    "D": "melepaskannya, karena warga tidak membawa surat perintah",
+    "E": "menginterogasinya sampai ia mengakui pencurian yang lain"
+   },
+   "jawaban": "A",
+   "pembahasan": "Dalam keadaan tertangkap tangan, penangkapan boleh tanpa surat perintah. Yang menangkap harus segera menyerahkan orang itu beserta barang buktinya (Pasal 95 ayat (4) dan (5)).",
+   "trik": "Dua kata kunci: segera dan serahkan.",
+   "infoBenar": "Menghakimi sendiri tetap merupakan tindak pidana, walaupun orang itu memang mencuri.",
+   "infoSalah": "Surat perintah tidak diperlukan hanya dalam keadaan tertangkap tangan."
+  },
+  {
+   "topik": "PU: Hukum Acara & Pidana",
+   "tingkat": "mudah",
+   "teks": "Seorang tersangka ditangkap pada hari Sabtu pukul 21.00. Undang-undang lain tidak mengatur pengecualian. Tanpa penahanan, ia harus dilepaskan paling lambat ...",
+   "opsi": {
+    "A": "Senin pukul 21.00",
+    "B": "Minggu pukul 21.00",
+    "C": "Minggu pukul 09.00",
+    "D": "Selasa pukul 21.00",
+    "E": "Senin pukul 08.00"
+   },
+   "jawaban": "B",
+   "pembahasan": "Penangkapan berlaku paling lama 1 × 24 jam (Pasal 96 KUHAP).",
+   "trik": "Hitung jamnya, jangan menunggu hari kerja.",
+   "infoBenar": "Penahanan berbeda dari penangkapan, dan memiliki syarat serta jangka waktunya sendiri.",
+   "infoSalah": "Hari libur tidak menghentikan hitungan 24 jam."
+  },
+  {
+   "topik": "PU: Hukum Acara & Pidana",
+   "tingkat": "sulit",
+   "teks": "Dalam sebuah perkara, penerapan bunyi pasal secara kaku menghasilkan putusan yang jelas tidak adil. Menurut Pasal 53 KUHP yang berlaku sejak 2 Januari 2026, hakim wajib mengutamakan ...",
+   "opsi": {
+    "A": "kecepatan sidang",
+    "B": "kepastian hukum",
+    "C": "keadilan",
+    "D": "pendapat umum",
+    "E": "tuntutan jaksa"
+   },
+   "jawaban": "C",
+   "pembahasan": "Bila kepastian hukum dan keadilan bertentangan, hakim wajib mengutamakan keadilan (Pasal 53 ayat (2)).",
+   "trik": "Pasal itu hanya membandingkan dua hal: kepastian hukum dan keadilan.",
+   "infoBenar": "Ini salah satu perubahan penting dalam KUHP nasional.",
+   "infoSalah": "Kepastian hukum tetap penting, tetapi kalah bila keduanya bertentangan."
+  },
+  {
+   "topik": "PU: Hukum Acara & Pidana",
+   "tingkat": "sedang",
+   "teks": "Seseorang sudah mencongkel jendela rumah kosong untuk mencuri. Alarm berbunyi, lalu ia kabur tanpa membawa apa pun. Perbuatannya adalah ...",
+   "opsi": {
+    "A": "pembelaan terpaksa, karena alarm itu mengancam dirinya",
+    "B": "bukan tindak pidana, karena rumah itu sedang kosong",
+    "C": "pencurian yang selesai, karena jendelanya sudah rusak",
+    "D": "percobaan, karena ia gagal bukan atas kehendaknya sendiri",
+    "E": "bukan tindak pidana, karena pada akhirnya tidak ada barang yang hilang"
+   },
+   "jawaban": "D",
+   "pembahasan": "Percobaan terjadi jika niat sudah tampak dari permulaan pelaksanaan, tetapi tidak selesai bukan semata-mata karena kehendak pelaku sendiri (Pasal 17 KUHP).",
+   "trik": "Tanya: siapa yang menghentikannya, dirinya sendiri atau keadaan?",
+   "infoBenar": "Di sini alarm yang menghentikannya, bukan penyesalannya.",
+   "infoSalah": "Tidak adanya barang yang hilang hanya menunjukkan bahwa perbuatannya belum selesai."
+  },
+  {
+   "topik": "PU: Hukum Acara & Pidana",
+   "tingkat": "sedang",
+   "teks": "Budi dipukul seseorang di pasar. Keesokan harinya ia mendatangi orang itu dan membalas memukul. Budi tidak dapat beralasan membela diri karena ...",
+   "opsi": {
+    "A": "serangan terhadap dirinya sudah berakhir",
+    "B": "pembelaan hanya berlaku bagi petugas",
+    "C": "pemukulan pertama terjadi di tempat umum",
+    "D": "ia tidak mengalami luka yang berat",
+    "E": "ia lebih muda daripada penyerangnya"
+   },
+   "jawaban": "A",
+   "pembahasan": "Pembelaan dibenarkan terhadap serangan atau ancaman serangan seketika (Pasal 34 KUHP). Membalas esok hari adalah balas dendam.",
+   "trik": "Kata kuncinya \"seketika\".",
+   "infoBenar": "Jalan yang benar adalah melapor.",
+   "infoSalah": "Pembelaan berlaku bagi setiap orang, bukan hanya petugas."
+  },
+  {
+   "topik": "PU: Sains",
+   "tingkat": "sedang",
+   "teks": "Seorang anak terjebak di lumpur yang dalam. Petugas mendekatinya sambil tiarap di atas papan lebar. Cara itu aman karena ...",
+   "opsi": {
+    "A": "gesekan antara papan dan lumpur menahan seluruh beratnya",
+    "B": "tekanan pada lumpur mengecil sebab luas bidangnya membesar",
+    "C": "gaya gravitasi tidak bekerja pada benda yang datar dan lebar",
+    "D": "papan membuat lumpur di bawahnya berubah menjadi padat",
+    "E": "berat badan petugas berkurang ketika ia berbaring di papan"
+   },
+   "jawaban": "B",
+   "pembahasan": "Tekanan = gaya : luas. Gaya beratnya tetap, tetapi luasnya lebih besar, sehingga tekanannya kecil.",
+   "trik": "Yang berubah luasnya, bukan beratnya.",
+   "infoBenar": "Prinsip yang sama dipakai pada roda rantai dan kaki bebek.",
+   "infoSalah": "Berat badan tidak berubah karena posisi tubuh."
+  },
+  {
+   "topik": "PU: Sains",
+   "tingkat": "sedang",
+   "teks": "Minyak goreng di wajan terbakar. Menyiramnya dengan air justru berbahaya karena ...",
+   "opsi": {
+    "A": "air menurunkan suhu wajan terlalu cepat sehingga apinya membesar",
+    "B": "air bereaksi dengan minyak dan menghasilkan gas oksigen murni",
+    "C": "minyak larut dalam air sehingga seluruh airnya ikut terbakar",
+    "D": "air menutup udara sehingga gas beracun berkumpul di dapur",
+    "E": "air turun ke bawah minyak, mendidih, lalu memercikkan minyak menyala"
+   },
+   "jawaban": "E",
+   "pembahasan": "Air lebih berat daripada minyak, jadi turun ke dasar wajan yang sangat panas. Air berubah menjadi uap seketika dan melemparkan minyak yang menyala.",
+   "trik": "Ingat: minyak mengapung di atas air.",
+   "infoBenar": "Cara yang aman: matikan kompor dan tutup wajannya agar kehabisan oksigen.",
+   "infoSalah": "Minyak tidak larut dalam air."
+  },
+  {
+   "topik": "PU: Sains",
+   "tingkat": "mudah",
+   "teks": "Spion motor memakai cermin cembung. Akibatnya, kendaraan di belakang tampak ...",
+   "opsi": {
+    "A": "sama besar dan sama jaraknya",
+    "B": "lebih besar dan terasa lebih dekat daripada sebenarnya",
+    "C": "lebih kecil dan terasa lebih jauh daripada sebenarnya",
+    "D": "lebih kecil dan terbalik atas-bawah",
+    "E": "sama besar, tetapi letaknya terbalik"
+   },
+   "jawaban": "C",
+   "pembahasan": "Cermin cembung membentuk bayangan tegak dan diperkecil, dengan daerah pandang yang lebih luas.",
+   "trik": "Daerah pandang luas berarti semua benda harus \"dikecilkan\" agar muat.",
+   "infoBenar": "Karena terasa lebih jauh, pengendara perlu menoleh sebentar sebelum berpindah jalur.",
+   "infoSalah": "Bayangan cermin cembung selalu tegak."
+  },
+  {
+   "topik": "PU: Sains",
+   "tingkat": "sulit",
+   "teks": "Di sebuah tempat kejadian ditemukan DNA dan sidik jari milik seseorang yang memiliki saudara kembar identik. Bukti yang lebih mudah membedakan keduanya adalah ...",
+   "opsi": {
+    "A": "sidik jari, karena polanya berubah setiap beberapa tahun",
+    "B": "golongan darah, karena kembar identik selalu memiliki golongan yang berbeda",
+    "C": "DNA, karena hanya salah satu dari mereka yang memilikinya",
+    "D": "sidik jari, karena polanya juga dipengaruhi keadaan di dalam kandungan",
+    "E": "DNA, karena susunan gen kembar identik berbeda jauh satu sama lain"
+   },
+   "jawaban": "D",
+   "pembahasan": "Kembar identik berasal dari satu sel telur, sehingga DNA-nya hampir sama. Pola sidik jari juga terbentuk karena tekanan dan posisi dalam kandungan, sehingga berbeda.",
+   "trik": "Tanya: mana yang seluruhnya ditentukan gen?",
+   "infoBenar": "Pola sidik jari menetap sejak lahir sampai tua.",
+   "infoSalah": "Golongan darah kembar identik justru sama."
+  },
+  {
+   "topik": "PU: Sains",
+   "tingkat": "sedang",
+   "teks": "Orang yang terapung di laut tidak dianjurkan meminum air laut walaupun sangat haus. Penyebabnya adalah ...",
+   "opsi": {
+    "A": "air laut mengandung terlalu sedikit mineral yang diperlukan tubuh manusia",
+    "B": "suhu air laut selalu lebih tinggi daripada suhu tubuh",
+    "C": "air laut tidak dapat melewati kerongkongan manusia",
+    "D": "garam membuat darah langsung membeku di dalam tubuh",
+    "E": "kadar garamnya tinggi sehingga tubuh kehilangan lebih banyak air"
+   },
+   "jawaban": "E",
+   "pembahasan": "Ginjal memerlukan lebih banyak air untuk membuang kelebihan garam. Akibatnya orang itu makin kekurangan cairan.",
+   "trik": "Ingat selada yang layu setelah diberi garam.",
+   "infoBenar": "Perpindahan air karena perbedaan kadar ini disebut osmosis.",
+   "infoSalah": "Air laut justru kaya mineral."
+  },
+  {
+   "topik": "PU: Geografi & Ekonomi",
+   "tingkat": "sedang",
+   "teks": "Nelayan perahu layar biasanya berangkat malam dan pulang siang. Mereka memanfaatkan angin darat pada malam hari, yang terjadi karena ...",
+   "opsi": {
+    "A": "ombak mendorong udara ke tengah laut",
+    "B": "udara malam tidak memiliki tekanan",
+    "C": "laut lebih cepat dingin daripada daratan",
+    "D": "daratan lebih cepat dingin daripada laut",
+    "E": "bulan menarik udara ke arah laut"
+   },
+   "jawaban": "D",
+   "pembahasan": "Malam hari daratan cepat dingin, sehingga tekanannya lebih tinggi. Udara bergerak dari darat ke laut.",
+   "trik": "Angin bernama menurut asalnya: angin darat berasal dari darat.",
+   "infoBenar": "Siang hari sebaliknya: angin laut membawa nelayan pulang.",
+   "infoSalah": "Laut menyimpan panas lebih lama daripada daratan."
+  },
+  {
+   "topik": "PU: Geografi & Ekonomi",
+   "tingkat": "sedang",
+   "teks": "Petugas ingin memetakan setiap gang di sebuah kelurahan. Tersedia peta 1 : 10.000 dan peta 1 : 250.000. Yang lebih tepat adalah ...",
+   "opsi": {
+    "A": "1 : 250.000, karena angkanya besar sehingga lebih rinci",
+    "B": "1 : 10.000, karena 1 cm hanya mewakili 100 meter",
+    "C": "1 : 10.000, karena 1 cm mewakili 10 kilometer",
+    "D": "keduanya sama, karena ukuran kertas petanya sama",
+    "E": "1 : 250.000, karena 1 cm hanya mewakili 25 meter"
+   },
+   "jawaban": "B",
+   "pembahasan": "10.000 cm = 100 m. Pada peta 1 : 250.000, 1 cm mewakili 2,5 km sehingga gang tidak tampak.",
+   "trik": "Angka pembanding kecil berarti peta lebih rinci.",
+   "infoBenar": "Peta seperti ini disebut berskala besar.",
+   "infoSalah": "Angka pembanding yang besar justru berarti wilayahnya luas dan rinciannya sedikit."
+  },
+  {
+   "topik": "PU: Geografi & Ekonomi",
+   "tingkat": "sulit",
+   "teks": "Indonesia sedang berada pada masa bonus demografi. Masa ini benar-benar menguntungkan apabila ...",
+   "opsi": {
+    "A": "jumlah kelahiran naik dengan cepat setiap tahunnya",
+    "B": "sebagian besar penduduk sudah melewati usia pensiun",
+    "C": "penduduk usia kerja terampil dan lapangan kerjanya tersedia",
+    "D": "semua penduduk usia kerja pindah ke kota besar",
+    "E": "jumlah anak lebih banyak daripada jumlah orang dewasa"
+   },
+   "jawaban": "C",
+   "pembahasan": "Bonus demografi berarti penduduk usia kerja lebih banyak daripada yang ditanggung. Tanpa keterampilan dan pekerjaan, jumlah itu menjadi beban pengangguran.",
+   "trik": "Bedakan \"ada kesempatan\" dan \"kesempatannya terpakai\".",
+   "infoBenar": "Usia kerja biasanya dihitung 15 sampai 64 tahun.",
+   "infoSalah": "Kelahiran yang naik cepat justru menambah penduduk yang ditanggung."
+  },
+  {
+   "topik": "PU: Geografi & Ekonomi",
+   "tingkat": "mudah",
+   "teks": "Hujan terus-menerus membuat banyak kebun cabai gagal panen. Kebutuhan warga akan cabai tetap. Harga cabai cenderung ...",
+   "opsi": {
+    "A": "naik, karena pasokannya berkurang",
+    "B": "naik, karena kebutuhannya berkurang",
+    "C": "turun, karena petani kehilangan modal",
+    "D": "turun, karena pasokannya berkurang",
+    "E": "tetap, karena kebutuhannya tidak berubah"
+   },
+   "jawaban": "A",
+   "pembahasan": "Barang lebih sedikit, sedangkan yang membutuhkan tetap. Harganya terdorong naik.",
+   "trik": "Periksa dua hal: arahnya dan alasannya.",
+   "infoBenar": "Pemerintah dapat menambah pasokan dari daerah lain untuk menahan kenaikan.",
+   "infoSalah": "Ada pilihan yang arahnya benar tetapi alasannya salah. Kebutuhan warga tidak berkurang."
+  },
+  {
+   "topik": "PU: Geografi & Ekonomi",
+   "tingkat": "sedang",
+   "teks": "Pajak penghasilan di Indonesia bersifat progresif. Artinya ...",
+   "opsi": {
+    "A": "hanya dipungut dari orang yang bekerja di perusahaan besar",
+    "B": "besarnya naik setiap tahun mengikuti kenaikan harga barang",
+    "C": "tarifnya makin rendah untuk penghasilan yang makin besar",
+    "D": "tarifnya makin tinggi untuk penghasilan yang makin besar",
+    "E": "tarifnya sama untuk semua orang, berapa pun penghasilannya"
+   },
+   "jawaban": "D",
+   "pembahasan": "Progresif berarti tarifnya bertingkat: bagian penghasilan yang lebih tinggi dikenai persen yang lebih tinggi.",
+   "trik": "Yang naik adalah persennya, bukan hanya rupiahnya.",
+   "infoBenar": "Dasarnya keadilan: yang mampu menanggung lebih besar.",
+   "infoSalah": "Dengan tarif yang sama pun, rupiah pajak orang kaya lebih besar. Itu disebut proporsional."
+  },
+  {
+   "topik": "PU: Sejarah & Digital",
+   "tingkat": "sulit",
+   "teks": "Pada Sumpah Pemuda 1928, para pemuda memilih bahasa Indonesia yang berakar dari bahasa Melayu, bukan bahasa dengan penutur terbanyak. Alasan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "semua peserta kongres berasal dari daerah yang sama",
+    "B": "bahasa daerah lain tidak memiliki huruf dan tulisan",
+    "C": "bahasa itu sudah menjadi bahasa penghubung antardaerah",
+    "D": "bahasa itu tidak memiliki penutur asli di Nusantara",
+    "E": "bahasa itu diwajibkan pemerintah kolonial di semua sekolah"
+   },
+   "jawaban": "C",
+   "pembahasan": "Bahasa Melayu sudah lama dipakai dalam perdagangan antardaerah. Memilihnya juga mencegah kesan satu suku besar menguasai yang lain.",
+   "trik": "Tujuannya persatuan. Cari alasan yang menyatukan.",
+   "infoBenar": "Peserta kongres datang dari berbagai organisasi pemuda kedaerahan.",
+   "infoSalah": "Banyak bahasa daerah memiliki aksara sendiri, misalnya Jawa, Bugis, dan Batak."
+  },
+  {
+   "topik": "PU: Sejarah & Digital",
+   "tingkat": "sedang",
+   "teks": "Serangan Umum 1 Maret 1949 hanya menguasai Yogyakarta selama sekitar enam jam, tetapi dianggap sangat penting karena ...",
+   "opsi": {
+    "A": "menunjukkan kepada dunia bahwa Republik Indonesia masih ada",
+    "B": "membuat Belanda menyerahkan seluruh wilayahnya pada hari itu",
+    "C": "mengakhiri pendudukan Jepang di Pulau Jawa untuk selamanya",
+    "D": "memindahkan ibu kota negara dari Yogyakarta ke Bandung",
+    "E": "menghasilkan naskah Proklamasi yang dibacakan di Jakarta"
+   },
+   "jawaban": "A",
+   "pembahasan": "Belanda menyebarkan berita bahwa Republik sudah tidak ada. Serangan itu membantahnya dan memperkuat perjuangan diplomasi di PBB.",
+   "trik": "Nilai peristiwa ini pada pesannya, bukan pada lamanya.",
+   "infoBenar": "Perundingan Roem-Royen kemudian berlangsung pada tahun yang sama.",
+   "infoSalah": "Proklamasi dan berakhirnya pendudukan Jepang terjadi pada tahun 1945."
+  },
+  {
+   "topik": "PU: Sejarah & Digital",
+   "tingkat": "mudah",
+   "teks": "Seseorang menelepon dan mengaku dari bank. Ia meminta kode OTP yang baru masuk ke ponselmu untuk \"membatalkan transaksi mencurigakan\". Tindakan yang tepat adalah ...",
+   "opsi": {
+    "A": "memberikan kodenya, karena transaksinya harus segera dibatalkan",
+    "B": "meminta penelepon menyebutkan nama lengkapnya lebih dulu",
+    "C": "memberikan separuh kodenya untuk menguji kejujurannya",
+    "D": "mengirim kodenya lewat pesan agar ada bukti tertulis",
+    "E": "menutup telepon, lalu menghubungi nomor resmi bank"
+   },
+   "jawaban": "E",
+   "pembahasan": "Kode OTP adalah kunci terakhir akunmu. Bank tidak memintanya lewat telepon.",
+   "trik": "Ditekan agar cepat dan diminta kode rahasia? Itu penipuan.",
+   "infoBenar": "Hubungi nomor yang tertera di kartu atau aplikasi, bukan nomor dari penelepon.",
+   "infoSalah": "Nama lengkap mudah dikarang, jadi tidak membuktikan apa pun."
+  },
+  {
+   "topik": "PU: Sejarah & Digital",
+   "tingkat": "sedang",
+   "teks": "Bendahara sebuah kantor menerima panggilan video. Wajah dan suaranya seperti pimpinannya, dan ia diminta mentransfer uang segera. Langkah terbaik sebelum mentransfer adalah ...",
+   "opsi": {
+    "A": "meminta nomor rekeningnya dikirim ulang",
+    "B": "memastikannya lewat saluran lain yang sudah dikenal",
+    "C": "merekam panggilan itu sebagai bukti, lalu langsung mentransfer",
+    "D": "mentransfer separuh dulu sebagai tanda patuh",
+    "E": "memeriksa apakah gambarnya cukup jernih"
+   },
+   "jawaban": "B",
+   "pembahasan": "Wajah dan suara kini dapat ditiru dengan kecerdasan buatan. Memastikan lewat saluran lain memutus tipuan itu.",
+   "trik": "Satu saluran bisa dipalsukan. Periksa lewat saluran kedua.",
+   "infoBenar": "Kantor sebaiknya mewajibkan dua orang menyetujui setiap transfer besar.",
+   "infoSalah": "Gambar yang jernih tidak lagi membuktikan keasliannya."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "sedang",
+   "teks": "Pancasila adalah sumber dari segala sumber hukum negara. Akibatnya bagi pembentukan peraturan adalah ...",
+   "opsi": {
+    "A": "setiap peraturan harus memuat bunyi kelima sila secara lengkap",
+    "B": "peraturan daerah tidak diperlukan karena sudah ada Pancasila",
+    "C": "isi setiap peraturan tidak boleh bertentangan dengan nilai Pancasila",
+    "D": "Pancasila dapat langsung dipakai menghukum orang tanpa undang-undang",
+    "E": "hanya peraturan tentang kehidupan beragama yang harus sesuai dengan Pancasila"
+   },
+   "jawaban": "C",
+   "pembahasan": "Nilai Pancasila menjadi ukuran isi semua peraturan, dari undang-undang sampai peraturan daerah.",
+   "trik": "Sumber berarti ukuran isi, bukan salinan bunyi.",
+   "infoBenar": "Menghukum orang tetap memerlukan undang-undang. Ini disebut asas legalitas.",
+   "infoSalah": "Semua sila berlaku sebagai satu kesatuan, tidak hanya sila pertama."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "sedang",
+   "teks": "Warga marah melihat petugas memberi makan dan mengobati luka seorang tersangka. Petugas tetap melakukannya. Dasar sikap petugas yang paling tepat adalah ...",
+   "opsi": {
+    "A": "setiap tersangka pada akhirnya akan dibebaskan",
+    "B": "makanan dapat membuat tersangka lebih cepat mengaku",
+    "C": "tersangka lebih penting daripada para korbannya",
+    "D": "martabat manusia tetap dijaga walaupun ia disangka bersalah",
+    "E": "kemarahan warga tidak perlu diperhatikan petugas"
+   },
+   "jawaban": "D",
+   "pembahasan": "Sila kedua menuntut perlakuan yang adil dan beradab kepada setiap orang.",
+   "trik": "Hak dasar tidak hilang karena sangkaan.",
+   "infoBenar": "Perlakuan yang manusiawi juga membuat proses hukumnya sah dan dipercaya.",
+   "infoSalah": "Merawat tersangka tidak berarti mengabaikan korban."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "mudah",
+   "teks": "Sebuah kantor layanan memberi jalur khusus bagi lansia dan ibu hamil. Seorang pemuda protes karena merasa tidak adil. Tanggapan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "yang lebih tua selalu lebih penting daripada yang muda",
+    "B": "pemuda itu seharusnya datang lebih pagi lagi",
+    "C": "jalur itu dibuat karena jumlah lansia paling banyak",
+    "D": "keadilan memang tidak berlaku di kantor layanan",
+    "E": "adil berarti memperhatikan kebutuhan yang berbeda"
+   },
+   "jawaban": "E",
+   "pembahasan": "Menyamaratakan semua orang belum tentu adil. Lansia dan ibu hamil memang lebih sulit berdiri lama.",
+   "trik": "Bedakan \"sama rata\" dan \"adil\".",
+   "infoBenar": "Jalur prioritas adalah contoh sila kelima dalam pelayanan.",
+   "infoSalah": "Alasannya kebutuhan, bukan derajat seseorang."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "sedang",
+   "teks": "Urutan peristiwa perumusan dasar negara yang benar adalah ...",
+   "opsi": {
+    "A": "Piagam Jakarta, pidato Soekarno 1 Juni, pengesahan UUD 1945",
+    "B": "pidato Soekarno 1 Juni, Piagam Jakarta, pengesahan UUD 1945",
+    "C": "Piagam Jakarta, pengesahan UUD 1945, pidato Soekarno 1 Juni",
+    "D": "pidato Soekarno 1 Juni, pengesahan UUD 1945, Piagam Jakarta",
+    "E": "pengesahan UUD 1945, pidato Soekarno 1 Juni, Piagam Jakarta"
+   },
+   "jawaban": "B",
+   "pembahasan": "Pidato Soekarno 1 Juni 1945, Piagam Jakarta 22 Juni 1945, dan pengesahan UUD 1945 pada 18 Agustus 1945.",
+   "trik": "Usul dulu, dirumuskan panitia, lalu disahkan.",
+   "infoBenar": "Piagam Jakarta disusun oleh Panitia Sembilan.",
+   "infoSalah": "Pengesahan dilakukan PPKI sehari setelah Proklamasi."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "mudah",
+   "teks": "Menjelang hari raya, seorang petugas yang berbeda agama menawarkan diri mengganti jadwal jaga rekannya. Sikap ini mencerminkan toleransi karena ia ...",
+   "opsi": {
+    "A": "memberi kesempatan beribadah tanpa harus ikut beribadah",
+    "B": "menganggap jadwal jaga tidak penting pada hari raya",
+    "C": "mencampurkan ajaran agamanya dengan ajaran rekannya",
+    "D": "menghindari pekerjaan yang jauh lebih berat pada hari yang lain",
+    "E": "mengharapkan rekannya kelak berpindah keyakinan"
+   },
+   "jawaban": "A",
+   "pembahasan": "Toleransi berarti menghormati ibadah orang lain sambil tetap memegang keyakinan sendiri.",
+   "trik": "Menghormati tidak sama dengan mencampurkan.",
+   "infoBenar": "Sikap ini sekaligus menjaga kelancaran tugas bersama.",
+   "infoSalah": "Mencampurkan ajaran bukan toleransi."
+  },
+  {
+   "topik": "WK: Pancasila",
+   "tingkat": "sulit",
+   "teks": "Sebuah budaya asing mendorong orang bekerja tepat waktu, tetapi juga mengajarkan bahwa orang yang gagal tidak perlu ditolong. Sikap yang sesuai dengan fungsi Pancasila sebagai penyaring adalah ...",
+   "opsi": {
+    "A": "menerima semuanya, karena terbukti memajukan negara lain",
+    "B": "menerima semuanya, lalu mengubah Pancasila agar cocok",
+    "C": "menolak semuanya, karena berasal dari luar negeri",
+    "D": "menunggu sampai kebanyakan orang mengikutinya",
+    "E": "menerima ketepatan waktunya dan menolak sikap tidak pedulinya"
+   },
+   "jawaban": "E",
+   "pembahasan": "Penyaring memilah: yang sesuai diterima, yang bertentangan dengan gotong royong dan kemanusiaan ditolak.",
+   "trik": "Cari pilihan yang memilah, bukan yang menyapu semuanya.",
+   "infoBenar": "Menolak semua hal asing juga bukan sikap ideologi terbuka.",
+   "infoSalah": "Banyaknya pengikut tidak menentukan baik buruknya sebuah nilai."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sedang",
+   "teks": "Seorang bupati menelepon hakim dan meminta hukuman kerabatnya diringankan. Tindakan itu bertentangan dengan UUD 1945 karena kekuasaan kehakiman ...",
+   "opsi": {
+    "A": "hanya boleh dihubungi melalui anggota DPRD",
+    "B": "harus mengikuti pendapat keluarga terdakwa",
+    "C": "merdeka dalam menegakkan hukum dan keadilan",
+    "D": "berada di bawah pengawasan langsung kepala daerah",
+    "E": "dijalankan oleh pemerintah pusat dan daerah"
+   },
+   "jawaban": "C",
+   "pembahasan": "Pasal 24 ayat (1): kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan.",
+   "trik": "Merdeka berarti bebas dari campur tangan siapa pun.",
+   "infoBenar": "Keberatan atas putusan disampaikan lewat banding, bukan lewat telepon.",
+   "infoSalah": "Lewat DPRD pun tetap merupakan campur tangan."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sedang",
+   "teks": "Seorang anggota DPD ingin memperjuangkan pemekaran wilayah di provinsinya lewat undang-undang. Menurut UUD 1945, DPD ...",
+   "opsi": {
+    "A": "dapat mengesahkannya tanpa persetujuan DPR",
+    "B": "dapat mengajukan rancangannya kepada DPR",
+    "C": "hanya dapat menunggu usul dari gubernur",
+    "D": "tidak boleh membahas urusan kedaerahan",
+    "E": "dapat menetapkannya sebagai peraturan daerah"
+   },
+   "jawaban": "B",
+   "pembahasan": "Pasal 22D ayat (1): DPD dapat mengajukan kepada DPR rancangan undang-undang yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, serta pembentukan, pemekaran, dan penggabungan daerah.",
+   "trik": "D pada DPD berarti daerah: ia mengusulkan, DPR dan Presiden yang menyetujui.",
+   "infoBenar": "DPD juga ikut membahas rancangan itu dan mengawasi pelaksanaannya.",
+   "infoSalah": "Undang-undang hanya lahir dari persetujuan bersama DPR dan Presiden."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "mudah",
+   "teks": "Presiden berselisih tajam dengan DPR tentang anggaran. Menurut UUD 1945, Presiden ...",
+   "opsi": {
+    "A": "dapat membubarkan DPR dengan persetujuan MA",
+    "B": "dapat membekukan DPR paling lama enam bulan",
+    "C": "dapat mengambil alih tugas DPR sementara waktu",
+    "D": "tidak dapat membekukan atau membubarkan DPR",
+    "E": "dapat mengganti pimpinan DPR dengan menteri"
+   },
+   "jawaban": "D",
+   "pembahasan": "Pasal 7C: Presiden tidak dapat membekukan dan/atau membubarkan DPR.",
+   "trik": "Keduanya sama-sama dipilih rakyat, jadi tidak bisa saling membubarkan.",
+   "infoBenar": "Sebaliknya, DPR juga tidak dapat memberhentikan Presiden karena alasan kebijakan.",
+   "infoSalah": "Tidak ada masa pembekuan DPR dalam UUD 1945."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sulit",
+   "teks": "DPR tidak menyetujui rancangan anggaran (APBN) yang diajukan Presiden untuk tahun depan. Menurut UUD 1945, pemerintah ...",
+   "opsi": {
+    "A": "menjalankan anggaran tahun yang lalu",
+    "B": "menjalankan rancangan itu lewat peraturan pemerintah",
+    "C": "meminta MPR memilih salah satu rancangan",
+    "D": "berhenti bekerja sampai ada kesepakatan baru",
+    "E": "membubarkan panitia anggaran di DPR"
+   },
+   "jawaban": "A",
+   "pembahasan": "Pasal 23 ayat (3): bila DPR tidak menyetujui rancangan APBN yang diusulkan Presiden, pemerintah menjalankan APBN tahun yang lalu.",
+   "trik": "Negara tidak boleh berhenti. Pakai yang terakhir disetujui.",
+   "infoBenar": "Aturan ini memaksa pemerintah berunding sungguh-sungguh dengan DPR.",
+   "infoSalah": "Presiden tidak dapat memaksakan rancangannya lewat peraturan pemerintah."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sulit",
+   "teks": "Jabatan Wakil Presiden kosong karena berhalangan tetap. Cara mengisinya menurut UUD 1945 adalah ...",
+   "opsi": {
+    "A": "DPR menunjuk salah satu ketua partai politik terbesar",
+    "B": "MPR memilih satu dari dua calon yang diusulkan Presiden",
+    "C": "MK menetapkan calon dengan suara terbanyak kedua",
+    "D": "rakyat memilih lagi dalam pemilihan umum yang dipercepat",
+    "E": "Presiden mengangkat langsung salah seorang menterinya"
+   },
+   "jawaban": "B",
+   "pembahasan": "Pasal 8 ayat (2): dalam waktu paling lambat 60 hari, MPR bersidang untuk memilih Wakil Presiden dari dua calon yang diusulkan Presiden.",
+   "trik": "Dua langkah: Presiden mengusulkan, MPR memilih.",
+   "infoBenar": "Bila yang berhalangan Presiden, Wakil Presiden menggantikannya sampai habis masa jabatan.",
+   "infoSalah": "Presiden hanya mengusulkan, tidak mengangkat langsung."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sulit",
+   "teks": "Sidang paripurna DPR dihadiri 450 dari 580 anggota. DPR ingin mengajukan pendapat kepada MK bahwa Presiden melanggar hukum berat. Dukungan paling sedikit yang diperlukan adalah ... anggota",
+   "opsi": {
+    "A": "450",
+    "B": "226",
+    "C": "387",
+    "D": "290",
+    "E": "300"
+   },
+   "jawaban": "E",
+   "pembahasan": "Pasal 7B ayat (3): didukung paling sedikit 2/3 dari anggota yang hadir, dalam sidang yang dihadiri paling sedikit 2/3 dari seluruh anggota. Kehadirannya cukup (minimal 387). Dukungan: 2/3 × 450 = 300.",
+   "trik": "Periksa dua syarat: kehadiran dihitung dari seluruh anggota, dukungan dihitung dari yang hadir.",
+   "infoBenar": "Syaratnya dibuat berat supaya tidak dipakai untuk urusan politik biasa.",
+   "infoSalah": "Jumlah 226 adalah lebih dari separuh yang hadir, sedangkan 387 adalah syarat kehadirannya."
+  },
+  {
+   "topik": "WK: UUD 1945",
+   "tingkat": "sedang",
+   "teks": "Menurut Pasal 28I UUD 1945, ada hak yang tidak dapat dikurangi dalam keadaan apa pun. Salah satunya adalah hak untuk ...",
+   "opsi": {
+    "A": "berpindah tempat",
+    "B": "berunjuk rasa",
+    "C": "tidak disiksa",
+    "D": "memakai jalan umum",
+    "E": "mendirikan usaha"
+   },
+   "jawaban": "C",
+   "pembahasan": "Pasal 28I ayat (1) menyebut hak untuk hidup, hak untuk tidak disiksa, kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, dan beberapa hak lain.",
+   "trik": "Bayangkan keadaan wabah atau perang: mana yang tetap tidak boleh disentuh?",
+   "infoBenar": "Hak lain dapat dibatasi dengan undang-undang, menurut Pasal 28J.",
+   "infoSalah": "Berpindah tempat dapat dibatasi, misalnya saat karantina."
+  },
+  {
+   "topik": "WK: NKRI",
+   "tingkat": "sedang",
+   "teks": "Sebuah kabupaten mewajibkan warganya memakai \"koin daerah\" sebagai pengganti rupiah di pasar. Aturan itu tidak dapat dibenarkan karena ...",
+   "opsi": {
+    "A": "urusan moneter adalah wewenang pemerintah pusat",
+    "B": "koin lebih mudah rusak daripada uang kertas",
+    "C": "pasar hanya boleh diatur oleh pemerintah provinsi",
+    "D": "uang daerah harus disetujui DPRD terlebih dahulu",
+    "E": "otonomi daerah sudah dihapuskan dari UUD 1945"
+   },
+   "jawaban": "A",
+   "pembahasan": "Moneter dan fiskal nasional termasuk urusan yang sepenuhnya dipegang pusat, bersama politik luar negeri, pertahanan, keamanan, yustisi, dan agama.",
+   "trik": "Bayangkan setiap kabupaten punya uang sendiri. Kacau? Berarti urusan pusat.",
+   "infoBenar": "Daerah tetap boleh mengatur ketertiban dan kebersihan pasarnya.",
+   "infoSalah": "Persetujuan DPRD tidak mengubah pembagian wewenang itu."
+  },
+  {
+   "topik": "WK: NKRI",
+   "tingkat": "sulit",
+   "teks": "Sebuah masyarakat adat masih memiliki lembaga, wilayah, dan aturan yang dijalankan turun-temurun. Menurut UUD 1945, negara ...",
+   "opsi": {
+    "A": "mengakuinya tanpa syarat, termasuk bila ingin memisahkan diri",
+    "B": "menghapusnya supaya hukum yang berlaku di seluruh Indonesia menjadi seragam",
+    "C": "hanya mengakuinya bila jumlah anggotanya cukup banyak",
+    "D": "mengakuinya sepanjang masih hidup dan sesuai dengan prinsip NKRI",
+    "E": "mengakuinya sebagai negara bagian dengan undang-undang sendiri"
+   },
+   "jawaban": "D",
+   "pembahasan": "Pasal 18B ayat (2): negara mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI.",
+   "trik": "Cari yang mengakui, tetapi dengan batas.",
+   "infoBenar": "Ini contoh Bhinneka Tunggal Ika di dalam konstitusi.",
+   "infoSalah": "Negara kesatuan tidak mengenal negara bagian."
+  },
+  {
+   "topik": "WK: NKRI",
+   "tingkat": "sedang",
+   "teks": "Di media sosial beredar ajakan memisahkan diri dari NKRI. Penyebarnya memanfaatkan keluhan warga tentang jalan rusak. Sikap pemerintah yang paling tepat adalah ...",
+   "opsi": {
+    "A": "memperbaiki jalannya dan membiarkan ajakan itu terus menyebar",
+    "B": "membiarkan keduanya, karena tidak ada kekerasan yang terjadi",
+    "C": "memproses ajakannya secara hukum sekaligus memperbaiki jalannya",
+    "D": "menindak semua warga yang pernah mengeluh tentang jalan rusak",
+    "E": "menutup seluruh media sosial di daerah itu tanpa batas waktu yang ditentukan"
+   },
+   "jawaban": "C",
+   "pembahasan": "Ajakan memisahkan diri mengancam keutuhan negara. Keluhan tentang jalan adalah hak warga dan perlu dijawab.",
+   "trik": "Pisahkan dua hal: ajakannya dan keluhannya.",
+   "infoBenar": "Ketimpangan yang dibiarkan membuat ajakan seperti itu mudah dipercaya.",
+   "infoSalah": "Mengeluh tentang pelayanan bukan pelanggaran."
+  },
+  {
+   "topik": "WK: Bhinneka Tunggal Ika",
+   "tingkat": "sedang",
+   "teks": "Menara Masjid Kudus berbentuk seperti candi, tetapi dipakai sebagai bagian dari masjid. Percampuran budaya ini disebut akulturasi karena ...",
+   "opsi": {
+    "A": "kedua budaya hidup terpisah",
+    "B": "budaya yang kuat menghapus budaya yang lemah",
+    "C": "budaya lama hilang sama sekali",
+    "D": "budaya yang datang ditolak warga",
+    "E": "unsur kedua budaya masih dapat dikenali"
+   },
+   "jawaban": "E",
+   "pembahasan": "Dalam akulturasi, budaya berbaur tanpa menghilangkan ciri asalnya. Bentuk candinya masih tampak, dan fungsinya masjid.",
+   "trik": "Ciri asal masih terlihat → akulturasi. Sudah lebur → asimilasi.",
+   "infoBenar": "Wayang untuk menyampaikan cerita keagamaan adalah contoh lainnya.",
+   "infoSalah": "Hilangnya ciri lama dan munculnya budaya baru disebut asimilasi."
+  },
+  {
+   "topik": "WK: Bhinneka Tunggal Ika",
+   "tingkat": "mudah",
+   "teks": "Seorang pendatang menganggap upacara adat setempat \"aneh\" karena tidak sama dengan kebiasaan di kampungnya. Sikap menilai budaya lain dengan ukuran budaya sendiri disebut ...",
+   "opsi": {
+    "A": "etnosentrisme",
+    "B": "akulturasi",
+    "C": "individualisme",
+    "D": "diskriminasi",
+    "E": "nasionalisme"
+   },
+   "jawaban": "A",
+   "pembahasan": "Etnosentrisme memandang budaya sendiri sebagai ukuran untuk semua budaya.",
+   "trik": "Etno = suku bangsa, sentris = berpusat.",
+   "infoBenar": "Obatnya adalah berusaha memahami makna upacara itu menurut pelakunya.",
+   "infoSalah": "Disebut diskriminasi bila sudah berupa perlakuan yang membedakan hak."
+  },
+  {
+   "topik": "WK: Bhinneka Tunggal Ika",
+   "tingkat": "sedang",
+   "teks": "Dua kelompok pemuda bertikai. Seorang tokoh yang dipercaya keduanya mempertemukan mereka. Ia membantu pembicaraan, tetapi keputusan damai dibuat oleh kedua kelompok itu sendiri. Cara ini disebut ...",
+   "opsi": {
+    "A": "intimidasi",
+    "B": "dominasi",
+    "C": "arbitrase",
+    "D": "mediasi",
+    "E": "pengadilan"
+   },
+   "jawaban": "D",
+   "pembahasan": "Dalam mediasi, pihak ketiga yang netral hanya membantu. Keputusannya milik pihak yang bertikai.",
+   "trik": "Tanya: siapa yang memutuskan?",
+   "infoBenar": "Kesepakatan buatan sendiri biasanya lebih dipatuhi.",
+   "infoSalah": "Dalam arbitrase, pihak ketiga yang memutuskan dan keputusannya mengikat."
+  },
+  {
+   "topik": "WK: Bhinneka Tunggal Ika",
+   "tingkat": "sedang",
+   "teks": "Panitia seleksi cenderung memilih calon ketua yang sedaerah dengannya. Cara terbaik untuk mencegahnya adalah ...",
+   "opsi": {
+    "A": "memilih calon yang tidak berasal dari daerah mana pun",
+    "B": "menetapkan ukuran kemampuan yang terbuka dan sama bagi semua calon",
+    "C": "memilih calon dengan pendukung paling banyak di media sosial",
+    "D": "merahasiakan alasan pemilihan agar tidak ada yang tersinggung",
+    "E": "menggilir jabatan ketua menurut daerah asal setiap tahun"
+   },
+   "jawaban": "B",
+   "pembahasan": "Ukuran yang terbuka membuat calon dinilai dari kemampuannya, dan panitianya dapat diperiksa.",
+   "trik": "Cari yang mengganti ukuran asal dengan ukuran kemampuan.",
+   "infoBenar": "Kecenderungan mengutamakan kelompok asal disebut primordialisme.",
+   "infoSalah": "Menggilir menurut daerah tetap memakai asal sebagai ukuran."
+  },
+  {
+   "topik": "WK: Wawasan Nusantara",
+   "tingkat": "sulit",
+   "teks": "Indonesia menetapkan tiga alur laut kepulauan yang boleh dilewati kapal asing. Keuntungan utama penetapan ini adalah ...",
+   "opsi": {
+    "A": "kapal asing dapat berlabuh di mana saja tanpa izin",
+    "B": "kapal asing bebas menangkap ikan di sepanjang alur tersebut",
+    "C": "Indonesia tidak perlu lagi menjaga wilayah laut yang lain",
+    "D": "pelayaran dunia tetap lancar dan pengawasannya lebih mudah",
+    "E": "laut di dalam alur itu menjadi milik bersama semua negara"
+   },
+   "jawaban": "D",
+   "pembahasan": "Kapal asing diberi jalur tertentu untuk melintas, sehingga lebih mudah diawasi. Kedaulatan Indonesia di perairan itu tetap berlaku.",
+   "trik": "Hak melintas tidak sama dengan hak mengambil.",
+   "infoBenar": "Aturan ini sejalan dengan konvensi hukum laut 1982 yang mengakui negara kepulauan.",
+   "infoSalah": "Hak lintas tidak mencakup menangkap ikan dan berlabuh sembarangan."
+  },
+  {
+   "topik": "WK: Wawasan Nusantara",
+   "tingkat": "sedang",
+   "teks": "Indonesia terletak di antara dua benua dan dua samudra. Akibat ganda dari posisi silang ini adalah ...",
+   "opsi": {
+    "A": "perdagangan terhambat, tetapi keamanannya jauh lebih terjamin",
+    "B": "budaya luar tidak dapat masuk, tetapi bahasa asing mudah dipelajari",
+    "C": "perdagangan terbuka luas, tetapi penyelundupan juga mudah masuk",
+    "D": "semua negara wajib singgah, tetapi tidak perlu membayar pajak",
+    "E": "seluruh wilayah Indonesia memiliki empat musim, tetapi berbeda waktunya"
+   },
+   "jawaban": "C",
+   "pembahasan": "Jalur ramai membawa peluang dagang dan budaya, sekaligus jalur masuk barang terlarang.",
+   "trik": "\"Akibat ganda\" berarti satu peluang dan satu ancaman.",
+   "infoBenar": "Karena itu, pelabuhan dan perbatasan perlu dikembangkan sekaligus diawasi.",
+   "infoSalah": "Posisi di khatulistiwa membuat Indonesia hanya mengenal musim hujan dan kemarau."
+  },
+  {
+   "topik": "WK: Wawasan Nusantara",
+   "tingkat": "sedang",
+   "teks": "\"Ancaman terhadap satu pulau pada hakikatnya adalah ancaman terhadap seluruh bangsa.\" Pernyataan ini mencerminkan Nusantara sebagai satu kesatuan ...",
+   "opsi": {
+    "A": "pertahanan dan keamanan",
+    "B": "bahasa",
+    "C": "sosial dan budaya",
+    "D": "politik luar negeri",
+    "E": "ekonomi"
+   },
+   "jawaban": "A",
+   "pembahasan": "Kesatuan pertahanan dan keamanan berarti seluruh bangsa ikut memikul pembelaan setiap jengkal wilayah.",
+   "trik": "Kata kuncinya \"ancaman\".",
+   "infoBenar": "Kesatuan lainnya: politik, ekonomi, serta sosial dan budaya.",
+   "infoSalah": "Kesatuan ekonomi berbicara tentang kekayaan alam dan pemerataan kesejahteraan."
+  },
+  {
+   "topik": "WK: Kewarganegaraan",
+   "tingkat": "sulit",
+   "teks": "Warga asing yang ingin menjadi WNI lewat pewarganegaraan harus memenuhi syarat umur dan lama tinggal menurut UU Nomor 12 Tahun 2006. Yang memenuhi keduanya adalah orang yang ...",
+   "opsi": {
+    "A": "berumur 16 tahun, belum kawin, dan tinggal 6 tahun berturut-turut",
+    "B": "berumur 22 tahun dan tinggal 9 tahun tidak berturut-turut",
+    "C": "berumur 30 tahun dan tinggal 3 tahun berturut-turut",
+    "D": "berumur 40 tahun dan tinggal 8 tahun tidak berturut-turut",
+    "E": "berumur 25 tahun dan tinggal 5 tahun berturut-turut"
+   },
+   "jawaban": "E",
+   "pembahasan": "Syaratnya berumur 18 tahun atau sudah kawin, dan tinggal paling singkat 5 tahun berturut-turut atau 10 tahun tidak berturut-turut (Pasal 9).",
+   "trik": "Hafalkan 18, 5, dan 10.",
+   "infoBenar": "Syarat lain antara lain dapat berbahasa Indonesia dan mengakui Pancasila serta UUD 1945.",
+   "infoSalah": "Delapan dan sembilan tahun tidak berturut-turut masih kurang dari sepuluh."
+  },
+  {
+   "topik": "WK: Kewarganegaraan",
+   "tingkat": "mudah",
+   "teks": "Seorang warga berkata, \"Jalan di kampung saya rusak, jadi saya berhenti membayar pajak.\" Tanggapan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "ia harus diam, karena warga tidak berhak menilai cara pemerintah memakai pajak",
+    "B": "pajaknya tetap dibayar, dan keluhannya disampaikan lewat jalur resmi",
+    "C": "ia benar, karena kewajiban hilang bila pelayanan belum memuaskan",
+    "D": "pajaknya dibayar separuh sampai jalannya selesai diperbaiki",
+    "E": "pajaknya langsung diserahkan kepada tukang untuk memperbaiki jalan"
+   },
+   "jawaban": "B",
+   "pembahasan": "Membayar pajak adalah kewajiban menurut undang-undang. Mengawasi dan mengkritik penggunaannya adalah hak.",
+   "trik": "Cari pilihan yang menjalankan kewajiban dan memakai hak sekaligus.",
+   "infoBenar": "Keluhan dapat disampaikan lewat kanal pengaduan pemerintah atau wakil rakyat.",
+   "infoSalah": "Berhenti membayar justru mengurangi dana untuk memperbaiki jalan."
+  },
+  {
+   "topik": "PN: Deret Angka",
+   "tingkat": "mudah",
+   "teks": "Angka berikutnya dari deret ini adalah ...\n4, 7, 13, 25, 49, ...",
+   "opsi": {
+    "A": "98",
+    "B": "95",
+    "C": "85",
+    "D": "97",
+    "E": "73"
+   },
+   "jawaban": "D",
+   "pembahasan": "Selisihnya 3, 6, 12, 24, lalu 48. 49 + 48 = 97.",
+   "trik": "Selisihnya berlipat dua.",
+   "infoBenar": "Jalan lain: × 2 − 1. 49 × 2 − 1 = 97.",
+   "infoSalah": "Jawaban 73 menambah 24 sekali lagi."
+  },
+  {
+   "topik": "PN: Deret Angka",
+   "tingkat": "sedang",
+   "teks": "Angka berikutnya dari deret ini adalah ...\n5, 20, 8, 17, 11, 14, 14, ...",
+   "opsi": {
+    "A": "10",
+    "B": "20",
+    "C": "11",
+    "D": "17",
+    "E": "13"
+   },
+   "jawaban": "C",
+   "pembahasan": "Dua deret berselang: 5, 8, 11, 14 (+ 3) dan 20, 17, 14 (− 3). Giliran deret kedua: 11.",
+   "trik": "Naik-turun → lompat satu.",
+   "infoBenar": "Yang ditanya suku ke-8, genap, jadi ikut 20, 17, 14.",
+   "infoSalah": "Jawaban 17 melanjutkan deret pertama."
+  },
+  {
+   "topik": "PN: Deret Angka",
+   "tingkat": "sedang",
+   "teks": "Angka berikutnya dari deret ini adalah ...\n3, 4, 8, 9, 18, 19, ...",
+   "opsi": {
+    "A": "36",
+    "B": "39",
+    "C": "28",
+    "D": "20",
+    "E": "38"
+   },
+   "jawaban": "E",
+   "pembahasan": "Polanya bergantian: + 1, × 2, + 1, × 2, + 1, lalu × 2. 19 × 2 = 38.",
+   "trik": "Pasangkan: (4, 8), (9, 18), (19, 38).",
+   "infoBenar": "Tambahan + 1 yang berulang adalah petunjuknya.",
+   "infoSalah": "Jawaban 20 memakai + 1 dua kali berturut-turut."
+  },
+  {
+   "topik": "PN: Deret Angka",
+   "tingkat": "sulit",
+   "teks": "Angka berikutnya dari deret ini adalah ...\n2, 3, 10, 15, 26, ...",
+   "opsi": {
+    "A": "37",
+    "B": "35",
+    "C": "39",
+    "D": "41",
+    "E": "36"
+   },
+   "jawaban": "B",
+   "pembahasan": "Bandingkan dengan kuadrat 1, 4, 9, 16, 25, 36. Polanya bergantian + 1 dan − 1. Jadi 36 − 1 = 35.",
+   "trik": "Lepas kostumnya: cari bilangan kuadrat terdekat.",
+   "infoBenar": "Periksa: 1 + 1, 4 − 1, 9 + 1, 16 − 1, 25 + 1.",
+   "infoSalah": "Jawaban 37 memakai + 1, padahal gilirannya − 1."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sedang",
+   "teks": "Harga sepatu Rp400.000 di dua toko. Toko pertama memberi diskon 50%, lalu 20% lagi dari harga setelah diskon. Toko kedua memberi diskon langsung 65%. Selisih harga akhirnya adalah ...",
+   "opsi": {
+    "A": "Rp20.000",
+    "B": "Rp0",
+    "C": "Rp80.000",
+    "D": "Rp40.000",
+    "E": "Rp60.000"
+   },
+   "jawaban": "A",
+   "pembahasan": "Toko pertama: 400.000 × 0,5 × 0,8 = 160.000. Toko kedua: 400.000 × 0,35 = 140.000. Selisihnya 20.000.",
+   "trik": "50% lalu 20% sama dengan diskon 60%, bukan 70%. Selisihnya 5% dari 400.000.",
+   "infoBenar": "Toko kedua lebih murah, walaupun \"50% + 20%\" terdengar lebih besar.",
+   "infoSalah": "Kalau kedua diskon itu dijumlahkan menjadi 70%, selisihnya memang tetap 20.000, tetapi toko yang lebih murah menjadi tertukar."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sedang",
+   "teks": "Seorang pedagang membeli 50 kaus seharga Rp40.000 per potong. Sebanyak 60% terjual Rp60.000 per potong, dan sisanya Rp45.000 per potong. Persentase untungnya adalah ...",
+   "opsi": {
+    "A": "50%",
+    "B": "31,25%",
+    "C": "35%",
+    "D": "70%",
+    "E": "26%"
+   },
+   "jawaban": "C",
+   "pembahasan": "Modal 2.000.000. Hasil 30 × 60.000 + 20 × 45.000 = 2.700.000. Untung 700.000, yaitu 35% dari modal.",
+   "trik": "Andaikan 10 kaus: 6 untung 20 ribu, 4 untung 5 ribu. 140 dari 400 = 35%.",
+   "infoBenar": "Persentase untung selalu dihitung dari modal.",
+   "infoSalah": "Jawaban 31,25% adalah rata-rata biasa dari 50% dan 12,5%."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "mudah",
+   "teks": "Setelah dipotong iuran 5%, seorang pegawai menerima Rp4.560.000. Gajinya sebelum dipotong adalah ...",
+   "opsi": {
+    "A": "Rp4.332.000",
+    "B": "Rp4.860.000",
+    "C": "Rp5.016.000",
+    "D": "Rp4.788.000",
+    "E": "Rp4.800.000"
+   },
+   "jawaban": "E",
+   "pembahasan": "Rp4.560.000 adalah 95%-nya. 4.560.000 : 0,95 = 4.800.000.",
+   "trik": "Uji pilihan: 5% dari 4.800.000 adalah 240.000. Cocok.",
+   "infoBenar": "Persennya milik gaji semula, bukan gaji yang diterima.",
+   "infoSalah": "Jawaban 4.788.000 menambahkan 5% dari gaji yang diterima."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sedang",
+   "teks": "Sisi sebuah lapangan persegi diperpanjang 20%. Luasnya bertambah ...",
+   "opsi": {
+    "A": "24%",
+    "B": "44%",
+    "C": "20%",
+    "D": "40%",
+    "E": "144%"
+   },
+   "jawaban": "B",
+   "pembahasan": "1,2 × 1,2 = 1,44. Luasnya menjadi 144%, jadi bertambah 44%.",
+   "trik": "Andaikan sisinya 10: luas 100 menjadi 144.",
+   "infoBenar": "Dua sisi yang sama-sama membesar membuat pengalinya dipakai dua kali.",
+   "infoSalah": "Jawaban 144% adalah luas barunya, bukan tambahannya."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sulit",
+   "teks": "Agus dapat menyelesaikan sebuah pekerjaan dalam 10 hari, dan Bayu dalam 15 hari. Mereka bekerja bersama selama 3 hari, lalu Bayu pergi dan Agus melanjutkannya sendiri. Seluruh pekerjaan selesai dalam ... hari",
+   "opsi": {
+    "A": "5",
+    "B": "9",
+    "C": "6",
+    "D": "8",
+    "E": "7"
+   },
+   "jawaban": "D",
+   "pembahasan": "Bersama: 1/10 + 1/15 = 1/6 per hari. Dalam 3 hari selesai 1/2. Sisanya 1/2 dikerjakan Agus dalam 5 hari. Totalnya 3 + 5 = 8 hari.",
+   "trik": "Anggap pekerjaannya 30 bagian: Agus 3, Bayu 2 per hari. 3 × 5 = 15, sisanya 15 : 3 = 5.",
+   "infoBenar": "Jika Bayu tidak pergi, pekerjaannya selesai dalam 6 hari.",
+   "infoSalah": "Jawaban 5 hanya menghitung hari setelah Bayu pergi."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sedang",
+   "teks": "Sebanyak 8 petugas menghabiskan 24 botol air selama 6 jam bertugas. Dengan kebutuhan yang sama, 12 petugas selama 5 jam memerlukan ... botol",
+   "opsi": {
+    "A": "30",
+    "B": "28",
+    "C": "20",
+    "D": "36",
+    "E": "45"
+   },
+   "jawaban": "A",
+   "pembahasan": "Setiap petugas memerlukan 24 : 8 : 6 = 0,5 botol per jam. 12 × 5 × 0,5 = 30.",
+   "trik": "Cari dulu kebutuhan satu orang dalam satu jam.",
+   "infoBenar": "Cara lain: 24 × 12/8 × 5/6 = 30.",
+   "infoSalah": "Jawaban 36 belum memperhitungkan jam yang berkurang."
+  },
+  {
+   "topik": "PN: Aritmetika & Perbandingan",
+   "tingkat": "sedang",
+   "teks": "Perbandingan anggota regu A : B = 2 : 3, dan B : C = 4 : 5. Regu C lebih banyak 35 orang daripada regu A. Banyak anggota regu B adalah ...",
+   "opsi": {
+    "A": "84",
+    "B": "75",
+    "C": "60",
+    "D": "40",
+    "E": "55"
+   },
+   "jawaban": "C",
+   "pembahasan": "Samakan B: A : B : C = 8 : 12 : 15. Selisih C dan A adalah 7 bagian = 35, jadi 1 bagian = 5. B = 60.",
+   "trik": "Samakan dulu angka yang muncul di kedua perbandingan.",
+   "infoBenar": "A 40, B 60, C 75. Periksa: 75 − 40 = 35.",
+   "infoSalah": "Jawaban 40 dan 75 adalah banyak anggota regu A dan C."
+  },
+  {
+   "topik": "PN: Jarak & Geometri",
+   "tingkat": "sedang",
+   "teks": "Perahu patroli menempuh 30 km searah arus dalam 2 jam. Untuk kembali melawan arus, perahu itu memerlukan 3 jam. Kecepatan arus sungai adalah ... km/jam",
+   "opsi": {
+    "A": "3",
+    "B": "12,5",
+    "C": "5",
+    "D": "2,5",
+    "E": "2"
+   },
+   "jawaban": "D",
+   "pembahasan": "Searah arus 15 km/jam, melawan arus 10 km/jam. Selisihnya 5, yaitu dua kali kecepatan arus. Jadi arusnya 2,5 km/jam.",
+   "trik": "Arus = setengah dari selisih kedua kecepatan.",
+   "infoBenar": "Kecepatan perahunya sendiri 12,5 km/jam.",
+   "infoSalah": "Jawaban 5 lupa membagi dua: arus membantu saat pergi dan menghambat saat kembali."
+  },
+  {
+   "topik": "PN: Jarak & Geometri",
+   "tingkat": "sulit",
+   "teks": "Dua pelari mengelilingi lintasan 400 m dari garis mulai yang sama dan ke arah yang sama. Kecepatan mereka 5 m/detik dan 3 m/detik. Pelari cepat pertama kali menyusul pelari lambat setelah ... detik",
+   "opsi": {
+    "A": "133",
+    "B": "200",
+    "C": "80",
+    "D": "400",
+    "E": "50"
+   },
+   "jawaban": "B",
+   "pembahasan": "Untuk menyusul, pelari cepat harus unggul satu putaran, yaitu 400 m. Ia unggul 2 m setiap detik. 400 : 2 = 200 detik.",
+   "trik": "Searah → kecepatannya dikurangkan.",
+   "infoBenar": "Saat itu pelari cepat menempuh 1.000 m dan pelari lambat 600 m. Selisihnya tepat satu putaran.",
+   "infoSalah": "Jawaban 50 berlaku bila mereka berlari berlawanan arah."
+  },
+  {
+   "topik": "PN: Jarak & Geometri",
+   "tingkat": "mudah",
+   "teks": "Roda alat pengukur jalan berdiameter 70 cm. Setelah berputar 500 kali, panjang jalan yang diukur adalah ... (π = 22/7)",
+   "opsi": {
+    "A": "1.100 m",
+    "B": "2.200 m",
+    "C": "550 m",
+    "D": "350 m",
+    "E": "1.540 m"
+   },
+   "jawaban": "A",
+   "pembahasan": "Kelilingnya 22/7 × 70 = 220 cm = 2,2 m. 500 × 2,2 = 1.100 m.",
+   "trik": "Sekali berputar = sekali keliling.",
+   "infoBenar": "Diameter kelipatan 7 memang dipilih agar cocok dengan 22/7.",
+   "infoSalah": "Jawaban 2.200 m memakai 70 cm sebagai jari-jari."
+  },
+  {
+   "topik": "PN: Data & Statistika",
+   "tingkat": "sedang",
+   "stimulus": "Hasil pemeriksaan kendaraan di sebuah pos (data rekaan):\nSenin: 120 diperiksa, 18 melanggar\nSelasa: 80 diperiksa, 16 melanggar\nRabu: 150 diperiksa, 21 melanggar\nKamis: 100 diperiksa, 17 melanggar",
+   "teks": "Hari dengan persentase pelanggaran terendah adalah ...",
+   "opsi": {
+    "A": "Senin",
+    "B": "Kamis",
+    "C": "Senin dan Kamis",
+    "D": "Selasa",
+    "E": "Rabu"
+   },
+   "jawaban": "E",
+   "pembahasan": "Senin 15%, Selasa 20%, Rabu 14%, Kamis 17%.",
+   "trik": "Bagi yang melanggar dengan yang diperiksa.",
+   "infoBenar": "Rabu: 21 dari 150 sama dengan 14 dari 100.",
+   "infoSalah": "Rabu justru memiliki jumlah pelanggar terbanyak, tetapi yang diperiksa juga paling banyak."
+  },
+  {
+   "topik": "PN: Data & Statistika",
+   "tingkat": "sedang",
+   "stimulus": "Hasil pemeriksaan kendaraan di sebuah pos (data rekaan):\nSenin: 120 diperiksa, 18 melanggar\nSelasa: 80 diperiksa, 16 melanggar\nRabu: 150 diperiksa, 21 melanggar\nKamis: 100 diperiksa, 17 melanggar",
+   "teks": "Persentase pelanggaran dari semua kendaraan yang diperiksa selama empat hari itu adalah ...",
+   "opsi": {
+    "A": "15%",
+    "B": "17%",
+    "C": "18%",
+    "D": "16%",
+    "E": "16,5%"
+   },
+   "jawaban": "D",
+   "pembahasan": "Semua pelanggar 72, semua yang diperiksa 450. 72 : 450 = 16%.",
+   "trik": "Jumlahkan dulu, baru dibagi.",
+   "infoBenar": "72/450 = 8/50 = 16%.",
+   "infoSalah": "Jawaban 16,5% adalah rata-rata biasa dari keempat persennya."
+  },
+  {
+   "topik": "PN: Data & Statistika",
+   "tingkat": "sulit",
+   "stimulus": "Hasil pemeriksaan kendaraan di sebuah pos (data rekaan):\nSenin: 120 diperiksa, 18 melanggar\nSelasa: 80 diperiksa, 16 melanggar\nRabu: 150 diperiksa, 21 melanggar\nKamis: 100 diperiksa, 17 melanggar",
+   "teks": "Pada hari Jumat akan diperiksa 50 kendaraan. Agar persentase pelanggaran selama lima hari menjadi tepat 15%, banyak pelanggar pada hari Jumat harus ...",
+   "opsi": {
+    "A": "3",
+    "B": "10",
+    "C": "7",
+    "D": "8",
+    "E": "5"
+   },
+   "jawaban": "A",
+   "pembahasan": "Seluruhnya 500 kendaraan. 15% × 500 = 75. Sudah ada 72, jadi 3.",
+   "trik": "Hitung target jumlahnya, lalu kurangi yang sudah ada.",
+   "infoBenar": "3 dari 50 adalah 6%, jauh di bawah hari-hari lain.",
+   "infoSalah": "Jawaban 7 atau 8 adalah sekitar 15% dari 50, tanpa menutup kelebihan hari sebelumnya."
+  },
+  {
+   "topik": "PN: Data & Statistika",
+   "tingkat": "sedang",
+   "teks": "Rata-rata nilai 20 peserta adalah 72. Seorang peserta menyusul, dan rata-rata 21 peserta menjadi 73. Nilai peserta itu adalah ...",
+   "opsi": {
+    "A": "94",
+    "B": "93",
+    "C": "73",
+    "D": "92",
+    "E": "74"
+   },
+   "jawaban": "B",
+   "pembahasan": "21 × 73 = 1.533 dan 20 × 72 = 1.440. Selisihnya 93.",
+   "trik": "Ia harus bernilai 73, ditambah 1 untuk setiap peserta lama: 73 + 20 = 93.",
+   "infoBenar": "Satu orang mengangkat rata-rata 20 orang, jadi nilainya harus jauh lebih tinggi.",
+   "infoSalah": "Jawaban 74 menganggap ia cukup sedikit di atas rata-rata."
+  },
+  {
+   "topik": "PN: Data & Statistika",
+   "tingkat": "sulit",
+   "teks": "Lima data memiliki rata-rata 9 dan median 10. Satu-satunya modus adalah 12. Jumlah dua data terkecilnya adalah ...",
+   "opsi": {
+    "A": "10",
+    "B": "13",
+    "C": "22",
+    "D": "9",
+    "E": "11"
+   },
+   "jawaban": "E",
+   "pembahasan": "Jumlah semua data 45. Setelah diurutkan, yang ketiga 10. Modusnya 12, jadi yang keempat dan kelima sama-sama 12. Dua yang terkecil berjumlah 45 − 10 − 24 = 11.",
+   "trik": "Tulis lima kotak, lalu isi yang pasti: _, _, 10, 12, 12.",
+   "infoBenar": "Kedua data terkecil tidak boleh sama, karena modusnya hanya satu.",
+   "infoSalah": "Jawaban 22 adalah jumlah median dan modusnya."
+  },
+  {
+   "topik": "PN: Peluang & Aljabar",
+   "tingkat": "sedang",
+   "teks": "Dari 6 anggota akan dipilih seorang ketua dan seorang sekretaris yang berbeda. Salah seorang anggota, Fajar, tidak bersedia menjadi ketua. Banyak susunan yang mungkin adalah ...",
+   "opsi": {
+    "A": "20",
+    "B": "36",
+    "C": "25",
+    "D": "15",
+    "E": "30"
+   },
+   "jawaban": "C",
+   "pembahasan": "Ketua: 5 cara (selain Fajar). Sekretaris: 5 orang yang tersisa, termasuk Fajar. 5 × 5 = 25.",
+   "trik": "Isi dulu jabatan yang ada syaratnya.",
+   "infoBenar": "Cara lain: tanpa syarat 30, dikurangi 5 susunan dengan Fajar sebagai ketua.",
+   "infoSalah": "Jawaban 20 mencoret Fajar dari kedua jabatan, padahal ia boleh menjadi sekretaris."
+  },
+  {
+   "topik": "PN: Peluang & Aljabar",
+   "tingkat": "sulit",
+   "teks": "Peluang Dewi lulus tes psikologi 0,8 dan lulus tes jasmani 0,6. Kedua tes tidak saling memengaruhi. Peluang Dewi lulus tepat satu tes adalah ...",
+   "opsi": {
+    "A": "0,32",
+    "B": "0,44",
+    "C": "0,70",
+    "D": "0,48",
+    "E": "0,92"
+   },
+   "jawaban": "B",
+   "pembahasan": "Lulus psikologi saja 0,8 × 0,4 = 0,32. Lulus jasmani saja 0,2 × 0,6 = 0,12. Jumlahnya 0,44.",
+   "trik": "\"Tepat satu\" berarti ada dua kemungkinan yang dijumlahkan.",
+   "infoBenar": "Lulus keduanya 0,48, gagal keduanya 0,08. Ditambah 0,44 menjadi 1.",
+   "infoSalah": "Jawaban 0,92 adalah peluang lulus paling sedikit satu tes."
+  },
+  {
+   "topik": "PN: Peluang & Aljabar",
+   "tingkat": "mudah",
+   "teks": "Setiap peserta mengikuti paling sedikit satu dari dua cabang. Ada 40 peserta, 27 mengikuti lari, dan 22 mengikuti renang. Banyak peserta yang hanya mengikuti lari adalah ...",
+   "opsi": {
+    "A": "5",
+    "B": "13",
+    "C": "27",
+    "D": "18",
+    "E": "9"
+   },
+   "jawaban": "D",
+   "pembahasan": "Yang mengikuti keduanya 27 + 22 − 40 = 9. Yang hanya lari 27 − 9 = 18.",
+   "trik": "Yang tidak mengikuti renang pasti hanya lari: 40 − 22 = 18.",
+   "infoBenar": "Hanya lari 18, keduanya 9, hanya renang 13. Jumlahnya 40.",
+   "infoSalah": "Jawaban 9 mengikuti keduanya, sedangkan 13 hanya renang."
+  },
+  {
+   "topik": "PN: Peluang & Aljabar",
+   "tingkat": "sedang",
+   "teks": "Harga 2 helm dan 3 rompi Rp850.000. Harga 4 helm dan 1 rompi Rp950.000. Harga 1 helm dan 1 rompi adalah ...",
+   "opsi": {
+    "A": "Rp450.000",
+    "B": "Rp400.000",
+    "C": "Rp360.000",
+    "D": "Rp300.000",
+    "E": "Rp350.000"
+   },
+   "jawaban": "E",
+   "pembahasan": "Persamaan pertama dikali 2: 4 helm + 6 rompi = 1.700.000. Dikurangi persamaan kedua: 5 rompi = 750.000, jadi rompi 150.000 dan helm 200.000.",
+   "trik": "Samakan banyak helmnya dulu, lalu kurangkan.",
+   "infoBenar": "Periksa: 4 × 200.000 + 150.000 = 950.000.",
+   "infoSalah": "Jawaban 360.000 membagi jumlah kedua harga dengan jumlah barangnya (1.800.000 : 10 × 2)."
+  },
+  {
+   "topik": "PN: Peluang & Aljabar",
+   "tingkat": "sulit",
+   "teks": "Di tempat parkir ada 30 kendaraan yang terdiri atas motor dan mobil. Jumlah seluruh rodanya 84. Tarif motor Rp2.000 dan mobil Rp5.000. Uang parkir yang terkumpul adalah ...",
+   "opsi": {
+    "A": "Rp96.000",
+    "B": "Rp105.000",
+    "C": "Rp84.000",
+    "D": "Rp150.000",
+    "E": "Rp114.000"
+   },
+   "jawaban": "A",
+   "pembahasan": "Kalau semuanya motor, rodanya 60. Kelebihan 24 roda berasal dari 12 mobil. Motornya 18. Uangnya 18 × 2.000 + 12 × 5.000 = 96.000.",
+   "trik": "Andaikan semuanya motor, lalu bagi kelebihan rodanya dengan 2.",
+   "infoBenar": "Periksa: 18 × 2 + 12 × 4 = 84 roda.",
+   "infoSalah": "Jawaban 114.000 muncul bila banyak motor dan mobilnya tertukar."
+  },
+  {
+   "topik": "PN: Jarak & Geometri",
+   "tingkat": "sedang",
+   "teks": "Kolam berukuran 20 m × 10 m dikelilingi jalan setapak selebar 1 m di semua sisinya. Luas jalan setapak itu adalah ... m²",
+   "opsi": {
+    "A": "31",
+    "B": "60",
+    "C": "64",
+    "D": "62",
+    "E": "264"
+   },
+   "jawaban": "C",
+   "pembahasan": "Luas luar 22 × 12 = 264. Luas kolam 200. Luas jalan 264 − 200 = 64.",
+   "trik": "Lebar 1 m menambah 2 m pada panjang dan lebar.",
+   "infoBenar": "Keliling kolam 60 m, ditambah empat sudut masing-masing 1 m².",
+   "infoSalah": "Jawaban 60 melupakan keempat sudutnya."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "sedang",
+   "teks": "The number of accidents ... since the new traffic lights were installed.",
+   "opsi": {
+    "A": "has fallen",
+    "B": "fell",
+    "C": "is falling",
+    "D": "were falling",
+    "E": "have fallen"
+   },
+   "jawaban": "A",
+   "pembahasan": "Since menandai kejadian yang berlanjut sampai sekarang, dan pelakunya the number (tunggal).",
+   "trik": "Coret \"of accidents\". The number → has.",
+   "infoBenar": "A number of accidents (banyak kecelakaan) justru jamak: have.",
+   "infoSalah": "Fell dipakai bila waktunya sudah selesai, misalnya last year."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "mudah",
+   "teks": "If I ... you, I would report the problem right away.",
+   "opsi": {
+    "A": "have been",
+    "B": "am",
+    "C": "were",
+    "D": "be",
+    "E": "will be"
+   },
+   "jawaban": "C",
+   "pembahasan": "Pengandaian yang tidak nyata di masa sekarang: if + bentuk lampau, would + kata kerja dasar.",
+   "trik": "Ada would → if diikuti bentuk lampau.",
+   "infoBenar": "\"If I were you\" artinya kalau aku jadi kamu.",
+   "infoSalah": "Am dipakai untuk kenyataan, padahal aku bukan kamu."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "sedang",
+   "teks": "All the documents must ... before noon.",
+   "opsi": {
+    "A": "signed",
+    "B": "sign",
+    "C": "to be signed",
+    "D": "be signing",
+    "E": "be signed"
+   },
+   "jawaban": "E",
+   "pembahasan": "Sesudah must dipakai kata kerja dasar. Dokumen dikenai tindakan, jadi be + bentuk ketiga.",
+   "trik": "Dokumen tidak menandatangani. Dokumen ditandatangani.",
+   "infoBenar": "Pola yang sama: can be seen, should be checked.",
+   "infoSalah": "Sesudah must tidak memakai to."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "sedang",
+   "teks": "The officer asked me where ...",
+   "opsi": {
+    "A": "had I parked my car",
+    "B": "do I park my car",
+    "C": "parked I my car",
+    "D": "I had parked my car",
+    "E": "did I park my car"
+   },
+   "jawaban": "D",
+   "pembahasan": "Pertanyaan yang berada di dalam kalimat memakai urutan biasa: pelaku dulu, baru kata kerja.",
+   "trik": "Ada \"asked me where\" → urutannya seperti kalimat berita.",
+   "infoBenar": "Pertanyaan aslinya: \"Where did you park your car?\"",
+   "infoSalah": "Urutan terbalik hanya untuk pertanyaan langsung."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "sulit",
+   "teks": "Hardly had the match started ... it began to rain.",
+   "opsi": {
+    "A": "then",
+    "B": "when",
+    "C": "while",
+    "D": "than",
+    "E": "until"
+   },
+   "jawaban": "B",
+   "pembahasan": "Hardly ... when artinya baru saja ... ketika. Hardly di awal membuat susunannya terbalik: had the match started.",
+   "trik": "Pasangan setia: hardly → when, no sooner → than.",
+   "infoBenar": "Artinya: pertandingan baru saja dimulai ketika hujan turun.",
+   "infoSalah": "Than adalah pasangan no sooner, bukan hardly."
+  },
+  {
+   "topik": "ING: Grammar",
+   "tingkat": "mudah",
+   "teks": "Both the driver and his passengers ... unhurt when the ambulance arrived.",
+   "opsi": {
+    "A": "were",
+    "B": "is",
+    "C": "has been",
+    "D": "be",
+    "E": "was"
+   },
+   "jawaban": "A",
+   "pembahasan": "Both ... and selalu jamak, dan kejadiannya lampau (arrived).",
+   "trik": "Both → dua pihak → jamak.",
+   "infoBenar": "Unhurt artinya tidak terluka.",
+   "infoSalah": "Was dipakai untuk satu pelaku."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "mudah",
+   "teks": "The commander had to postpone the training because of the storm.\n\nThe word \"postpone\" is closest in meaning to ...",
+   "opsi": {
+    "A": "begin",
+    "B": "shorten",
+    "C": "repeat",
+    "D": "delay",
+    "E": "cancel"
+   },
+   "jawaban": "D",
+   "pembahasan": "Postpone berarti menunda ke waktu lain.",
+   "trik": "Post = sesudah. Dipindahkan ke waktu sesudahnya.",
+   "infoBenar": "Latihannya tetap akan dilaksanakan.",
+   "infoSalah": "Cancel berarti membatalkan, tidak jadi sama sekali."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "sedang",
+   "teks": "Many victims are reluctant to report a crime because they are afraid of the attacker.\n\nThe word \"reluctant\" is closest in meaning to ...",
+   "opsi": {
+    "A": "required",
+    "B": "grateful",
+    "C": "unwilling",
+    "D": "eager",
+    "E": "unable"
+   },
+   "jawaban": "C",
+   "pembahasan": "Mereka takut, jadi enggan melapor. Unwilling artinya tidak mau.",
+   "trik": "Tutup katanya, isi sendiri: \"korban ... melapor karena takut\".",
+   "infoBenar": "Enggan berbeda dengan tidak bisa.",
+   "infoSalah": "Unable berarti tidak mampu, padahal mereka sebenarnya bisa."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "mudah",
+   "teks": "The bridge is only temporary. A new one will be finished next year.\n\nThe opposite of \"temporary\" is ...",
+   "opsi": {
+    "A": "modern",
+    "B": "expensive",
+    "C": "narrow",
+    "D": "dangerous",
+    "E": "permanent"
+   },
+   "jawaban": "E",
+   "pembahasan": "Temporary berarti sementara. Lawannya permanent, tetap.",
+   "trik": "Petunjuknya: \"a new one will be finished next year\".",
+   "infoBenar": "Kata kerabatnya: temporarily, untuk sementara.",
+   "infoSalah": "Modern berkaitan dengan usia jembatan, bukan lama pemakaiannya."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "sedang",
+   "teks": "Every guard is responsible ... the safety of the visitors.",
+   "opsi": {
+    "A": "to",
+    "B": "for",
+    "C": "about",
+    "D": "with",
+    "E": "of"
+   },
+   "jawaban": "B",
+   "pembahasan": "Responsible for diikuti hal yang menjadi tanggung jawab.",
+   "trik": "Hafalkan sebagai satu paket: responsible for.",
+   "infoBenar": "Responsible to dipakai untuk orang yang menerima laporan kita.",
+   "infoSalah": "Di sini yang mengikuti adalah tugasnya (safety), bukan atasannya."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "mudah",
+   "teks": "Tourist: \"Excuse me, could you tell me how to get to the station?\"\nOfficer: \"...\"",
+   "opsi": {
+    "A": "Go straight ahead and turn left at the bank.",
+    "B": "Yes, I have been to the station many times.",
+    "C": "You should have bought a ticket yesterday.",
+    "D": "The train leaves at nine every morning.",
+    "E": "It was built more than fifty years ago."
+   },
+   "jawaban": "A",
+   "pembahasan": "Yang ditanya adalah jalan menuju stasiun, jadi jawabannya petunjuk arah.",
+   "trik": "How to get to = bagaimana caranya ke.",
+   "infoBenar": "Could you tell me adalah bentuk tanya yang sopan, bukan pertanyaan tentang kemampuan.",
+   "infoSalah": "Jadwal kereta tidak menjawab pertanyaan tentang arah."
+  },
+  {
+   "topik": "ING: Vocabulary & Dialogue",
+   "tingkat": "sedang",
+   "teks": "Dani: \"I'm so sorry I'm late. The bus broke down.\"\nTrainer: \"...\"",
+   "opsi": {
+    "A": "You're welcome. Please come again tomorrow.",
+    "B": "Congratulations. You deserve it.",
+    "C": "No, thanks. I can do it myself.",
+    "D": "Yes, please. I'd like some more.",
+    "E": "That's all right. We haven't started yet."
+   },
+   "jawaban": "E",
+   "pembahasan": "Jawaban yang wajar untuk permintaan maaf adalah memaafkan dan menenangkan.",
+   "trik": "Sorry dijawab \"That's all right\" atau \"Never mind\".",
+   "infoBenar": "We haven't started yet berarti kami belum mulai.",
+   "infoSalah": "You're welcome adalah jawaban untuk ucapan terima kasih."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sedang",
+   "stimulus": "FREE FIRST AID COURSE\nThe Community Centre is offering a free first aid course on three Saturdays, starting on 10 April, from 8 to 11 a.m. The course is open to anyone aged 16 or over. Participants under 18 must bring a letter of permission from a parent. Only 25 places are available, so please register by 3 April. To register, send a text message with your full name and age. We are not able to take phone calls. Certificates will be given only to participants who attend all three sessions.",
+   "teks": "Who can join the course without a letter from a parent?",
+   "opsi": {
+    "A": "A student aged 15",
+    "B": "A student aged 19",
+    "C": "Only people over 25",
+    "D": "Anyone aged 16 or over",
+    "E": "A student aged 17"
+   },
+   "jawaban": "B",
+   "pembahasan": "Yang berumur di bawah 18 tahun harus membawa surat izin. Umur 19 tidak perlu.",
+   "trik": "Cari \"under 18\" di teks.",
+   "infoBenar": "Batas umur mengikuti kursus 16, batas surat izin 18. Keduanya berbeda.",
+   "infoSalah": "Angka 25 di teks adalah jumlah tempat, bukan umur."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "mudah",
+   "stimulus": "FREE FIRST AID COURSE\nThe Community Centre is offering a free first aid course on three Saturdays, starting on 10 April, from 8 to 11 a.m. The course is open to anyone aged 16 or over. Participants under 18 must bring a letter of permission from a parent. Only 25 places are available, so please register by 3 April. To register, send a text message with your full name and age. We are not able to take phone calls. Certificates will be given only to participants who attend all three sessions.",
+   "teks": "How many hours does the whole course last?",
+   "opsi": {
+    "A": "6 hours",
+    "B": "3 hours",
+    "C": "9 hours",
+    "D": "11 hours",
+    "E": "24 hours"
+   },
+   "jawaban": "C",
+   "pembahasan": "Tiga kali pertemuan, masing-masing dari pukul 8 sampai 11, yaitu 3 jam. 3 × 3 = 9.",
+   "trik": "Whole course berarti seluruh kursus.",
+   "infoBenar": "Jawabannya tidak tertulis, tetapi dapat dihitung dari dua keterangan.",
+   "infoSalah": "Tiga jam adalah lama satu pertemuan."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sedang",
+   "stimulus": "FREE FIRST AID COURSE\nThe Community Centre is offering a free first aid course on three Saturdays, starting on 10 April, from 8 to 11 a.m. The course is open to anyone aged 16 or over. Participants under 18 must bring a letter of permission from a parent. Only 25 places are available, so please register by 3 April. To register, send a text message with your full name and age. We are not able to take phone calls. Certificates will be given only to participants who attend all three sessions.",
+   "teks": "How should people register for the course?",
+   "opsi": {
+    "A": "By sending an old certificate",
+    "B": "By visiting on 10 April",
+    "C": "By paying a small fee",
+    "D": "By sending a text message",
+    "E": "By calling the centre"
+   },
+   "jawaban": "D",
+   "pembahasan": "\"To register, send a text message with your full name and age.\"",
+   "trik": "Cari kata register.",
+   "infoBenar": "Pendaftaran ditutup 3 April, sedangkan kursusnya mulai 10 April.",
+   "infoSalah": "Teks mengatakan mereka tidak dapat menerima panggilan telepon."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sedang",
+   "stimulus": "FREE FIRST AID COURSE\nThe Community Centre is offering a free first aid course on three Saturdays, starting on 10 April, from 8 to 11 a.m. The course is open to anyone aged 16 or over. Participants under 18 must bring a letter of permission from a parent. Only 25 places are available, so please register by 3 April. To register, send a text message with your full name and age. We are not able to take phone calls. Certificates will be given only to participants who attend all three sessions.",
+   "teks": "Rani attends the first and the third session, but misses the second. She will ...",
+   "opsi": {
+    "A": "get a place in the next course",
+    "B": "not receive a certificate",
+    "C": "be asked to bring a letter",
+    "D": "have to pay for the course",
+    "E": "receive a certificate in April"
+   },
+   "jawaban": "B",
+   "pembahasan": "Sertifikat hanya untuk yang mengikuti ketiga pertemuan.",
+   "trik": "Perhatikan kata only dan all.",
+   "infoBenar": "Misses di sini berarti tidak hadir.",
+   "infoSalah": "Teks tidak menyebut adanya kursus berikutnya."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sedang",
+   "stimulus": "When someone collapses in an empty street, the only person passing by usually stops to help. When the street is crowded, help may come more slowly. Psychologists call this the bystander effect. The people in the crowd are not necessarily heartless. Each of them assumes that somebody else has already called for help. They also look at one another, see calm faces, and decide that nothing serious is happening.\n\nThere is a simple way to break this pattern. Instead of shouting \"Help!\" to the whole crowd, point at one person and give a clear instruction: \"You in the red jacket, please call an ambulance.\" A responsibility that was spread among twenty people now rests on one.",
+   "teks": "What is the main idea of the passage?",
+   "opsi": {
+    "A": "Psychologists disagree about why people refuse to help others",
+    "B": "People in big cities care less about strangers than villagers do",
+    "C": "Crowds may delay help, but a direct request can solve this",
+    "D": "Shouting loudly is the best way to get help from a crowd",
+    "E": "Ambulances arrive more slowly when the streets are crowded"
+   },
+   "jawaban": "C",
+   "pembahasan": "Paragraf pertama menjelaskan masalahnya, paragraf kedua memberi jalan keluarnya. Gagasan utama harus memuat keduanya.",
+   "trik": "Dua paragraf → payungnya harus menaungi dua-duanya.",
+   "infoBenar": "Kalimat \"There is a simple way\" menandai pergantian dari masalah ke solusi.",
+   "infoSalah": "Yang lambat adalah pertolongan dari orang sekitar, bukan ambulansnya."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sedang",
+   "stimulus": "When someone collapses in an empty street, the only person passing by usually stops to help. When the street is crowded, help may come more slowly. Psychologists call this the bystander effect. The people in the crowd are not necessarily heartless. Each of them assumes that somebody else has already called for help. They also look at one another, see calm faces, and decide that nothing serious is happening.\n\nThere is a simple way to break this pattern. Instead of shouting \"Help!\" to the whole crowd, point at one person and give a clear instruction: \"You in the red jacket, please call an ambulance.\" A responsibility that was spread among twenty people now rests on one.",
+   "teks": "The word \"heartless\" in the first paragraph is closest in meaning to ...",
+   "opsi": {
+    "A": "ashamed",
+    "B": "nervous",
+    "C": "unhealthy",
+    "D": "unkind",
+    "E": "careful"
+   },
+   "jawaban": "D",
+   "pembahasan": "Heartless berarti tidak berperasaan. Penulis mengatakan orang-orang itu belum tentu demikian.",
+   "trik": "-less berarti tanpa: tanpa hati.",
+   "infoBenar": "Lawannya kind-hearted, baik hati.",
+   "infoSalah": "Kata ini tidak berkaitan dengan kesehatan jantung."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sulit",
+   "stimulus": "When someone collapses in an empty street, the only person passing by usually stops to help. When the street is crowded, help may come more slowly. Psychologists call this the bystander effect. The people in the crowd are not necessarily heartless. Each of them assumes that somebody else has already called for help. They also look at one another, see calm faces, and decide that nothing serious is happening.\n\nThere is a simple way to break this pattern. Instead of shouting \"Help!\" to the whole crowd, point at one person and give a clear instruction: \"You in the red jacket, please call an ambulance.\" A responsibility that was spread among twenty people now rests on one.",
+   "teks": "According to the passage, why do calm faces in the crowd matter?",
+   "opsi": {
+    "A": "They show that an ambulance has arrived",
+    "B": "They help the victim to feel more relaxed",
+    "C": "They make people want to talk to each other",
+    "D": "They prove that the crowd has been trained",
+    "E": "They make the situation seem less serious"
+   },
+   "jawaban": "E",
+   "pembahasan": "\"... see calm faces, and decide that nothing serious is happening.\"",
+   "trik": "Tunjuk kalimatnya, lalu cari pilihan dengan kata lain.",
+   "infoBenar": "Setiap orang membaca wajah yang lain, dan semuanya sama-sama keliru.",
+   "infoSalah": "Perasaan korban tidak dibahas dalam teks."
+  },
+  {
+   "topik": "ING: Reading",
+   "tingkat": "sulit",
+   "stimulus": "When someone collapses in an empty street, the only person passing by usually stops to help. When the street is crowded, help may come more slowly. Psychologists call this the bystander effect. The people in the crowd are not necessarily heartless. Each of them assumes that somebody else has already called for help. They also look at one another, see calm faces, and decide that nothing serious is happening.\n\nThere is a simple way to break this pattern. Instead of shouting \"Help!\" to the whole crowd, point at one person and give a clear instruction: \"You in the red jacket, please call an ambulance.\" A responsibility that was spread among twenty people now rests on one.",
+   "teks": "Which action best follows the advice in the passage?",
+   "opsi": {
+    "A": "Asking one shopper to call the security guard",
+    "B": "Calling for help from as far away as possible",
+    "C": "Telling everyone in the shop to do something",
+    "D": "Waiting until the crowd becomes smaller",
+    "E": "Asking the crowd who wants to help first"
+   },
+   "jawaban": "A",
+   "pembahasan": "Saran penulis: pilih satu orang dan beri perintah yang jelas.",
+   "trik": "Cari yang menyebut satu orang dan satu tugas.",
+   "infoBenar": "Tanggung jawab yang terbagi membuat setiap orang menunggu yang lain.",
+   "infoSalah": "Meminta semua orang melakukan \"sesuatu\" justru mengulang masalahnya."
+  },
+  {
+   "topik": "IND: Ejaan & Kata Baku",
+   "tingkat": "mudah",
+   "teks": "Kalimat yang seluruh katanya baku adalah ...",
+   "opsi": {
+    "A": "Ia mengurus ijin praktek dan ijasahnya.",
+    "B": "Ia mengurus izin praktek dan ijazahnya.",
+    "C": "Ia mengurus izin praktik dan ijasahnya.",
+    "D": "Ia mengurus ijin praktik dan ijazahnya.",
+    "E": "Ia mengurus izin praktik dan ijazahnya."
+   },
+   "jawaban": "E",
+   "pembahasan": "Bentuk bakunya izin, praktik, dan ijazah.",
+   "trik": "Periksa satu kata di semua pilihan, lalu coret.",
+   "infoBenar": "Kata kerjanya berpraktik atau mempraktikkan.",
+   "infoSalah": "Ijin dan praktek sering terdengar, tetapi tidak baku."
+  },
+  {
+   "topik": "IND: Ejaan & Kata Baku",
+   "tingkat": "sedang",
+   "teks": "Penulisan gabungan kata yang benar terdapat pada kalimat ...",
+   "opsi": {
+    "A": "Bus antar kota beroperasi lagi pascabanjir.",
+    "B": "Bus antarkota beroperasi lagi pascabanjir.",
+    "C": "Bus antarkota beroperasi lagi pasca banjir.",
+    "D": "Bus antar kota beroperasi lagi pasca banjir.",
+    "E": "Bus antar-kota beroperasi lagi pasca-banjir."
+   },
+   "jawaban": "B",
+   "pembahasan": "Antar- dan pasca- adalah bentuk terikat, jadi ditulis serangkai dengan kata dasar yang mengikutinya.",
+   "trik": "Bentuk yang tidak dapat berdiri sendiri ditulis serangkai.",
+   "infoBenar": "Contoh lain: antarkelas, pascapanen, tunarungu.",
+   "infoSalah": "Tanda hubung dipakai bila diikuti huruf kapital, misalnya pasca-Orde Baru."
+  },
+  {
+   "topik": "IND: Ejaan & Kata Baku",
+   "tingkat": "sedang",
+   "teks": "Kalimat dengan kata berimbuhan yang semuanya benar adalah ...",
+   "opsi": {
+    "A": "Latihan itu mengubah kebiasaan dan mensukseskan acara.",
+    "B": "Latihan itu merubah kebiasaan dan mensukseskan acara.",
+    "C": "Latihan itu merubah kebiasaan dan menyukseskan acara.",
+    "D": "Latihan itu mengubah kebiasaan dan menyukseskan acara.",
+    "E": "Latihan itu mengobah kebiasaan dan menyukseskan acara."
+   },
+   "jawaban": "D",
+   "pembahasan": "Kata dasarnya ubah, jadi mengubah. Huruf s pada sukses luluh, jadi menyukseskan.",
+   "trik": "Cari kata dasarnya dulu: ubah, bukan rubah.",
+   "infoBenar": "Huruf k, p, s, dan t luluh: mengirim, memakai, menyapu, menulis.",
+   "infoSalah": "Rubah adalah nama hewan."
+  },
+  {
+   "topik": "IND: Ejaan & Kata Baku",
+   "tingkat": "sulit",
+   "teks": "Penulisan bilangan yang benar terdapat pada kalimat ...",
+   "opsi": {
+    "A": "Lomba ke-5 itu diikuti siswa kelas XI.",
+    "B": "Lomba kelima itu diikuti siswa kelas ke-XI.",
+    "C": "Lomba ke 5 itu diikuti siswa kelas XI.",
+    "D": "Lomba ke-V itu diikuti siswa kelas XI.",
+    "E": "Lomba ke-lima itu diikuti siswa kelas XI."
+   },
+   "jawaban": "A",
+   "pembahasan": "Bilangan tingkat ditulis ke-5, V, atau kelima.",
+   "trik": "Angka biasa memakai \"ke-\". Angka Romawi tanpa \"ke-\". Huruf ditulis serangkai.",
+   "infoBenar": "Jadi yang benar: abad XX, abad ke-20, atau abad kedua puluh.",
+   "infoSalah": "Angka Romawi sudah menyatakan urutan, sehingga tidak memerlukan ke-."
+  },
+  {
+   "topik": "IND: Ejaan & Kata Baku",
+   "tingkat": "mudah",
+   "teks": "Seorang panitia berkata, \"Rapatnya nggak jadi gara-gara hujan.\" Kalimat yang tepat untuk pengumuman resmi adalah ...",
+   "opsi": {
+    "A": "Rapatnya batal soalnya hujan.",
+    "B": "Rapat dibatalkan dikarenakan oleh sebab hujan.",
+    "C": "Rapat dibatalkan karena hujan.",
+    "D": "Rapatnya enggak jadi karena hujan.",
+    "E": "Rapat dibatalkan gara-gara hujan."
+   },
+   "jawaban": "C",
+   "pembahasan": "Kalimat resmi memakai kata baku dan hemat.",
+   "trik": "Periksa dua hal: kata tidak baku dan kata yang mubazir.",
+   "infoBenar": "Kata \"dibatalkan\" berarti tidak jadi. Kalau dipindahkan waktunya, tulis \"ditunda\".",
+   "infoSalah": "\"Dikarenakan oleh sebab\" mengulang arti yang sama."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "sedang",
+   "teks": "Kalimat yang paling efektif adalah ...",
+   "opsi": {
+    "A": "Untuk peserta yang terlambat dilarang tidak boleh masuk.",
+    "B": "Bagi yang terlambat dilarang masuk.",
+    "C": "Kepada peserta yang terlambat agar supaya tidak masuk.",
+    "D": "Bagi peserta yang terlambat tidak boleh masuk.",
+    "E": "Peserta yang terlambat tidak boleh masuk."
+   },
+   "jawaban": "E",
+   "pembahasan": "Subjeknya jelas (peserta yang terlambat) dan tidak ada kata yang berlebihan.",
+   "trik": "Coret kata depan di awal. Siapa pelakunya?",
+   "infoBenar": "\"Dilarang tidak boleh\" bahkan berarti sebaliknya.",
+   "infoSalah": "Kata \"bagi\" di depan membuat kalimat kehilangan subjek."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "sedang",
+   "teks": "Pembawa acara berkata, \"Untuk sambutan berikutnya, waktu dan tempat kami persilakan.\" Perbaikan yang tepat adalah ...",
+   "opsi": {
+    "A": "Waktu dan tempat kami haturkan kepada Kepala Desa.",
+    "B": "Sambutan berikutnya kami persilakan waktu dan tempatnya.",
+    "C": "Bapak Kepala Desa kami persilakan menyampaikan sambutan.",
+    "D": "Waktu kami persilakan, dan tempat sudah kami sediakan.",
+    "E": "Untuk Bapak Kepala Desa, waktu dipersilakan dengan hormat."
+   },
+   "jawaban": "C",
+   "pembahasan": "Yang dipersilakan adalah orang, bukan waktu dan tempat.",
+   "trik": "Tanya: siapa yang dipersilakan?",
+   "infoBenar": "Kesalahan seperti ini disebut kesalahan nalar.",
+   "infoSalah": "Mengganti katanya saja tidak cukup bila yang dipersilakan tetap waktu."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "mudah",
+   "teks": "Kalimat yang TIDAK memuat kata mubazir adalah ...",
+   "opsi": {
+    "A": "Para siswa berkumpul di lapangan.",
+    "B": "Para siswa-siswa berkumpul di lapangan.",
+    "C": "Banyak siswa-siswa berkumpul di lapangan.",
+    "D": "Seluruh para siswa berkumpul di lapangan.",
+    "E": "Semua siswa-siswa berkumpul di lapangan."
+   },
+   "jawaban": "A",
+   "pembahasan": "Kata para sudah menyatakan jamak, jadi bendanya tidak perlu diulang.",
+   "trik": "Cukup satu penanda jamak.",
+   "infoBenar": "Contoh mubazir lain: naik ke atas, sangat sekali.",
+   "infoSalah": "Banyak, semua, dan seluruh juga sudah menyatakan jamak."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "mudah",
+   "teks": "Latihan pekan ini sangat berat. ..., tidak seorang pun peserta mengundurkan diri.\n\nUngkapan penghubung yang tepat adalah ...",
+   "opsi": {
+    "A": "Dengan demikian",
+    "B": "Meskipun demikian",
+    "C": "Oleh karena itu",
+    "D": "Misalnya",
+    "E": "Selain itu"
+   },
+   "jawaban": "B",
+   "pembahasan": "Latihan berat biasanya membuat orang mundur. Kenyataannya tidak, jadi kedua kalimat itu berlawanan.",
+   "trik": "Beri tanda: berat (−), bertahan (+). Arahnya berlawanan.",
+   "infoBenar": "Padanannya: namun, akan tetapi.",
+   "infoSalah": "Oleh karena itu menyatakan akibat."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "sedang",
+   "teks": "Susunlah kalimat berikut menjadi paragraf yang padu.\n(1) Petugas lalu mencatat kronologi kejadiannya.\n(2) Orang yang kehilangan dompet sebaiknya segera melapor.\n(3) Setelah itu, pelapor menerima surat tanda bukti.\n(4) Untuk itu, datanglah ke kantor polisi terdekat.",
+   "opsi": {
+    "A": "(1), (3), (2), (4)",
+    "B": "(4), (2), (1), (3)",
+    "C": "(2), (1), (4), (3)",
+    "D": "(2), (4), (1), (3)",
+    "E": "(2), (4), (3), (1)"
+   },
+   "jawaban": "D",
+   "pembahasan": "Saran umum (2), cara melakukannya (4), yang dilakukan petugas (1), dan hasilnya (3).",
+   "trik": "Kalimat yang dimulai dengan \"untuk itu\", \"lalu\", atau \"setelah itu\" tidak bisa di awal.",
+   "infoBenar": "\"Untuk itu\" menunjuk kembali ke kata melapor.",
+   "infoSalah": "Surat tanda bukti baru diberikan setelah kejadiannya dicatat."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "sedang",
+   "teks": "Andi merapikan peralatan. Sinta mencatat nama warga. Beni membagikan makanan. Semua anggota regu bekerja sesuai dengan tugasnya. Pola pengembangan paragraf tersebut adalah ...",
+   "opsi": {
+    "A": "sebab ke akibat",
+    "B": "masalah ke penyelesaian",
+    "C": "umum ke khusus",
+    "D": "pertanyaan ke jawaban",
+    "E": "khusus ke umum"
+   },
+   "jawaban": "E",
+   "pembahasan": "Tiga contoh lebih dulu, lalu disimpulkan pada kalimat terakhir.",
+   "trik": "Cari letak payungnya: di akhir.",
+   "infoBenar": "Paragraf seperti ini disebut induktif.",
+   "infoSalah": "Bila kalimat terakhir dipindah ke awal, polanya menjadi umum ke khusus."
+  },
+  {
+   "topik": "IND: Kalimat & Paragraf",
+   "tingkat": "sedang",
+   "teks": "Jika hujan deras, latihan dipindahkan ke aula. Hari ini latihan tidak dipindahkan ke aula. Kesimpulan yang tepat adalah ...",
+   "opsi": {
+    "A": "aula sedang dipakai untuk acara lain",
+    "B": "hari ini latihan libur",
+    "C": "hari ini tidak hujan deras",
+    "D": "hari ini hujan turun dengan deras",
+    "E": "besok latihan dipindahkan ke aula"
+   },
+   "jawaban": "C",
+   "pembahasan": "Bagian belakang tidak terjadi, jadi bagian depan juga tidak terjadi.",
+   "trik": "Mundur membawa kata \"tidak\".",
+   "infoBenar": "Hujan ringan masih mungkin, karena yang disangkal hanya hujan deras.",
+   "infoSalah": "Alasan lain seperti aula yang dipakai tidak disebut dalam pernyataan."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sedang",
+   "stimulus": "(1) Banyak orang tua memakai helm ketika mengantar anak, tetapi membiarkan anaknya tanpa helm. (2) Alasan yang sering terdengar adalah jaraknya dekat. (3) Padahal, sebagian besar perjalanan sehari-hari memang berjarak dekat, sehingga banyak kecelakaan justru terjadi di sekitar rumah. (4) Selain itu, kepala anak lebih besar dibandingkan dengan tubuhnya, sehingga lebih mudah terbentur ketika jatuh. (5) Anak juga peniru yang baik. (6) Jika helm selalu dipakai, sekalipun hanya ke warung, anak akan menganggapnya sebagai hal yang wajar. (7) Kebiasaan kecil seperti itu lebih berpengaruh daripada nasihat panjang.",
+   "teks": "Gagasan utama bacaan tersebut adalah ...",
+   "opsi": {
+    "A": "Anak perlu dibiasakan memakai helm, termasuk untuk jarak dekat",
+    "B": "Helm anak perlu dijual dengan harga yang lebih terjangkau",
+    "C": "Kecelakaan di sekitar rumah lebih parah daripada di jalan raya",
+    "D": "Orang tua perlu lebih sering memberi nasihat kepada anaknya",
+    "E": "Ukuran kepala anak lebih besar dibandingkan dengan tubuhnya"
+   },
+   "jawaban": "A",
+   "pembahasan": "Semua kalimat mendukung satu pesan: biasakan helm pada anak, walaupun jaraknya dekat.",
+   "trik": "Uji payung: apakah semua kalimat membicarakan ini?",
+   "infoBenar": "Kalimat (6) dan (7) memuat pesan penulis.",
+   "infoSalah": "Ukuran kepala anak hanya salah satu alasan, jadi terlalu sempit."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sedang",
+   "stimulus": "(1) Banyak orang tua memakai helm ketika mengantar anak, tetapi membiarkan anaknya tanpa helm. (2) Alasan yang sering terdengar adalah jaraknya dekat. (3) Padahal, sebagian besar perjalanan sehari-hari memang berjarak dekat, sehingga banyak kecelakaan justru terjadi di sekitar rumah. (4) Selain itu, kepala anak lebih besar dibandingkan dengan tubuhnya, sehingga lebih mudah terbentur ketika jatuh. (5) Anak juga peniru yang baik. (6) Jika helm selalu dipakai, sekalipun hanya ke warung, anak akan menganggapnya sebagai hal yang wajar. (7) Kebiasaan kecil seperti itu lebih berpengaruh daripada nasihat panjang.",
+   "teks": "Fungsi kalimat (3) dalam bacaan tersebut adalah ...",
+   "opsi": {
+    "A": "menyimpulkan seluruh bacaan",
+    "B": "mengulang isi kalimat (1)",
+    "C": "memberi contoh tambahan untuk kalimat (2)",
+    "D": "membantah alasan pada kalimat (2)",
+    "E": "mendukung alasan pada kalimat (2)"
+   },
+   "jawaban": "D",
+   "pembahasan": "Kalimat (2) menyebut alasan \"jaraknya dekat\". Kalimat (3) menunjukkan bahwa jarak dekat justru berisiko.",
+   "trik": "Kata \"padahal\" menandai bantahan.",
+   "infoBenar": "Inilah inti alasan penulis.",
+   "infoSalah": "Contoh akan searah dengan kalimat sebelumnya, sedangkan ini berlawanan."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sedang",
+   "stimulus": "(1) Banyak orang tua memakai helm ketika mengantar anak, tetapi membiarkan anaknya tanpa helm. (2) Alasan yang sering terdengar adalah jaraknya dekat. (3) Padahal, sebagian besar perjalanan sehari-hari memang berjarak dekat, sehingga banyak kecelakaan justru terjadi di sekitar rumah. (4) Selain itu, kepala anak lebih besar dibandingkan dengan tubuhnya, sehingga lebih mudah terbentur ketika jatuh. (5) Anak juga peniru yang baik. (6) Jika helm selalu dipakai, sekalipun hanya ke warung, anak akan menganggapnya sebagai hal yang wajar. (7) Kebiasaan kecil seperti itu lebih berpengaruh daripada nasihat panjang.",
+   "teks": "Tindakan yang paling sesuai dengan saran penulis adalah ...",
+   "opsi": {
+    "A": "membelikan helm orang dewasa agar dapat dipakai lebih lama",
+    "B": "memakaikan helm pada anak saat ke warung 300 meter dari rumah",
+    "C": "menasihati anak tentang bahaya kecelakaan lalu lintas setiap hari libur",
+    "D": "memakaikan helm pada anak hanya saat melewati jalan raya",
+    "E": "melarang anak ikut naik motor sampai ia cukup besar"
+   },
+   "jawaban": "B",
+   "pembahasan": "Penulis menekankan kebiasaan yang konsisten, termasuk untuk jarak dekat.",
+   "trik": "Cari yang berupa kebiasaan dan berjarak dekat.",
+   "infoBenar": "Kalimat (6) menyebut contoh yang hampir sama.",
+   "infoSalah": "Nasihat disebut kurang berpengaruh dibandingkan kebiasaan."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sulit",
+   "stimulus": "(1) Banyak orang tua memakai helm ketika mengantar anak, tetapi membiarkan anaknya tanpa helm. (2) Alasan yang sering terdengar adalah jaraknya dekat. (3) Padahal, sebagian besar perjalanan sehari-hari memang berjarak dekat, sehingga banyak kecelakaan justru terjadi di sekitar rumah. (4) Selain itu, kepala anak lebih besar dibandingkan dengan tubuhnya, sehingga lebih mudah terbentur ketika jatuh. (5) Anak juga peniru yang baik. (6) Jika helm selalu dipakai, sekalipun hanya ke warung, anak akan menganggapnya sebagai hal yang wajar. (7) Kebiasaan kecil seperti itu lebih berpengaruh daripada nasihat panjang.",
+   "teks": "Pernyataan berikut yang sesuai dengan isi bacaan adalah ...",
+   "opsi": {
+    "A": "Anak lebih menurut kepada nasihat daripada contoh",
+    "B": "Kecelakaan hanya terjadi di jalan yang dekat dengan rumah",
+    "C": "Jarak dekat membuat helm tidak lagi diperlukan",
+    "D": "Bentuk tubuh anak membuat kepalanya lebih mudah terbentur",
+    "E": "Semua orang tua lupa memakaikan helm pada anaknya"
+   },
+   "jawaban": "D",
+   "pembahasan": "Sesuai dengan kalimat (4).",
+   "trik": "Tunjuk kalimatnya, lalu periksa kekuatan katanya.",
+   "infoBenar": "Kata \"hanya\" dan \"semua\" tidak ada di bacaan.",
+   "infoSalah": "Bacaan menyebut \"banyak orang tua\", bukan semua."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sedang",
+   "stimulus": "Ketua OSIS menulis, \"Ponsel sebaiknya dilarang sepenuhnya di sekolah. Sejak ponsel dititipkan pada jam pelajaran bulan lalu, siswa lebih banyak mengobrol saat istirahat. Nilai rata-rata ulangan Matematika kelas XI pun naik dari 70 menjadi 78.\"\n\nSeorang guru menanggapi, \"Saya setuju ponsel dititipkan pada jam pelajaran. Namun, soal ulangan bulan lalu memang lebih mudah. Selain itu, sebagian siswa tinggal jauh dan perlu menghubungi orang tuanya sepulang sekolah.\"",
+   "teks": "Perbedaan pendapat antara ketua OSIS dan guru itu terletak pada ...",
+   "opsi": {
+    "A": "manfaat mengobrol pada jam istirahat",
+    "B": "perlu tidaknya ponsel dititipkan saat pelajaran",
+    "C": "kapan sebaiknya ulangan dibuat",
+    "D": "siapa yang boleh menyusun soal ulangan",
+    "E": "seberapa luas ponsel perlu dibatasi"
+   },
+   "jawaban": "E",
+   "pembahasan": "Keduanya setuju ponsel dititipkan pada jam pelajaran. Ketua OSIS ingin larangan penuh, guru tidak.",
+   "trik": "Cari dulu yang disepakati, lalu coret.",
+   "infoBenar": "Kata kuncinya \"sepenuhnya\" dan \"pada jam pelajaran\".",
+   "infoSalah": "Penitipan saat pelajaran justru disetujui keduanya."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "mudah",
+   "stimulus": "Ketua OSIS menulis, \"Ponsel sebaiknya dilarang sepenuhnya di sekolah. Sejak ponsel dititipkan pada jam pelajaran bulan lalu, siswa lebih banyak mengobrol saat istirahat. Nilai rata-rata ulangan Matematika kelas XI pun naik dari 70 menjadi 78.\"\n\nSeorang guru menanggapi, \"Saya setuju ponsel dititipkan pada jam pelajaran. Namun, soal ulangan bulan lalu memang lebih mudah. Selain itu, sebagian siswa tinggal jauh dan perlu menghubungi orang tuanya sepulang sekolah.\"",
+   "teks": "Sikap guru terhadap usul ketua OSIS adalah ...",
+   "opsi": {
+    "A": "menolak seluruhnya",
+    "B": "tidak berpendapat",
+    "C": "setuju sebagian",
+    "D": "setuju sepenuhnya",
+    "E": "mengejek usul"
+   },
+   "jawaban": "C",
+   "pembahasan": "Guru setuju ponsel dititipkan pada jam pelajaran, lalu menyampaikan dua keberatan.",
+   "trik": "Ada \"saya setuju\", lalu ada \"namun\".",
+   "infoBenar": "Menanggapi dengan cara ini membuat diskusi tetap terbuka.",
+   "infoSalah": "Kata \"namun\" menunjukkan bahwa persetujuannya tidak penuh."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sulit",
+   "stimulus": "Ketua OSIS menulis, \"Ponsel sebaiknya dilarang sepenuhnya di sekolah. Sejak ponsel dititipkan pada jam pelajaran bulan lalu, siswa lebih banyak mengobrol saat istirahat. Nilai rata-rata ulangan Matematika kelas XI pun naik dari 70 menjadi 78.\"\n\nSeorang guru menanggapi, \"Saya setuju ponsel dititipkan pada jam pelajaran. Namun, soal ulangan bulan lalu memang lebih mudah. Selain itu, sebagian siswa tinggal jauh dan perlu menghubungi orang tuanya sepulang sekolah.\"",
+   "teks": "Guru menyebut bahwa soal ulangan bulan lalu lebih mudah. Tujuannya adalah menunjukkan bahwa ...",
+   "opsi": {
+    "A": "nilai rata-rata 78 yang disebut ketua OSIS itu dipalsukan",
+    "B": "kenaikan nilai mungkin bukan karena ponsel dititipkan",
+    "C": "ponsel sebaiknya dipakai untuk mengerjakan ulangan",
+    "D": "guru Matematika tidak mampu membuat soal yang baik",
+    "E": "kelas XI seharusnya mendapat nilai yang lebih rendah lagi"
+   },
+   "jawaban": "B",
+   "pembahasan": "Ada penjelasan lain atas kenaikan nilai, yaitu soalnya lebih mudah.",
+   "trik": "Bersamaan belum tentu menjadi sebab.",
+   "infoBenar": "Alasan ketua OSIS menjadi lemah, tetapi belum tentu salah.",
+   "infoSalah": "Guru tidak meragukan angkanya, hanya penyebabnya."
+  },
+  {
+   "topik": "IND: Membaca",
+   "tingkat": "sulit",
+   "stimulus": "Ketua OSIS menulis, \"Ponsel sebaiknya dilarang sepenuhnya di sekolah. Sejak ponsel dititipkan pada jam pelajaran bulan lalu, siswa lebih banyak mengobrol saat istirahat. Nilai rata-rata ulangan Matematika kelas XI pun naik dari 70 menjadi 78.\"\n\nSeorang guru menanggapi, \"Saya setuju ponsel dititipkan pada jam pelajaran. Namun, soal ulangan bulan lalu memang lebih mudah. Selain itu, sebagian siswa tinggal jauh dan perlu menghubungi orang tuanya sepulang sekolah.\"",
+   "teks": "Data tambahan yang paling membantu menilai pengaruh penitipan ponsel terhadap nilai adalah ...",
+   "opsi": {
+    "A": "nilai dari soal yang sama sulitnya, sebelum dan sesudah aturan itu",
+    "B": "nilai ulangan Bahasa Indonesia kelas XII pada tahun lalu",
+    "C": "pendapat siswa kelas X tentang ponsel pada jam istirahat",
+    "D": "jumlah siswa kelas XI yang memiliki ponsel keluaran terbaru",
+    "E": "jarak rata-rata rumah siswa ke sekolah dalam kilometer"
+   },
+   "jawaban": "A",
+   "pembahasan": "Dengan tingkat kesulitan yang sama, perubahan nilai lebih mungkin berasal dari aturannya.",
+   "trik": "Ubah satu hal, samakan yang lain.",
+   "infoBenar": "Lebih baik lagi bila ada kelas pembanding yang tidak menitipkan ponsel.",
+   "infoSalah": "Jarak rumah berkaitan dengan keberatan guru yang lain, bukan dengan nilai."
+  }
+ ]
 };
   </script>
   <script src="/tryout/mesin.js"></script>
