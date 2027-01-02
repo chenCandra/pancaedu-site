@@ -16,6 +16,12 @@ window.GAMBAR = (function () {
       return s;
     },
     titik: function (n) { var s = ''; for (var i = 0; i < n; i++) s += '<circle cx="' + (15 + i % 3 * 15) + '" cy="' + (15 + Math.floor(i / 3) * 15) + '" r="5" fill="' + B + '"/>'; return s; },
+    // jarum dalam lingkaran (kuning bila penuh) dengan n titik di bawahnya
+    jarum: function (d, n, penuh) {
+      var s = '<circle cx="30" cy="24" r="18" fill="' + (penuh ? '#ffd25e' : '#fff') + '" stroke="' + T + '" stroke-width="2"/><g transform="rotate(' + d + ' 30 24)"><path d="M30 24V13" stroke="' + B + '" stroke-width="4.5"/><path d="M30 7L37 17H23Z" fill="' + B + '"/></g><circle cx="30" cy="24" r="3" fill="' + T + '"/>';
+      for (var i = 0; i < (n || 0); i++) s += '<circle cx="' + (30 + (i - (n - 1) / 2) * 10) + '" cy="51" r="3.6" fill="' + T + '"/>';
+      return s;
+    },
     ubin: function (isi) { return '<svg viewBox="0 0 60 64" role="img" aria-label="pilihan gambar">' + bingkai(isi, 0) + '</svg>'; },
     deret: function (a, tanpaTanya) {
       var n = a.length + (tanpaTanya ? 0 : 1);
@@ -43,6 +49,12 @@ window.DAFTAR_SESI = [
   { n: 14, ikon: '🔗', judul: 'Analogi kata', ket: 'Mencari hubungan yang kembar' },
   { n: 15, ikon: '🕐', judul: 'Pertigaan, perenaman, perlimaan', ket: 'Menghitung pecahan dengan jam dinding',
     tryout: { judul: 'Try Out 3: Paskibra Paket 3', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-03' } },
+  { n: 16, ikon: '💰', judul: 'Kali dan bagi 5, 25, 125', ket: 'Tukar dengan uang yang lebih besar' },
+  { n: 17, ikon: '👯', judul: 'Deret gambar: dua perubahan', ket: 'Ikuti satu ciri, langsung coret' },
+  { n: 18, ikon: '☂️', judul: 'Gagasan utama bacaan', ket: 'Mencari payung yang menaungi semua kalimat' },
+  { n: 19, ikon: '🪜', judul: 'Deret berselang dan bertingkat', ket: 'Lompat satu, atau selisih dari selisih' },
+  { n: 20, ikon: '🪑', judul: 'Urutan duduk dan peringkat', ket: 'Gambar, lalu isi yang pasti dulu',
+    tryout: { judul: 'Try Out 4: Paskibra Paket 4', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-04' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -197,5 +209,55 @@ window.KARTU_INGAT = (function () {
     ['1/4 + 1/6 = ...', '5/12', ['1/5', '7/12', '1/12'], '15 + 10 = 25 menit. 25/60 = 5/12.'],
     ['Ani mengerjakan 1/3 tugas dan Budi 2/5 tugas. Yang belum dikerjakan adalah ...', '4/15', ['11/15', '1/4', '5/8'], '20 + 24 = 44 menit. Sisanya 16/60 = 4/15.'],
     ['Yang paling besar di antara 3/5, 2/3, 7/12, dan 13/20 adalah ...', '2/3', ['13/20', '3/5', '7/12'], 'Dalam menit: 36, 40, 35, dan 39.']] },
+  { id: 's16-kali', sesi: 16, nama: 'Kali 25 dan 125', v: [
+    ['36 × 25 = ...', '900', ['800', '925', '950'], '36 : 4 = 9, tambah dua nol.'],
+    ['64 × 125 = ...', '8.000', ['6.400', '7.500', '8.200'], '64 : 8 = 8, tambah tiga nol.'],
+    ['Satu kardus berisi 125 buku. Isi 72 kardus adalah ... buku', '9.000', ['8.750', '9.250', '8.800'], '72 : 8 = 9, tambah tiga nol.'],
+    ['1,7 × 125 + 6,3 × 125 = ...', '1.000', ['875', '1.125', '800'], 'Sama-sama dikali 125: 8 × 125 = 1.000.']] },
+  { id: 's16-bagi', sesi: 16, nama: 'Bagi 5, 25, 125', v: [
+    ['700 : 25 = ...', '28', ['24', '32', '35'], '7 ratusan × 4 = 28.'],
+    ['430 : 5 = ...', '86', ['84', '88', '76'], '430 × 2 = 860, lalu hapus satu nol.'],
+    ['3.000 : 125 = ...', '24', ['25', '20', '32'], '3 ribuan × 8 = 24.'],
+    ['Sebanyak 630 telur dimasukkan ke kotak berisi 25 butir. Agar semua masuk, dibutuhkan ... kotak', '26', ['25', '24', '27'], '630 : 25 = 25,2. Sisa 5 telur tetap perlu satu kotak lagi.']] },
+  { id: 's17-dua', sesi: 17, nama: 'Dua perubahan', v: [
+    ['Gambar berikutnya adalah ...', u(G.jarum(270, 4)), [u(G.jarum(270, 3)), u(G.jarum(0, 4)), u(G.jarum(180, 4))], 'Jarum berputar 90°, titik bertambah satu.', G.deret([G.jarum(0, 1), G.jarum(90, 2), G.jarum(180, 3)])],
+    ['Gambar berikutnya adalah ...', u(G.petak(5, 7)), [u(G.petak(7, 5)), u(G.petak(5, 6)), u(G.petak(8, 7))], 'Biru dan kuning sama-sama maju satu petak di pinggir, searah jarum jam.', G.deret([G.petak(0, 2), G.petak(1, 5), G.petak(2, 8)])],
+    ['Gambar berikutnya adalah ...', u(G.jarum(135, 1, false)), [u(G.jarum(135, 1, true)), u(G.jarum(180, 1, false)), u(G.jarum(135, 2, false))], 'Jarum berputar 45°, titik berkurang satu, dan warna bergantian.', G.deret([G.jarum(0, 4, true), G.jarum(45, 3, false), G.jarum(90, 2, true)])],
+    ['Gambar berikutnya adalah ...', u(G.jarum(90, 4, true)), [u(G.jarum(90, 4, false)), u(G.jarum(180, 4, true)), u(G.jarum(45, 4, true))], 'Jarum berputar 45°, 90°, 135°, lalu 180°: 270° + 180° = 450° = 90°. Warna bergantian, titik tetap.', G.deret([G.jarum(0, 4, true), G.jarum(45, 4, false), G.jarum(135, 4, true), G.jarum(270, 4, false)])]] },
+  { id: 's17-temu', sesi: 17, nama: 'Kapan bertemu lagi?', v: [
+    ['Lampu A berkedip tiap 4 detik dan lampu B tiap 6 detik. Keduanya berkedip bersama setiap ... detik', '12', ['24', '10', '18'], 'KPK 4 dan 6 adalah 12.'],
+    ['Ali berenang tiap 9 hari dan Budi tiap 12 hari. Hari ini mereka bertemu di kolam. Mereka bertemu lagi ... hari kemudian', '36', ['108', '21', '27'], 'KPK 9 dan 12 adalah 36.'],
+    ['Dua bel berbunyi bersama sekarang. Bel pertama berbunyi tiap 10 detik dan bel kedua tiap 15 detik. Dalam 1 menit berikutnya, keduanya berbunyi bersama ... kali lagi', '2', ['1', '4', '6'], 'KPK 30 detik. 60 : 30 = 2.'],
+    ['Bus A berangkat tiap 15 menit dan bus B tiap 25 menit. Keduanya berangkat bersama pukul 06.00. Mereka berangkat bersama lagi pukul ...', '07.15', ['06.40', '07.00', '12.15'], 'KPK 15 dan 25 adalah 75 menit.']] },
+  { id: 's18-payung', sesi: 18, nama: 'Mencari payungnya', v: [
+    ['Kalimat yang menaungi semua kalimat lain dalam paragraf disebut kalimat ...', 'utama', ['penjelas', 'tanya', 'penutup'], 'Kalimat utama memuat gagasan utama.'],
+    ['"Jalan menjadi licin. Jarak pandang memendek. Genangan menutupi lubang." Gagasan utamanya adalah ...', 'hujan membuat berkendara berbahaya', ['genangan air menutupi lubang jalan', 'pengendara dilarang keluar rumah', 'semua jalan berlubang harus diperbaiki'], 'Ketiganya menjelaskan bahaya berkendara saat hujan.'],
+    ['Paragraf berisi tiga contoh, lalu kalimat "Dengan demikian, ...". Gagasan utamanya kemungkinan besar ada di ...', 'kalimat terakhir', ['kalimat pertama', 'contoh kedua', 'judulnya saja'], '"Dengan demikian" menandai kesimpulan.'],
+    ['"Banyak orang mengira hiu suka memangsa manusia. Namun, serangan hiu sangat jarang, dan sering terjadi karena hiu salah mengenali." Gagasan utamanya adalah ...', 'hiu tidak seberbahaya anggapan orang', ['hiu suka memangsa manusia', 'hiu sering salah mengenali manusia', 'semua hewan laut aman bagi manusia'], 'Pikiran penulis ada setelah "namun".']] },
+  { id: 's18-tipu', sesi: 18, nama: 'Pilihan yang menipu', v: [
+    ['Pilihan yang isinya benar, tetapi hanya berasal dari satu kalimat penjelas, disebut ...', 'terlalu sempit', ['terlalu luas', 'tidak ada di teks', 'paling tepat'], 'Ia tidak menaungi kalimat yang lain.'],
+    ['Paragraf membahas manfaat bersepeda bagi jantung. Pilihan "olahraga baik untuk semua orang" ...', 'terlalu luas', ['terlalu sempit', 'paling tepat', 'berlawanan dengan teks'], 'Teks hanya membahas bersepeda dan jantung.'],
+    ['Paragraf membahas cara merawat baterai ponsel. Pilihan "harga baterai makin mahal" ...', 'tidak ada di teks', ['terlalu sempit', 'paling tepat', 'menjadi kesimpulannya'], 'Harga tidak dibahas, walaupun mungkin benar.'],
+    ['"Gim melatih strategi dan kerja sama. Namun, bermain terlalu lama mengganggu tidur." Judul yang paling tepat adalah ...', 'Dua Sisi Bermain Gim', ['Bahaya Bermain Gim', 'Manfaat Bermain Gim', 'Sejarah Bermain Gim'], 'Judulnya harus menaungi manfaat dan akibat buruknya.']] },
+  { id: 's19-selang', sesi: 19, nama: 'Lompat satu', v: [
+    ['1, 20, 3, 18, 5, ...', '16', ['7', '6', '14'], 'Suku genap: 20, 18, lalu 16.'],
+    ['2, 50, 4, 45, 8, 40, ...', '16', ['10', '35', '12'], 'Suku ganjil: 2, 4, 8, lalu 16.'],
+    ['3, 6, 8, 16, 18, ...', '36', ['20', '28', '34'], 'Bergantian × 2 dan + 2. Sekarang giliran × 2.'],
+    ['7, 4, 9, 8, 11, 16, ...', '13', ['32', '18', '24'], 'Suku ke-7 ganjil: 7, 9, 11, lalu 13. Angka 32 adalah milik suku ke-8.']] },
+  { id: 's19-tingkat', sesi: 19, nama: 'Selisih dari selisih', v: [
+    ['5, 6, 8, 11, 15, ...', '20', ['19', '21', '18'], 'Selisihnya 1, 2, 3, 4, lalu 5.'],
+    ['3, 5, 9, 17, 33, ...', '65', ['49', '66', '57'], 'Selisihnya 2, 4, 8, 16, lalu 32.'],
+    ['1, 3, 8, 16, 27, ...', '41', ['38', '40', '43'], 'Selisihnya 2, 5, 8, 11, lalu 14.'],
+    ['2, 3, 7, 16, 32, ...', '57', ['48', '64', '55'], 'Selisihnya 1, 4, 9, 16, lalu 25.']] },
+  { id: 's20-antre', sesi: 20, nama: 'Depan dan belakang', v: [
+    ['Nina berada di urutan ke-4 dari depan dan ke-6 dari belakang. Banyak orang dalam barisan adalah ...', '9', ['10', '11', '8'], '4 + 6 − 1 = 9.'],
+    ['Dalam barisan 30 orang, Sari berada di urutan ke-11 dari depan. Dari belakang, ia berada di urutan ke- ...', '20', ['19', '18', '21'], 'Di belakangnya ada 19 orang, jadi ia urutan ke-20.'],
+    ['Dalam antrean 20 orang, Ali urutan ke-5 dari depan dan Budi urutan ke-5 dari belakang. Banyak orang di antara mereka adalah ...', '10', ['11', '9', '12'], 'Budi urutan ke-16 dari depan. Antara 5 dan 16 ada 10 orang.'],
+    ['Dini urutan ke-8 dari depan. Eko urutan ke-10 dari belakang dan berdiri di belakang Dini. Di antara mereka ada 3 orang. Banyak orang dalam barisan adalah ...', '21', ['17', '18', '20'], 'Dua orang berbeda: 8 + 3 + 10 = 21. Tidak dikurangi satu.']] },
+  { id: 's20-gambar', sesi: 20, nama: 'Gambar dulu', v: [
+    ['Ari lebih tua daripada Beni. Beni lebih tua daripada Caca. Yang paling muda adalah ...', 'Caca', ['Ari', 'Beni', 'belum pasti'], 'Ari > Beni > Caca.'],
+    ['Ari lebih tua daripada Beni. Ari juga lebih tua daripada Caca. Yang paling muda adalah ...', 'belum pasti', ['Ari', 'Beni', 'Caca'], 'Beni dan Caca belum dibandingkan.'],
+    ['Empat orang duduk sejajar. L di ujung kiri, M tepat di kanan L, dan N tidak duduk di ujung. O duduk di kursi ...', 'keempat', ['pertama', 'kedua', 'ketiga'], 'L, M, N, O.'],
+    ['Delapan orang duduk di meja bundar. Fani duduk tiga kursi di kanan Gani. Kalau dihitung lewat arah kiri, Fani berjarak ... kursi dari Gani', '5', ['3', '4', '6'], 'Satu putaran 8 kursi. 8 − 3 = 5.']] },
   ];
 })();

@@ -1,0 +1,51 @@
+Belajar.isi(16, {
+  versi: 1,
+  judul: 'Kali dan bagi 5, 25, 125',
+  materi: [
+    { judul: 'Tukar dengan uang yang lebih besar', isi: [
+      '<div class="umpama"><b>Umpama:</b> kamu punya 36 lembar uang Rp25 mainan. Daripada menghitung satu per satu, tukarkan: setiap 4 lembar menjadi Rp100. Kamu mendapat 9 lembar Rp100, yaitu Rp900. Selesai.</div>',
+      '<p>Itulah 36 × 25. Bilangan 5, 25, dan 125 istimewa karena dekat dengan 10, 100, dan 1.000:</p>',
+      '<table class="tb"><tr><th>Bilangan</th><th>Sama dengan</th></tr><tr><td>5</td><td>10 : 2</td></tr><tr><td>25</td><td>100 : 4</td></tr><tr><td>125</td><td>1.000 : 8</td></tr></table>',
+    ] },
+    { judul: 'Mengalikan', isi: [
+      '<table class="tb"><tr><th>Soal</th><th>Kerjakan</th><th>Hasil</th></tr><tr><td>46 × 5</td><td>460 : 2</td><td>230</td></tr><tr><td>36 × 25</td><td>3.600 : 4</td><td>900</td></tr><tr><td>56 × 125</td><td>56.000 : 8</td><td>7.000</td></tr></table>',
+      '<p>Lebih ringan lagi bila dibagi dulu: 36 : 4 = 9, lalu tambahkan dua nol. Hasilnya 900.</p>',
+    ] },
+    { judul: 'Membagi, kebalikannya', isi: [
+      '<table class="tb"><tr><th>Soal</th><th>Kerjakan</th><th>Hasil</th></tr><tr><td>430 : 5</td><td>430 × 2 : 10</td><td>86</td></tr><tr><td>700 : 25</td><td>700 × 4 : 100</td><td>28</td></tr><tr><td>3.000 : 125</td><td>3.000 × 8 : 1.000</td><td>24</td></tr></table>',
+      '<p>Hubungannya dengan Sesi 2: 0,25 = 1/4 dan 0,125 = 1/8. Jadi 0,125 × 72 juga cukup 72 : 8 = 9.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Gudang mengirim 48 kardus. Setiap kardus berisi 75 buku. Berapa buku seluruhnya?',
+    langkah: ['75 bukan bilangan istimewa tadi, tetapi 75 = 3 × 25.', '48 × 25 = 48 : 4 × 100 = 1.200.', 'Kalikan 3: 1.200 × 3 = <b>3.600</b> buku.', 'Cara lain: 75 = 3/4 dari 100. Jadi 3/4 × 4.800 = 3.600. Cocok.'],
+  },
+  trik: {
+    judul: 'Bagi dulu, baru tambahkan nol',
+    cepat: '<ul><li>× 5 → bagi <b>2</b>, tambah satu nol</li><li>× 25 → bagi <b>4</b>, tambah dua nol</li><li>× 125 → bagi <b>8</b>, tambah tiga nol</li></ul><p>Untuk pembagian, balikkan: <b>kali</b> 2, 4, atau 8, lalu <b>hapus</b> nolnya.</p>',
+    kenapa: '25 = 100/4, jadi mengalikan dengan 25 sama persis dengan mengalikan 100 lalu membagi 4. Urutannya boleh ditukar.',
+    batas: 'Paling nyaman bila bilangannya habis dibagi 2, 4, atau 8. Untuk 37 × 25, pecah dulu: 36 × 25 + 25 = 925.',
+  },
+  latihan: [
+    { t: '48 × 125 = ...', o: ['6.000', ['5.000', 'Ini 40 × 125. Masih ada 8 × 125 = 1.000.'], ['6.250', 'Ini 50 × 125.'], ['5.800', 'Periksa: 48 : 8 = 6, lalu tambahkan tiga nol.']],
+      biasa: '40 × 125 = 5.000 dan 8 × 125 = 1.000. Jumlahnya 6.000.', cepat: '48 : 8 = 6, tambah tiga nol.' },
+    { t: '1.300 : 25 = ...', o: ['52', ['32,5', 'Ini 1.300 : 40.'], ['48', '48 × 25 = 1.200, masih kurang 100.'], ['54', '54 × 25 = 1.350, kelebihan 50.']],
+      biasa: '25 × 50 = 1.250. Sisanya 50, yaitu 2 × 25. Jadi 52.', cepat: '13 ratusan, setiap ratusan berisi empat 25-an: 13 × 4 = 52.' },
+    { t: '3,6 × 25 + 6,4 × 25 = ...', o: ['250', ['90', 'Ini baru 3,6 × 25.'], ['225', 'Ini 9 × 25. Jumlah 3,6 + 6,4 adalah 10.'], ['260', 'Jumlahkan dulu 3,6 + 6,4, lalu kalikan 25.']],
+      biasa: '3,6 × 25 = 90 dan 6,4 × 25 = 160. Jumlahnya 250.', cepat: 'Sama-sama dikali 25: (3,6 + 6,4) × 25 = 10 × 25.' },
+    { t: '24 × 75 = ...', o: ['1.800', ['600', 'Ini 24 × 25. Masih harus dikali 3.'], ['1.750', 'Ini berakhiran 50. Padahal 24 × 75 habis dibagi 100.'], ['1.680', 'Ini 24 × 70. Masih kurang 24 × 5.']],
+      biasa: '24 × 70 = 1.680 dan 24 × 5 = 120. Jumlahnya 1.800.', cepat: '75 = 3/4 dari 100. 3/4 × 2.400 = 1.800.' },
+    { t: 'Sebanyak 1.110 siswa akan diangkut bus berkapasitas 25 orang. Paling sedikit dibutuhkan ... bus', o: ['45', ['44', '44 bus hanya memuat 1.100 siswa. Masih ada 10 siswa.'], ['46', 'Satu bus terlalu banyak. 45 bus sudah memuat 1.125 siswa.'], ['40', '40 bus hanya memuat 1.000 siswa.']],
+      biasa: '1.110 : 25 = 44,4. Siswa yang tersisa tetap perlu bus, jadi 45.', cepat: '11 ratusan × 4 = 44 bus, lalu satu bus lagi untuk 10 siswa.' },
+    { t: 'Semua pegawai gudang memakai helm.\nSebagian mahasiswa adalah pegawai gudang.\nKesimpulan yang pasti adalah ...', o: ['Sebagian mahasiswa memakai helm', ['Semua mahasiswa memakai helm', 'Hanya mahasiswa yang menjadi pegawai gudang yang pasti memakainya.'], ['Semua pemakai helm pegawai gudang', 'Ini membalik kata "semua".'], ['Sebagian mahasiswa tidak memakai helm', 'Mungkin, tetapi tidak dipastikan.']],
+      biasa: 'Mahasiswa yang menjadi pegawai gudang pasti memakai helm.', cepat: 'Coret "pegawai gudang", ikuti yang lemah: sebagian.' },
+    { t: 'Sumpah Pemuda 1928 tidak mengusir penjajah, tetapi sangat penting bagi kemerdekaan. Alasan yang paling tepat adalah ...', o: ['menyatukan perjuangan yang semula terpisah', ['membentuk tentara nasional yang pertama', 'Ikrar itu bukan pembentukan tentara.'], ['membuat Belanda segera mengakui kemerdekaan', 'Pengakuan kedaulatan baru terjadi pada tahun 1949.'], ['menetapkan presiden dan wakil presiden', 'Itu terjadi pada 18 Agustus 1945.']],
+      biasa: 'Persatuan pemuda berbagai daerah menjadi dasar perjuangan nasional.', cepat: '1908 organisasi, 1928 persatuan, 1945 merdeka.' },
+  ],
+  nyata: { stimulus: 'OSIS membeli hadiah lomba dengan uang Rp250.000.',
+    tabel: [['Barang', 'Jumlah', 'Harga satuan'], ['Buku catatan', '16', 'Rp12.500'], ['Pena', '24', 'Rp2.500']],
+    t: 'Apakah uangnya cukup?',
+    o: ['Kurang Rp10.000', ['Lebih Rp10.000', 'Totalnya Rp260.000, lebih besar daripada uang yang ada.'], ['Lebih Rp50.000', 'Ini baru dikurangi harga buku. Penanya belum dihitung.'], ['Kurang Rp60.000', 'Ini harga semua pena, bukan kekurangannya.']],
+    biasa: 'Buku 16 × 12.500 = 200.000. Pena 24 × 2.500 = 60.000. Total 260.000.', cepat: '16 : 8 = 2 dan 24 : 4 = 6. Jadi 200 ribu dan 60 ribu.' },
+  ingat: ['× 25 → bagi 4, tambah dua nol.', '× 125 → bagi 8, tambah tiga nol.', 'Soal bus dan kotak: sisa sedikit pun tetap perlu satu lagi.'],
+});
