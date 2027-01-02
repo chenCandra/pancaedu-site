@@ -1,0 +1,50 @@
+Belajar.isi(52, {
+  versi: 1,
+  judul: 'P lawan Q',
+  materi: [
+    { judul: 'Timbangan dua lengan', isi: [
+      '<div class="umpama"><b>Umpama:</b> dua tas diletakkan di timbangan. Kamu hanya perlu tahu mana yang turun. Berat masing-masing tidak perlu dihitung.</div>',
+      '<p>Soal ini memberi dua nilai, <b>P</b> dan <b>Q</b>. Jawabannya selalu salah satu dari empat:</p>',
+      '<ul><li>P &gt; Q</li><li>P &lt; Q</li><li>P = Q</li><li>tidak dapat ditentukan</li></ul>',
+    ] },
+    { judul: 'Kapan "tidak dapat ditentukan"?', isi: [
+      '<p>Kalau kedua nilai itu berupa <b>angka pasti</b>, jawabannya pasti salah satu dari tiga yang pertama. Serumit apa pun hitungannya.</p>',
+      '<p>"Tidak dapat ditentukan" hanya mungkin bila ada <b>huruf</b> atau keadaan yang belum pasti, dan hasilnya <b>bisa berubah</b>.</p>',
+    ] },
+    { judul: 'Angka yang suka membuat kejutan', isi: [
+      '<table class="tb"><tr><th>x</th><th>x²</th><th>Mana lebih besar?</th></tr><tr><td>2</td><td>4</td><td>x²</td></tr><tr><td>1</td><td>1</td><td>sama</td></tr><tr><td>½</td><td>¼</td><td>x</td></tr><tr><td>−1</td><td>1</td><td>x²</td></tr></table>',
+      '<p>Kita terbiasa membayangkan 2, 3, 4. Pembuat soal tahu itu, jadi ia menyembunyikan jebakan di <b>pecahan, nol, dan bilangan negatif</b>.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Diketahui x > 1.\nP = x\nQ = x²\n\nBagaimana hubungan P dan Q?',
+    langkah: ['Ada huruf, jadi periksa dulu: bisakah hasilnya berubah?', 'Syaratnya x > 1. Pecahan seperti ½, nol, dan negatif <b>tidak boleh</b> dipakai.', 'Coba 2: P = 2, Q = 4. Coba 1,1: P = 1,1, Q = 1,21. Q selalu lebih besar.', 'Alasannya: mengalikan dengan angka di atas 1 selalu memperbesar. Jadi <b>P &lt; Q</b>. Syarat "x > 1" itulah kuncinya.'],
+  },
+  trik: {
+    judul: 'Uji dengan 2, 1, 0, ½, −1',
+    cepat: '<ol><li>Tandai <b>syaratnya</b>, lalu coret angka uji yang tidak boleh dipakai.</li><li>Masukkan angka yang tersisa satu per satu.</li><li>Hasilnya berbeda di dua angka? Langsung: <b>tidak dapat ditentukan</b>.</li></ol><p>Kalau semuanya angka pasti, <b>coret yang sama</b> di P dan Q, lalu bandingkan sisanya.</p>',
+    kenapa: 'Kelima angka itu mewakili lima wilayah: besar, satu, nol, pecahan, dan negatif. Setiap wilayah berperilaku berbeda.',
+    batas: 'Hasil yang selalu sama pada beberapa angka <b>belum membuktikan</b> apa-apa. Cari alasannya dulu, seperti pada contoh tadi.',
+  },
+  latihan: [
+    { t: 'P = 37,5% × 64\nQ = 64% × 37,5\nHubungan yang benar adalah ...', o: ['P = Q', ['P > Q', 'Hitung P: 3/8 × 64 = 24. Lalu lihat Q lagi.'], ['P < Q', 'Persennya ditukar, tetapi hasil kalinya tetap.'], ['tidak dapat ditentukan', 'Keduanya angka pasti, jadi pasti bisa ditentukan.']],
+      biasa: 'Keduanya 37,5 × 64 : 100 = 24.', cepat: 'Persen boleh ditukar: a% × b = b% × a.' },
+    { t: 'Diketahui 0 < a < 1.\nP = a²\nQ = a\nHubungan yang benar adalah ...', o: ['P < Q', ['P > Q', 'Ini benar untuk bilangan di atas 1. Coba a = ½.'], ['P = Q', 'Ini hanya terjadi untuk 0 dan 1, dan keduanya tidak boleh dipakai.'], ['tidak dapat ditentukan', 'Syarat 0 < a < 1 sudah membuatnya pasti.']],
+      biasa: 'Coba a = ½: P = ¼, Q = ½. Mengalikan dengan angka di bawah 1 selalu memperkecil.', cepat: 'Setengah dari setengah lebih kecil dari setengah.' },
+    { t: 'x adalah sebuah bilangan.\nP = 3x\nQ = 5x\nHubungan yang benar adalah ...', o: ['tidak dapat ditentukan', ['P < Q', 'Benar untuk x = 2. Sekarang coba x = −1.'], ['P > Q', 'Benar untuk x = −1. Sekarang coba x = 2.'], ['P = Q', 'Ini hanya terjadi bila x = 0.']],
+      biasa: 'x = 2: 6 dan 10, jadi P < Q. x = −1: −3 dan −5, jadi P > Q. Hasilnya berubah.', cepat: 'Tidak ada syarat untuk x → ingat bilangan negatif dan nol.' },
+    { t: 'Sebuah persegi dan sebuah persegi panjang sama-sama memiliki keliling 24 cm. Panjang dan lebar persegi panjang itu berbeda.\nP = luas persegi\nQ = luas persegi panjang\nHubungan yang benar adalah ...', o: ['P > Q', ['P < Q', 'Coba persegi panjang 7 × 5. Luasnya 35.'], ['P = Q', 'Keliling yang sama tidak membuat luasnya sama.'], ['tidak dapat ditentukan', 'Ukurannya memang belum pasti, tetapi hasil bandingnya selalu sama.']],
+      biasa: 'Persegi 6 × 6 = 36. Persegi panjang: 7 × 5 = 35, 8 × 4 = 32, 9 × 3 = 27. Selalu kurang dari 36.', cepat: 'Ingat selisih kuadrat: (6 + d)(6 − d) = 36 − d².' },
+    { t: 'Diketahui a < b < 0.\nP = a²\nQ = b²\nHubungan yang benar adalah ...', o: ['P > Q', ['P < Q', 'Coba a = −3 dan b = −2. Kuadratnya 9 dan 4.'], ['P = Q', 'a dan b berbeda, dan keduanya negatif.'], ['tidak dapat ditentukan', 'Keduanya pasti negatif, jadi hasilnya tidak berubah-ubah.']],
+      biasa: 'a lebih kecil berarti letaknya lebih jauh dari nol. Setelah dikuadratkan, yang lebih jauh menjadi lebih besar.', cepat: 'Uji −3 dan −2: 9 > 4.' },
+    { t: 'Dua dadu dilempar bersama. Peluang jumlah matanya 7 adalah ...', o: ['1/6', ['1/12', 'Dadu 3-4 berbeda dengan 4-3. Keduanya dihitung.'], ['7/36', 'Yang dihitung banyak caranya, bukan jumlah matanya.'], ['1/11', 'Ada 11 jumlah yang mungkin, tetapi peluangnya tidak sama.']],
+      biasa: '(1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 dari 36.', cepat: 'Apa pun dadu pertama, dadu kedua punya tepat satu pasangan.' },
+    { t: 'Semua peserta lomba sudah terdaftar.\nSebagian peserta lomba tidak hadir.\nKesimpulan yang pasti adalah ...', o: ['sebagian yang terdaftar tidak hadir', ['semua yang terdaftar adalah peserta', 'Ini membalik kalimat pertama.'], ['sebagian yang hadir tidak terdaftar', 'Yang tidak terdaftar tidak dibicarakan.'], ['semua yang terdaftar tidak hadir', 'Yang tidak hadir hanya sebagian.']],
+      biasa: 'Peserta yang tidak hadir itu pasti terdaftar. Jadi ada orang yang terdaftar tetapi tidak hadir.', cepat: 'Coret "peserta lomba", ikuti yang lemah: sebagian ... tidak.' },
+  ],
+  nyata: { stimulus: 'Tarif dua tempat parkir:\n• Gedung Timur: Rp5.000 untuk jam pertama, lalu Rp2.000 untuk setiap jam berikutnya.\n• Gedung Barat: Rp3.000 per jam.\n\nSebuah mobil akan parkir selama n jam (n bilangan bulat).\nP = biaya di Gedung Timur\nQ = biaya di Gedung Barat',
+    t: 'Hubungan P dan Q yang benar adalah ...',
+    o: ['tidak dapat ditentukan', ['P > Q', 'Benar untuk 1 dan 2 jam. Coba 5 jam.'], ['P < Q', 'Benar untuk 4 jam ke atas. Coba 1 jam.'], ['P = Q', 'Hanya terjadi bila parkirnya tepat 3 jam.']],
+    biasa: '1 jam: 5.000 lawan 3.000. 3 jam: 9.000 lawan 9.000. 5 jam: 13.000 lawan 15.000. Semuanya bergantung pada n.', cepat: 'Uji satu angka kecil dan satu angka besar.' },
+  ingat: ['Angka pasti → pasti bisa ditentukan.', 'Ada huruf → uji 2, 1, 0, ½, −1 yang boleh dipakai.', 'Hasil berubah → tidak dapat ditentukan.'],
+});

@@ -1,0 +1,52 @@
+Belajar.isi(55, {
+  versi: 1,
+  judul: 'Inggris: kalimat yang lengkap',
+  materi: [
+    { judul: 'Satu kereta, satu lokomotif', isi: [
+      '<div class="umpama"><b>Umpama:</b> kalimat adalah kereta. <b>Subjek</b> adalah masinisnya, <b>kata kerja</b> adalah lokomotifnya. Tanpa lokomotif, kereta tidak jalan. Kalau ada dua lokomotif, harus ada <b>sambungan</b> di antara keduanya.</div>',
+      '<ul><li>The boy <b>runs</b>. (satu lokomotif, lengkap)</li><li>The boy <b>runs</b> <u>because</u> he <b>is</b> late. (dua lokomotif, satu sambungan)</li></ul>',
+    ] },
+    { judul: 'Lokomotif palsu', isi: [
+      '<p>Bentuk ini tampak seperti kata kerja, tetapi tidak bisa menarik kereta sendirian:</p>',
+      '<table class="tb"><tr><th>Bentuk</th><th>Contoh</th><th>Artinya</th></tr><tr><td>-ing tanpa is</td><td>the boy <b>running</b></td><td>anak yang berlari</td></tr><tr><td>bentuk ketiga tanpa is</td><td>a house <b>built</b> in 1945</td><td>rumah yang dibangun</td></tr><tr><td>to + kata kerja</td><td>a place <b>to rest</b></td><td>tempat untuk beristirahat</td></tr></table>',
+    ] },
+    { judul: 'Sambungan yang benar', isi: [
+      '<table class="tb"><tr><th>Diikuti kalimat</th><th>Diikuti kata benda</th></tr><tr><td>because</td><td>because of</td></tr><tr><td>although</td><td>despite</td></tr><tr><td>when, while</td><td>during</td></tr></table>',
+      '<p>"Yang" untuk orang: <b>who</b>. Untuk benda: <b>which</b>. Sesudah koma, jangan pakai that.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'The book ___ on the table belongs to Rani.\n\n(lies / lying / is lying / lay)',
+    langkah: ['Cari lokomotifnya: <b>belongs</b>. Sudah ada satu.', 'Tidak ada sambungan (who, which, because). Jadi tidak boleh ada lokomotif kedua.', 'Lies, is lying, dan lay adalah lokomotif. Coret.', 'Jawaban: <b>lying</b>. Artinya: buku <b>yang terletak</b> di atas meja itu milik Rani.'],
+  },
+  trik: {
+    judul: 'Hitung lokomotif dan sambungan',
+    cepat: '<p class="rumus">sambungan =<br>lokomotif&nbsp;−&nbsp;1</p><ol><li>Garis bawahi kata kerja yang <b>asli</b>.</li><li>Lingkari sambungannya.</li><li>Lokomotifnya kurang? Isi kata kerja. Lokomotifnya cukup? Isi bentuk -ing atau bentuk ketiga. Sambungannya kurang? Isi sambungan.</li></ol>',
+    kenapa: 'Setiap kata kerja utama membentuk satu kalimat kecil. Dua kalimat kecil memerlukan satu perekat, tiga memerlukan dua.',
+    batas: 'Sesudah <b>and</b>, dua kata kerja bisa berbagi satu pelaku: He sat and ate. Di sini and adalah sambungannya. Kata yang dan that kadang juga boleh hilang: the book (that) I read.',
+  },
+  latihan: [
+    { t: '___ in 1945, the old building is now a museum.', o: ['Built', ['Building', 'Building berarti "sedang membangun". Gedungnya dibangun, bukan membangun.'], ['It was built', 'Ini membuat dua lokomotif (was built dan is) tanpa sambungan.'], ['Was built', 'Was built adalah lokomotif, dan pelakunya tidak ada.']],
+      biasa: 'Lokomotifnya sudah ada: is. Jadi bagian depannya cukup bentuk ketiga: Built in 1945, dibangun pada tahun 1945.', cepat: 'Lokomotif cukup + gedungnya dikenai → bentuk ketiga.' },
+    { t: 'The man ___ lives next door is a firefighter.', o: ['who', ['he', 'He bukan sambungan. Lokomotifnya dua: lives dan is.'], ['which', 'Which untuk benda.'], ['whose', 'Whose berarti "yang punyanya", dan harus diikuti kata benda.']],
+      biasa: 'Ada dua lokomotif (lives, is), jadi perlu satu sambungan. Untuk orang: who.', cepat: 'Dua kata kerja asli → satu sambungan. Orang → who.' },
+    { t: '___ the rain stopped, the players returned to the field.', o: ['When', ['During', 'During diikuti kata benda, misalnya during the rain.'], ['Despite', 'Despite diikuti kata benda, dan artinya walaupun.'], ['Because of', 'Because of diikuti kata benda, bukan kalimat.']],
+      biasa: '"The rain stopped" adalah kalimat lengkap, jadi perlu sambungan yang diikuti kalimat.', cepat: 'Di belakangnya ada kata kerja → when, bukan during.' },
+    { t: 'The new library, ___ is near the station, opens at eight.', o: ['which', ['that', 'Sesudah koma tidak memakai that.'], ['it', 'It bukan sambungan.'], ['where', 'Where diikuti pelaku, misalnya where we study.']],
+      biasa: 'Dua lokomotif (is, opens) memerlukan satu sambungan. Untuk benda sesudah koma: which.', cepat: 'Benda + koma → which.' },
+    { t: 'The letters ___ by the students were sent to the mayor yesterday.', o: ['written', ['wrote', 'Ini lokomotif kedua tanpa sambungan. Lokomotifnya sudah ada: were sent.'], ['writing', 'Surat tidak menulis. Surat ditulis.'], ['were written', 'Ini lokomotif kedua tanpa sambungan.']],
+      biasa: 'Artinya: surat-surat yang ditulis oleh para siswa dikirim kepada wali kota kemarin.', cepat: 'Ada "by" → dikenai → bentuk ketiga.' },
+    { t: 'P = 1/3 + 1/4\nQ = 4/7\nHubungan yang benar adalah ...', o: ['P > Q', ['P < Q', 'Kali silang: 7 × 7 = 49 dan 4 × 12 = 48.'], ['P = Q', 'P = 7/12, bukan 4/7.'], ['tidak dapat ditentukan', 'Keduanya angka pasti.']],
+      biasa: 'P = 4/12 + 3/12 = 7/12 = 0,583... dan Q = 0,571...', cepat: '7/12 lawan 4/7: 49 > 48.' },
+    { t: '4, 6, 9, 13, 18, ...\nBilangan berikutnya adalah ...', o: ['24', ['23', 'Selisihnya bertambah satu setiap langkah. Sekarang giliran 6.'], ['25', 'Selisih sesudah 5 adalah 6, bukan 7.'], ['27', 'Ini 18 × 1,5. Pola dikali 1,5 hanya cocok di awal.']],
+      biasa: 'Selisihnya 2, 3, 4, 5, lalu 6. 18 + 6 = 24.', cepat: 'Tulis selisihnya di bawah deretnya.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'SWIMMING POOL RULES\nChildren under ten must be accompanied by an adult. Visitors wearing jewellery should leave it in the lockers, which cost Rp5,000 per day. The pool closes at 5 p.m., but the last ticket is sold one hour earlier.',
+    t: 'Tentukan benar (true) atau salah (false) setiap pernyataan.',
+    p: [['A nine-year-old child may enter without an adult.', false, 'Under ten berarti di bawah sepuluh tahun, jadi harus ditemani orang dewasa.'],
+      ['The last ticket is sold at 4 p.m.', true, 'One hour earlier: satu jam sebelum pukul 5.'],
+      ['The lockers are free for all visitors.', false, 'Which cost Rp5,000 per day. Kata which menunjuk ke the lockers.']],
+    biasa: '"Visitors wearing jewellery" berarti pengunjung yang memakai perhiasan. Wearing di sini bukan lokomotif. Lokomotifnya should leave.' },
+  ingat: ['Sambungan = lokomotif − 1.', '-ing dan bentuk ketiga tanpa is bukan lokomotif.', 'Because + kalimat, because of + kata benda.'],
+});

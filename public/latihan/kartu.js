@@ -121,6 +121,12 @@ window.DAFTAR_SESI = [
   { n: 49, ikon: '📊', judul: 'Tabel dan grafik', ket: 'Batang yang menipu' },
   { n: 50, ikon: '🧠', judul: 'Logika campuran', ket: 'Pilih alatnya dulu',
     tryout: { judul: 'Try Out 10: Akademik Polri Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/polri-akademik-01' } },
+  { n: 51, ikon: '🥧', judul: 'Persen dua langkah', ket: 'Persen dari siapa?' },
+  { n: 52, ikon: '⚔️', judul: 'P lawan Q', ket: 'Uji dengan 2, 1, 0, ½, −1' },
+  { n: 53, ikon: '🤝', judul: 'TKP: pelayanan publik', ket: 'Selesai, Aturan, Tenang' },
+  { n: 54, ikon: '🛶', judul: 'Kelompok dan giliran', ket: 'Yang tidak boleh bersama ditempatkan dulu' },
+  { n: 55, ikon: '🚂', judul: 'Inggris: kalimat yang lengkap', ket: 'Menghitung lokomotif dan sambungan',
+    tryout: { judul: 'Try Out 11: SKD Paket 3', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-03' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -625,5 +631,55 @@ window.KARTU_INGAT = (function () {
     ['Dari 30 siswa, 18 ikut musik, 15 ikut tari, dan semuanya ikut paling sedikit satu. Yang ikut keduanya ada ...', '3', ['33', '15', '12'], '18 + 15 − 30.'],
     ['Lawan dari "Ani atau Budi hadir" adalah ...', 'keduanya tidak hadir', ['salah satunya tidak hadir', 'keduanya hadir', 'hanya Ani yang hadir'], 'Satu saja yang hadir sudah membuat "atau" benar.'],
     ['P berkata, "Q bohong." Q berkata, "P bohong." Yang pasti adalah ...', 'tepat satu yang bohong', ['keduanya sama-sama bohong', 'keduanya sama-sama jujur', 'P yang bohong, Q jujur'], 'Kalau P jujur, Q bohong. Kalau P bohong, Q jujur. Siapa orangnya belum pasti.']] },
+  { id: 's51-siapa', sesi: 51, nama: 'Persen dari siapa?', v: [
+    ['50% lolos tahap 1. Dari yang lolos, 40% lolos tahap 2. Yang lolos keduanya ... dari semua peserta', '20%', ['90%', '10%', '45%'], 'Andaikan 100: 50, lalu 20.'],
+    ['Diskon 10%, lalu pajak 10% dari harga setelah diskon. Yang dibayar ... dari harga awal', '99%', ['100%', '90%', '101%'], '0,9 × 1,1 = 0,99.'],
+    ['Setelah didiskon 20%, harga sebuah topi Rp48.000. Harga awalnya ...', 'Rp60.000', ['Rp57.600', 'Rp68.000', 'Rp58.000'], '48.000 adalah 80%-nya. 48.000 : 0,8.'],
+    ['Kelas itu 75% putra. 20% siswa putra dan 60% siswa putri memakai kacamata. Yang berkacamata ... dari semua siswa', '30%', ['40%', '80%', '35%'], 'Andaikan 100: 15 putra + 15 putri.']] },
+  { id: 's51-tetap', sesi: 51, nama: 'Poin persen dan yang tetap', v: [
+    ['Dari 20% menjadi 30%. Kenaikannya ... poin persen', '10', ['50', '30', '5'], 'Poin persen: dikurangkan saja.'],
+    ['Dari 20% menjadi 30%. Dibanding semula, naiknya ...', '50%', ['10%', '30%', '33%'], '10 : 20.'],
+    ['Harga jual sama. Yang satu untung 10%, yang lain rugi 10%. Secara keseluruhan ...', 'rugi', ['untung', 'impas', 'belum pasti'], 'Yang rugi modalnya lebih besar.'],
+    ['Kopi 100 g berkadar air 50% dikeringkan sampai kadar airnya 20%. Beratnya ... g', '62,5', ['70', '80', '50'], 'Padatnya 50 g = 80% dari berat baru.']] },
+  { id: 's52-uji', sesi: 52, nama: 'Uji angka kejutan', v: [
+    ['x > 1. P = x², Q = x. Hubungannya ...', 'P > Q', ['P < Q', 'P = Q', 'tidak dapat ditentukan'], 'Dikali angka di atas 1 selalu membesar.'],
+    ['P = x + 1, Q = x − 1. Hubungannya ...', 'P > Q', ['P < Q', 'P = Q', 'tidak dapat ditentukan'], 'Selisihnya selalu 2, berapa pun x.'],
+    ['x bilangan apa saja. P = x², Q = x. Hubungannya ...', 'tidak dapat ditentukan', ['P > Q', 'P < Q', 'P = Q'], 'x = 2 dan x = ½ memberi hasil berbeda.'],
+    ['0 < x < 1. P = 1/x, Q = x. Hubungannya ...', 'P > Q', ['P < Q', 'P = Q', 'tidak dapat ditentukan'], 'x = ½: P = 2, Q = ½.']] },
+  { id: 's52-pasti', sesi: 52, nama: 'Coret yang sama', v: [
+    ['P = 25% × 84, Q = 84% × 25. Hubungannya ...', 'P = Q', ['P > Q', 'P < Q', 'tidak dapat ditentukan'], 'Persen boleh ditukar.'],
+    ['P = 51 × 49, Q = 50². Hubungannya ...', 'P < Q', ['P > Q', 'P = Q', 'tidak dapat ditentukan'], '50² − 1 = 2.499.'],
+    ['P = 7/8 + 1/9, Q = 1. Hubungannya ...', 'P < Q', ['P > Q', 'P = Q', 'tidak dapat ditentukan'], 'Kurangnya 1/8, ditambah hanya 1/9.'],
+    ['a < b < 0. P = a, Q = b. P² dibanding Q² ...', 'lebih besar', ['lebih kecil', 'sama besar', 'tidak dapat ditentukan'], 'a lebih jauh dari nol.']] },
+  { id: 's53-sat', sesi: 53, nama: 'Selesai, Aturan, Tenang', v: [
+    ['Di TKP, pilihan yang dikosongkan bernilai ...', '0', ['1', '3', '5'], 'Setiap pilihan bernilai 1 sampai 5, jadi mengisi selalu lebih baik.'],
+    ['Warga salah loket. Sikap terbaik adalah ...', 'mengantarnya ke loket yang benar', ['memintanya membaca papan petunjuk dengan teliti', 'melayaninya walaupun bukan wewenang loketmu', 'memintanya menunggu sampai kamu tidak sibuk'], 'Selesai dan sesuai aturan.'],
+    ['Alasan yang dapat dibenarkan untuk mendahulukan seseorang adalah ...', 'keadaannya gawat darurat', ['ia kenalan atasanmu', 'rumahnya sangat jauh dari kantor', 'ia sudah meminta dengan sopan'], 'Yang mendahulukan adalah kebutuhan.'],
+    ['Keluhan yang sama datang setiap minggu. Langkah terbaik adalah ...', 'mengusulkan perbaikan penyebabnya', ['meminta maaf lebih sopan setiap kali', 'mencatatnya supaya tidak terlupa', 'menyiapkan jawaban yang seragam'], 'Masalah berulang → perbaiki penyebabnya.']] },
+  { id: 's53-jebak', sesi: 53, nama: 'Hebat kedengarannya', v: [
+    ['Warga memaksa meminta layanan tanpa syarat lengkap. Sikap terbaik adalah ...', 'menjelaskan syaratnya dan membantu melengkapinya', ['menerima berkasnya agar ia segera pergi dan tidak ribut', 'memanggil petugas keamanan secepatnya', 'memintanya kembali saat ada petugas lain'], 'Aturannya dijaga, orangnya dibantu.'],
+    ['Mengganti prosedur kantor sendirian karena yakin lebih baik. Tindakan itu ...', 'kurang tepat, sebab belum disetujui atasan', ['sangat tepat, sebab menunjukkan inisiatif', 'sangat tepat, sebab warga cepat dilayani', 'kurang tepat, sebab prosedur tidak boleh berubah'], 'Inisiatif disalurkan lewat usulan.'],
+    ['Menerima hadiah dari warga setelah melayaninya. Tindakan itu ...', 'tidak boleh, berapa pun nilainya', ['boleh, kalau nilainya kecil', 'boleh, kalau tidak diminta', 'boleh, kalau dibagi dengan rekan'], 'Pemberian terkait tugas harus ditolak.'],
+    ['Meminta maaf saja kepada warga yang dirugikan biasanya belum bernilai tertinggi, sebab ...', 'masalahnya belum selesai', ['petugas tidak boleh meminta maaf', 'warganya pasti tetap marah', 'permintaan maaf harus tertulis'], 'S: selesai dulu.']] },
+  { id: 's54-regu', sesi: 54, nama: 'Yang bermusuhan dulu', v: [
+    ['Empat orang dibagi dua regu, masing-masing dua orang. A dan B tidak boleh seregu. Maka C dan D ...', 'pasti tidak seregu', ['pasti seregu', 'mungkin seregu', 'belum dapat dipastikan'], 'Setiap regu tinggal punya satu kursi.'],
+    ['Enam orang, dua regu bertiga. P dan Q harus seregu. R dan S harus seregu. Maka ...', 'P tidak seregu dengan R', ['P seregu dengan R', 'P seregu dengan S', 'Q mungkin seregu dengan S'], 'Dua pasang berarti empat orang, tidak muat di regu bertiga.'],
+    ['Empat orang dibagi dua regu tanpa nama, masing-masing dua orang. Banyak pembagian yang mungkin ...', '3', ['6', '4', '12'], 'Pasangan A bisa B, C, atau D. Sisanya mengikuti.'],
+    ['Untuk membuktikan sesuatu "mungkin", diperlukan paling sedikit ... susunan yang cocok', '1', ['2', '3', 'semua'], '"Pasti" yang memerlukan semua susunan.']] },
+  { id: 's54-giliran', sesi: 54, nama: 'Ikat, lalu sisipkan', v: [
+    ['A sebelum B, dan C tepat sesudah B. Tiga orang itu tampil dengan urutan ...', 'A, B, C', ['B, C, A', 'A, C, B', 'C, B, A'], 'Ikat B-C, lalu A di depannya.'],
+    ['Empat orang: B tepat sesudah A, D paling akhir. C tampil ...', 'pertama atau ketiga', ['pasti pertama', 'pasti ketiga', 'kedua atau ketiga'], 'C-A-B-D atau A-B-C-D.'],
+    ['Tiga profesi untuk X, Y, Z: guru, polisi, dokter. X bukan guru dan bukan dokter. Y bukan dokter. Dokternya adalah ...', 'Z', ['X', 'Y', 'belum pasti'], 'X polisi, Y guru, sisanya Z.'],
+    ['P duduk di samping Q. Q duduk di ujung. Tiga orang: P, Q, R. Yang di tengah ...', 'P', ['Q', 'R', 'belum pasti'], 'Q di ujung, jadi sampingnya tengah.']] },
+  { id: 's55-loko', sesi: 55, nama: 'Lokomotif dan sambungan', v: [
+    ['Kalimat dengan dua kata kerja asli memerlukan ... sambungan', '1', ['2', '3', '0'], 'Sambungan = lokomotif − 1.'],
+    ['The girl ___ the red hat is my sister.', 'wearing', ['wears', 'is wearing', 'wore'], 'Lokomotifnya sudah ada: is. Artinya: yang memakai topi merah.'],
+    ['The bridge ___ last year is very strong.', 'built', ['building', 'was built', 'builds'], 'Lokomotifnya sudah ada: is. Jembatannya dibangun.'],
+    ['Yang merupakan kalimat lengkap adalah ...', 'The dog barked.', ['The dog barking loudly.', 'The dog in the garden.', 'The dog that barked.'], 'Yang lain belum punya lokomotif utama.']] },
+  { id: 's55-sambung', sesi: 55, nama: 'Kalimat atau kata benda?', v: [
+    ['___ the heavy rain, the match continued.', 'Despite', ['Although', 'Because', 'When'], '"The heavy rain" hanya kata benda.'],
+    ['He was late ___ the traffic jam.', 'because of', ['because', 'although', 'while'], '"The traffic jam" hanya kata benda.'],
+    ['The student ___ won the contest is from Jambi.', 'who', ['he', 'which', 'whose'], 'Dua lokomotif, perlu sambungan untuk orang.'],
+    ['My bike, ___ I bought last year, is broken.', 'which', ['that', 'it', 'who'], 'Benda sesudah koma.']] },
   ];
 })();

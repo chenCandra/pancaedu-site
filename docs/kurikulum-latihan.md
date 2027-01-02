@@ -126,6 +126,63 @@ Bila ada tes lebih awal, sesi untuk tes itu didahulukan. Saat puasa atau ujian s
 
 Bila seleksi Paskibra lebih cepat, paket Paskibra dipadatkan. Try Out PKN STAN (sekitar 3 jam) dimulai di Putaran 2.
 
+### Putaran 2, sesi 51-90
+
+Disusun setelah membandingkan Putaran 1 dengan isi Try Out SKD dan STAN. Yang sering keluar tetapi belum punya sesi sendiri didahulukan: perbandingan kuantitatif, TKP, dan struktur kalimat Inggris.
+
+| Sesi | Topik |
+|---|---|
+| 51 | Persen dua langkah |
+| 52 | Perbandingan kuantitatif: P lawan Q |
+| 53 | TKP: pelayanan publik |
+| 54 | Analitis: kelompok dan giliran |
+| 55 | Inggris: kalimat yang lengkap |
+| Try Out 11 | SKD 3 |
+| 56 | Faktor, kelipatan, dan sisa |
+| 57 | Analogi gambar: dua perubahan |
+| 58 | Pilar negara dalam kasus |
+| 59 | Campuran dan larutan |
+| 60 | Inggris: mencari kesalahan |
+| Try Out 12 | STAN TPA-TBI 1 |
+| 61 | Deret yang menyamar |
+| 62 | Bacaan panjang: menyimpulkan |
+| 63 | TKP: jejaring kerja dan sosial budaya |
+| 64 | Barisan aritmetika |
+| 65 | Inggris: kata penghubung |
+| Try Out 13 | Akademik Polri 2 (paketnya ditulis ulang dulu) |
+| 66 | Perjalanan dua tahap |
+| 67 | Ketidaksamaan gambar: dua aturan |
+| 68 | Nasionalisme dan bela negara dalam kasus |
+| 69 | Volume dan perbesaran |
+| 70 | Silogisme tiga pernyataan |
+| Try Out 14 | SKD 4 |
+| 71 | Membandingkan dua tabel |
+| 72 | Inggris: yang tersirat |
+| 73 | Fungsi: mesin angka |
+| 74 | TKP: teknologi informasi dan profesionalisme |
+| 75 | Putaran dan cermin campuran |
+| Try Out 15 | STAN TPA-TBI 2 |
+| 76 | Barisan geometri dan bunga majemuk |
+| 77 | Bhinneka dan anti radikalisme dalam kasus |
+| 78 | Garis lurus dan grafiknya |
+| 79 | Memperkuat dan memperlemah pendapat |
+| 80 | Inggris: bentuk kata |
+| Try Out 16 | UTBK 1 |
+| 81 | Dua persamaan dan pertidaksamaan |
+| 82 | Serial gambar: tiga ciri |
+| 83 | Program linear dasar |
+| 84 | Sejarah dan UUD dalam satu kasus |
+| 85 | Trigonometri dasar |
+| Try Out 17 | SKD 5 |
+| 86 | Peluang dua tahap |
+| 87 | Inggris: dua bacaan |
+| 88 | TKP: anti radikalisme |
+| 89 | Kecukupan data lanjutan |
+| 90 | Campuran cepat |
+| Try Out 18 | STAN TPA-TBI 3 |
+
+Urutannya boleh berubah mengikuti topik yang paling lemah di Try Out.
+
 Putaran 2 dan 3 mengulang 50 topik ini dengan soal yang lebih dalam, lalu menambah fungsi, barisan dan bunga majemuk, trigonometri, dan program linear. Topik yang belum diajarkan sekolah dimulai dari dasarnya.
 
 ## 6. Bank trik awal
