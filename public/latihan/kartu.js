@@ -6,6 +6,12 @@ window.DAFTAR_SESI = [
   { n: 4, ikon: '⭕', judul: 'Semua, sebagian, tidak ada', ket: 'Menarik kesimpulan dengan lingkaran' },
   { n: 5, ikon: '🇮🇩', judul: 'Paskibraka dan simbol negara', ket: 'Bendera, Garuda, dan alasannya',
     tryout: { judul: 'Try Out 1: Paskibra Paket 1', ket: '50 soal, 75 menit, sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-01' } },
+  { n: 6, ikon: '🗺️', judul: 'NKRI dan otonomi daerah', ket: 'Mana urusan pusat, mana urusan daerah' },
+  { n: 7, ikon: '🏷️', judul: 'Persen naik, turun, bertingkat', ket: 'Diskon di atas diskon dan harga yang kembali' },
+  { n: 8, ikon: '🎶', judul: 'Bhinneka Tunggal Ika dalam kasus', ket: 'Bersikap di tengah perbedaan' },
+  { n: 9, ikon: '➡️', judul: 'Jika-maka dan kebalikannya', ket: 'Maju apa adanya, mundur membawa "tidak"' },
+  { n: 10, ikon: '🔢', judul: 'Deret angka: selisih dan kali', ket: 'Tiga pertanyaan untuk menemukan polanya',
+    tryout: { judul: 'Try Out 2: Paskibra Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-02' } },
 ];
 window.KARTU_INGAT = [
   { id: 's1-sila', sesi: 1, nama: 'Menentukan sila', v: [
@@ -58,4 +64,54 @@ window.KARTU_INGAT = [
     ['Bendera selebar 100 cm harus memiliki panjang ... cm', '150', ['120', '140', '200'], '100 × 3/2 = 150.'],
     ['Upacara segera dimulai, tetapi bendera yang tersedia luntur. Di kantor ada bendera lain yang baik. Petugas sebaiknya ...', 'mengganti dengan bendera yang baik', ['tetap memakai yang luntur agar tepat waktu', 'mengibarkan yang luntur setengah tiang', 'membatalkan upacara hari itu'], 'Bendera luntur tidak boleh dikibarkan, dan penggantinya tersedia.'],
     ['Kain bendera memiliki keliling 400 cm dengan perbandingan sesuai aturan. Ukurannya adalah ...', '80 × 120 cm', ['100 × 100 cm', '90 × 110 cm', '160 × 240 cm'], 'Lebar + panjang = 200 cm untuk 5 bagian, jadi satu bagian 40 cm. Lebar 2 bagian, panjang 3 bagian.']] },
+  { id: 's6-pusat', sesi: 6, nama: 'Urusan pusat atau daerah', v: [
+    ['Urusan yang sepenuhnya milik pemerintah pusat adalah ...', 'pertahanan', ['kesehatan', 'pendidikan', 'pariwisata'], 'Pertahanan termasuk enam urusan pusat. Yang lain dibagi dengan daerah.'],
+    ['Sebuah SMA negeri kekurangan ruang kelas. Yang mengelola SMA negeri adalah ...', 'pemerintah provinsi', ['pemerintah kabupaten', 'pemerintah kecamatan', 'pemerintah desa'], 'SD dan SMP oleh kabupaten/kota, SMA dan SMK oleh provinsi.'],
+    ['Wali kota ingin membentuk pengadilan sendiri agar perkara cepat selesai. Rencana ini ...', 'tidak boleh, yustisi urusan pusat', ['boleh, karena kota punya otonomi', 'boleh, bila DPRD kota menyetujuinya', 'tidak boleh, itu wewenang gubernur'], 'Yustisi atau peradilan termasuk enam urusan pusat.'],
+    ['Enam urusan pusat adalah luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta ...', 'agama', ['pendidikan', 'kesehatan', 'kehutanan'], 'Agama termasuk urusan pusat. Ini yang paling sering terlupa.']] },
+  { id: 's6-cara', sesi: 6, nama: 'Diserahkan, diwakili, ditugasi', v: [
+    ['Penyerahan urusan pemerintahan dari pusat kepada daerah disebut ...', 'desentralisasi', ['dekonsentrasi', 'sentralisasi', 'federalisme'], 'Diserahkan → desentralisasi.'],
+    ['Gubernur menjalankan tugas sebagai wakil pemerintah pusat. Asasnya adalah ...', 'dekonsentrasi', ['desentralisasi', 'tugas pembantuan', 'otonomi khusus'], 'Wakil pusat → dekonsentrasi.'],
+    ['Kabupaten ditugasi pusat membangun irigasi yang tetap menjadi urusan pusat. Asasnya adalah ...', 'tugas pembantuan', ['desentralisasi', 'dekonsentrasi', 'otonomi penuh'], 'Urusannya tetap milik pusat, kabupaten hanya ditugasi.'],
+    ['Kabupaten membuat aturan sendiri tentang pasar rakyat karena urusan itu sudah menjadi miliknya. Dasarnya adalah ...', 'desentralisasi', ['dekonsentrasi', 'tugas pembantuan', 'instruksi gubernur'], 'Urusannya sudah diserahkan, jadi daerah mengatur sendiri.']] },
+  { id: 's7-tingkat', sesi: 7, nama: 'Kalikan sisanya', v: [
+    ['Diskon 20% lalu 10% dari sisanya. Yang dibayar adalah ... dari harga awal', '72%', ['70%', '28%', '75%'], '0,8 × 0,9 = 0,72.'],
+    ['Harga naik 10%, lalu naik lagi 10%. Kenaikan seluruhnya adalah ...', '21%', ['20%', '11%', '19%'], '1,1 × 1,1 = 1,21.'],
+    ['Setelah didiskon 20%, harga buku menjadi Rp96.000. Harga awalnya ...', 'Rp120.000', ['Rp115.200', 'Rp116.000', 'Rp125.000'], '96.000 adalah 4/5 dari harga awal. 96.000 : 4 × 5 = 120.000.'],
+    ['Peserta lomba naik 50%, lalu turun 40%. Dibandingkan dengan semula, peserta sekarang ...', 'turun 10%', ['naik 10%', 'tetap sama', 'turun 20%'], '1,5 × 0,6 = 0,9.']] },
+  { id: 's7-balik', sesi: 7, nama: 'Naik lalu kembali', v: [
+    ['Harga naik 25%. Agar kembali seperti semula, harga harus turun ...', '20%', ['25%', '15%', '30%'], 'Naik 1/4, kembali dengan turun 1/5.'],
+    ['Harga turun 20%. Agar kembali seperti semula, harga harus naik ...', '25%', ['20%', '30%', '15%'], 'Turun 1/5, kembali dengan naik 1/4. Dari 80 ke 100 perlu 20/80.'],
+    ['Setelah naik 50%, harga tiket menjadi Rp90.000. Harga semula adalah ...', 'Rp60.000', ['Rp45.000', 'Rp40.000', 'Rp75.000'], '90.000 adalah 3/2 dari harga semula. 90.000 × 2/3 = 60.000.'],
+    ['Uang Ani 25% lebih banyak daripada uang Budi. Uang Budi lebih sedikit ... daripada uang Ani', '20%', ['25%', '75%', '80%'], 'Budi 100, Ani 125. Selisih 25 dari 125 adalah 1/5.']] },
+  { id: 's8-sikap', sesi: 8, nama: 'Perbedaannya diapakan?', v: [
+    ['Semboyan Bhinneka Tunggal Ika berasal dari kitab ...', 'Sutasoma', ['Negarakertagama', 'Pararaton', 'Arjunawiwaha'], 'Kakawin Sutasoma karya Mpu Tantular.'],
+    ['Ketua kelas mengganti jadwal piket teman yang harus beribadah. Sikap ini menunjukkan ...', 'toleransi, karena memberi ruang', ['diskriminasi, karena membedakan', 'pilih kasih, karena tidak sama rata', 'ketidaktegasan, karena mengalah'], 'Menyesuaikan jadwal agar semua bisa ikut adalah menghormati perbedaan.'],
+    ['Agar rukun, seorang siswa mengusulkan semua anggota mengikuti adat anggota terbanyak. Usul ini ...', 'kurang tepat, karena menghapus perbedaan', ['tepat, karena mengikuti suara terbanyak', 'tepat, karena persatuan berarti seragam', 'kurang tepat, karena adat harus dilarang'], 'Persatuan tidak dicapai dengan menghapus yang sedikit.'],
+    ['Sekelompok warga memukuli seseorang dan menyebutnya "bagian dari adat kami". Sikap yang tepat adalah ...', 'melaporkannya, karena itu kekerasan', ['membiarkannya, karena adat harus dihormati', 'membiarkannya, agar warga tetap rukun', 'ikut serta, agar diterima oleh warga'], 'Menghormati perbedaan tidak berarti membiarkan kekerasan.']] },
+  { id: 's8-istilah', sesi: 8, nama: 'Stereotip, diskriminasi, etnosentrisme', v: [
+    ['Anggapan "semua orang dari kota itu pasti sombong" disebut ...', 'stereotip', ['toleransi', 'akulturasi', 'nasionalisme'], 'Menyamaratakan semua orang dalam pikiran → stereotip.'],
+    ['Siswa dilarang ikut lomba karena sukunya. Ini disebut ...', 'diskriminasi', ['stereotip', 'etnosentrisme', 'asimilasi'], 'Sudah menjadi tindakan dan menyangkut hak → diskriminasi.'],
+    ['"Tarian mereka aneh. Tarian kita yang benar." Ucapan ini menunjukkan ...', 'etnosentrisme', ['diskriminasi', 'nasionalisme', 'toleransi'], 'Budaya sendiri dijadikan ukuran untuk budaya lain.'],
+    ['Guru memberi kursi depan kepada siswa yang penglihatannya lemah. Perlakuan berbeda ini ...', 'adil, karena sesuai kebutuhan', ['diskriminasi, karena membedakan', 'stereotip, karena menyamaratakan', 'tidak adil, karena tidak sama rata'], 'Tidak semua perbedaan perlakuan itu diskriminasi. Lihat alasannya.']] },
+  { id: 's9-mundur', sesi: 9, nama: 'Maju dan mundur', v: [
+    ['Jika lampu merah, mobil berhenti. Mobil tidak berhenti. Jadi ...', 'lampu tidak merah', ['lampu pasti merah', 'lampu pasti rusak', 'belum pasti'], 'Mundur membawa "tidak".'],
+    ['Jika Dina sakit, ia tidak masuk sekolah. Hari ini Dina tidak masuk sekolah. Jadi ...', 'belum pasti Dina sakit', ['Dina pasti sakit', 'Dina pasti tidak sakit', 'Dina pasti membolos'], 'Bagian belakangnya terjadi, jadi jalannya buntu. Bisa ada sebab lain.'],
+    ['"Jika lulus, ia merayakan." Kalimat yang maknanya sama adalah ...', 'jika tidak merayakan, ia tidak lulus', ['jika merayakan, ia lulus', 'jika tidak lulus, ia tidak merayakan', 'ia lulus, tetapi tidak merayakan'], 'Balik urutannya dan beri "tidak" pada keduanya.'],
+    ['Jika rajin, maka pandai. Jika pandai, maka lulus. Eko tidak lulus. Jadi ...', 'Eko tidak rajin', ['Eko rajin, tetapi tidak pandai', 'Eko pandai, tetapi tidak rajin', 'belum pasti Eko rajin'], 'Mundur di sepanjang rantai: tidak lulus → tidak pandai → tidak rajin.']] },
+  { id: 's9-lawan', sesi: 9, nama: 'Lawan jika-maka dan "hanya jika"', v: [
+    ['Lawan dari "jika hujan, maka jalan macet" adalah ...', 'hujan, tetapi jalan tidak macet', ['jika tidak hujan, jalan tidak macet', 'tidak hujan, tetapi jalan macet', 'jika jalan macet, maka hujan'], 'Janjinya dilanggar bila A terjadi, tetapi B tidak.'],
+    ['"Peserta lulus hanya jika nilainya 70 atau lebih." Eka lulus. Jadi ...', 'nilai Eka 70 atau lebih', ['nilai Eka tepat 70', 'nilai Eka di bawah 70', 'belum pasti nilai Eka'], 'Lulus → nilainya 70 atau lebih.'],
+    ['"Peserta lulus hanya jika nilainya 70 atau lebih." Nilai Fajar 85. Jadi ...', 'belum pasti Fajar lulus', ['Fajar pasti lulus', 'Fajar pasti tidak lulus', 'Fajar lulus dengan pujian'], 'Nilai itu syaratnya, belum tentu cukup. Mungkin ada syarat lain.'],
+    ['"Lampu menyala jika dan hanya jika sakelar ditekan." Lampu menyala. Jadi ...', 'sakelar pasti ditekan', ['belum pasti sakelar ditekan', 'sakelar pasti tidak ditekan', 'sakelar pasti rusak'], '"Jika dan hanya jika" berlaku dua arah.']] },
+  { id: 's10-selisih', sesi: 10, nama: 'Deret: ukur selisihnya', v: [
+    ['50, 43, 36, 29, ...', '22', ['21', '23', '24'], 'Selisihnya − 7 terus.'],
+    ['1, 2, 4, 7, 11, ...', '16', ['15', '17', '18'], 'Selisihnya 1, 2, 3, 4, lalu 5.'],
+    ['80, 78, 74, 68, ...', '60', ['62', '58', '64'], 'Selisihnya − 2, − 4, − 6, lalu − 8.'],
+    ['Hari ke-1 Rama berlari 2 km, lalu 2,5 km, lalu 3 km, dan seterusnya. Jarak pada hari ke-9 adalah ... km', '6', ['6,5', '5,5', '4,5'], 'Dari hari 1 ke hari 9 ada 8 tambahan. 2 + 8 × 0,5 = 6.']] },
+  { id: 's10-kali', sesi: 10, nama: 'Deret: melonjak berarti kali', v: [
+    ['5, 10, 20, 40, ...', '80', ['60', '70', '100'], 'Selalu × 2.'],
+    ['243, 81, 27, 9, ...', '3', ['0', '6', '1'], 'Selalu dibagi 3.'],
+    ['2, 5, 11, 23, ...', '47', ['46', '35', '45'], '× 2 + 1. Selisihnya 3, 6, 12, lalu 24.'],
+    ['Bakteri bertambah dua kali lipat setiap jam dan memenuhi cawan pada jam ke-10. Cawan terisi setengah pada jam ke- ...', '9', ['5', '8', '6'], 'Mundur satu jam berarti dibagi dua.']] },
 ];

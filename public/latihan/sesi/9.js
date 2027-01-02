@@ -1,0 +1,52 @@
+Belajar.isi(9, {
+  versi: 1,
+  judul: 'Jika-maka dan kebalikannya',
+  materi: [
+    { judul: 'Hujan dan jalan basah', isi: [
+      '<p>"Jika hujan, maka jalan basah." Sekarang kamu melihat jalan basah. Apakah pasti hujan? <b>Belum tentu.</b> Mungkin ada yang menyiram.</p>',
+      '<table class="tb"><tr><th>Yang kamu tahu</th><th>Kesimpulan</th></tr><tr><td>Hujan</td><td>Jalan <b>pasti</b> basah</td></tr><tr><td>Jalan tidak basah</td><td><b>Pasti</b> tidak hujan</td></tr><tr><td>Jalan basah</td><td>Belum pasti</td></tr><tr><td>Tidak hujan</td><td>Belum pasti</td></tr></table>',
+      '<p>Hanya dua baris pertama yang memberi kepastian. Soal biasanya menjebak dengan dua baris terakhir.</p>',
+    ] },
+    { judul: 'Kapan sebuah janji dilanggar?', isi: [
+      '<div class="umpama"><b>Umpama:</b> Ayah berjanji, "Jika nilaimu 90, Ayah belikan sepatu." Ayah ingkar janji hanya dalam satu keadaan: nilaimu 90, <b>tetapi</b> sepatunya tidak dibelikan.</div>',
+      '<p>Kalau nilaimu 80 dan Ayah tetap membelikan sepatu, Ayah tidak ingkar. Ia hanya baik hati.</p>',
+      '<p>Jadi lawan (ingkaran) dari "jika A maka B" adalah "<b>A, tetapi tidak B</b>". Lawannya tidak memakai kata "jika" lagi.</p>',
+    ] },
+    { judul: 'Kata "hanya jika" dan rantai', isi: [
+      '<p>"Kamu boleh masuk <b>hanya jika</b> punya tiket." Artinya: jika ada orang yang boleh masuk, ia pasti punya tiket. Punya tiket saja belum menjamin boleh masuk. Mungkin ada syarat lain.</p>',
+      '<p>Dua kalimat juga bisa disambung seperti gerbong kereta:</p>',
+      '<p>Jika A maka B. Jika B maka C. → <b>Jika A maka C.</b></p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Jika Sinta lulus tes kesehatan, ia ikut pelatihan.\nJika ikut pelatihan, ia tinggal di asrama.\nSinta tidak tinggal di asrama. Apa yang pasti?',
+    langkah: ['Tulis dengan panah: lulus kesehatan → pelatihan → asrama.', 'Yang diketahui ada di <b>ujung belakang</b>, dan bentuknya "tidak".', 'Berjalan mundur sambil membawa "tidak": tidak di asrama → tidak ikut pelatihan → tidak lulus tes kesehatan.', 'Jawaban: <b>Sinta tidak lulus tes kesehatan.</b>'],
+  },
+  trik: {
+    judul: 'Maju apa adanya, mundur membawa "tidak"',
+    cepat: '<p>Tulis <b>A → B</b>. Ada dua jalan yang aman:</p><ul><li>Maju: ada A, jadi ada B.</li><li>Mundur: <b>tidak</b> B, jadi <b>tidak</b> A.</li></ul><p>Dua jalan yang buntu:</p><ul><li>Ada B → belum pasti.</li><li>Tidak A → belum pasti.</li></ul>',
+    kenapa: 'Kalau A terjadi, B pasti ikut. Jadi bila B tidak ada, mustahil A terjadi. Ini sama dengan "di luar lingkaran besar berarti di luar lingkaran kecil".',
+    batas: 'Bila soal menulis "<b>jika dan hanya jika</b>", panahnya dua arah. Dalam kasus itu, kamu boleh berjalan mundur tanpa membawa "tidak".',
+  },
+  latihan: [
+    { t: 'Jika alarm berbunyi, semua penghuni keluar gedung. Ternyata ada penghuni yang tidak keluar gedung. Kesimpulan yang pasti adalah ...', o: ['alarm tidak berbunyi', ['alarm berbunyi, tetapi pelan', 'Ini menambah cerita. Kalau alarm berbunyi, semua pasti keluar.'], ['penghuni itu sedang tidur', 'Ini dugaan, tidak ada di soal.'], ['belum pasti alarm berbunyi atau tidak', 'Ini justru jalan yang aman: mundur membawa "tidak".']],
+      biasa: 'Kalau alarm berbunyi, semua penghuni pasti keluar. Karena ada yang tidak keluar, alarm pasti tidak berbunyi.', cepat: 'Mundur membawa "tidak".' },
+    { t: 'Jika Rani lulus tes lari, ia mengikuti tes renang. Hari ini Rani mengikuti tes renang. Kesimpulan yang tepat adalah ...', o: ['belum pasti Rani lulus tes lari', ['Rani pasti lulus tes lari', 'Ini berjalan mundur tanpa "tidak". Jalannya buntu.'], ['Rani pasti tidak lulus tes lari', 'Tidak ada yang memastikan ini.'], ['Rani pasti lulus tes renang', 'Yang diketahui hanya ikut, bukan lulus.']],
+      biasa: 'Bisa saja ada jalan lain untuk ikut tes renang. Kalimatnya hanya berlaku dari depan ke belakang.', cepat: 'Ada B → belum pasti A.' },
+    { t: 'Kalimat yang maknanya sama dengan "Jika berkas lengkap, peserta mendapat nomor ujian" adalah ...', o: ['Jika tidak mendapat nomor ujian, berkasnya tidak lengkap', ['Jika mendapat nomor ujian, berkas peserta itu pasti lengkap', 'Ini hanya membalik tanpa membawa "tidak".'], ['Jika berkas tidak lengkap, peserta tidak mendapat nomor', 'Kalimat asli tidak mengatur peserta yang berkasnya tidak lengkap.'], ['Berkas peserta lengkap, tetapi tidak mendapat nomor ujian', 'Ini justru lawannya.']],
+      biasa: 'Balik urutannya dan beri "tidak" pada keduanya. Maknanya tetap sama.', cepat: 'A → B sama dengan tidak B → tidak A.' },
+    { t: 'Pelatih berkata, "Jika hujan, latihan dibatalkan." Ucapan pelatih terbukti salah bila ...', o: ['hujan turun, tetapi latihan tetap berjalan', ['tidak hujan, tetapi latihan dibatalkan', 'Pelatih tidak mengatakan apa-apa tentang hari yang tidak hujan.'], ['tidak hujan, dan latihan tetap berjalan', 'Ini tidak melanggar ucapannya.'], ['hujan turun, lalu latihan dibatalkan', 'Ini justru sesuai dengan ucapannya.']],
+      biasa: 'Ucapan "jika A maka B" hanya dilanggar bila A terjadi dan B tidak.', cepat: 'Ingat janji sepatu: A, tetapi tidak B.' },
+    { t: 'Jika lulus administrasi, pelamar mengikuti SKD. Jika mengikuti SKD, pelamar membawa kartu ujian. Doni tidak membawa kartu ujian. Kesimpulan yang pasti adalah ...', o: ['Doni tidak lulus administrasi', ['Doni lupa membawa kartu ujian', 'Ini dugaan. Kalimatnya hanya mengatakan ia tidak membawa.'], ['Doni mengikuti SKD tanpa kartu', 'Semua yang mengikuti SKD membawa kartu.'], ['Doni lulus administrasi, tidak ikut SKD', 'Yang lulus administrasi pasti mengikuti SKD.']],
+      biasa: 'Tidak membawa kartu → tidak ikut SKD → tidak lulus administrasi.', cepat: 'Mundur di sepanjang rantai sambil membawa "tidak".' },
+    { t: 'Harga helm Rp250.000 dinaikkan 20%, lalu didiskon 25%. Harga akhirnya ...', o: ['Rp225.000', ['Rp237.500', 'Ini turun 5%. Persennya tidak boleh dijumlahkan.'], ['Rp300.000', 'Ini harga setelah naik. Diskonnya belum dihitung.'], ['Rp187.500', 'Ini 250.000 didiskon 25%. Kenaikannya belum dihitung.']],
+      biasa: 'Naik 20% menjadi 300.000. Diskon 25% menjadi 225.000.', cepat: '6/5 × 3/4 = 9/10. Sembilan per sepuluh dari 250.000 adalah 225.000.' },
+    { t: 'Pemerintah provinsi meminta sebuah kabupaten melaksanakan sebagian urusan milik provinsi, lalu melaporkan hasilnya. Ini contoh ...', o: ['tugas pembantuan', ['desentralisasi', 'Urusannya tidak diserahkan, tetap milik provinsi.'], ['dekonsentrasi', 'Dekonsentrasi melimpahkan wewenang pusat kepada wakilnya.'], ['otonomi khusus', 'Otonomi khusus ditetapkan untuk daerah tertentu dengan undang-undang.']],
+      biasa: 'Kabupaten ditugasi mengerjakan urusan milik pemberi tugas.', cepat: 'Ditugasi lalu melapor → tugas pembantuan.' },
+  ],
+  nyata: { stimulus: 'Aturan lomba: "Jika peserta berumur di bawah 17 tahun, ia harus membawa surat izin orang tua."\n\nPanitia baru mengetahui satu hal tentang setiap peserta:\n• Ari berumur 15 tahun\n• Bela berumur 20 tahun\n• Cici membawa surat izin\n• Dedi tidak membawa surat izin',
+    t: 'Untuk memastikan aturan dipatuhi, siapa yang perlu diperiksa lebih lanjut?',
+    o: ['Ari dan Dedi', ['Ari dan Cici', 'Cici sudah membawa surat. Berapa pun umurnya, ia tidak melanggar.'], ['Ari saja', 'Dedi tidak membawa surat. Bila umurnya di bawah 17, ia melanggar.'], ['Bela dan Dedi', 'Bela sudah 20 tahun, jadi tidak wajib membawa surat.']],
+    biasa: 'Ari di bawah 17, jadi suratnya diperiksa. Dedi tanpa surat, jadi umurnya diperiksa. Bela dan Cici tidak mungkin melanggar.', cepat: 'Periksa "ada A" dan "tidak B". Hanya keduanya yang bisa melanggar.' },
+  ingat: ['Maju apa adanya, mundur membawa "tidak".', 'Jalan basah belum tentu karena hujan.', 'Janji "jika A maka B" dilanggar hanya bila A terjadi, tetapi B tidak.'],
+});

@@ -1,0 +1,52 @@
+Belajar.isi(7, {
+  versi: 1,
+  judul: 'Persen naik, turun, bertingkat',
+  materi: [
+    { judul: 'Lihat yang tersisa, bukan yang hilang', isi: [
+      '<p>Harga awal selalu kita sebut <b>100%</b>. Turun 20% berarti yang dibayar tinggal 80%. Naik 20% berarti menjadi 120%.</p>',
+      '<table class="tb"><tr><th>Perubahan</th><th>Menjadi</th><th>Kalikan dengan</th></tr><tr><td>turun 20%</td><td>80%</td><td>0,8</td></tr><tr><td>turun 25%</td><td>75%</td><td>3/4</td></tr><tr><td>naik 10%</td><td>110%</td><td>1,1</td></tr><tr><td>naik 25%</td><td>125%</td><td>5/4</td></tr></table>',
+      '<p>Jadi harga Rp80.000 yang turun 25% cukup dihitung 3/4 × 80.000 = Rp60.000. Satu langkah saja.</p>',
+    ] },
+    { judul: 'Diskon di atas diskon', isi: [
+      '<div class="umpama"><b>Umpama:</b> ada satu piza. Kakak makan separuh. Lalu kamu makan 20% <b>dari sisanya</b>. Kamu tidak makan 20% dari piza utuh, karena pizanya sudah tinggal separuh.</div>',
+      '<svg class="gb" viewBox="0 0 320 120" role="img" aria-label="Batang harga 100, sisa 50 setelah diskon 50 persen, sisa 40 setelah diskon 20 persen lagi"><g font-family="sans-serif" font-size="13" fill="#26243b"><rect x="10" y="6" width="300" height="28" fill="#d9e9ff" stroke="#26243b" stroke-width="1.5"/><text x="160" y="25" text-anchor="middle">harga awal 100</text><rect x="10" y="44" width="150" height="28" fill="#fff3cf" stroke="#26243b" stroke-width="1.5"/><text x="85" y="63" text-anchor="middle">tinggal 50</text><text x="170" y="63">diskon 50%</text><rect x="10" y="82" width="120" height="28" fill="#d8f5e3" stroke="#26243b" stroke-width="1.5"/><text x="70" y="101" text-anchor="middle">tinggal 40</text><text x="170" y="101">lalu diskon 20%</text></g></svg>',
+      '<p>Diskon 50% lalu 20% bukan diskon 70%. Yang dibayar 0,5 × 0,8 = 0,4. Jadi diskonnya sebenarnya <b>60%</b>.</p>',
+    ] },
+    { judul: 'Naik lalu kembali', isi: [
+      '<p>Harga 100 naik 25% menjadi 125. Supaya kembali ke 100, harus turun 25 dari <b>125</b>. Itu 25/125 = 1/5 = <b>20%</b>, bukan 25%.</p>',
+      '<table class="tb"><tr><th>Naik</th><th>Supaya kembali, turun</th></tr><tr><td>1/2 (50%)</td><td>1/3</td></tr><tr><td>1/3</td><td>1/4 (25%)</td></tr><tr><td>1/4 (25%)</td><td>1/5 (20%)</td></tr></table>',
+      '<p>Lihat polanya: penyebutnya bertambah satu.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Tas seharga Rp200.000 didiskon 20%. Anggota toko mendapat diskon lagi 25% dari harga setelah diskon. Berapa yang dibayar anggota?',
+    langkah: ['Turun 20% → tersisa 0,8. Turun 25% → tersisa 3/4.', 'Kalikan sisanya: 0,8 × 3/4 = 0,6.', 'Bayar 0,6 × 200.000 = <b>Rp120.000</b>.', 'Periksa pengecohnya: 20% + 25% = 45% akan memberi Rp110.000. Itu salah, karena diskon kedua dihitung dari harga yang sudah turun.'],
+  },
+  trik: {
+    judul: 'Kalikan sisanya, jangan jumlahkan persennya',
+    cepat: '<p>Turun 20% lalu turun 10%: <b>0,8 × 0,9 = 0,72</b>. Dibayar 72%, jadi diskonnya 28%.</p><p>Naik 10% lalu turun 10%: <b>1,1 × 0,9 = 0,99</b>. Ternyata turun 1%.</p><p>Bonus, persen boleh ditukar: 16% × 25 = <b>25% × 16</b> = 4.</p>',
+    kenapa: 'Setiap perubahan dihitung dari harga terakhir, jadi pengalinya disambung. Persen boleh ditukar karena 16% × 25 dan 25% × 16 sama-sama berarti 16 × 25 : 100.',
+    batas: 'Menjumlahkan persen hanya boleh bila keduanya dihitung dari <b>dasar yang sama</b>. Contoh: 20% siswa naik bus dan 25% siswa naik sepeda, jadi 45% siswa naik salah satunya.',
+  },
+  latihan: [
+    { t: 'Diskon 50% lalu diskon 20% dari harga setelah diskon pertama sama dengan satu kali diskon sebesar ...', o: ['60%', ['70%', 'Persennya dijumlahkan, padahal diskon kedua dihitung dari harga yang sudah turun.'], ['40%', 'Ini bagian yang dibayar, bukan diskonnya.'], ['65%', 'Yang dibayar 0,5 × 0,8 = 0,4, jadi diskonnya 60%.']],
+      biasa: 'Misal harganya 100. Setelah diskon 50% menjadi 50. Diskon 20% dari 50 adalah 10, jadi menjadi 40. Turunnya 60.', cepat: '0,5 × 0,8 = 0,4 dibayar, jadi diskonnya 0,6.' },
+    { t: 'Ongkos bus naik 25%. Agar kembali ke ongkos semula, ongkos baru harus turun ...', o: ['20%', ['25%', 'Turun 25% dari 125 adalah 31,25. Hasilnya di bawah harga semula.'], ['15%', '15% dari 125 hanya 18,75. Belum kembali ke 100.'], ['30%', '30% dari 125 adalah 37,5. Terlalu banyak.']],
+      biasa: '100 naik menjadi 125. Turun 25 dari 125 = 25/125 = 1/5 = 20%.', cepat: 'Naik 1/4, kembali dengan turun 1/5.' },
+    { t: 'Harga sepatu dinaikkan 20%, lalu diturunkan 20%. Dibandingkan dengan harga semula, harga akhirnya ...', o: ['turun 4%', ['tetap sama', 'Dasarnya berbeda. Turunnya dihitung dari harga yang sudah naik.'], ['naik 4%', 'Hasil kalinya 0,96, lebih kecil dari 1. Jadi turun.'], ['turun 2%', '1,2 × 0,8 = 0,96, jadi turunnya 4%.']],
+      biasa: '100 naik 20% menjadi 120. Turun 20% dari 120 adalah 24, jadi menjadi 96.', cepat: '1,2 × 0,8 = 0,96.' },
+    { t: '48% × 25 + 36% × 50 = ...', o: ['30', ['24', 'Periksa bagian kedua: 36% × 50 = 18, bukan 12.'], ['42', '48% × 25 = 12, bukan 24.'], ['21', '36% × 50 = setengah dari 36 = 18, bukan 9.']],
+      biasa: '48% × 25 = 12 dan 36% × 50 = 18. Jumlahnya 30.', cepat: 'Tukar persennya: 25% × 48 = 12 dan 50% × 36 = 18.' },
+    { t: 'Gaji seorang pegawai Rp4.800.000 naik 12,5%. Gajinya sekarang ...', o: ['Rp5.400.000', ['Rp5.280.000', 'Ini kenaikan 10%.'], ['Rp6.000.000', 'Ini kenaikan 25%.'], ['Rp5.040.000', 'Ini kenaikan 5%.']],
+      biasa: '12,5% × 4.800.000 = 600.000. Gajinya menjadi 5.400.000.', cepat: '12,5% = 1/8. Seperdelapan dari 4.800.000 adalah 600.000.' },
+    { t: 'Semua barang berlabel kuning didiskon.\nSebagian sepatu berlabel kuning.\nKesimpulan yang pasti adalah ...', o: ['Sebagian sepatu didiskon', ['Semua sepatu didiskon', 'Hanya yang berlabel kuning yang pasti didiskon.'], ['Sebagian sepatu tidak didiskon', 'Mungkin, tetapi tidak pasti. Sepatu lain bisa saja didiskon dengan cara lain.'], ['Semua yang didiskon berlabel kuning', 'Ini membalik kata "semua".']],
+      biasa: 'Sepatu yang berlabel kuning pasti didiskon.', cepat: 'Coret "label kuning", ikuti yang lemah: sebagian.' },
+    { t: 'Seorang gubernur ingin menerbitkan mata uang khusus agar harga barang di provinsinya tidak naik. Rencana ini ...', o: ['tidak boleh, karena moneter adalah urusan pusat', ['boleh, karena provinsi memiliki hak otonomi daerah', 'Otonomi tidak mencakup enam urusan yang sepenuhnya milik pusat.'], ['boleh, asalkan disetujui DPRD di provinsi itu', 'DPRD tidak bisa memberi wewenang yang memang bukan milik daerah.'], ['tidak boleh, karena harga barang selalu berubah', 'Alasannya bukan itu. Masalahnya ada pada wewenang.']],
+      biasa: 'Moneter dan fiskal nasional termasuk enam urusan pemerintah pusat.', cepat: 'Kalau tiap provinsi punya uang sendiri, kacau. Jadi pusat.' },
+  ],
+  nyata: { stimulus: 'Dua toko menjual jaket yang sama dengan harga awal Rp300.000.\n\nToko Anggrek: "Diskon 50%, lalu diskon tambahan 10% dari harga setelah diskon!"\nToko Melati: "Diskon langsung 55%!"',
+    t: 'Di toko mana jaket itu lebih murah?',
+    o: ['Sama saja, keduanya Rp135.000', ['Toko Anggrek, karena diskonnya 60%', 'Diskon 10% dihitung dari harga yang sudah tinggal setengah, jadi tambahannya hanya 5% dari harga awal.'], ['Toko Melati, karena diskonnya langsung', 'Langsung atau bertahap tidak menentukan murahnya. Hitung yang dibayar.'], ['Toko Anggrek, selisihnya Rp15.000', 'Selisih itu muncul kalau diskonnya dijumlahkan menjadi 60%.']],
+    biasa: 'Anggrek: 300.000 → 150.000 → 135.000. Melati: 45% × 300.000 = 135.000.', cepat: '0,5 × 0,9 = 0,45 dan 1 − 0,55 = 0,45. Sama.' },
+  ingat: ['Kalikan sisanya, jangan jumlahkan persennya.', 'Naik 1/4, kembali dengan turun 1/5.', 'Persen boleh ditukar: 16% × 25 = 25% × 16.'],
+});

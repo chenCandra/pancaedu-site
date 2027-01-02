@@ -70,3 +70,5 @@ button.opsi-item:disabled { cursor: default; opacity: 1; }
 .aksi { display: grid; gap: 0.7rem; }
 .maju, .aksi { margin-bottom: 2.5rem; }
 :is(.daftar-sesi button, .daftar-sesi a, .keluar, .opsi-item, .bs-baris button, .tombol):focus-visible { outline: 3px solid var(--biru); outline-offset: 2px; }
+/* Tabel soal: kata tidak dipecah di layar sempit */
+.sedang-belajar .soal-tabel th, .sedang-belajar .soal-tabel td { word-break: normal; overflow-wrap: normal; padding: .5rem .45rem; font-size: .9rem; }

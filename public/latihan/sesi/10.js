@@ -1,0 +1,52 @@
+Belajar.isi(10, {
+  versi: 1,
+  judul: 'Deret angka: selisih dan kali',
+  materi: [
+    { judul: 'Ukur jarak antarangka', isi: [
+      '<p>Deret angka adalah teka-teki: dengan aturan apa angka ini berubah? Mulailah dari <b>selisihnya</b>.</p>',
+      '<div class="umpama"><b>Umpama:</b> menaiki tangga. Ada tangga yang tinggi anak tangganya sama terus. Ada juga yang makin lama makin tinggi, tetapi tetap teratur.</div>',
+      '<svg class="gb" viewBox="0 0 320 84" role="img" aria-label="Deret 2, 3, 5, 8, 12 dengan selisih 1, 2, 3, 4"><g font-family="sans-serif" text-anchor="middle" fill="#26243b"><g fill="#d9e9ff" stroke="#26243b" stroke-width="1.5"><rect x="8" y="42" width="44" height="34" rx="6"/><rect x="73" y="42" width="44" height="34" rx="6"/><rect x="138" y="42" width="44" height="34" rx="6"/><rect x="203" y="42" width="44" height="34" rx="6"/><rect x="268" y="42" width="44" height="34" rx="6"/></g><g font-size="17" font-weight="bold"><text x="30" y="65">2</text><text x="95" y="65">3</text><text x="160" y="65">5</text><text x="225" y="65">8</text><text x="290" y="65">12</text></g><g font-size="14" fill="#a33b00" font-weight="bold"><text x="62" y="16">+1</text><text x="127" y="16">+2</text><text x="192" y="16">+3</text><text x="257" y="16">+4</text></g><g fill="none" stroke="#a33b00" stroke-width="1.5"><path d="M34 38 Q62 8 91 38"/><path d="M99 38 Q127 8 156 38"/><path d="M164 38 Q192 8 221 38"/><path d="M229 38 Q257 8 286 38"/></g></g></svg>',
+      '<p>Selisihnya 1, 2, 3, 4. Berikutnya +5, jadi 12 + 5 = <b>17</b>.</p>',
+    ] },
+    { judul: 'Kalau melonjak, curigai perkalian', isi: [
+      '<div class="umpama"><b>Umpama:</b> kabar berantai. Satu orang memberi tahu tiga orang, lalu masing-masing memberi tahu tiga orang lagi. Jumlahnya cepat sekali membesar.</div>',
+      '<p>4, 12, 36, 108, ... Selisihnya 8, 24, 72, tidak tetap dan melonjak. Coba bagi angka dengan tetangganya: 12 : 4 = 3, 36 : 12 = 3. Aturannya <b>× 3</b>. Berikutnya 324.</p>',
+      '<p>Kalau angkanya mengecil dengan cepat, curigai pembagian.</p>',
+    ] },
+    { judul: 'Kali, lalu tambah', isi: [
+      '<p>3, 7, 15, 31, ... Dibagi tidak pas: 7 : 3 bukan bilangan bulat. Tetapi hampir dua kali lipat. Coba <b>× 2 + 1</b>: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31. Cocok. Berikutnya <b>63</b>.</p>',
+      '<p>Lihat selisihnya juga: 4, 8, 16. Selisihnya sendiri dikali dua. Jadi ada dua jalan menuju jawaban yang sama.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: '4, 9, 19, 39, ...\nBerapa angka berikutnya?',
+    langkah: ['Tulis selisihnya: 5, 10, 20.', 'Selisihnya tidak tetap, tetapi teratur: selalu dua kali lipat. Selisih berikutnya 40.', '39 + 40 = <b>79</b>.', 'Periksa dengan jalan lain: × 2 + 1. 39 × 2 + 1 = 79. Cocok.'],
+  },
+  trik: {
+    judul: 'Tiga pertanyaan, selalu berurutan',
+    cepat: '<ol><li><b>Selisihnya</b> tetap atau teratur? Kalau ya, selesai.</li><li>Melonjak? <b>Bagi</b> dengan tetangganya.</li><li>Hampir pas? Coba <b>kali lalu tambah atau kurang</b>.</li></ol><p>Tulis selisihnya di atas kertas coretan. Jangan dibayangkan saja.</p>',
+    kenapa: 'Urutan ini memeriksa pola yang paling sering muncul lebih dulu. Selisih juga berguna untuk pola kali-tambah, karena selisihnya ikut berlipat.',
+    batas: 'Aturan harus cocok untuk <b>semua</b> angka, bukan dua yang pertama saja. Deret 2, 4, ... bisa berarti + 2 atau × 2. Lihat angka ketiganya dulu.',
+  },
+  latihan: [
+    { t: '3, 4, 6, 9, 13, ...\nAngka berikutnya adalah ...', o: ['18', ['17', 'Ini memakai selisih + 4 lagi. Selisihnya bertambah satu setiap langkah.'], ['19', 'Ini memakai + 6. Selisih berikutnya + 5.'], ['16', 'Ini memakai + 3. Selisihnya makin besar, bukan kembali.']],
+      biasa: 'Selisihnya 1, 2, 3, 4, lalu 5. 13 + 5 = 18.', cepat: 'Pertanyaan pertama sudah cukup: selisihnya teratur.' },
+    { t: '2, 6, 18, 54, ...\nAngka berikutnya adalah ...', o: ['162', ['90', 'Ini memakai + 36 lagi. Selisihnya 4, 12, 36, jadi melonjak.'], ['108', 'Ini 54 × 2. Aturannya × 3.'], ['216', 'Ini 54 × 4. Aturannya × 3.']],
+      biasa: '6 : 2 = 3, 18 : 6 = 3, 54 : 18 = 3. Jadi 54 × 3 = 162.', cepat: 'Melonjak → bagi dengan tetangganya.' },
+    { t: '5, 11, 23, 47, ...\nAngka berikutnya adalah ...', o: ['95', ['94', 'Ini baru 47 × 2. Periksa 5 × 2 = 10, padahal angkanya 11. Ada tambahan 1.'], ['71', 'Ini memakai + 24 lagi. Selisihnya berlipat dua: 6, 12, 24, 48.'], ['93', 'Ini 47 × 2 − 1. Tambahannya + 1, bukan − 1.']],
+      biasa: 'Aturannya × 2 + 1. 47 × 2 + 1 = 95.', cepat: 'Selisih 6, 12, 24, berikutnya 48. 47 + 48 = 95.' },
+    { t: '2, 5, 10, 17, ..., 37\nAngka yang hilang adalah ...', o: ['26', ['24', 'Ini memakai + 7 lagi. Selisihnya 3, 5, 7, lalu 9.'], ['27', 'Ini titik tengah antara 17 dan 37. Periksa selisihnya: 10 dan 10, padahal selisihnya terus naik.'], ['25', 'Selisihnya menjadi 8 dan 12, tidak sesuai pola naik 2.']],
+      biasa: 'Selisihnya 3, 5, 7, 9, 11. 17 + 9 = 26, dan 26 + 11 = 37. Cocok.', cepat: 'Periksa dua sisi: angka yang hilang harus cocok dengan 17 dan dengan 37.' },
+    { t: 'Jika Tono berlatih tiap sore, ia tidak terlambat masuk barisan. Hari ini Tono terlambat masuk barisan. Kesimpulan yang pasti adalah ...', o: ['Tono tidak berlatih tiap sore', ['Tono berlatih, tetapi kurang keras', 'Ini menambah cerita. Kalau berlatih tiap sore, ia pasti tidak terlambat.'], ['belum pasti Tono berlatih tiap sore', '"Terlambat" adalah lawan dari "tidak terlambat", jadi jalan mundurnya aman.'], ['Tono berlatih tiap sore', 'Kalau begitu, ia tidak akan terlambat.']],
+      biasa: 'Bagian belakangnya "tidak terlambat". Lawannya "terlambat", dan itu yang terjadi. Jadi bagian depannya tidak terjadi.', cepat: 'Mundur membawa lawannya. Lawan dari "tidak terlambat" adalah "terlambat".' },
+    { t: 'Tabungan Rp1.000.000 bertambah 10% setiap tahun dari saldo terakhir. Setelah dua tahun, tabungan itu menjadi ...', o: ['Rp1.210.000', ['Rp1.200.000', 'Tahun kedua dihitung dari Rp1.100.000, bukan dari saldo awal.'], ['Rp1.100.000', 'Ini baru satu tahun.'], ['Rp1.331.000', 'Ini setelah tiga tahun.']],
+      biasa: 'Tahun pertama 1.100.000. Tahun kedua bertambah 110.000 menjadi 1.210.000.', cepat: '1,1 × 1,1 = 1,21. Ini juga deret kali, dengan pengali 1,1.' },
+    { t: 'Sebuah kos menolak calon penyewa hanya karena asal daerahnya, padahal semua syarat sudah dipenuhi. Tindakan ini disebut ...', o: ['diskriminasi', ['stereotip', 'Sudah bukan pikiran lagi. Haknya untuk menyewa benar-benar dibedakan.'], ['toleransi', 'Ini kebalikannya.'], ['akulturasi', 'Akulturasi adalah percampuran budaya.']],
+      biasa: 'Orang diperlakukan berbeda karena asalnya, bukan karena syaratnya.', cepat: 'Sudah menjadi tindakan → diskriminasi.' },
+  ],
+  nyata: { stimulus: 'Panitia upacara menyusun kursi tamu. Baris pertama berisi 12 kursi, baris kedua 15 kursi, baris ketiga 18 kursi, dan seterusnya dengan pola yang sama. Ada 8 baris. Tamu yang akan hadir 200 orang.',
+    t: 'Apakah kursinya cukup?',
+    o: ['Kurang 20 kursi', ['Kurang 8 kursi', 'Ini muncul bila baris terakhir dihitung 36. Dari baris 1 ke baris 8 hanya ada 7 kali tambahan, jadi 12 + 21 = 33.'], ['Kurang 104 kursi', 'Ini menganggap semua baris berisi 12 kursi.'], ['Tepat 200 kursi', 'Jumlahkan kedelapan barisnya. Hasilnya belum sampai 200.']],
+    biasa: '12 + 15 + 18 + 21 + 24 + 27 + 30 + 33 = 180. Kurang 20 dari 200.', cepat: 'Pasangkan ujung dengan ujung: 12 + 33 = 45, 15 + 30 = 45. Ada 4 pasang, jadi 4 × 45 = 180.' },
+  ingat: ['Tulis selisihnya dulu.', 'Kalau melonjak, bagi dengan tetangganya.', 'Aturan harus cocok untuk semua angka, bukan dua yang pertama saja.'],
+});

@@ -1,6 +1,6 @@
 # Kurikulum laman Latihan (belajar malam Kenzie)
 
-Disusun 2 Januari 2027. Kenzie kelas X, semester 2. Status: usulan, belum dibuat lamannya.
+Disusun 2 Januari 2027. Kenzie kelas X, semester 2. Status: berjalan, laman ada di /latihan (folder public/latihan).
 
 ## 1. Tujuan
 
