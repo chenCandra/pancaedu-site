@@ -77,6 +77,12 @@ window.DAFTAR_SESI = [
   { n: 24, ikon: '⛽', judul: 'Perbandingan senilai dan berbalik', ket: 'Naik bersama, atau satu naik satu turun?' },
   { n: 25, ikon: '🎩', judul: 'Inggris: subjek dan kata kerja', ket: 'Coret mulai dari "of"',
     tryout: { judul: 'Try Out 5: Paskibra Paket 5', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-05' } },
+  { n: 26, ikon: '✂️', judul: 'Selisih kuadrat', ket: '52 × 48 tanpa menghitung panjang' },
+  { n: 27, ikon: '🕵️', judul: 'Mencari yang berbeda', ket: 'Aturan yang dipatuhi tepat tiga gambar' },
+  { n: 28, ikon: '🖊️', judul: 'Kalimat efektif dan ejaan', ket: 'Siapa pelakunya?' },
+  { n: 29, ikon: '🚌', judul: 'Jarak, waktu, kecepatan', ket: 'Mendekat dijumlahkan, mengejar dikurangkan' },
+  { n: 30, ikon: '⏳', judul: 'Inggris: waktu kejadian', ket: 'Foto lama atau jejak kaki?',
+    tryout: { judul: 'Try Out 6: SKD Paket 1', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -331,5 +337,55 @@ window.KARTU_INGAT = (function () {
     ['A number of students ___ absent today.', 'are', ['is', 'was', 'has'], 'A number of berarti sejumlah, jadi banyak.'],
     ['Either the students or the teacher ___ the key now.', 'has', ['have', 'are', 'having'], 'Pada or, lihat yang terdekat: the teacher.'],
     ['Most of the information on these pages ___ outdated.', 'is', ['are', 'were', 'have'], 'Most of melihat kata sesudahnya: information, dianggap satu.']] },
+  { id: 's26-tengah', sesi: 26, nama: 'Kuadrat tengah', v: [
+    ['38 × 42 = ...', '1.596', ['1.604', '1.598', '1.586'], '40² − 2² = 1.600 − 4.'],
+    ['29 × 31 = ...', '899', ['901', '889', '891'], '30² − 1 = 899.'],
+    ['7,5 × 8,5 = ...', '63,75', ['64,25', '63,5', '56,25'], '8² − 0,5² = 64 − 0,25.'],
+    ['Persegi panjang dengan keliling 80 cm memiliki panjang 8 cm lebih daripada lebarnya. Luasnya ... cm²', '384', ['400', '392', '336'], 'Panjang + lebar = 40, jadi 24 × 16 = 20² − 4² = 384.']] },
+  { id: 's26-mundur', sesi: 26, nama: 'Jumlah kali selisih', v: [
+    ['51² − 49² = ...', '200', ['4', '100', '400'], '100 × 2 = 200.'],
+    ['6,5² − 3,5² = ...', '30', ['9', '33', '27'], '10 × 3 = 30.'],
+    ['Jika a + b = 25 dan a − b = 4, maka a² − b² = ...', '100', ['29', '609', '21'], '25 × 4 = 100.'],
+    ['√(25² − 24²) = ...', '7', ['1', '49', '5'], '(25 + 24) × 1 = 49, lalu akarnya 7.']] },
+  { id: 's27-aturan', sesi: 27, nama: 'Tepat tiga', v: [
+    ['Yang berbeda dari tiga lainnya adalah ...', '34', ['12', '20', '28'], 'Tiga yang lain habis dibagi 4.'],
+    ['Yang berbeda dari tiga lainnya adalah ...', '48', ['36', '49', '64'], 'Tiga yang lain bilangan kuadrat.'],
+    ['Yang berbeda dari tiga lainnya adalah ...', 'dokter : pasien', ['gergaji : kayu', 'gunting : kain', 'cangkul : tanah'], 'Tiga yang lain: alat dan benda yang dikerjakannya.'],
+    ['Yang berbeda dari tiga lainnya adalah ...', '3, 6, 12, 20', ['2, 4, 8, 16', '5, 10, 20, 40', '1, 2, 4, 8'], 'Tiga yang lain selalu dikali 2. Setelah 12 seharusnya 24.']] },
+  { id: 's27-gambar', sesi: 27, nama: 'Gambar yang berbeda', v: [
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.f(90, true)), [u(G.f(0)), u(G.f(180)), u(G.f(270))], 'Tiga yang lain adalah F biasa yang diputar.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.bangun(6, false, 3)), [u(G.bangun(3, false, 3)), u(G.bangun(4, false, 4)), u(G.bangun(0, false, 0))], 'Pada tiga yang lain, bangun luar dan dalamnya sama.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.petak(0, 5)), [u(G.petak(2, 6)), u(G.petak(8, 0)), u(G.petak(1, 7))], 'Pada tiga yang lain, kedua kotak berseberangan melewati petak tengah.'],
+    ['Gambar yang berbeda dari tiga lainnya adalah ...', u(G.jarum(270, 2)), [u(G.jarum(0, 4)), u(G.jarum(90, 3)), u(G.jarum(180, 2))], 'Setiap 90° titiknya berkurang satu: 4, 3, 2, lalu seharusnya 1.']] },
+  { id: 's28-ejaan', sesi: 28, nama: 'Ejaan', v: [
+    ['Penulisan yang tepat adalah ...', 'di rumah', ['dirumah', 'di tulis', 'di baca'], 'Tempat dipisah, kata kerja digabung.'],
+    ['Kata yang baku adalah ...', 'praktik', ['praktek', 'analisa', 'sekedar'], 'Yang baku praktik, analisis, dan sekadar.'],
+    ['Kalimat dengan tanda koma yang tepat adalah ...', 'Karena sakit, ia tidak hadir.', ['Ia tidak hadir, karena sakit.', 'Karena sakit ia, tidak hadir.', 'Ia sakit tetapi, tetap hadir.'], 'Anak kalimat di depan diikuti koma.'],
+    ['Kalimat yang semua ejaannya tepat adalah ...', 'Ia antre di depan apotek.', ['Ia antri di depan apotek.', 'Ia antre didepan apotek.', 'Ia antre di depan apotik.'], 'Yang baku antre dan apotek, dan "di depan" dipisah.']] },
+  { id: 's28-efektif', sesi: 28, nama: 'Kalimat efektif', v: [
+    ['"Para siswa-siswa berkumpul." Perbaikannya adalah ...', 'Para siswa berkumpul.', ['Para siswa-siswi berkumpul.', 'Semua para siswa berkumpul.', 'Banyak para siswa berkumpul.'], 'Kata "para" sudah berarti banyak.'],
+    ['"Bagi pengunjung dilarang merokok." Kata yang perlu dihilangkan adalah ...', 'bagi', ['dilarang', 'pengunjung', 'merokok'], 'Tanpa "bagi", pelakunya jelas.'],
+    ['Kata yang berlebihan dalam "Ia belajar agar supaya lulus" adalah salah satu dari ...', 'agar dan supaya', ['belajar dan lulus', 'ia dan belajar', 'supaya dan lulus'], 'Keduanya berarti sama, cukup satu.'],
+    ['Kalimat yang efektif adalah ...', 'Dalam buku itu, penulis membahas laut.', ['Dalam buku itu membahas tentang laut.', 'Di dalam buku itu membahas laut.', 'Buku itu adalah membahas tentang laut.'], 'Kalimat boleh diawali "dalam" asalkan pelakunya ada.']] },
+  { id: 's29-satuan', sesi: 29, nama: 'Satuan kecepatan', v: [
+    ['72 km/jam = ... m/s', '20', ['7,2', '12', '25'], '72 : 3,6 = 20.'],
+    ['Motor melaju 60 km/jam. Dalam 25 menit ia menempuh ... km', '25', ['15', '24', '30'], '60 km/jam = 1 km setiap menit.'],
+    ['Jarak 45 km ditempuh dalam 30 menit. Kecepatannya ... km/jam', '90', ['15', '67,5', '75'], 'Setengah jam 45 km, jadi satu jam 90 km.'],
+    ['Kereta sepanjang 150 m dengan laju 25 m/s melewati terowongan 600 m. Waktunya sampai seluruh badan kereta keluar adalah ... detik', '30', ['24', '18', '6'], '(600 + 150) : 25 = 30.']] },
+  { id: 's29-temu', sesi: 29, nama: 'Mendekat atau mengejar', v: [
+    ['Dua sepeda berjarak 60 km saling mendekat dengan kecepatan 12 dan 18 km/jam. Mereka bertemu setelah ... jam', '2', ['10', '4', '5'], '60 : (12 + 18) = 2.'],
+    ['Polisi 100 km/jam mengejar mobil 80 km/jam yang berada 10 km di depannya. Tersusul setelah ... menit', '30', ['6', '20', '50'], '10 : 20 = ½ jam.'],
+    ['Pergi 30 km/jam, pulang 60 km/jam lewat jalan yang sama. Kecepatan rata-ratanya ... km/jam', '40', ['45', '50', '42'], 'Umpamakan 60 km: 2 jam + 1 jam untuk 120 km.'],
+    ['Kecepatan diturunkan 20%. Waktu tempuh yang semula 40 menit menjadi ... menit', '50', ['48', '32', '60'], 'Kecepatan 4/5, waktu 5/4 × 40 = 50.']] },
+  { id: 's30-tanda', sesi: 30, nama: 'Penanda waktu', v: [
+    ['She ___ to school by bike every day.', 'goes', ['went', 'is going', 'has gone'], 'Every day → kebiasaan, bentuk biasa.'],
+    ['We ___ the museum last Sunday.', 'visited', ['visit', 'have visited', 'will visit'], 'Last Sunday → lampau.'],
+    ['Be quiet, please. The baby ___ now.', 'is sleeping', ['sleeps', 'slept', 'has slept'], 'Now → sedang berlangsung.'],
+    ['They ___ each other since 2019, and they are still friends.', 'have known', ['know', 'knew', 'are knowing'], 'Since dan masih berlangsung → have + bentuk ketiga.']] },
+  { id: 's30-dua', sesi: 30, nama: 'Dua kejadian', v: [
+    ['I was reading when the phone ___.', 'rang', ['rings', 'has rung', 'is ringing'], 'Kejadian pendek yang memotong, di masa lalu.'],
+    ['While she ___ home, she saw an accident.', 'was walking', ['walks', 'is walking', 'has walked'], 'Kejadian panjang di masa lalu.'],
+    ['The match ___ before we reached the stadium, so we missed it.', 'had ended', ['has ended', 'ends', 'will end'], 'Yang lebih dulu selesai dari dua kejadian lampau memakai had.'],
+    ['He worked here for two years. Now he lives in Bali. Artinya, ia ...', 'sudah tidak bekerja di sini', ['masih bekerja di sini', 'akan bekerja di sini', 'baru mulai bekerja di sini'], 'Worked, tanpa has: sudah selesai.']] },
   ];
 })();

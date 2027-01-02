@@ -1,0 +1,51 @@
+Belajar.isi(29, {
+  versi: 1,
+  judul: 'Jarak, waktu, kecepatan',
+  materi: [
+    { judul: 'Cukup satu kalimat', isi: [
+      '<div class="umpama"><b>Umpama:</b> 60 km/jam berarti "setiap jam maju 60 km". Dua jam, 120 km. Setengah jam, 30 km. Kalau kalimat itu dipahami, rumusnya tidak perlu dihafal.</div>',
+      '<p class="rumus">jarak = kecepatan × waktu</p>',
+      '<p>60 km/jam juga berarti <b>1 km setiap menit</b>. Ini patokan yang sangat berguna: 90 km/jam berarti 1,5 km setiap menit.</p>',
+    ] },
+    { judul: 'Samakan satuannya', isi: [
+      '<table class="tb"><tr><th>km/jam</th><th>m/s</th></tr><tr><td>18</td><td>5</td></tr><tr><td>36</td><td>10</td></tr><tr><td>54</td><td>15</td></tr><tr><td>72</td><td>20</td></tr><tr><td>90</td><td>25</td></tr></table>',
+      '<p>km/jam ke m/s: <b>bagi 3,6</b>. Sebaliknya: kali 3,6. Ingat juga: 1,5 jam bukan 1 jam 50 menit, melainkan 1 jam <b>30</b> menit.</p>',
+    ] },
+    { judul: 'Dua benda sekaligus', isi: [
+      '<ul><li><b>Saling mendekat:</b> kecepatannya dijumlahkan.</li><li><b>Mengejar:</b> kecepatannya dikurangkan.</li></ul>',
+      '<p>Kecepatan rata-rata adalah <b>jarak total : waktu total</b>. Bukan rata-rata dari dua angka kecepatan. Kamu lebih lama berada di bagian yang lambat, jadi rata-ratanya lebih dekat ke yang lambat.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Bus berangkat pukul 06.00 dengan kecepatan 40 km/jam. Mobil menyusul dari tempat yang sama pukul 06.30 dengan kecepatan 60 km/jam. Pukul berapa mobil menyusul bus?',
+    langkah: ['Saat mobil berangkat, bus sudah maju 40 × ½ = <b>20 km</b>.', 'Mengejar, jadi kecepatannya dikurangkan: 60 − 40 = 20 km/jam.', 'Waktu mengejar: 20 : 20 = <b>1 jam</b>.', 'Dihitung dari keberangkatan mobil: 06.30 + 1 jam = <b>07.30</b>. Periksa: bus 1,5 × 40 = 60 km, mobil 1 × 60 = 60 km.'],
+  },
+  trik: {
+    judul: 'Ubah ke "per menit" atau ke perbandingan',
+    cepat: '<ul><li>Waktunya dalam menit? Bagi kecepatan dengan 60: 90 km/jam = 1,5 km/menit.</li><li>Jaraknya sama? Kecepatan dan waktu <b>berbalik nilai</b>. Kecepatan 6/5 kali, waktunya 5/6 kali.</li><li>Pergi dan pulang dengan jarak sama? Umpamakan jaraknya KPK kedua kecepatan.</li></ul>',
+    kenapa: 'Jarak = kecepatan × waktu. Kalau jaraknya tetap, hasil kalinya tetap. Itulah berbalik nilai dari Sesi 24.',
+    batas: 'Rata-rata biasa (a + b) : 2 hanya benar bila <b>waktunya</b> sama, bukan jaraknya. Untuk kereta yang melewati jembatan, jaraknya panjang jembatan <b>ditambah</b> panjang kereta.',
+  },
+  latihan: [
+    { t: 'Mobil melaju 90 km/jam selama 40 menit. Jarak yang ditempuh adalah ... km', o: ['60', ['36', 'Ini 90 × 0,4. Padahal 40 menit = 2/3 jam.'], ['67,5', 'Ini untuk 45 menit.'], ['135', 'Ini untuk 90 menit.']],
+      biasa: '40 menit = 2/3 jam. 90 × 2/3 = 60.', cepat: '1,5 km setiap menit × 40.' },
+    { t: 'Kereta sepanjang 200 m melaju 72 km/jam. Untuk melewati jembatan sepanjang 300 m sampai seluruh badannya keluar, diperlukan ... detik', o: ['25', ['15', 'Panjang keretanya belum dihitung.'], ['10', 'Ini baru panjang keretanya. Jembatannya belum.'], ['6,9', 'Ini 500 : 72. Ubah dulu 72 km/jam menjadi 20 m/s.']],
+      biasa: '72 km/jam = 20 m/s. Jaraknya 300 + 200 = 500 m. 500 : 20 = 25.', cepat: 'Dari hidung masuk sampai ekor keluar: jembatan + kereta.' },
+    { t: 'Rudi pergi dengan kecepatan 60 km/jam, lalu pulang lewat jalan yang sama dengan kecepatan 40 km/jam. Kecepatan rata-ratanya adalah ... km/jam', o: ['48', ['50', 'Waktunya berbeda, jadi tidak bisa dirata-ratakan langsung.'], ['52', 'Rudi lebih lama di jalan saat lambat, jadi hasilnya di bawah 50.'], ['45', 'Hitung jarak total dibagi waktu total.']],
+      biasa: 'Umpamakan jaraknya 120 km. Waktunya 2 + 3 = 5 jam untuk 240 km. 240 : 5 = 48.', cepat: 'Pasti di bawah 50, dekat dengan 50.' },
+    { t: 'Dua kota berjarak 210 km. Pukul 08.00, mobil A berangkat dari kota pertama dengan kecepatan 60 km/jam dan mobil B dari kota kedua dengan kecepatan 80 km/jam, saling mendekat di jalan yang sama. Keduanya berpapasan pukul ...', o: ['09.30', ['09.50', '1,5 jam adalah 1 jam 30 menit, bukan 1 jam 50 menit.'], ['11.30', 'Ini bila hanya mobil A yang bergerak.'], ['10.00', 'Dalam 2 jam keduanya menempuh 280 km, sudah terlalu jauh.']],
+      biasa: 'Setiap jam jaraknya berkurang 60 + 80 = 140 km. 210 : 140 = 1,5 jam.', cepat: 'Saling mendekat → jumlahkan.' },
+    { t: 'Sebuah perjalanan biasanya memakan waktu 60 menit. Jika kecepatannya dinaikkan 20%, waktunya menjadi ... menit', o: ['50', ['48', 'Ini mengurangi waktunya 20%. Yang naik 20% adalah kecepatannya.'], ['40', 'Waktu tidak berkurang sebanyak angka persennya.'], ['72', 'Lebih cepat berarti waktunya berkurang.']],
+      biasa: 'Kecepatan 1,2 kali. Waktu 60 : 1,2 = 50.', cepat: '20% = 1/5. Kecepatan 6/5, waktu 5/6: 5/6 × 60.' },
+    { t: 'Deretan kata yang penulisannya tepat adalah ...', o: ['di samping, disapu, ke depan', ['disamping, disapu, ke depan', '"Di samping" menunjukkan tempat, jadi dipisah.'], ['di samping, di sapu, kedepan', '"Disapu" digabung dan "ke depan" dipisah.'], ['disamping, di sapu, ke depan', '"Di samping" dipisah dan "disapu" digabung.']],
+      biasa: 'Kata tempat dan arah dipisah, kata kerja digabung.', cepat: 'Uji me-: menyapu ada, "menyamping" berbeda artinya.' },
+    { t: 'Semua bus malam memiliki toilet.\nSebagian kendaraan di terminal adalah bus malam.\nKesimpulan yang pasti adalah ...', o: ['Sebagian kendaraan di terminal memiliki toilet', ['Semua kendaraan di terminal memiliki toilet', 'Hanya bus malam yang dipastikan memilikinya.'], ['Semua kendaraan yang memiliki toilet bus malam', 'Ini membalik kata "semua".'], ['Sebagian kendaraan di terminal tidak memiliki toilet', 'Mungkin, tetapi tidak dipastikan.']],
+      biasa: 'Kendaraan di terminal yang merupakan bus malam pasti memiliki toilet.', cepat: 'Coret "bus malam", ikuti yang lemah: sebagian.' },
+  ],
+  nyata: { stimulus: 'Grafik ini menunjukkan perjalanan Rani dari rumah ke sekolah. Ia sempat berhenti membeli pena.',
+    gambar: '<svg class="gb" viewBox="0 0 300 176" role="img" aria-label="Grafik jarak dari rumah terhadap waktu: 1 km pada menit 10, tetap 1 km sampai menit 15, lalu 3 km pada menit 25"><g stroke="#c9cbe0" stroke-width="1"><path d="M50 100H270M50 60H270M50 20H270M90 20V140M130 20V140M170 20V140M210 20V140M250 20V140"/></g><path d="M50 10V140H284" fill="none" stroke="#26243b" stroke-width="2"/><path d="M50 140L130 100H170L250 20" fill="none" stroke="#1d6fe0" stroke-width="4"/><g font-family="sans-serif" font-size="13" fill="#26243b" text-anchor="middle"><text x="40" y="145">0</text><text x="40" y="105">1</text><text x="40" y="65">2</text><text x="40" y="25">3</text><text x="90" y="156">5</text><text x="130" y="156">10</text><text x="170" y="156">15</text><text x="210" y="156">20</text><text x="250" y="156">25</text><text x="170" y="172">waktu (menit)</text><text x="14" y="84" transform="rotate(-90 14 84)">jarak (km)</text></g></svg>',
+    t: 'Kecepatan Rani pada bagian tercepat dari perjalanannya adalah ... km/jam',
+    o: ['12', ['6', 'Ini 10 menit pertama. Garisnya lebih landai.'], ['7,2', 'Ini kecepatan rata-rata seluruh perjalanan.'], ['18', 'Pada bagian itu ia menempuh 2 km, yaitu dari 1 km ke 3 km.']],
+    biasa: 'Garis paling curam dari menit 15 sampai 25: 2 km dalam 10 menit. Dalam 60 menit: 12 km.', cepat: 'Paling curam berarti paling cepat. 10 menit = 1/6 jam, jadi kali 6.' },
+  ingat: ['60 km/jam = 1 km setiap menit.', 'Mendekat dijumlahkan, mengejar dikurangkan.', 'Rata-rata kecepatan = jarak total : waktu total.'],
+});

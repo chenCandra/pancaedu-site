@@ -1,0 +1,52 @@
+Belajar.isi(28, {
+  versi: 1,
+  judul: 'Kalimat efektif dan ejaan',
+  materi: [
+    { judul: 'Siapa melakukan apa?', isi: [
+      '<p>Kalimat efektif langsung dipahami pada sekali baca. Syarat pertamanya: <b>pelakunya jelas</b>.</p>',
+      '<div class="umpama"><b>Umpama:</b> pertandingan sepak bola tanpa pemain. Bolanya bergerak, tetapi siapa yang menendang?</div>',
+      '<p>✕ <i>Dalam rapat itu membahas iuran.</i> Siapa yang membahas?<br>✓ <i>Rapat itu membahas iuran.</i><br>✓ <i>Dalam rapat itu, warga membahas iuran.</i></p>',
+      '<p>Kata di depan seperti <b>dalam, bagi, untuk, kepada, dengan</b> sering menyembunyikan pelakunya.</p>',
+    ] },
+    { judul: 'Hemat dan seragam', isi: [
+      '<table class="tb"><tr><th>Boros atau tidak seragam</th><th>Perbaikan</th></tr><tr><td>para siswa-siswa</td><td>para siswa</td></tr><tr><td>agar supaya</td><td>agar</td></tr><tr><td>sangat indah sekali</td><td>sangat indah</td></tr><tr><td>membahas tentang</td><td>membahas</td></tr><tr><td>menyapu, mengepel, dan pencucian</td><td>menyapu, mengepel, dan mencuci</td></tr></table>',
+    ] },
+    { judul: 'Ejaan yang sering terpeleset', isi: [
+      '<ul><li><b>di</b> untuk tempat dipisah: di atas, di rumah. <b>di-</b> pada kata kerja digabung: ditulis, dibaca.</li><li>Koma dipakai <b>sebelum</b> tetapi, melainkan, dan sedangkan.</li><li>Anak kalimat di depan diberi koma: <i>Karena hujan, ia terlambat.</i> Kalau di belakang, tanpa koma: <i>Ia terlambat karena hujan.</i></li><li>Kata baku: apotek, izin, risiko, praktik, analisis, antre, sekadar.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: '"Bagi siswa yang membawa sepeda motor harus memiliki SIM."\n\nApa yang salah, dan bagaimana memperbaikinya?',
+    langkah: ['Tanyakan: siapa yang harus memiliki SIM? Jawabannya <b>siswa</b>.', 'Tetapi kata "bagi" di depan membuat "siswa" bukan lagi pelaku kalimat.', 'Buang kata "bagi".', 'Hasilnya: <b>Siswa yang membawa sepeda motor harus memiliki SIM.</b>'],
+  },
+  trik: {
+    judul: 'Tiga pertanyaan, satu uji',
+    cepat: '<ol><li><b>Siapa</b> pelakunya? Kalau tertutup kata "dalam, bagi, kepada", coret.</li><li>Ada kata yang <b>dobel</b> artinya? Coret.</li><li>Perinciannya <b>seragam</b>?</li></ol><p>Uji di- : ganti dengan <b>me-</b>. Ditulis → menulis, masuk akal, jadi digabung. Di atas → "mengatas", tidak ada, jadi dipisah.</p>',
+    kenapa: 'Kata kerja bisa berbentuk aktif (me-) dan pasif (di-). Kata tempat tidak bisa.',
+    batas: 'Kalimat yang diawali "dalam" atau "bagi" tidak selalu salah. Kalimat itu benar bila pelakunya tetap ada sesudahnya: <i>Bagi pemula, latihan ini berat.</i>',
+  },
+  latihan: [
+    { t: 'Kalimat yang efektif adalah ...', o: ['Peserta rapat sedang membahas kenaikan iuran.', ['Dalam rapat itu membahas kenaikan iuran.', 'Pelakunya tidak ada. Siapa yang membahas?'], ['Rapat itu membahas tentang kenaikan iuran.', '"Membahas" tidak memerlukan "tentang".'], ['Kepada peserta rapat diminta membahas iuran.', 'Kata "kepada" menutupi pelakunya.']],
+      biasa: 'Pelakunya jelas (peserta rapat), kata kerjanya jelas, dan tidak ada kata yang berlebihan.', cepat: 'Tanya setiap kalimat: siapa pelakunya?' },
+    { t: 'Penulisan yang tepat adalah ...', o: ['Kunci itu disimpan di bawah pot.', ['Kunci itu di simpan di bawah pot.', '"Disimpan" kata kerja, jadi digabung.'], ['Kunci itu disimpan dibawah pot.', '"Di bawah" menunjukkan tempat, jadi dipisah.'], ['Kunci itu di simpan dibawah pot.', 'Keduanya terbalik.']],
+      biasa: 'Disimpan adalah kata kerja, sedangkan di bawah menunjukkan tempat.', cepat: 'Uji me-: menyimpan ada, "membawah" tidak ada.' },
+    { t: 'Deretan kata yang semuanya baku adalah ...', o: ['apotek, izin, risiko', ['apotik, izin, resiko', 'Yang baku apotek dan risiko.'], ['apotek, ijin, risiko', 'Yang baku izin.'], ['apotik, ijin, risiko', 'Yang baku apotek dan izin.']],
+      biasa: 'Bentuk bakunya apotek, izin, dan risiko.', cepat: 'Apoteker bekerja di apotek, bukan "apotiker" di "apotik".' },
+    { t: 'Kalimat dengan perincian yang seragam adalah ...', o: ['Tugasnya menyapu lantai, mengepel teras, dan merapikan meja.', ['Tugasnya menyapu lantai, pengepelan teras, dan merapikan meja.', '"Pengepelan" kata benda, yang lain kata kerja.'], ['Tugasnya penyapuan lantai, mengepel teras, dan merapikan meja.', '"Penyapuan" kata benda, yang lain kata kerja.'], ['Tugasnya menyapu lantai, teras dipel, dan merapikan meja.', '"Teras dipel" berbentuk pasif, yang lain aktif.']],
+      biasa: 'Ketiganya kata kerja aktif: menyapu, mengepel, merapikan.', cepat: 'Ini soal "mencari yang berbeda" di dalam kalimat.' },
+    { t: 'Penggunaan tanda koma yang tepat terdapat pada kalimat ...', o: ['Ia lelah, tetapi tetap berlatih.', ['Ia lelah tetapi, tetap berlatih.', 'Komanya sebelum "tetapi", bukan sesudahnya.'], ['Ia berlatih, karena ingin lolos.', 'Anak kalimat "karena ..." di belakang tidak didahului koma.'], ['Karena ingin lolos ia berlatih.', 'Anak kalimat di depan harus diikuti koma.']],
+      biasa: 'Koma dipakai sebelum kata tetapi.', cepat: 'Anak kalimat di depan: pakai koma. Di belakang: tanpa koma.' },
+    { t: 'Nilai yang berbeda dari tiga lainnya adalah ...', o: ['2/5', ['0,25', 'Sama dengan 1/4.'], ['25%', 'Sama dengan 1/4.'], ['3/12', 'Disederhanakan menjadi 1/4.']],
+      biasa: '0,25 = 25% = 3/12 = 1/4. Sedangkan 2/5 = 40%.', cepat: 'Ubah semuanya ke bentuk yang sama.' },
+    { t: '72² − 28² = ...', o: ['4.400', ['1.936', 'Ini 44². Selisihnya masih harus dikalikan jumlahnya.'], ['4.000', 'Selisih 72 − 28 adalah 44, bukan 40.'], ['4.600', 'Selisih 72 − 28 adalah 44, bukan 46.']],
+      biasa: '5.184 − 784 = 4.400.', cepat: '(72 + 28) × (72 − 28) = 100 × 44.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Pesan dari pengurus OSIS:\n(1) Kepada semua ketua kelas diharapkan hadir dalam rapat.\n(2) Rapat dimulai pukul 13.00 di ruang guru.\n(3) Jika berhalangan, ketua kelas boleh mengirim wakil.',
+    t: 'Tentukan benar atau salah setiap pernyataan.',
+    p: [['Kalimat (1) lebih tepat bila kata "kepada" dihilangkan.', true, 'Tanpa "kepada", pelakunya jelas: semua ketua kelas diharapkan hadir.'],
+      ['Pada kalimat (2), "di ruang" seharusnya ditulis "diruang".', false, '"Di" menunjukkan tempat, jadi dipisah.'],
+      ['Tanda koma pada kalimat (3) sudah tepat.', true, 'Anak kalimat "jika berhalangan" berada di depan, jadi diikuti koma.']],
+    biasa: 'Periksa berurutan: pelakunya, kata di atau di-, lalu tanda komanya.' },
+  ingat: ['Tanya: siapa pelakunya?', 'Uji di- dengan me-: kalau bisa, digabung.', 'Anak kalimat di depan diikuti koma.'],
+});
