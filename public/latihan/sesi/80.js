@@ -1,0 +1,50 @@
+Belajar.isi(80, {
+  versi: 1,
+  judul: 'Inggris: bentuk kata',
+  materi: [
+    { judul: 'Satu kata, banyak seragam', isi: [
+      '<div class="umpama"><b>Umpama:</b> satu orang bisa memakai seragam sekolah, baju olahraga, atau baju tidur. Orangnya sama, tetapi tempatnya menentukan bajunya. Kata bahasa Inggris juga berganti akhiran menurut <b>tempatnya di kalimat</b>.</div>',
+      '<table class="tb"><tr><th>Jenis</th><th>Contoh</th><th>Akhiran</th></tr><tr><td>benda</td><td>beauty, action</td><td>&#8209;tion, &#8209;ment, &#8209;ness, &#8209;ity</td></tr><tr><td>sifat</td><td>beautiful, active</td><td>&#8209;ful, &#8209;ous, &#8209;ive, &#8209;able</td></tr><tr><td>keterangan</td><td>beautifully, actively</td><td>&#8209;ly</td></tr></table>',
+    ] },
+    { judul: 'Tempat menentukan jenisnya', isi: [
+      '<table class="tb"><tr><th>Tempat</th><th>Yang dibutuhkan</th></tr><tr><td>the ___ of</td><td>kata benda</td></tr><tr><td>her ___ (di ujung)</td><td>kata benda</td></tr><tr><td>a ___ boy</td><td>kata sifat</td></tr><tr><td>is, are, was ___</td><td>kata sifat</td></tr><tr><td>menjelaskan kata kerja</td><td>keterangan (&#8209;ly)</td></tr></table>',
+    ] },
+    { judul: 'Yang suka menipu', isi: [
+      '<ul><li><b>&#8209;ing</b> untuk yang menyebabkan, <b>&#8209;ed</b> untuk yang merasakan: <i>The film is boring. I am bored.</i></li><li><b>Hard</b> = keras, rajin. <b>Hardly</b> = hampir tidak.</li><li><b>Friendly</b> dan <b>lovely</b> berakhiran &#8209;ly, tetapi kata sifat.</li><li><b>Good</b> untuk benda, <b>well</b> untuk perbuatan: <i>a good singer, she sings well</i>.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'The ___ of the village welcomed us ___ .\n(kind, kindly, people, popular)',
+    langkah: ['Tempat pertama: "The ___ of". Yang dibutuhkan <b>kata benda</b>.', 'Kata bendanya people. Jadi "The <b>people</b> of the village".', 'Tempat kedua menjelaskan kata kerja welcomed. Yang dibutuhkan <b>keterangan</b>.', 'Jadi "welcomed us <b>kindly</b>": menyambut kami dengan ramah.'],
+  },
+  trik: {
+    judul: 'Lihat tetangganya',
+    cepat: '<ol><li>Lihat satu kata <b>sebelum</b> dan satu kata <b>sesudah</b> tempat kosong.</li><li>Sesudahnya kata benda? → kata sifat. Sebelumnya "the" dan sesudahnya "of"? → kata benda.</li><li>Kalimatnya sudah lengkap tanpa kata itu? → keterangan &#8209;ly.</li></ol>',
+    kenapa: 'Jenis kata ditentukan oleh tempat, bukan oleh arti. Kamu sering bisa menjawab tanpa tahu arti katanya.',
+    batas: 'Kata kerja perasaan dan pancaindra (<b>feel, look, smell, taste, sound</b>) diikuti kata <b>sifat</b>: <i>The soup smells delicious</i>, bukan deliciously.',
+  },
+  latihan: [
+    { t: 'The ___ of the new bridge took almost two years.', o: ['construction', ['constructive', 'Kata sifat. Sesudah "the" dan sebelum "of" harus kata benda.'], ['construct', 'Kata kerja.'], ['constructively', 'Keterangan.']],
+      biasa: 'The ... of membutuhkan kata benda. Akhiran -tion menandakan kata benda.', cepat: 'Tetangganya "the" dan "of" → benda → -tion.' },
+    { t: 'She explained the rules so ___ that even the youngest players understood.', o: ['clearly', ['clear', 'Kata sifat. Di sini yang dijelaskan adalah cara menerangkannya.'], ['clarity', 'Kata benda.'], ['clearness', 'Kata benda.']],
+      biasa: 'Yang dijelaskan adalah kata kerja explained, jadi diperlukan keterangan berakhiran -ly.', cepat: 'Menjelaskan perbuatan → -ly.' },
+    { t: 'The speech was so ___ that half of the audience fell asleep.', o: ['boring', ['bored', 'Bored dipakai untuk yang merasa bosan. Pidatonya yang membuat bosan.'], ['boredom', 'Kata benda. Sesudah "was so" diperlukan kata sifat.'], ['bore', 'Bentuk dasarnya, bukan kata sifat.']],
+      biasa: 'Pidatonya menyebabkan rasa bosan, jadi boring.', cepat: 'Penyebab → -ing. Yang merasakan → -ed.' },
+    { t: 'The soup smells ___ , but it tastes too ___ .', o: ['delicious, salty', ['deliciously, salty', 'Sesudah smells dipakai kata sifat.'], ['delicious, saltily', 'Sesudah tastes juga dipakai kata sifat.'], ['deliciously, saltily', 'Keduanya seharusnya kata sifat.']],
+      biasa: 'Smell dan taste termasuk kata kerja pancaindra, jadi diikuti kata sifat.', cepat: 'Ganti dengan "is": The soup is delicious. Cocok → kata sifat.' },
+    { t: 'Bagian bergaris bawah yang harus diperbaiki adalah ...\n\nThe {success} athlete {warmly} thanked her coach for his {patience} and {advice}.', o: ['success', ['warmly', 'Menjelaskan kata kerja thanked. Sudah tepat.'], ['patience', 'Kata benda sesudah his. Sudah tepat.'], ['advice', 'Kata benda. Kata kerjanya advise. Sudah tepat.']],
+      biasa: 'Di depan kata benda athlete diperlukan kata sifat: the successful athlete.', cepat: 'The ___ athlete → sifat → successful.' },
+    { t: '"Kota yang mempunyai lebih banyak petugas pemadam mengalami lebih banyak kebakaran. Jadi, petugas pemadam menyebabkan kebakaran." Kelemahan utama alasan itu adalah ...', o: ['ada penyebab lain, misalnya besarnya kota', ['jumlah petugasnya tidak ditulis dengan angka', 'Dengan angka pun, alasannya tetap lemah.'], ['petugas pemadam bekerja dengan baik', 'Ini bukan kelemahan pada alasannya.'], ['kebakaran tidak dapat dihitung', 'Kebakaran dapat dihitung.']],
+      biasa: 'Kota yang besar mempunyai lebih banyak bangunan, jadi kebakarannya lebih banyak dan petugasnya juga lebih banyak.', cepat: 'Dua hal naik bersama? Cari hal ketiga yang menaikkan keduanya.' },
+    { t: 'Sebuah taksi mengenakan tarif awal Rp8.000 ditambah Rp4.000 per km. Ongkos sebuah perjalanan Rp36.000. Jaraknya adalah ... km', o: ['7', ['9', 'Ini 36.000 : 4.000. Tarif awalnya belum dikurangkan.'], ['11', 'Tarif awalnya dikurangkan, bukan ditambahkan.'], ['3', 'Ini 36.000 : 12.000. Tarif awal hanya dibayar sekali.']],
+      biasa: '36.000 − 8.000 = 28.000. 28.000 : 4.000 = 7.', cepat: 'Mundur: −c, lalu : m.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Kamu diminta memeriksa pengumuman ini sebelum dicetak:\n\n"Dear parents, please drive careful near the school. The children are very excited about Sports Day. Your attend means a lot to them."',
+    t: 'Tentukan benar atau salah setiap pernyataan.',
+    p: [['Kata "careful" harus diganti dengan "carefully".', true, 'Yang dijelaskan adalah kata kerja drive, jadi diperlukan keterangan.'],
+      ['Kata "excited" harus diganti dengan "exciting".', false, 'Anak-anaklah yang merasakan, jadi excited sudah tepat.'],
+      ['Kata "attend" sudah tepat.', false, 'Sesudah "your" diperlukan kata benda: your attendance.']],
+    biasa: 'Perbaikannya: "please drive carefully" dan "Your attendance means a lot to them".' },
+  ingat: ['Tempat menentukan jenis katanya.', 'Penyebab -ing, yang merasakan -ed.', 'Smell, taste, look, feel + kata sifat.'],
+});

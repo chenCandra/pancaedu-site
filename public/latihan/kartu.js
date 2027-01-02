@@ -151,6 +151,12 @@ window.DAFTAR_SESI = [
   { n: 74, ikon: '💻', judul: 'TKP: teknologi dan profesionalisme', ket: 'Tuntas, Aman, Jujur' },
   { n: 75, ikon: '🧤', judul: 'Putaran dan cermin campuran', ket: 'Genap biasa, ganjil terbalik',
     tryout: { judul: 'Try Out 15: PKN STAN TPA-TBI Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/stan-tpa-tbi-02' } },
+  { n: 76, ikon: '🦠', judul: 'Barisan geometri dan bunga majemuk', ket: 'Ubah persen menjadi pengali' },
+  { n: 77, ikon: '🕊️', judul: 'Bhinneka dan anti radikalisme', ket: 'Tolak, Tanya, Tolong' },
+  { n: 78, ikon: '📈', judul: 'Garis lurus dan grafiknya', ket: 'Naik berapa setiap maju satu?' },
+  { n: 79, ikon: '🪢', judul: 'Memperkuat dan memperlemah', ket: 'Beri tanda +, −, atau 0' },
+  { n: 80, ikon: '👕', judul: 'Inggris: bentuk kata', ket: 'Lihat tetangganya',
+    tryout: { judul: 'Try Out 16: UTBK SNBT Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/utbk-snbt-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -905,5 +911,55 @@ window.KARTU_INGAT = (function () {
     ['Diputar 90° ke kanan sebanyak 7 kali sama dengan diputar ... ke kanan', '270°', ['90°', '180°', '0°'], '630 − 360 = 270.'],
     ['Panah ke atas diputar 90° ke kanan, lalu dicermin dengan cermin tegak. Arahnya sekarang ke ...', 'kiri', ['kanan', 'atas', 'bawah'], 'Atas → kanan → kiri.'],
     ['Panah ke atas dicermin dengan cermin tegak, lalu diputar 90° ke kanan. Arahnya sekarang ke ...', 'kanan', ['kiri', 'atas', 'bawah'], 'Cermin tegak tidak mengubah arah atas.']] },
+  { id: 's76-kali', sesi: 76, nama: 'Dikali terus', v: [
+    ['3, 6, 12, ... Suku ke-8 adalah ...', '384', ['192', '768', '24'], '3 × 2⁷.'],
+    ['Suku ke-3 adalah 20 dan suku ke-5 adalah 80. Rasionya (positif) ...', '2', ['4', '30', '3'], 'Dua langkah, 4 kali: 2².'],
+    ['Teratai berlipat dua setiap hari dan menutupi kolam tepat pada hari ke-30. Separuh kolam tertutup pada hari ke-...', '29', ['15', '28', '25'], 'Mundur satu langkah.'],
+    ['Obat di dalam darah tinggal separuh setiap 4 jam. Dari 80 mg, setelah 12 jam tersisa ... mg', '10', ['20', '5', '40'], 'Tiga kali dibagi dua.']] },
+  { id: 's76-bunga', sesi: 76, nama: 'Persen menjadi pengali', v: [
+    ['Naik 10% setiap tahun selama 3 tahun. Pengalinya adalah ...', '1,331', ['1,3', '1,21', '1,31'], '1,1³.'],
+    ['Turun 10% setiap tahun selama 2 tahun. Yang tersisa adalah ...', '81%', ['80%', '90%', '79%'], '0,9².'],
+    ['Bunga majemuk 9% setahun. Uang menjadi sekitar dua kali lipat setelah ... tahun', '8', ['11', '9', '18'], '72 : 9.'],
+    ['Modal Rp100.000 dengan bunga majemuk 20% setahun. Setelah 2 tahun menjadi ...', 'Rp144.000', ['Rp140.000', 'Rp120.000', 'Rp172.800'], '1,2² = 1,44.']] },
+  { id: 's77-tanda', sesi: 77, nama: 'Isi, bukan penampilan', v: [
+    ['Paham radikal yang berbahaya dikenali terutama dari ...', 'isi ajakan dan tindakannya', ['cara berpakaiannya sehari-hari', 'daerah asal dan logatnya', 'seberapa rajin ia beribadah'], 'Penampilan bukan bukti.'],
+    ['Anak tangga paling bawah menuju terorisme adalah sikap ...', 'intoleran', ['kritis', 'pendiam', 'mandiri'], 'Paling mudah diputus di tahap ini.'],
+    ['Mengkritik kebijakan pemerintah dengan tertib adalah ...', 'hak warga negara', ['tanda radikalisme', 'bentuk makar', 'pelanggaran Pancasila'], 'Pasal 28E UUD 1945.'],
+    ['Ajakan yang paling perlu dicurigai adalah kegiatan yang ...', 'harus dirahasiakan dari orang tua', ['meminta iuran untuk membeli makanan', 'diadakan di rumah salah satu anggota', 'pesertanya berasal dari banyak sekolah'], 'Kerahasiaan adalah lampu merah.']] },
+  { id: 's77-tolak', sesi: 77, nama: 'Tolak, Tanya, Tolong', v: [
+    ['Teman membagikan ajakan membenci suku lain. Sikap terbaik adalah ...', 'menolak ajakannya dan mengajaknya bicara', ['mengeluarkannya dari semua grup sekolah', 'membalas dengan ejekan tentang sukunya', 'membaca saja tanpa menanggapi apa pun'], 'Tolak ajakannya, bukan orangnya.'],
+    ['Kamu mengetahui ada rencana kekerasan. Langkah pertama adalah ...', 'segera melapor', ['mengumpulkan bukti sendiri', 'menanyakannya kepada pelaku', 'menunggu sampai pasti terjadi'], 'Jangan menyelidiki sendiri.'],
+    ['Dua pengecoh yang paling sering muncul pada soal anti radikalisme adalah ...', 'membiarkan dan menyerang', ['bertanya dan melapor', 'menolak dan mendengarkan', 'mengajak dan menengahi'], 'Jawaban terbaik ada di antaranya.'],
+    ['Seseorang dituduh radikal hanya karena pakaiannya. Tuduhan itu ...', 'keliru dan merusak persatuan', ['wajar sebagai kewaspadaan', 'benar kalau banyak yang setuju', 'boleh asalkan tidak ditulis'], 'Yang dinilai isi dan tindakannya.']] },
+  { id: 's78-mc', sesi: 78, nama: 'Naik berapa, berangkat dari mana', v: [
+    ['Garis melalui (1, 4) dan (3, 10). Kemiringannya ...', '3', ['6', '2', '1/3'], 'Naik 6, maju 2.'],
+    ['Garis y = 4x − 7 memotong sumbu y di ...', '−7', ['4', '7', '−4'], 'Nilai y saat x = 0.'],
+    ['Garis yang sejajar dengan y = 2x + 5 adalah ...', 'y = 2x − 3', ['y = 5x + 2', 'y = −2x + 5', 'y = ½x + 5'], 'Nilai m-nya sama.'],
+    ['Garis yang turun dari kiri ke kanan mempunyai kemiringan ...', 'negatif', ['positif', 'nol', 'satu'], 'Maju, tetapi turun.']] },
+  { id: 's78-cerita', sesi: 78, nama: 'Garis dalam cerita', v: [
+    ['Tabungan awal Rp50.000, bertambah Rp10.000 setiap minggu. Setelah x minggu jumlahnya ...', '10.000x + 50.000', ['50.000x + 10.000', '60.000x', '10.000x − 50.000'], 'c = uang awal.'],
+    ['Tangki berisi 90 liter dan berkurang 6 liter per menit. Tangki kosong setelah ... menit', '15', ['84', '12', '18'], '90 : 6.'],
+    ['Sewa P: Rp30.000 + Rp4.000 per jam. Sewa Q: Rp10.000 + Rp8.000 per jam. Harganya sama pada ... jam', '5', ['2,5', '10', '4'], '20.000 : 4.000.'],
+    ['Titik (0, 3), (2, 7), dan (5, k) segaris. Nilai k adalah ...', '13', ['10', '11', '15'], 'Naik 2 setiap maju 1.']] },
+  { id: 's79-tanda', sesi: 79, nama: 'Tanda +, −, atau 0', v: [
+    ['Pendapat: "Lampu baru membuat jalan lebih aman." Fakta: "Patroli malam juga ditambah bulan itu." Fakta ini ...', 'memperlemah', ['memperkuat', 'tidak berpengaruh', 'membuktikan salah'], 'Ada penyebab lain.'],
+    ['Pendapat: "Lampu baru membuat jalan lebih aman." Fakta: "Jalan lain yang tidak diberi lampu tetap rawan." Fakta ini ...', 'memperkuat', ['memperlemah', 'tidak berpengaruh', 'membuktikan salah'], 'Ada pembanding tanpa lampu.'],
+    ['Pendapat: "Lampu baru membuat jalan lebih aman." Fakta: "Lampunya berwarna kuning." Fakta ini ...', 'tidak berpengaruh', ['memperkuat', 'memperlemah', 'membuktikan benar'], 'Hanya menonton.'],
+    ['Pendapat yang sudah diperlemah berarti ...', 'belum tentu salah', ['pasti salah', 'pasti benar', 'tidak perlu dibahas'], 'Memperlemah bukan membantah habis.']] },
+  { id: 's79-jembatan', sesi: 79, nama: 'Jembatan dan data yang hilang', v: [
+    ['Pelanggaran naik dari 50 menjadi 60, sedangkan kendaraan naik dari 500 menjadi 1.000. Tingkat pelanggarannya ...', 'turun', ['naik', 'tetap', 'naik dua kali'], '10% menjadi 6%.'],
+    ['Orang yang membawa payung sering kehujanan. Simpulan "payung mendatangkan hujan" keliru karena ...', 'arah sebabnya terbalik', ['jumlah orangnya tidak disebut', 'payungnya berbeda-beda', 'hujan tidak dapat diukur'], 'Langit mendung membuat orang membawa payung.'],
+    ['Survei hanya dijawab pelanggan yang masih berlangganan. Yang hilang dari data adalah ...', 'pelanggan yang sudah berhenti', ['pelanggan yang paling setia', 'karyawan yang membuat survei', 'pelanggan yang baru bergabung'], 'Siapa yang tidak ikut dihitung?'],
+    ['Fakta yang paling kuat pengaruhnya adalah yang mengenai ...', 'hubungan alasan dengan simpulan', ['topik yang sama dengan pendapat', 'orang yang menyampaikan pendapat', 'angka yang paling besar'], 'Itulah jembatannya.']] },
+  { id: 's80-tempat', sesi: 80, nama: 'Tempat menentukan bentuknya', v: [
+    ['The ___ of the team was a surprise.', 'success', ['successful', 'successfully', 'succeed'], 'The ... of → kata benda.'],
+    ['He answered every question ___ .', 'politely', ['polite', 'politeness', 'impolite'], 'Menjelaskan answered.'],
+    ['They live in a ___ village.', 'peaceful', ['peace', 'peacefully', 'peacefulness'], 'Di depan kata benda → kata sifat.'],
+    ['Her ___ helped the team win.', 'determination', ['determined', 'determine', 'determinedly'], 'Her ... → kata benda.']] },
+  { id: 's80-tipu', sesi: 80, nama: 'Bentuk yang menipu', v: [
+    ['I was ___ by the news.', 'surprised', ['surprising', 'surprise', 'surprisingly'], 'Yang merasakan → -ed.'],
+    ['The cake tastes ___ .', 'sweet', ['sweetly', 'sweetness', 'sweeten'], 'Taste + kata sifat.'],
+    ['Rani sings very ___ .', 'well', ['good', 'nice', 'beautiful'], 'Menjelaskan sings.'],
+    ['Our new neighbor is very ___ .', 'friendly', ['friendship', 'friend', 'friends'], 'Friendly adalah kata sifat.']] },
   ];
 })();
