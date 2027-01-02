@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi 3 OSN Fisika — Latihan Kenzie</title>
+<meta name="description" content="Simulasi OSN Fisika tingkat kabupaten: 20 soal isian, 2 jam.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tryout/gaya.css">
+<link rel="stylesheet" href="/latihan/belajar.css">
+</head>
+<body>
+  <div class="bentuk-dekor" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <main class="kontainer">
+    <header class="hero hanya-beranda">
+      <p class="hero-eyebrow">⚛️ OSN Fisika · Sabtu</p>
+      <h1>Simulasi 3</h1>
+      <p class="hero-lead">Semua materi sampai Sesi 20: mekanika, kalor, listrik, dan magnet. Urutannya tidak menurut tingkat kesulitan.</p>
+    </header>
+    <div id="belajar"><p class="pesan-kosong">Memuat soal...</p></div>
+    <footer class="footer-beranda hanya-beranda"><a href="/latihan/osn/" style="text-decoration:underline">⚛️ Kembali ke OSN Fisika</a></footer>
+  </main>
+  <script src="/tryout/mesin.js"></script>
+  <script src="/latihan/belajar.js"></script>
+  <script src="/latihan/osn/simulasi.js"></script>
+  <script>
+  SimulasiOSN.mulai({
+    n: 3, judul: 'Simulasi 3', menit: 120,
+    topik: { 2: 'Gerak lurus', 4: 'Hukum Newton', 5: 'Gesekan dan katrol', 7: 'Usaha dan energi', 8: 'Momentum', 10: 'Keseimbangan', 11: 'Rotasi', 12: 'Momentum sudut', 13: 'Gravitasi', 14: 'Osilasi', 15: 'Fluida', 16: 'Gelombang', 17: 'Kalor dan gas', 18: 'Listrik statik', 19: 'Rangkaian', 20: 'Magnet dan induksi' },
+    soal: [
+      { s: 7, t: 'Balok 2 kg meluncur 3 m/s di lantai dengan koefisien gesek kinetis 0,4, tepat saat menyentuh ujung pegas mendatar yang belum tertekan (k = 40 N/m). Ujung pegas lainnya menempel di dinding. Berapa pemendekan terbesar pegas?', jawab: 50, satuan: 'cm', biasa: '½ × 2 × 9 = ½ × 40 × x² + 8x, jadi 20x² + 8x − 9 = 0 dan x = 0,5 m = 50 cm. Gesekan ikut mengambil 4 J.' },
+      { s: 19, t: 'Dua belas resistor 6 Ω disusun menjadi rusuk-rusuk sebuah kubus. Berapa hambatan pengganti antara dua sudut yang berseberangan melalui diagonal ruang?', jawab: 5, satuan: 'Ω', biasa: 'Misalkan arus masuk I. Di sudut awal terbagi tiga: I/3. Di sudut berikutnya terbagi dua: I/6. Lalu berkumpul lagi I/3. Tegangannya 6 × (I/3 + I/6 + I/3) = 5I, jadi R = 5 Ω.' },
+      { s: 2, t: 'Kereta berangkat dari diam di satu stasiun dan berhenti tepat di stasiun berikutnya yang berjarak 1.200 m. Percepatan terbesarnya 1 m/s² dan perlambatan terbesarnya 2 m/s². Tidak ada batas kelajuan. Berapa waktu tersingkatnya?', jawab: 60, satuan: 's', biasa: 'Dipercepat terus, lalu langsung direm. v²/2 + v²/4 = 1.200, jadi v = 40 m/s. Waktunya 40 + 20 = 60 s.' },
+      { s: 17, t: 'Gas monoatomik dipanaskan pada tekanan tetap dan menyerap kalor 500 J. Berapa usaha yang dilakukan gas?', jawab: 200, satuan: 'J', biasa: 'Pada tekanan tetap W : ΔU : Q = 2 : 3 : 5. Jadi W = 2/5 × 500 = 200 J.' },
+      { s: 13, t: 'Di sebuah planet berbentuk bola, berat benda di kutub 600 N dan di khatulistiwa 450 N. Planet itu berputar satu kali dalam 4 jam. Berapa periode satelit yang mengorbit tepat di atas permukaannya?', jawab: 2, satuan: 'jam', biasa: 'Selisih 150 N dipakai untuk bergerak melingkar: ω² R = g/4. Satelit di permukaan: ω_s² R = g. Jadi ω_s = 2ω, dan periodenya setengah: 2 jam.' },
+      { s: 4, t: 'Balok 6 kg ditarik ke atas dengan tali seragam bermassa 2 kg. Ujung atas tali ditarik dengan gaya 120 N. Berapa tegangan di tengah-tengah tali?', jawab: 105, satuan: 'N', biasa: 'a = 120 : 8 − 10 = 5 m/s². Di bawah titik tengah ada balok 6 kg dan setengah tali 1 kg: 7 × (10 + 5) = 105 N.' },
+      { s: 20, t: 'Ion dipercepat oleh tegangan V dari keadaan diam, lalu masuk tegak lurus ke medan magnet B dan bergerak melingkar dengan jari-jari 4 cm. Tegangannya dijadikan 9 kali, dan medannya 2 kali. Berapa jari-jarinya sekarang?', jawab: 6, satuan: 'cm', biasa: 'qV = ½mv², jadi v sebanding √V: menjadi 3 kali. r sebanding v : B, jadi 4 × 3 : 2 = 6 cm.' },
+      { s: 8, t: 'Bola kecil diletakkan di atas bola besar, lalu keduanya dijatuhkan bersama dari ketinggian 20 cm. Semua tumbukan lenting sempurna, dan bola kecil jauh lebih ringan. Ukuran kedua bola diabaikan. Berapa tinggi bola kecil terpental?', jawab: 180, satuan: 'cm', biasa: 'Keduanya tiba dengan laju v. Bola besar berbalik naik dengan laju v, lalu bertemu bola kecil yang masih turun. Dilihat dari bola besar, bola kecil datang 2v dan berbalik 2v. Terhadap tanah 3v, jadi tingginya 9 kali: 180 cm.' },
+      { s: 18, t: 'Partikel 2 gram bermuatan 2 μC ditembakkan dari sangat jauh dengan kelajuan 30 m/s, tepat ke arah muatan 5 μC yang dijaga tetap diam. Berapa jarak terdekatnya? Hanya gaya listrik yang bekerja.\n(k = 9 × 10⁹ N m²/C²)', jawab: 10, satuan: 'cm', biasa: 'Di titik terdekat partikel berhenti sesaat. ½ × 0,002 × 900 = 0,9 J = k q₁ q₂ : r = 0,09 : r, jadi r = 0,1 m = 10 cm.' },
+      { s: 11, t: 'Cakram pejal 4 kg berjari-jari 0,5 m berputar 20 rad/s. Rem ditekan pada tepinya dengan gaya 10 N menuju poros. Koefisien gesek kinetisnya 0,5. Berapa lama sampai cakram berhenti?', jawab: 4, satuan: 's', biasa: 'Gesekan 5 N, torsinya 2,5 N m. I = ½ × 4 × 0,25 = 0,5 kg m². α = 5 rad/s², jadi t = 20 : 5 = 4 s.' },
+      { s: 15, t: 'Tangki setinggi 1 m di atas lantai berisi air penuh dan terbuka. Dari lubang kecil 20 cm di bawah permukaan, air memancar mendatar dan jatuh di lantai pada jarak tertentu. Lubang kecil lain di dinding yang sama memancarkan air sampai jarak yang sama pula. Berapa kedalaman lubang itu di bawah permukaan?', jawab: 80, satuan: 'cm', biasa: 'v = √(2gh) dan waktu jatuhnya √(2(H − h)/g). Jaraknya 2√(h(H − h)). Nilainya sama bila h dan H − h bertukar: 80 cm.' },
+      { s: 5, t: 'Balok meluncur turun dengan kecepatan tetap pada bidang miring 37°. Di bidang yang sama, balok itu kemudian didorong sesaat sehingga meluncur naik dengan kelajuan awal 6 m/s. Berapa jauh balok naik sepanjang bidang?\n(sin 37° = 0,6; cos 37° = 0,8)', jawab: 1.5, satuan: 'm', biasa: 'Turun dengan kecepatan tetap berarti gesekan = mg sin 37°. Saat naik, gesekan berbalik arah: a = 2 × 10 × 0,6 = 12 m/s². s = 36 : 24 = 1,5 m.' },
+      { s: 17, t: 'Gelembung udara bervolume 5 mm³ lepas dari dasar danau yang tekanannya 200 kPa dan suhunya 7°C. Berapa volumenya saat tiba di permukaan yang bertekanan 100 kPa dan bersuhu 35°C?', jawab: 11, satuan: 'mm³', biasa: '280 K menjadi 308 K. V = 5 × 2 × 308 : 280 = 11 mm³.' },
+      { s: 14, t: 'Balok 3 kg diam di lantai licin, terpasang pada pegas (k = 100 N/m) yang belum tertekan. Gumpalan tanah liat 1 kg meluncur 2 m/s searah pegas, menabrak balok, lalu menempel. Berapa amplitudo getarannya?', jawab: 10, satuan: 'cm', biasa: 'Kecepatan bersama 2 : 4 = 0,5 m/s. ω = √(100 : 4) = 5 rad/s. A = 0,5 : 5 = 0,1 m = 10 cm.' },
+      { s: 19, t: 'Baterai dengan ggl 12 V dan hambatan dalam 2 Ω dihubungkan ke hambatan luar yang dapat diubah-ubah. Berapa daya terbesar yang dapat diterima hambatan luar itu?', jawab: 18, satuan: 'W', biasa: 'Daya luar terbesar bila R = r = 2 Ω. I = 12 : 4 = 3 A. P = 9 × 2 = 18 W.' },
+      { s: 12, t: 'Bola kecil 0,5 kg berputar di meja licin, diikat tali yang masuk ke lubang di tengah meja. Mula-mula jari-jarinya 40 cm dan kelajuannya 2 m/s. Tali ditarik perlahan dari bawah sampai jari-jarinya 20 cm. Berapa usaha tarikan itu?', jawab: 3, satuan: 'J', biasa: 'Momentum sudut tetap, jadi kelajuannya menjadi 4 m/s. Usaha = ½ × 0,5 × (16 − 4) = 3 J.' },
+      { s: 20, t: 'Kumparan persegi bersisi 10 cm dengan 100 lilitan dan hambatan 5 Ω berada tegak lurus medan magnet 0,5 T. Ujung-ujung kumparan dihubungkan langsung, lalu kumparan ditarik sampai keluar dari medan. Berapa muatan yang mengalir?', jawab: 100, satuan: 'mC', biasa: 'q = N ΔΦ : R = 100 × 0,5 × 0,01 : 5 = 0,1 C = 100 mC. Cepat atau lambatnya tarikan tidak berpengaruh.' },
+      { s: 16, t: 'Dua pengeras suara di kedua ujung lapangan memancarkan nada 680 Hz yang sama. Seseorang berjalan 1 m/s dari satu pengeras suara ke yang lain. Kelajuan bunyi 340 m/s. Berapa pelayangan yang didengarnya setiap detik?', jawab: 4, satuan: 'pelayangan per detik', biasa: 'Dari depan 680 × 341 : 340 = 682 Hz, dari belakang 680 × 339 : 340 = 678 Hz. Selisihnya 4.' },
+      { s: 18, t: 'Kapasitor keping sejajar dimuati sampai energinya 20 μJ, lalu dilepas dari baterai. Jarak kedua kepingnya kemudian dijadikan 3 kali. Berapa energinya sekarang?', jawab: 60, satuan: 'μJ', biasa: 'Muatannya tetap, kapasitasnya menjadi sepertiga. Energi Q² : 2C menjadi 3 kali: 60 μJ. Tambahannya berasal dari usaha menarik keping yang saling menarik.' },
+      { s: 10, t: 'Sebatang kayu yang tidak seragam tergeletak di lantai. Untuk mengangkat sedikit ujung kirinya diperlukan gaya tegak 120 N. Untuk mengangkat sedikit ujung kanannya diperlukan 80 N. Berapa berat kayu itu?', jawab: 200, satuan: 'N', biasa: 'Poros di ujung kanan: 120 L = W × b. Poros di ujung kiri: 80 L = W × a. Karena a + b = L, jumlahnya 200 L = W L, jadi W = 200 N.' },
+    ],
+  });
+  </script>
+</body>
+</html>

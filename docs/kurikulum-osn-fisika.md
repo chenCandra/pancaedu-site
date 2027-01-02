@@ -52,7 +52,7 @@ Sumber: Panduan OSN SMA 2026, Pusat Prestasi Nasional. Panduan 2027 belum ditemu
 | 18 | Listrik statik | vektor |
 | 19 | Rangkaian listrik | sistem persamaan |
 | 20 | Magnet dan induksi | laju perubahan |
-| Simulasi 3 | 20 isian, 2 jam: semua materi | |
+| Simulasi 3 | 20 isian, 2 jam: semua materi (laman /latihan/osn/simulasi-3) | |
 
 Mekanika mendapat 16 dari 20 sesi karena lingkupnya paling luas di silabus dan menjadi dasar materi lain. Bila seleksi sekolah lebih cepat, Sesi 1-5 didahulukan.
 

@@ -18,6 +18,11 @@ window.DAFTAR_SESI = [
   { n: 15, ikon: '💧', judul: 'Fluida', ket: 'Bandingkan dengan air' },
   { n: 16, ikon: '🎸', judul: 'Gelombang', ket: 'Hitung potongannya',
     tryout: { judul: 'Simulasi 2: mekanika lengkap', ket: '20 soal isian, 2 jam, sebaiknya hari Sabtu', url: '/latihan/osn/simulasi-2' } },
+  { n: 17, ikon: '🔥', judul: 'Kalor, gas, termodinamika', ket: 'Kalor seperti uang, tidak hilang' },
+  { n: 18, ikon: '⚡', judul: 'Listrik statik', ket: 'Medan itu curamnya, potensial tingginya' },
+  { n: 19, ikon: '💡', judul: 'Rangkaian listrik', ket: 'Cari titik yang setinggi' },
+  { n: 20, ikon: '🧲', judul: 'Magnet dan induksi', ket: 'Perubahan melahirkan tegangan',
+    tryout: { judul: 'Simulasi 3: semua materi', ket: '20 soal isian, 2 jam, sebaiknya hari Sabtu', url: '/latihan/osn/simulasi-3' } },
 ];
 window.KARTU_INGAT = (function () {
   function q(t, jawab, satuan, biasa) { return { tipe: 'isi', t: t, jawab: jawab, satuan: satuan, biasa: biasa }; }
@@ -150,5 +155,37 @@ window.KARTU_INGAT = (function () {
       q('Dua garpu tala 256 Hz dan 260 Hz dibunyikan bersama. Berapa pelayangan terdengar setiap detik?', 4, 'kali', 'Selisih frekuensinya.'),
       q('Pendengar mendekati sirene diam 680 Hz dengan kelajuan 20 m/s. Kelajuan bunyi 340 m/s. Berapa frekuensi yang didengarnya?', 720, 'Hz', '680 × 360 : 340 = 720.'),
       q('Kereta menjauhi pendengar yang diam dengan kelajuan 20 m/s sambil membunyikan peluit 720 Hz. Kelajuan bunyi 340 m/s. Berapa frekuensi yang didengarnya?', 680, 'Hz', '720 × 340 : 360 = 680.')] },
+    { id: 'o17-kalor', sesi: 17, nama: 'Kalor', v: [
+      q('100 gram air 20°C dicampur dengan 300 gram air 60°C. Berapa suhu akhirnya?', 50, '°C', '(2.000 + 18.000) : 400 = 50.'),
+      q('Berapa kalor untuk menaikkan suhu 2 kg air sebesar 10°C? (c = 4.200 J/kg°C)', 84, 'kJ', '2 × 4.200 × 10 = 84.000 J.'),
+      q('Berapa kalor untuk melebur 50 gram es bersuhu 0°C? (L = 80 kal/g)', 4000, 'kal', '50 × 80. Suhunya tetap 0°C.')] },
+    { id: 'o17-gas', sesi: 17, nama: 'Gas dan mesin', v: [
+      q('Gas bertekanan 1,5 atm pada 27°C dipanaskan sampai 327°C pada volume tetap. Berapa tekanannya?', 3, 'atm', '300 K menjadi 600 K, jadi dua kali.'),
+      q('Gas menyerap kalor 500 J dan melakukan usaha 200 J. Berapa kenaikan energi dalamnya?', 300, 'J', 'ΔU = Q − W.'),
+      q('Mesin Carnot bekerja di antara 500 K dan 300 K. Berapa persen efisiensinya?', 40, '%', '1 − 300/500 = 0,4.')] },
+    { id: 'o18-medan', sesi: 18, nama: 'Gaya dan medan listrik', v: [
+      q('Dua muatan tarik-menarik dengan gaya 0,2 N. Jaraknya dijadikan sepertiganya. Berapa gayanya?', 1.8, 'N', '9 kali lebih besar.'),
+      q('Muatan +1 μC dan +4 μC terpisah 30 cm. Berapa jarak titik yang medannya nol dari +1 μC?', 10, 'cm', 'Dibagi menurut √1 : √4 = 1 : 2.'),
+      q('Dua keping sejajar berjarak 5 mm diberi tegangan 100 V. Berapa kuat medannya?', 20000, 'V/m', '100 : 0,005.')] },
+    { id: 'o18-kapasitor', sesi: 18, nama: 'Kapasitor', v: [
+      q('Kapasitor 6 μF dan 3 μF dipasang seri. Berapa kapasitas penggantinya?', 2, 'μF', 'Seri: 6 × 3 : 9.'),
+      q('Kapasitor 2 μF diberi tegangan 10 V. Berapa energinya?', 100, 'μJ', '½ × 2 × 100.'),
+      q('Kapasitor 2 μF bertegangan 9 V dilepas dari baterai, lalu dihubungkan dengan 4 μF yang kosong. Berapa tegangannya?', 3, 'V', '18 μC dibagi 6 μF.')] },
+    { id: 'o19-hambatan', sesi: 19, nama: 'Hambatan pengganti', v: [
+      q('Resistor 6 Ω dan 3 Ω paralel, lalu diseri dengan 4 Ω. Berapa hambatan totalnya?', 6, 'Ω', '2 + 4.'),
+      q('Tiga resistor 12 Ω dipasang paralel. Berapa hambatan penggantinya?', 4, 'Ω', '12 : 3.'),
+      q('Kawat 5 Ω ditarik sampai panjangnya 2 kali, sedangkan volumenya tetap. Berapa hambatannya sekarang?', 20, 'Ω', 'Panjang 2 kali, luas setengah: 4 kali.')] },
+    { id: 'o19-daya', sesi: 19, nama: 'Daya dan baterai', v: [
+      q('Resistor 6 Ω dipasang pada 12 V. Berapa dayanya?', 24, 'W', '144 : 6.'),
+      q('Lampu 60 W, 220 V dipasang pada 110 V. Hambatannya tetap. Berapa dayanya?', 15, 'W', 'Tegangan setengah, daya seperempat.'),
+      q('Baterai 9 V dengan hambatan dalam 0,5 Ω mengalirkan 2 A. Berapa tegangan di kutubnya?', 8, 'V', '9 − 2 × 0,5.')] },
+    { id: 'o20-belok', sesi: 20, nama: 'Gaya magnet', v: [
+      q('Kawat 40 cm berarus 5 A tegak lurus medan 0,2 T. Berapa gayanya?', 0.4, 'N', '0,2 × 5 × 0,4.'),
+      q('Ion bergerak melingkar dengan jari-jari 5 cm. Kelajuannya dijadikan 2 kali. Berapa jari-jarinya?', 10, 'cm', 'r sebanding v.'),
+      q('Medan magnet 2 cm dari kawat lurus panjang 12 μT. Berapa medannya pada jarak 6 cm?', 4, 'μT', 'Berbanding terbalik dengan jarak: 12 : 3.')] },
+    { id: 'o20-induksi', sesi: 20, nama: 'Tegangan induksi', v: [
+      q('Batang 40 cm bergerak 10 m/s memotong tegak lurus medan 0,5 T. Berapa ggl-nya?', 2, 'V', 'B L v = 0,5 × 0,4 × 10.'),
+      q('Fluks kumparan 50 lilitan naik dari 0,02 Wb menjadi 0,06 Wb dalam 0,1 s. Berapa ggl-nya?', 20, 'V', '50 × 0,04 : 0,1.'),
+      q('Kumparan 300 lilitan diam di dalam medan 2 T yang tidak berubah. Berapa ggl induksinya?', 0, 'V', 'Fluksnya tidak berubah.')] },
   ];
 })();
