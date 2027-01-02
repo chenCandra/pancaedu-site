@@ -362,6 +362,7 @@ footer.footer-beranda { text-align: center; padding-block: 2.5rem 3rem; color: v
 .soal-tabel th { background: var(--kertas-alt); font-size: 0.875rem; }
 
 @media (max-width: 26rem) {
+  .soal-tabel th, .soal-tabel td { padding-inline: 0.5rem; }
   .kontainer { padding-inline: 0.9rem; }
   .hasil-ringkas { gap: 1rem; }
 }
