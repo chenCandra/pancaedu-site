@@ -16,7 +16,8 @@ window.DAFTAR_SESI = [
   { n: 13, ikon: '🪐', judul: 'Gravitasi', ket: 'Ganti GM dengan gR²' },
   { n: 14, ikon: '🎐', judul: 'Osilasi', ket: 'Selalu ingin pulang' },
   { n: 15, ikon: '💧', judul: 'Fluida', ket: 'Bandingkan dengan air' },
-  { n: 16, ikon: '🎸', judul: 'Gelombang', ket: 'Hitung potongannya' },
+  { n: 16, ikon: '🎸', judul: 'Gelombang', ket: 'Hitung potongannya',
+    tryout: { judul: 'Simulasi 2: mekanika lengkap', ket: '20 soal isian, 2 jam, sebaiknya hari Sabtu', url: '/latihan/osn/simulasi-2' } },
 ];
 window.KARTU_INGAT = (function () {
   function q(t, jawab, satuan, biasa) { return { tipe: 'isi', t: t, jawab: jawab, satuan: satuan, biasa: biasa }; }

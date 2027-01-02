@@ -47,7 +47,7 @@ Sumber: Panduan OSN SMA 2026, Pusat Prestasi Nasional. Panduan 2027 belum ditemu
 | 14 | Osilasi | fungsi sinus |
 | 15 | Fluida | |
 | 16 | Gelombang | fungsi sinus |
-| Simulasi 2 | 20 isian, 2 jam: mekanika lengkap | |
+| Simulasi 2 | 20 isian, 2 jam: mekanika lengkap (laman /latihan/osn/simulasi-2) | |
 | 17 | Kalor, gas, dan hukum termodinamika | luas di bawah grafik |
 | 18 | Listrik statik | vektor |
 | 19 | Rangkaian listrik | sistem persamaan |
