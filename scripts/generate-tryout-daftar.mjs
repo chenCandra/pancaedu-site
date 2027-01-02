@@ -1,7 +1,7 @@
-// Scan public/latihan/*.html dan hasilkan public/latihan/daftar.json
+// Scan public/tryout/*.html dan hasilkan public/tryout/daftar.json
 // otomatis -- dijalankan sebagai langkah PERTAMA `npm run build` (lihat
 // package.json), jadi menambah latihan baru cukup menaruh satu file .html
-// baru di public/latihan/ lalu push, TANPA perlu mengedit daftar.json
+// baru di public/tryout/ lalu push, TANPA perlu mengedit daftar.json
 // manual (beda dari pola public/tools/tools.json atau public/game/games.json
 // yang memang sengaja ditulis tangan -- latihan ini butuh gesekan lebih
 // kecil karena jumlah latihan akan terus bertambah).
@@ -14,14 +14,14 @@
 // (aman & cepat) -- cuma mengambil teks di dalam blok JSON itu lewat regex,
 // lalu JSON.parse.
 //
-// Jalankan manual kapan saja dengan: node scripts/generate-latihan-daftar.mjs
+// Jalankan manual kapan saja dengan: node scripts/generate-tryout-daftar.mjs
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const latihanDir = path.join(__dirname, '..', 'public', 'latihan');
+const latihanDir = path.join(__dirname, '..', 'public', 'tryout');
 const daftarJsonPath = path.join(latihanDir, 'daftar.json');
 
 const FIELD_WAJIB = ['id', 'judul', 'kategori', 'jumlahSoal', 'waktuMenit'];
@@ -55,7 +55,7 @@ for (const nama of semuaFile) {
   if (!cocok) {
     laporGagal(
       `${nama}: tidak ditemukan blok <script type="application/json" id="latihan-meta">...</script>. ` +
-        `Lihat public/latihan/_TEMPLATE.html.`
+        `Lihat public/tryout/_TEMPLATE.html.`
     );
     continue;
   }
@@ -84,7 +84,7 @@ for (const nama of semuaFile) {
   }
 
   // "tampil": false -> file tetap bisa dibuka lewat URL-nya, tapi tidak
-  // dimunculkan di beranda /latihan/ (mis. latihan materi sekolah yang
+  // dimunculkan di beranda /tryout/ (mis. latihan materi sekolah yang
   // bukan fokus laman seleksi & tes).
   if (meta.tampil === false) continue;
 
@@ -102,7 +102,7 @@ for (const nama of semuaFile) {
     ...(meta.label ? { label: meta.label } : {}),
     ...(meta.jenisPaket ? { jenisPaket: meta.jenisPaket } : {}),
     ...(Array.isArray(meta.sorotan) ? { sorotan: meta.sorotan } : {}),
-    path: `/latihan/${slug}.html`,
+    path: `/tryout/${slug}.html`,
   });
 }
 
