@@ -182,6 +182,11 @@
     return /^-?(\d+\.?\d*|\.\d+)$/.test(s) ? +s : null;
   }
   function dekat(x, y, t) { return Math.abs(x - y) <= Math.max(Math.abs(y) * (t === undefined ? 0.01 : t), 1e-9); }
+  // "1.875" bisa dimaksudkan sebagai desimal, jadi kedua bacaan diterima
+  function cocok(s, q) {
+    var x = angka(s);
+    return x !== null && (dekat(x, q.jawab, q.toleransi) || dekat(parseFloat(s), q.jawab, q.toleransi) && !/,/.test(s));
+  }
   function bentukIsian(q) {
     return (q.petunjuk ? '<ol class="petunjuk"></ol><button type="button" class="minta-petunjuk">💡 Butuh petunjuk?</button>' : '') +
       '<form class="isian" autocomplete="off"><label for="isian-jawab">Jawabanmu' + (q.satuan ? ' (dalam ' + esc(q.satuan) + ')' : '') + '</label><input id="isian-jawab" type="text" inputmode="decimal" placeholder="Tulis angkanya saja"><button type="submit" class="tombol tombol-besar periksa" disabled>Periksa</button></form>';
@@ -224,8 +229,7 @@
         e.preventDefault();
         var x = angka(kotak.value);
         if (x === null || cek.disabled) return;
-        // "1.875" bisa dimaksudkan sebagai desimal, jadi kedua bacaan diterima
-        var ok = dekat(x, q.jawab, q.toleransi) || dekat(parseFloat(kotak.value), q.jawab, q.toleransi) && !/,/.test(kotak.value), sebab = '';
+        var ok = cocok(kotak.value, q), sebab = '';
         (q.keliru || []).forEach(function (k) { if (!ok && dekat(x, k[0], q.toleransi)) sebab = k[1]; });
         coba++;
         if (!ok && coba < 2) {
@@ -304,6 +308,8 @@
 
   window.Belajar = {
     isi: function (n, d) { ISI[n] = d; },
+    angka: angka,
+    cocok: cocok,
     mulai: function (daftar, kartu, jalur) {
       DAFTAR = daftar; KARTU = kartu;
       Object.keys(jalur || {}).forEach(function (k) { J[k] = jalur[k]; });

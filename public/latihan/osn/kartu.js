@@ -5,6 +5,12 @@ window.DAFTAR_SESI = [
   { n: 3, ikon: '🏀', judul: 'Gerak parabola dan gerak relatif', ket: 'Pindah kursi, gravitasi menghilang' },
   { n: 4, ikon: '🛗', judul: 'Hukum Newton dan diagram gaya', ket: 'Sistem dulu, lalu satu benda' },
   { n: 5, ikon: '⛰️', judul: 'Gesekan, bidang miring, katrol', ket: 'Luruskan talinya' },
+  { n: 6, ikon: '🎡', judul: 'Gerak melingkar', ket: 'Siapa yang menarik ke pusat?' },
+  { n: 7, ikon: '🔋', judul: 'Usaha dan energi', ket: 'Foto awal, foto akhir' },
+  { n: 8, ikon: '🎱', judul: 'Momentum dan tumbukan', ket: 'Duduk di pusat massa' },
+  { n: 9, ikon: '🧹', judul: 'Pusat massa', ket: 'Titik seimbang dan massa negatif' },
+  { n: 10, ikon: '🚪', judul: 'Keseimbangan benda tegar', ket: 'Taruh poros di tempat yang tidak diketahui',
+    tryout: { judul: 'Simulasi 1: Sesi 1 sampai 10', ket: '20 soal isian, 2 jam, sebaiknya hari Sabtu', url: '/latihan/osn/simulasi-1' } },
 ];
 window.KARTU_INGAT = (function () {
   function q(t, jawab, satuan, biasa) { return { tipe: 'isi', t: t, jawab: jawab, satuan: satuan, biasa: biasa }; }
@@ -49,5 +55,45 @@ window.KARTU_INGAT = (function () {
       q('Balok meluncur di bidang miring licin 30°. Berapa percepatannya? (sin 30° = 0,5; g = 10 m/s²)', 5, 'm/s²', 'g sin θ = 5.'),
       q('Beban 6 kg dan 4 kg digantung pada tali lewat katrol licin. Berapa percepatannya? (g = 10 m/s²)', 2, 'm/s²', '(60 − 40) : 10 = 2.'),
       q('Beban 6 kg dan 4 kg digantung pada tali lewat katrol licin. Berapa tegangan talinya? (g = 10 m/s²)', 48, 'N', 'a = 2. Dari beban 4 kg: 4 × (10 + 2) = 48.')] },
+    { id: 'o6-laju', sesi: 6, nama: 'Laju sudut', v: [
+      q('Roda berjari-jari 0,35 m menggelinding tanpa selip. Sepedanya melaju 7 m/s. Berapa laju sudut roda?', 20, 'rad/s', 'ω = v : r = 7 : 0,35.'),
+      q('Benda bergerak melingkar dengan laju 6 m/s pada jari-jari 4 m. Berapa percepatan sentripetalnya?', 9, 'm/s²', 'v² : r = 36 : 4.'),
+      q('Katrol berjari-jari 30 cm dan 10 cm dihubungkan sabuk. Katrol besar berputar 60 putaran per menit. Berapa putaran per menit katrol kecil?', 180, 'putaran per menit', 'Laju sabuknya sama: 60 × 30 = ω × 10.')] },
+    { id: 'o6-pusat', sesi: 6, nama: 'Gaya menuju pusat', v: [
+      q('Mobil 800 kg melewati dasar lembah berjari-jari 20 m dengan laju 10 m/s. Berapa gaya normalnya? (g = 10 m/s²)', 12000, 'N', 'Di dasar, pusat ada di atas: N = 8.000 + 4.000.'),
+      q('Mobil 800 kg melewati puncak bukit berjari-jari 20 m dengan laju 10 m/s. Berapa gaya normalnya? (g = 10 m/s²)', 4000, 'N', 'Di puncak, pusat ada di bawah: N = 8.000 − 4.000.'),
+      q('Kereta melaju di bagian dalam lingkaran tegak berjari-jari 2,5 m. Berapa laju terkecil di puncak agar tidak lepas? (g = 10 m/s²)', 5, 'm/s', 'N = 0, jadi v² = g r = 25.')] },
+    { id: 'o7-usaha', sesi: 7, nama: 'Usaha', v: [
+      q('Gaya 50 N membentuk sudut 60° terhadap arah gerak. Benda berpindah 4 m. Berapa usahanya? (cos 60° = 0,5)', 100, 'J', '50 × 0,5 × 4 = 100.'),
+      q('Gaya membesar teratur dari 0 sampai 30 N selama perpindahan 4 m. Berapa usahanya?', 60, 'J', 'Luas segitiga: ½ × 4 × 30.'),
+      q('Energi gerak mobil 50 kJ. Berapa energi geraknya bila kelajuannya menjadi tiga kali?', 450, 'kJ', 'Kelajuan 3 kali, energi gerak 9 kali.')] },
+    { id: 'o7-foto', sesi: 7, nama: 'Foto awal, foto akhir', v: [
+      q('Benda meluncur dari diam di lintasan licin setinggi 20 m. Berapa kelajuannya di dasar? (g = 10 m/s²)', 20, 'm/s', 'v² = 2 × 10 × 20 = 400.'),
+      q('Pegas dengan k = 400 N/m ditekan 0,1 m. Berapa energi yang disimpannya?', 2, 'J', '½ × 400 × 0,01 = 2.'),
+      q('Balok meluncur 6 m/s di lantai dengan koefisien gesek kinetis 0,3. Berapa jauh sampai berhenti? (g = 10 m/s²)', 6, 'm', '½v² = μ g s: 18 = 3s.')] },
+    { id: 'o8-impuls', sesi: 8, nama: 'Impuls', v: [
+      q('Tanah liat 0,5 kg dengan laju 12 m/s berhenti di dinding dalam 0,03 s. Berapa gaya rata-ratanya?', 200, 'N', '0,5 × 12 : 0,03 = 200.'),
+      q('Bola 0,2 kg datang 15 m/s dan dipukul balik dengan laju 15 m/s. Berapa besar impulsnya?', 6, 'N s', 'Berbalik arah: 0,2 × 30 = 6.'),
+      q('Benda 3 kg yang diam menerima gaya yang naik teratur dari 0 ke 60 N, lalu turun teratur ke 0, selama 0,2 s. Berapa kelajuan akhirnya?', 2, 'm/s', 'Luas segitiga ½ × 0,2 × 60 = 6 N s. 6 : 3 = 2.')] },
+    { id: 'o8-tumbuk', sesi: 8, nama: 'Tumbukan', v: [
+      q('Gerobak 2 kg dengan kecepatan 6 m/s menabrak gerobak 4 kg yang diam, lalu menempel. Berapa kecepatannya?', 2, 'm/s', '12 : 6 = 2.'),
+      q('Bola 3 kg dengan kecepatan 4 m/s menabrak bola 1 kg yang diam, lenting sempurna. Berapa kecepatan bola 1 kg setelahnya?', 6, 'm/s', 'V = 3, lalu 2V = 6.'),
+      q('Bola dijatuhkan dari 1 m dengan koefisien restitusi 0,5. Berapa tinggi pantulannya, dalam cm?', 25, 'cm', 'Tinggi sebanding e² = 0,25.')] },
+    { id: 'o9-rata', sesi: 9, nama: 'Rata-rata berbobot', v: [
+      q('Massa 1 kg di x = 0 dan 4 kg di x = 10 cm. Di mana pusat massanya?', 8, 'cm', '40 : 5 = 8.'),
+      q('Massa 1, 2, dan 3 kg berada di x = 0, 3, dan 6 cm. Di mana pusat massanya?', 4, 'cm', '(0 + 6 + 18) : 6 = 4.'),
+      q('Lempeng 6 kg berpusat massa di O. Sepotong 2 kg yang berpusat 4 cm dari O dibuang. Berapa jauh pusat massa sisanya dari O?', 2, 'cm', '2 × 4 : sisa 4 kg = 2, ke arah berlawanan.')] },
+    { id: 'o9-diam', sesi: 9, nama: 'Pusat massa tetap', v: [
+      q('Orang 60 kg berjalan 4 m di atas rakit 180 kg, diukur terhadap rakit. Berapa jauh rakit bergeser? Abaikan hambatan air.', 1, 'm', '60/240 × 4 = 1.'),
+      q('Dua orang, 50 kg dan 75 kg, diam di es licin dan memegang tali sepanjang 10 m. Mereka saling menarik sampai bertemu. Berapa jauh orang 50 kg bergerak?', 6, 'm', 'Jarak dibagi menurut massa lawannya: 75/125 × 10.'),
+      q('Peluru seharusnya jatuh 40 m dari titik tembak. Di udara ia pecah menjadi dua bagian sama besar yang tiba di tanah bersamaan, segaris. Satu bagian jatuh di 30 m. Bagian lain jatuh di berapa meter?', 50, 'm', 'Rata-ratanya harus 40.')] },
+    { id: 'o10-momen', sesi: 10, nama: 'Momen gaya', v: [
+      q('Gaya 20 N bekerja tegak lurus pada kunci pas, 0,3 m dari baut. Berapa momen gayanya?', 6, 'N m', '20 × 0,3 = 6.'),
+      q('Anak 25 kg duduk 1,6 m dari poros jungkat-jungkit. Berapa jauh anak 20 kg harus duduk agar seimbang?', 2, 'm', '25 × 1,6 = 20 × 2.'),
+      q('Gaya 50 N bekerja di ujung batang 2 m, membentuk sudut 30° terhadap batang. Berapa momen gayanya terhadap ujung lain? (sin 30° = 0,5)', 50, 'N m', 'Lengannya 2 × 0,5 = 1 m.')] },
+    { id: 'o10-seimbang', sesi: 10, nama: 'Seimbang dan terguling', v: [
+      q('Papan seragam 200 N bertumpu di kedua ujungnya. Berapa gaya setiap tumpuan?', 100, 'N', 'Beban di tengah terbagi sama.'),
+      q('Papan seragam 200 N sepanjang 3 m bertumpu di kedua ujungnya. Beban 300 N diletakkan 1 m dari ujung kiri. Berapa gaya tumpuan kanan?', 200, 'N', 'Poros di kiri: (300 × 1 + 200 × 1,5) : 3 = 200.'),
+      q('Kotak seragam 400 N dengan lebar 0,5 m didorong mendatar di ketinggian 1 m. Kotak tidak tergeser. Berapa gaya saat mulai terguling?', 100, 'N', '400 × 0,25 = F × 1.')] },
   ];
 })();

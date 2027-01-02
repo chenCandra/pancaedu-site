@@ -87,3 +87,18 @@ button.opsi-item:disabled { cursor: default; opacity: 1; }
 .jalur { display: flex; align-items: center; gap: 0.9rem; margin-top: 1rem; padding: 1rem; text-decoration: none; color: var(--tinta); }
 .jalur b { display: block; }
 .jalur small { color: var(--tinta-lembut); }
+
+/* Simulasi OSN */
+.waktu-sim { margin-left: auto; white-space: nowrap; font-weight: 800; font-variant-numeric: tabular-nums; background: var(--kertas-alt); border-radius: 99px; padding: 0.4rem 0.8rem; }
+.waktu-sim.mepet { background: var(--salah-lembut); }
+.pindah-sim { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.pindah-sim .tombol { width: 100%; padding-left: 0.4rem; padding-right: 0.4rem; overflow-wrap: normal; word-break: normal; font-size: 1rem; }
+.lanjut ul { text-align: left; margin: 0.8rem 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.galat-sim { margin: 0 0 0.6rem; font-size: 0.9375rem; font-weight: 700; }
+.galat-sim:empty { display: none; }
+.nomor-sim { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr)); gap: 0.45rem; margin: 1rem 0; }
+.nomor-sim button { min-height: 2.75rem; border: 2px solid var(--garis); border-radius: var(--radius-kecil); background: var(--kertas); color: var(--tinta); font: inherit; font-weight: 700; cursor: pointer; }
+.nomor-sim button.isi { background: var(--hijau-lembut); border-color: var(--hijau); }
+.nomor-sim button.kini { border-color: var(--biru); box-shadow: 0 0 0 2px var(--biru); }
+.nomor-sim button:focus-visible { outline: 3px solid var(--biru); outline-offset: 2px; }
+.bahas-sim { margin-bottom: 1rem; }

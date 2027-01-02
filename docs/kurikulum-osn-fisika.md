@@ -40,7 +40,7 @@ Sumber: Panduan OSN SMA 2026, Pusat Prestasi Nasional. Panduan 2027 belum ditemu
 | 8 | Momentum dan tumbukan | sistem persamaan |
 | 9 | Pusat massa | rata-rata berbobot |
 | 10 | Keseimbangan benda tegar | momen gaya |
-| Simulasi 1 | 20 isian, 2 jam: Sesi 1-10 | |
+| Simulasi 1 | 20 isian, 2 jam: Sesi 1-10 (laman /latihan/osn/simulasi-1) | |
 | 11 | Rotasi dan momen inersia | jumlah deret |
 | 12 | Menggelinding dan momentum sudut | |
 | 13 | Gravitasi | pangkat dan akar |
