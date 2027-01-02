@@ -22,6 +22,22 @@ window.GAMBAR = (function () {
       for (var i = 0; i < (n || 0); i++) s += '<circle cx="' + (30 + (i - (n - 1) / 2) * 10) + '" cy="51" r="3.6" fill="' + T + '"/>';
       return s;
     },
+    // segi-n beraturan (0 = lingkaran), biru bila penuh, boleh berisi bangun kecil segi-dalam
+    bangun: function (n, penuh, dalam) {
+      function segi(n, r, isi) {
+        if (!n) return '<circle cx="30" cy="30" r="' + r + '" fill="' + isi + '" stroke="' + T + '" stroke-width="2"/>';
+        var s = [], awal = n === 4 ? -Math.PI / 4 : -Math.PI / 2;
+        for (var i = 0; i < n; i++) s.push((30 + r * Math.cos(awal + i * 2 * Math.PI / n)).toFixed(1) + ',' + ((n === 3 ? 30 + r / 5 : 30) + r * Math.sin(awal + i * 2 * Math.PI / n)).toFixed(1));
+        return '<polygon points="' + s.join(' ') + '" fill="' + isi + '" stroke="' + T + '" stroke-width="2" stroke-linejoin="round"/>';
+      }
+      return segi(n, 24, penuh ? B : '#fff') + (dalam === undefined ? '' : segi(dalam, 8.5, B));
+    },
+    // a : b = c : ?
+    analogi: function (a, b, c) {
+      function tanda(x, s) { return '<text x="' + x + '" y="39" font-size="22" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">' + s + '</text>'; }
+      return '<svg class="gb" viewBox="-1 0 302 64" role="img" aria-label="Gambar 1 berbanding gambar 2 sama dengan gambar 3 berbanding tanda tanya">' + bingkai(a, 0) + tanda(70, ':') + bingkai(b, 80) + tanda(150, '=') + bingkai(c, 160) + tanda(230, ':') +
+        bingkai('<text x="30" y="40" font-size="28" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">?</text>', 240) + '</svg>';
+    },
     ubin: function (isi) { return '<svg viewBox="0 0 60 64" role="img" aria-label="pilihan gambar">' + bingkai(isi, 0) + '</svg>'; },
     deret: function (a, tanpaTanya) {
       var n = a.length + (tanpaTanya ? 0 : 1);
@@ -55,6 +71,12 @@ window.DAFTAR_SESI = [
   { n: 19, ikon: '🪜', judul: 'Deret berselang dan bertingkat', ket: 'Lompat satu, atau selisih dari selisih' },
   { n: 20, ikon: '🪑', judul: 'Urutan duduk dan peringkat', ket: 'Gambar, lalu isi yang pasti dulu',
     tryout: { judul: 'Try Out 4: Paskibra Paket 4', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-04' } },
+  { n: 21, ikon: '🟦', judul: 'Kuadrat 11 sampai 25', ket: 'Akhiran 5: kali tetangganya, tempel 25' },
+  { n: 22, ikon: '🪞', judul: 'Analogi gambar', ket: 'Tiru perubahannya, bukan gambarnya' },
+  { n: 23, ikon: '👣', judul: 'Tersurat dan tersirat', ket: 'Kalimat mana buktinya?' },
+  { n: 24, ikon: '⛽', judul: 'Perbandingan senilai dan berbalik', ket: 'Naik bersama, atau satu naik satu turun?' },
+  { n: 25, ikon: '🎩', judul: 'Inggris: subjek dan kata kerja', ket: 'Coret mulai dari "of"',
+    tryout: { judul: 'Try Out 5: Paskibra Paket 5', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-05' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -259,5 +281,55 @@ window.KARTU_INGAT = (function () {
     ['Ari lebih tua daripada Beni. Ari juga lebih tua daripada Caca. Yang paling muda adalah ...', 'belum pasti', ['Ari', 'Beni', 'Caca'], 'Beni dan Caca belum dibandingkan.'],
     ['Empat orang duduk sejajar. L di ujung kiri, M tepat di kanan L, dan N tidak duduk di ujung. O duduk di kursi ...', 'keempat', ['pertama', 'kedua', 'ketiga'], 'L, M, N, O.'],
     ['Delapan orang duduk di meja bundar. Fani duduk tiga kursi di kanan Gani. Kalau dihitung lewat arah kiri, Fani berjarak ... kursi dari Gani', '5', ['3', '4', '6'], 'Satu putaran 8 kursi. 8 − 3 = 5.']] },
+  { id: 's21-kuadrat', sesi: 21, nama: 'Kuadrat 11 sampai 25', v: [
+    ['13² = ...', '169', ['159', '196', '139'], '13 + 3 = 16, jadi 160 + 9.'],
+    ['18² = ...', '324', ['361', '314', '289'], '18 + 8 = 26, jadi 260 + 64.'],
+    ['√484 = ...', '22', ['24', '18', '28'], '22² = 484. Angka 28 terlalu besar karena 25² sudah 625.'],
+    ['Sebanyak 256 kursi disusun menjadi persegi. Lalu ditambah satu baris dan satu kolom agar tetap persegi. Kursi tambahannya ...', '33', ['32', '16', '34'], '17² − 16² = 17 + 16 = 33.']] },
+  { id: 's21-lima', sesi: 21, nama: 'Kuadrat akhiran 5', v: [
+    ['45² = ...', '2.025', ['1.625', '2.005', '2.225'], '4 × 5 = 20, tempel 25.'],
+    ['85² = ...', '7.225', ['6.425', '7.025', '7.255'], '8 × 9 = 72, tempel 25.'],
+    ['3,5² = ...', '12,25', ['9,25', '12,5', '122,5'], '35² = 1.225, lalu dua angka di belakang koma.'],
+    ['Persegi dengan luas 5.625 cm² memiliki keliling ... cm', '300', ['75', '150', '225'], '56 = 7 × 8, jadi sisinya 75. 4 × 75 = 300.']] },
+  { id: 's22-ubah', sesi: 22, nama: 'Tiru perubahannya', v: [
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.bangun(5, true)), [u(G.bangun(5)), u(G.bangun(3, true)), u(G.bangun(6, true))], 'Hanya warnanya yang berubah. Segilima tetap segilima.', G.analogi(G.bangun(3), G.bangun(3, true), G.bangun(5))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.panah(270)), [u(G.panah(90)), u(G.panah(180)), u(G.panah(225))], 'Panah diputar 90° searah jarum jam. 180° + 90° = 270°.', G.analogi(G.panah(0), G.panah(90), G.panah(180))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.bangun(0, false, 5)), [u(G.bangun(5, false, 0)), u(G.bangun(0, false, 4)), u(G.bangun(4, false, 5))], 'Luar dan dalam bertukar tempat.', G.analogi(G.bangun(3, false, 4), G.bangun(4, false, 3), G.bangun(5, false, 0))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.jarum(0, 3, false)), [u(G.jarum(0, 3, true)), u(G.jarum(180, 3, false)), u(G.jarum(0, 1, false))], 'Jarum berputar 90° berlawanan jarum jam, titik berkurang satu, dan warnanya menjadi putih.', G.analogi(G.jarum(270, 2, true), G.jarum(180, 1, false), G.jarum(90, 4, true))]] },
+  { id: 's22-cermin', sesi: 22, nama: 'Diputar atau dicermin?', v: [
+    ['Huruf ini dicermin kiri-kanan. Hasilnya adalah ...', u(G.f(0, true)), [u(G.f(180)), u(G.f(180, true)), u(G.f(90))], 'Kiri menjadi kanan, atas tetap atas.', G.deret([G.f(0)], true)],
+    ['Lewat cermin, jam berjarum tampak menunjukkan pukul 02.00. Waktu sebenarnya adalah pukul ...', '10.00', ['08.00', '02.00', '11.00'], '12 − 2 = 10.'],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.f(180, true)), [u(G.f(0)), u(G.f(0, true)), u(G.f(180))], 'Perubahannya cermin kiri-kanan, bukan putaran.', G.analogi(G.f(0), G.f(0, true), G.f(180))],
+    ['Lewat cermin, jam berjarum tampak menunjukkan pukul 03.35. Waktu sebenarnya adalah pukul ...', '08.25', ['09.25', '08.35', '08.45'], '11.60 − 3.35 = 8.25.']] },
+  { id: 's23-bukti', sesi: 23, nama: 'Kalimat mana buktinya?', v: [
+    ['"Toko itu tutup pukul 20.00, satu jam lebih awal daripada biasanya." Yang tersirat adalah toko itu biasanya ...', 'tutup pukul 21.00', ['tutup pukul 19.00', 'buka sampai pagi', 'ramai setelah malam'], 'Lebih awal satu jam, jadi biasanya satu jam lebih lambat.'],
+    ['"Andi kembali menjadi juara." Yang tersirat adalah Andi ...', 'pernah menjadi juara', ['baru pertama kali juara', 'selalu menjadi juara', 'berlatih paling keras'], 'Kata "kembali" berarti pernah. Belum tentu selalu.'],
+    ['"Hanya Sinta yang belum mengumpulkan tugas." Yang tersirat adalah teman-teman sekelasnya ...', 'sudah mengumpulkan semua', ['belum ada yang mengumpulkan', 'mengerjakan tugasnya lebih baik', 'mengingatkan Sinta setiap hari'], 'Kata "hanya" berarti tidak ada yang lain.'],
+    ['"Bahkan pemain cadangan pun bisa mengalahkan mereka." Penulis secara tersirat menilai lawannya ...', 'lemah', ['curang', 'hebat', 'lelah'], 'Kalau cadangan saja menang, lawannya dianggap lemah.']] },
+  { id: 's23-lompat', sesi: 23, nama: 'Simpulan yang melompat', v: [
+    ['Teks: "Banyak siswa kelas X suka basket." Simpulan yang aman adalah ...', 'ada siswa kelas X yang suka basket', ['semua siswa kelas X suka bola basket', 'siswa kelas XI tidak suka basket', 'basket adalah olahraga terpopuler'], 'Simpulan tidak boleh lebih kuat daripada teksnya.'],
+    ['Penjualan es dan jumlah orang berenang sama-sama naik saat cuaca panas. Simpulan "es membuat orang berenang" ...', 'keliru, penyebabnya cuaca panas', ['benar, keduanya naik bersama', 'benar, es membuat tubuh segar', 'keliru, es membuat tubuh kedinginan'], 'Terjadi bersamaan belum tentu sebab dan akibat.'],
+    ['Survei terhadap 50 siswa di satu sekolah dipakai untuk menyimpulkan kebiasaan seluruh remaja Indonesia. Kelemahannya adalah ...', 'yang disurvei belum mewakili semuanya', ['angka 50 tidak habis dibagi empat', 'siswa tidak boleh ikut disurvei', 'hasil survei tidak pernah bisa dipakai'], 'Sedikit dan dari satu tempat, tetapi simpulannya sangat luas.'],
+    ['Aturan: "Anggota wajib memakai seragam pada hari Senin." Yang pasti benar adalah ...', 'Senin, semua anggota harus berseragam', ['Selasa, anggota dilarang berseragam', 'yang berseragam pasti anggota', 'bukan anggota dilarang berseragam'], 'Tidak wajib pada hari lain bukan berarti dilarang.']] },
+  { id: 's24-arah', sesi: 24, nama: 'Naik atau turun?', v: [
+    ['5 pulpen harganya Rp20.000. Harga 8 pulpen adalah Rp ...', '32.000', ['12.500', '28.000', '40.000'], 'Senilai. Satu pulpen Rp4.000.'],
+    ['4 pompa mengosongkan kolam dalam 6 jam. Dengan 3 pompa yang sama, waktunya ... jam', '8', ['4,5', '7', '9'], 'Berbalik nilai. 4 × 6 = 24, lalu 24 : 3.'],
+    ['Ayah berusia 40 tahun saat Lia berusia 10 tahun. Saat Lia berusia 20 tahun, Ayah berusia ... tahun', '50', ['80', '60', '70'], 'Yang tetap adalah selisihnya, 30 tahun.'],
+    ['3 mesin membuat 3 mainan dalam 3 menit. 6 mesin yang sama membuat 12 mainan dalam ... menit', '6', ['12', '3', '4'], 'Satu mesin membuat 1 mainan dalam 3 menit. 6 mesin perlu membuat 2 mainan masing-masing: 6 menit.']] },
+  { id: 's24-sisa', sesi: 24, nama: 'Orang-hari dan sisanya', v: [
+    ['Pekerjaan yang diselesaikan 9 orang dalam 8 hari besarnya ... orang-hari', '72', ['17', '1', '64'], '9 × 8 = 72.'],
+    ['10 orang menyelesaikan pekerjaan dalam 12 hari. Agar selesai dalam 8 hari, diperlukan ... orang', '15', ['14', '12', '18'], '120 : 8 = 15.'],
+    ['Bekal 20 orang cukup untuk 9 hari. Setelah 3 hari, 8 orang pulang. Bekalnya cukup untuk ... hari lagi', '10', ['6', '15', '13'], 'Sisa 6 hari × 20 orang = 120. 120 : 12 = 10.'],
+    ['15 pekerja menyelesaikan proyek dalam 20 hari. Setelah 8 hari, pekerjaan berhenti 3 hari. Agar tetap selesai tepat waktu, diperlukan tambahan ... pekerja', '5', ['20', '3', '4'], 'Sisa kerja 15 × 12 = 180. Sisa waktu 9 hari. 180 : 9 = 20 orang, jadi tambah 5.']] },
+  { id: 's25-of', sesi: 25, nama: 'Coret mulai dari "of"', v: [
+    ['The color of the walls ___ bright.', 'is', ['are', 'were', 'be'], 'Coret "of the walls". Pelakunya the color.'],
+    ['The boxes in the room ___ empty.', 'are', ['is', 'was', 'has'], 'Coret "in the room". Pelakunya the boxes, banyak.'],
+    ['One of my friends ___ in Jambi.', 'lives', ['live', 'are living', 'living'], 'Pelakunya one. Coret "of my friends".'],
+    ['The students in the back row of the class ___ to hear clearly.', 'want', ['wants', 'is wanting', 'has wanted'], 'Pelakunya the students, banyak. Jadi kata kerjanya tanpa s.']] },
+  { id: 's25-tipu', sesi: 25, nama: 'Pelaku yang menipu', v: [
+    ['Everyone ___ ready now.', 'is', ['are', 'were', 'have'], 'Everyone dianggap satu.'],
+    ['A number of students ___ absent today.', 'are', ['is', 'was', 'has'], 'A number of berarti sejumlah, jadi banyak.'],
+    ['Either the students or the teacher ___ the key now.', 'has', ['have', 'are', 'having'], 'Pada or, lihat yang terdekat: the teacher.'],
+    ['Most of the information on these pages ___ outdated.', 'is', ['are', 'were', 'have'], 'Most of melihat kata sesudahnya: information, dianggap satu.']] },
   ];
 })();

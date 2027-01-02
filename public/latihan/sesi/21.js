@@ -1,0 +1,52 @@
+Belajar.isi(21, {
+  versi: 1,
+  judul: 'Kuadrat 11 sampai 25 dan akhiran 5',
+  materi: [
+    { judul: 'Kuadrat itu luas ubin', isi: [
+      '<div class="umpama"><b>Umpama:</b> lantai berbentuk persegi dengan 13 ubin di setiap sisi. Banyak ubinnya 13 × 13 = 169. Itulah 13². Sebaliknya, kalau ada 169 ubin, satu sisinya √169 = 13.</div>',
+      '<p>Kuadrat berikut sering muncul dalam soal, jadi layak dihafal pelan-pelan:</p>',
+      '<table class="tb"><tr><th>n</th><th>n²</th><th>n</th><th>n²</th><th>n</th><th>n²</th></tr><tr><td>11</td><td>121</td><td>16</td><td>256</td><td>21</td><td>441</td></tr><tr><td>12</td><td>144</td><td>17</td><td>289</td><td>22</td><td>484</td></tr><tr><td>13</td><td>169</td><td>18</td><td>324</td><td>23</td><td>529</td></tr><tr><td>14</td><td>196</td><td>19</td><td>361</td><td>24</td><td>576</td></tr><tr><td>15</td><td>225</td><td>20</td><td>400</td><td>25</td><td>625</td></tr></table>',
+    ] },
+    { judul: 'Akhiran 5: kali tetangganya, tempel 25', isi: [
+      '<p>35² = ? Ambil angka <b>3</b>, kalikan dengan tetangga atasnya: 3 × 4 = <b>12</b>. Tempelkan <b>25</b>. Jadi 1.225.</p>',
+      '<svg class="gb" viewBox="0 0 320 152" role="img" aria-label="Persegi 35 kali 35 dipotong, lalu disusun menjadi persegi panjang 30 kali 40 dan persegi kecil 5 kali 5"><g stroke="#26243b" stroke-width="1.5"><rect x="24" y="24" width="84" height="84" fill="#d9e9ff"/><rect x="108" y="24" width="14" height="84" fill="#fff3cf"/><rect x="24" y="108" width="84" height="14" fill="#ffd25e"/><rect x="108" y="108" width="14" height="14" fill="#ffb3a0"/><rect x="190" y="24" width="84" height="84" fill="#d9e9ff"/><rect x="274" y="24" width="14" height="84" fill="#fff3cf"/><rect x="288" y="24" width="14" height="84" fill="#ffd25e"/><rect x="190" y="118" width="14" height="14" fill="#ffb3a0"/></g><g font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#26243b"><text x="66" y="18">30</text><text x="116" y="18">5</text><text x="12" y="71">30</text><text x="12" y="120">5</text><text x="246" y="18">40</text><text x="178" y="71">30</text><text x="246" y="130">5 × 5 = 25</text><text x="150" y="72" font-size="20">→</text></g></svg>',
+      '<p>Potongan bawah dipindah ke kanan. Jadilah 30 × 40 = 1.200, dan sisa pojok kecil 5 × 5 = 25.</p>',
+    ] },
+    { judul: 'Lupa kuadrat belasan?', isi: [
+      '<p>Tambahkan satuannya, tambah satu nol, lalu tambahkan kuadrat satuannya.</p>',
+      '<ul><li>13²: 13 + 3 = 16 → 160 + 9 = <b>169</b></li><li>17²: 17 + 7 = 24 → 240 + 49 = <b>289</b></li></ul>',
+      '<p>Mencari akar juga bisa ditaksir. √529: antara 20² = 400 dan 30² = 900, dan angka terakhirnya 9. Calonnya 23 atau 27. Karena 529 lebih kecil dari 25² = 625, jawabannya <b>23</b>.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Sebuah lapangan berbentuk persegi luasnya 2.025 m². Rudi berlari mengelilinginya 5 kali. Berapa meter jarak yang ia tempuh?',
+    langkah: ['Cari sisinya: √2.025. Angka terakhirnya 25, jadi sisinya berakhiran 5.', 'Depannya 20 = 4 × 5. Jadi sisinya <b>45</b> m.', 'Satu keliling: 4 × 45 = 180 m.', 'Lima keliling: 5 × 180 = <b>900 m</b>.'],
+  },
+  trik: {
+    judul: 'Kali tetangga, tempel 25',
+    cepat: '<ul><li>65² → 6 × 7 = 42 → <b>4.225</b></li><li>2,5² → 2 × 3 = 6 → <b>6,25</b></li><li>Dua kuadrat yang bertetangga: 19² − 18² = 19 + 18 = <b>37</b></li></ul>',
+    kenapa: '(10a + 5)² = 100 × a × (a + 1) + 25. Angka 100 itulah yang membuat 25 tinggal ditempelkan.',
+    batas: 'Tempel 25 hanya untuk bilangan yang <b>berakhiran 5</b>. Ingat juga: (60 + 5)² bukan 60² + 5². Masih ada dua potongan di sampingnya.',
+  },
+  latihan: [
+    { t: '65² = ...', o: ['4.225', ['3.625', 'Ini 60² + 5². Dua potongan 60 × 5 belum dihitung.'], ['4.025', 'Tempel 25 sudah benar, tetapi 6 × 7 = 42, bukan 40.'], ['4.235', 'Kuadrat bilangan berakhiran 5 selalu berakhir 25.']],
+      biasa: '65 × 65 = 65 × 60 + 65 × 5 = 3.900 + 325 = 4.225.', cepat: '6 × 7 = 42, tempel 25.' },
+    { t: '√576 + √196 = ...', o: ['38', ['36', 'Periksa: 22² = 484. √576 adalah 24.'], ['40', 'Periksa: 16² = 256. √196 adalah 14.'], ['28', 'Ini mendekati √772. Isi akar tidak boleh dijumlahkan dulu.']],
+      biasa: '24² = 576 dan 14² = 196. 24 + 14 = 38.', cepat: '√576: di bawah 25, angka terakhirnya 6, jadi 24.' },
+    { t: 'Ubin disusun menjadi persegi 18 × 18. Agar menjadi persegi 19 × 19, ubin yang harus ditambahkan sebanyak ...', o: ['37', ['19', 'Ini baru satu sisi. Yang bertambah dua sisi.'], ['36', 'Pojoknya belum terisi.'], ['38', 'Ubin di pojok terhitung dua kali.']],
+      biasa: '19² − 18² = 361 − 324 = 37.', cepat: 'Kuadrat bertetangga: 19 + 18 = 37.' },
+    { t: 'Kebun berbentuk persegi luasnya 1.225 m². Sekelilingnya dipagari, kecuali pintu selebar 4 m. Panjang pagar yang dibutuhkan adalah ... m', o: ['136', ['140', 'Ini keliling penuh. Pintunya belum dikurangkan.'], ['144', 'Pintu mengurangi pagar, bukan menambah.'], ['124', 'Pintunya hanya satu, bukan satu di setiap sisi.']],
+      biasa: 'Sisinya √1.225 = 35 m. Keliling 140 m. Dikurangi pintu 4 m menjadi 136 m.', cepat: '12 = 3 × 4, jadi sisinya 35.' },
+    { t: 'Kuadrat sebuah bilangan bulat positif berakhir dengan angka 6. Angka terakhir bilangan itu ...', o: ['4 atau 6', ['pasti 6', '14² = 196 juga berakhir 6.'], ['pasti 4', '16² = 256 juga berakhir 6.'], ['3 atau 8', '3² = 9 dan 8² = 64. Tidak ada yang berakhir 6.']],
+      biasa: '4 × 4 = 16 dan 6 × 6 = 36. Angka lain tidak menghasilkan akhiran 6.', cepat: 'Cukup kuadratkan angka terakhirnya, 0 sampai 9.' },
+    { t: 'Harga sebuah barang naik 10%, lalu naik lagi 10%. Kenaikan seluruhnya adalah ...', o: ['21%', ['20%', 'Kenaikan kedua dihitung dari harga yang sudah naik.'], ['11%', 'Ini 1,1 × 10%, hanya kenaikan yang kedua.'], ['22%', 'Periksa: 1,1 × 1,1 = 1,21.']],
+      biasa: '100 naik menjadi 110. Naik 10% lagi menjadi 121.', cepat: '11² = 121, jadi 1,1² = 1,21.' },
+    { t: 'Dalam barisan, Nina berada di urutan ke-13 dari depan dan juga ke-13 dari belakang. Banyak orang dalam barisan itu adalah ...', o: ['25', ['26', 'Nina terhitung dua kali. Kurangi satu.'], ['24', 'Ini banyak orang selain Nina.'], ['27', 'Nina sudah terhitung, jadi tidak perlu ditambah.']],
+      biasa: '12 orang di depan, Nina, dan 12 orang di belakang.', cepat: '13 + 13 − 1 = 25.' },
+  ],
+  nyata: { stimulus: 'Halaman sekolah berbentuk persegi dengan sisi 25 m dan sudah dipasangi paving. Sekolah memperluasnya menjadi persegi dengan sisi 35 m. Paving baru hanya dipasang di bagian tambahannya, dengan biaya Rp80.000 per m².',
+    t: 'Biaya yang dibutuhkan adalah ...',
+    o: ['Rp48.000.000', ['Rp8.000.000', 'Ini memakai 10 × 10 = 100 m². Yang dikurangkan adalah luasnya, bukan sisinya.'], ['Rp98.000.000', 'Ini biaya untuk seluruh halaman baru.'], ['Rp50.000.000', 'Ini biaya untuk halaman lama.']],
+    biasa: '35² − 25² = 1.225 − 625 = 600 m². 600 × 80.000 = 48.000.000.', cepat: 'Dua kuadrat akhiran 5: 1.225 dan 625.' },
+  ingat: ['Akhiran 5: kali tetangga atasnya, tempel 25.', 'Kuadrat bertetangga: selisihnya sama dengan jumlah kedua bilangan.', '35² − 25² tidak sama dengan 10².'],
+});

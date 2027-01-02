@@ -1,0 +1,53 @@
+Belajar.isi(24, {
+  versi: 1,
+  judul: 'Perbandingan senilai dan berbalik nilai',
+  materi: [
+    { judul: 'Senilai: naik bersama', isi: [
+      '<div class="umpama"><b>Umpama:</b> beli bensin. Uangnya dua kali lipat, bensinnya juga dua kali lipat.</div>',
+      '<p>Dua hal disebut <b>senilai</b> bila keduanya naik atau turun dengan kelipatan yang sama. Yang tetap adalah <b>hasil baginya</b>.</p>',
+      '<p>4 buku harganya Rp30.000. Berapa 10 buku? Cari satu buku dulu: 30.000 : 4 = 7.500. Jadi 10 buku Rp75.000.</p>',
+    ] },
+    { judul: 'Berbalik nilai: satu naik, satu turun', isi: [
+      '<div class="umpama"><b>Umpama:</b> membersihkan kelas. Makin banyak yang ikut, makin cepat selesai.</div>',
+      '<p>Di sini yang tetap adalah <b>hasil kalinya</b>, yaitu besar pekerjaannya.</p>',
+      '<p>6 orang menyelesaikan pekerjaan dalam 10 hari. Besar pekerjaannya 6 × 10 = 60 <b>orang-hari</b>. Kalau yang bekerja 12 orang: 60 : 12 = 5 hari.</p>',
+      '<table class="tb"><tr><th>Orang</th><th>Hari</th><th>Orang × hari</th></tr><tr><td>6</td><td>10</td><td>60</td></tr><tr><td>12</td><td>5</td><td>60</td></tr><tr><td>4</td><td>15</td><td>60</td></tr></table>',
+    ] },
+    { judul: 'Ada juga yang bukan keduanya', isi: [
+      '<p>Saat kamu berusia 6 tahun, adikmu 3 tahun. Saat kamu 16 tahun, apakah adikmu 8 tahun? Tentu tidak. Adikmu 13 tahun.</p>',
+      '<p>Pada umur, yang tetap adalah <b>selisihnya</b>. Jadi sebelum menghitung, selalu tanyakan dulu: <b>apa yang tetap?</b></p>',
+      '<ul><li>Hasil bagi tetap → senilai</li><li>Hasil kali tetap → berbalik nilai</li><li>Selisih tetap → umur, jarak di antara dua benda yang sama cepat</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: '12 pekerja dapat menyelesaikan sebuah pagar dalam 20 hari. Setelah 8 hari bekerja, 4 orang pindah ke tempat lain. Berapa hari lagi pagar itu selesai?',
+    langkah: ['Kalau semuanya tetap bekerja, sisanya 20 − 8 = <b>12 hari</b>.', 'Sisa pekerjaannya: 12 orang × 12 hari = <b>144 orang-hari</b>.', 'Pekerja yang tersisa 12 − 4 = 8 orang.', '144 : 8 = <b>18 hari lagi</b>. Lebih lama daripada 12 hari. Masuk akal, karena orangnya berkurang.'],
+  },
+  trik: {
+    judul: 'Tanya dulu: naik atau turun?',
+    cepat: '<ol><li>"Kalau yang ini ditambah, yang itu <b>naik atau turun</b>?"</li><li><b>Naik</b> → cari nilai satuannya, lalu kalikan.</li><li><b>Turun</b> → kalikan dulu, lalu bagi.</li></ol><p>Ada yang berubah di tengah jalan? Hitung <b>sisanya</b> dulu, bukan dari awal.</p>',
+    kenapa: 'Arah naik atau turun langsung membuang sebagian pilihan. Kalau pekerjanya ditambah, jawaban yang lebih lama pasti salah.',
+    batas: 'Cara ini berlaku bila semua orang atau mesin <b>sama cepatnya</b>. Selain itu, periksa apakah yang tetap memang hasil bagi atau hasil kali, bukan selisih.',
+  },
+  latihan: [
+    { t: '6 mesin cetak yang sama menyelesaikan pesanan dalam 90 menit. Jika dipakai 9 mesin, pesanan selesai dalam ... menit', o: ['60', ['135', 'Mesinnya bertambah, jadi waktunya harus turun.'], ['45', 'Ini untuk 12 mesin.'], ['75', 'Waktu tidak berkurang 5 menit untuk setiap mesin. Yang tetap adalah hasil kalinya.']],
+      biasa: '6 × 90 = 540 mesin-menit. 540 : 9 = 60.', cepat: 'Mesin menjadi 3/2 kali, waktu menjadi 2/3 kali: 2/3 × 90 = 60.' },
+    { t: 'Persediaan 12 kg beras cukup untuk 8 orang selama 5 hari. Untuk 10 orang selama 6 hari, beras yang diperlukan adalah ... kg', o: ['18', ['15', 'Orangnya sudah disesuaikan, tetapi harinya belum.'], ['14,4', 'Harinya sudah disesuaikan, tetapi orangnya belum.'], ['8', 'Orang dan harinya bertambah, jadi berasnya harus naik.']],
+      biasa: '12 kg untuk 8 × 5 = 40 orang-hari, jadi 0,3 kg per orang per hari. 0,3 × 60 = 18.', cepat: '40 menjadi 60 adalah 1,5 kali. 12 × 1,5 = 18.' },
+    { t: 'Pada peta berskala 1 : 250.000, jarak dua kota adalah 6 cm. Jarak sebenarnya adalah ... km', o: ['15', ['1,5', 'Kurang satu nol. 1 cm mewakili 2,5 km.'], ['150', 'Kelebihan satu nol. 100.000 cm = 1 km.'], ['24', 'Ini 6 : 0,25. Jarak di peta harus dikalikan skala.']],
+      biasa: '6 × 250.000 = 1.500.000 cm = 15 km.', cepat: '250.000 cm = 2,5 km. 6 × 2,5 = 15.' },
+    { t: 'Pakan di kandang cukup untuk 30 kambing selama 16 hari. Setelah 4 hari, datang 10 kambing lagi. Sisa pakan cukup untuk ... hari lagi', o: ['9', ['12', 'Ini bila jumlah kambingnya tidak bertambah.'], ['16', 'Kambingnya bertambah, jadi pakan harus lebih cepat habis.'], ['13', 'Ini dihitung dari hari pertama. Yang ditanya berapa hari lagi.']],
+      biasa: 'Sisa 12 hari × 30 kambing = 360. Sekarang 40 kambing. 360 : 40 = 9.', cepat: 'Kambing menjadi 4/3 kali, harinya menjadi 3/4 kali: 3/4 × 12 = 9.' },
+    { t: 'Saat Budi berusia 6 tahun, adiknya berusia 3 tahun. Saat Budi berusia 16 tahun, adiknya berusia ... tahun', o: ['13', ['8', 'Ini menganggap umur adiknya selalu setengah umur Budi.'], ['10', 'Ini lama waktu yang berlalu, bukan umur adiknya.'], ['12', 'Selisih umur mereka 3 tahun, bukan 4 tahun.']],
+      biasa: 'Selisih umur selalu 3 tahun. 16 − 3 = 13.', cepat: 'Apa yang tetap? Selisihnya.' },
+    { t: 'Sejak pagar dipasang, kebun Pak Umar tidak lagi dimasuki kambing.\nSimpulan yang didukung kalimat itu adalah ...', o: ['Kambing pernah masuk ke kebun itu', ['Pak Umar memelihara banyak kambing', 'Pemilik kambingnya tidak disebutkan.'], ['Pagar kebun itu terbuat dari kayu', 'Bahannya tidak disebutkan.'], ['Kambing di desa itu sudah dijual', 'Tidak ada buktinya.']],
+      biasa: '"Tidak lagi" berarti dulu pernah terjadi.', cepat: 'Tunjuk buktinya: "tidak lagi".' },
+    { t: '35² − 15² = ...', o: ['1.000', ['400', 'Ini (35 − 15)². Kuadrat tidak boleh dikurangkan seperti itu.'], ['1.050', 'Periksa: 15² = 225, bukan 175.'], ['950', 'Periksa: 15² = 225, bukan 275.']],
+      biasa: '1.225 − 225 = 1.000.', cepat: 'Sama-sama berakhiran 5: 3 × 4 dan 1 × 2, lalu tempel 25.' },
+  ],
+  nyata: { stimulus: 'Mobil Pak Hadi menempuh 480 km dengan 40 liter bensin. Saat ini tangkinya berisi 15 liter. Ia akan pergi ke kota yang berjarak 300 km. Harga bensin Rp10.000 per liter.',
+    t: 'Paling sedikit, berapa uang yang ia perlukan untuk membeli bensin agar sampai ke kota itu?',
+    o: ['Rp100.000', ['Rp250.000', 'Ini harga bensin untuk seluruh perjalanan. Yang 15 liter sudah ada.'], ['Rp150.000', 'Ini nilai bensin yang sudah ada di tangki.'], ['Rp120.000', 'Angka 12 adalah jarak tempuh per liter, bukan kekurangan bensinnya.']],
+    biasa: '480 : 40 = 12 km per liter. 300 : 12 = 25 liter. Kurang 25 − 15 = 10 liter, jadi Rp100.000.', cepat: 'Jarak dan bensin naik bersama → cari nilai satuannya: 12 km per liter.' },
+  ingat: ['Tanya dulu: kalau yang ini naik, yang itu naik atau turun?', 'Senilai: hasil bagi tetap. Berbalik nilai: hasil kali tetap.', 'Ada perubahan di tengah jalan? Hitung dari sisanya.'],
+});
