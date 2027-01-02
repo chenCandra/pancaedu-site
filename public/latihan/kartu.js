@@ -43,6 +43,15 @@ window.GAMBAR = (function () {
       var s = a.concat('<text x="30" y="40" font-size="28" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">?</text>').map(function (x, i) { return '<g transform="translate(0 ' + Math.floor(i / 3) * 64 + ')">' + bingkai(x, i % 3 * 64) + '</g>'; }).join('');
       return '<svg class="gb" viewBox="-42 0 272 192" role="img" aria-label="Matriks gambar tiga baris tiga kolom, kotak kanan bawah kosong">' + s + '</svg>';
     },
+    // jaring-jaring: baris teks, '.' kosong, '#' kotak polos, huruf ditulis di kotaknya. besar = gambar soal, selain itu pilihan
+    jaring: function (a, besar) {
+      var s = '', w = Math.max.apply(null, a.map(function (x) { return x.length; }));
+      a.forEach(function (r, y) { r.split('').forEach(function (c, x) { if (c !== '.') s += '<rect x="' + x * 30 + '" y="' + y * 30 + '" width="30" height="30" fill="#d9e9ff" stroke="' + T + '" stroke-width="2"/>' + (c === '#' ? '' : '<text x="' + (x * 30 + 15) + '" y="' + (y * 30 + 21) + '" font-size="16" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">' + c + '</text>'); }); });
+      w *= 30;
+      var t = a.length * 30;
+      return besar ? '<svg class="gb" viewBox="' + (w / 2 - 115) + ' -2 230 ' + (t + 4) + '" role="img" aria-label="Jaring-jaring: ' + a.join(', ') + '">' + s + '</svg>'
+        : '<svg class="jj" viewBox="' + (w / 2 - 77) + ' ' + (t / 2 - 47) + ' 154 94" role="img" aria-label="pilihan gambar">' + s + '</svg>';
+    },
     ubin: function (isi) { return '<svg viewBox="0 0 60 64" role="img" aria-label="pilihan gambar">' + bingkai(isi, 0) + '</svg>'; },
     deret: function (a, tanpaTanya) {
       var n = a.length + (tanpaTanya ? 0 : 1);
@@ -100,6 +109,12 @@ window.DAFTAR_SESI = [
   { n: 39, ikon: '🥛', judul: 'Rata-rata, median, data gabungan', ket: 'Meratakan air di lima gelas' },
   { n: 40, ikon: '🗓️', judul: 'Jadwal dan syarat', ket: 'Lolos dari semua penjaga pintu',
     tryout: { judul: 'Try Out 8: SKD Paket 2', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-02' } },
+  { n: 41, ikon: '📐', judul: 'Luas dan segitiga istimewa', ket: '3-4-5 dan keluarganya' },
+  { n: 42, ikon: '🔎', judul: 'Pola dari data', ket: 'Kali selisihnya, lalu betulkan' },
+  { n: 43, ikon: '🏠', judul: 'Menilai alasan dalam teks', ket: 'Atap yang indah perlu tiang yang kuat' },
+  { n: 44, ikon: '🎲', judul: 'Peluang dan mencacah', ket: 'Koin tidak punya ingatan' },
+  { n: 45, ikon: '🎁', judul: 'Jaring-jaring kubus', ket: 'Lompat satu, atau ujung huruf Z',
+    tryout: { judul: 'Try Out 9: TKA Bahasa Indonesia Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/tka-bahasa-indonesia-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -504,5 +519,55 @@ window.KARTU_INGAT = (function () {
     ['Ani luang 08.00-10.00, Budi 09.15-11.00. Waktu luang bersamanya ... menit', '45', ['60', '75', '120'], '09.15 sampai 10.00.'],
     ['Bus berangkat tiap 20 menit mulai 06.00. Dimas sampai di halte pukul 06.50. Ia menunggu ... menit', '10', ['20', '30', '15'], 'Bus berikutnya pukul 07.00.'],
     ['Lampu A berkedip tiap 6 detik, lampu B tiap 8 detik. Baru saja keduanya berkedip bersama. Mereka berkedip bersama lagi setelah ... detik', '24', ['48', '14', '12'], 'Kelipatan persekutuan terkecil 6 dan 8 adalah 24.']] },
+  { id: 's41-siku', sesi: 41, nama: 'Keluarga 3-4-5', v: [
+    ['Kaki segitiga siku-siku 6 dan 8. Sisi miringnya ...', '10', ['14', '12', '9'], 'Dua kali 3-4-5.'],
+    ['Sisi miring 13 dan salah satu kaki 5. Kaki lainnya ...', '12', ['8', '11', '18'], 'Keluarga 5-12-13.'],
+    ['Persegi panjang berukuran 15 cm × 8 cm. Panjang diagonalnya ... cm', '17', ['23', '19', '16'], 'Diagonalnya sisi miring: 8-15-17.'],
+    ['Segitiga bersisi 4, 5, dan 6. Segitiga itu ...', 'bukan siku-siku', ['siku-siku', 'siku-siku di depan sisi 6', 'sama kaki'], '16 + 25 = 41, bukan 36.']] },
+  { id: 's41-luas', sesi: 41, nama: 'Luas dan perbesaran', v: [
+    ['Alas segitiga 12 dan tingginya 7. Luasnya ...', '42', ['84', '19', '38'], '12 × 7 : 2.'],
+    ['Sisi persegi menjadi 3 kali semula. Luasnya menjadi ... kali', '9', ['3', '6', '12'], '3² = 9.'],
+    ['Luas sebuah persegi menjadi 4 kali semula. Kelilingnya menjadi ... kali', '2', ['4', '8', '16'], 'Luas 4 kali berarti sisinya 2 kali. Keliling ikut 2 kali.'],
+    ['Skala denah 1 : 100. Luas kamar pada denah 12 cm². Luas sebenarnya ... m²', '12', ['1,2', '120', '1.200'], '1 cm mewakili 1 m, jadi 1 cm² mewakili 1 m².']] },
+  { id: 's42-rumus', sesi: 42, nama: 'Kali selisihnya, lalu betulkan', v: [
+    ['5, 9, 13, 17, ... Suku ke-10 adalah ...', '41', ['40', '45', '37'], '4n + 1.'],
+    ['Satu meja untuk 6 orang, dua meja digabung untuk 10, tiga meja untuk 14. Sepuluh meja untuk ... orang', '42', ['60', '40', '46'], '4n + 2.'],
+    ['2, 5, 10, 17, ... Suku ke-8 adalah ...', '65', ['64', '50', '56'], 'n² + 1.'],
+    ['Aturannya 3n − 2. Suku yang bernilai 40 adalah suku ke-...', '14', ['13', '12', '118'], '3n = 42, jadi n = 14.']] },
+  { id: 's42-bantah', sesi: 42, nama: 'Satu contoh yang membantah', v: [
+    ['"Semua bilangan ganjil adalah bilangan prima." Yang membantahnya adalah ...', '9', ['7', '2', '4'], '9 ganjil, tetapi 9 = 3 × 3.'],
+    ['Aturan mesin: 2 → 4. Aturan yang TIDAK mungkin adalah ...', 'ditambah 3', ['ditambah 2', 'dikali 2', 'dikuadratkan'], '2 + 3 = 5. Tiga aturan lain sama-sama cocok, jadi perlu contoh kedua.'],
+    ['Aturan mesin: 2 → 4 dan 3 → 9. Aturannya adalah ...', 'dikuadratkan', ['dikali 2', 'ditambah 2', 'dikali 3'], 'Contoh kedua menggugurkan yang lain.'],
+    ['Data suhu hanya untuk pukul 06.00 sampai 12.00. Dugaan yang paling aman adalah suhu pada pukul ...', '09.30', ['18.00', '00.00', '15.30'], 'Hanya 09.30 yang berada di antara data.']] },
+  { id: 's43-lemah', sesi: 43, nama: 'Tiang yang rapuh', v: [
+    ['"Aku membawa payung, lalu tidak hujan. Payungku mencegah hujan." Kelemahannya adalah ...', 'berurutan dianggap sebab-akibat', ['contohnya sudah terlalu banyak', 'orangnya yang diserang', 'hanya ada dua pilihan'], 'Keduanya hanya terjadi berurutan.'],
+    ['"Jangan dengarkan usul Rio, dia kan anak baru." Kelemahannya adalah ...', 'orangnya yang diserang', ['contohnya terlalu sedikit', 'usulnya terlalu panjang', 'sebab dan akibatnya tertukar'], 'Usul dinilai dari isinya, bukan dari pengusulnya.'],
+    ['"Kamu ikut lomba, atau kamu tidak peduli pada sekolah." Kelemahannya adalah ...', 'seolah hanya ada dua pilihan', ['orangnya terlalu dipuji', 'contohnya terlalu sedikit', 'berurutan dianggap sebab-akibat'], 'Orang bisa peduli dengan cara lain.'],
+    ['Alasan sebuah pendapat terbukti lemah. Pendapat itu sendiri ...', 'belum tentu salah', ['pasti salah', 'pasti benar', 'tidak boleh dibahas'], 'Mungkin ada alasan lain yang lebih kuat.']] },
+  { id: 's43-uji', sesi: 43, nama: 'Memperkuat dan memperlemah', v: [
+    ['Alasan yang baik harus punya bukti dan ...', 'berkaitan dengan pendapatnya', ['disetujui semua orang', 'memakai banyak angka', 'disampaikan oleh tokoh terkenal'], 'Tiang yang kuat pun harus di tempat yang benar.'],
+    ['"Jamu ini manjur, sebab aku sembuh dalam 3 hari." Yang memperlemahnya adalah ...', 'tanpa jamu pun sembuh dalam 3 hari', ['jamu itu rasanya pahit', 'jamu itu dijual di pasar', 'jamu itu dibuat dari kunyit dan jahe'], 'Akibatnya sama walaupun tanpa jamu.'],
+    ['Survei tentang makanan kantin sebaiknya menanyai ...', 'siswa yang dipilih acak dari semua kelas', ['teman sebangku yang paling akrab', 'penjual makanan yang berjualan di kantin', 'siswa yang paling sering jajan di sana'], 'Yang ditanya harus mewakili semuanya.'],
+    ['"Jalanan basah, jadi tadi hujan." Anggapan yang disembunyikan adalah ...', 'hanya hujan yang membasahi jalan', ['jalanan itu sudah beraspal', 'hujan tadi sangat deras', 'jalanan itu akan segera kering lagi'], 'Kalau jalannya disiram, alasannya runtuh.']] },
+  { id: 's44-cacah', sesi: 44, nama: 'Apakah urutannya penting?', v: [
+    ['4 baju dan 3 celana menghasilkan ... penampilan', '12', ['7', '24', '6'], 'Setiap baju bercabang 3: 4 × 3.'],
+    ['Dari 6 orang dipilih ketua dan sekretaris. Banyak cara ...', '30', ['15', '36', '12'], '6 × 5. Urutannya penting.'],
+    ['Dari 6 orang dipilih dua petugas piket. Banyak cara ...', '15', ['30', '12', '36'], '6 × 5 : 2. Urutannya tidak penting.'],
+    ['Lima orang duduk di lima kursi berderet. Ani harus di ujung kiri. Banyak susunan ...', '24', ['120', '48', '20'], 'Ani pasti, sisanya 4 × 3 × 2 × 1.']] },
+  { id: 's44-peluang', sesi: 44, nama: 'Hitung lawannya', v: [
+    ['Peluang hujan besok 0,3. Peluang tidak hujan ...', '0,7', ['0,3', '1,3', '0,5'], '1 − 0,3.'],
+    ['Dua koin dilempar. Peluang muncul paling sedikit satu gambar ...', '3/4', ['1/4', '1/2', '2/3'], '1 − 1/4.'],
+    ['Dua koin dilempar. Peluang muncul tepat satu gambar ...', '1/2', ['3/4', '1/4', '1/3'], 'Angka-gambar dan gambar-angka: 2 dari 4.'],
+    ['Kotak berisi 4 bola merah dan 6 bola biru. Agar peluang merah menjadi 1/2, ditambahkan bola merah sebanyak ...', '2', ['1', '4', '6'], 'Merah dan biru harus sama banyak: 6 dan 6.']] },
+  { id: 's45-hadap', sesi: 45, nama: 'Berhadapan di kubus', v: [
+    ['Sisi yang berhadapan dengan B adalah ...', 'D', ['C', 'E', 'A'], 'Lurus, lompat satu.', G.jaring(['A...', 'BCDE', 'F...'], true)],
+    ['Sisi yang berhadapan dengan A adalah ...', 'E', ['C', 'D', 'F'], 'A, D, C, B, E membentuk huruf Z. Ujungnya berhadapan.', G.jaring(['...A', '.BCD', 'FE..'], true)],
+    ['Dua sisi dadu yang berhadapan berjumlah 7. Di atas tampak 2. Mata di alasnya ...', '5', ['6', '4', '1'], '7 − 2 = 5.'],
+    ['Sisi yang berhadapan dengan B adalah ...', 'E', ['D', 'F', 'A'], 'Lompat satu: A dengan C, D dengan F. Sisanya B dan E.', G.jaring(['ABC..', '..DEF'], true)]] },
+  { id: 's45-gagal', sesi: 45, nama: 'Yang pasti gagal', v: [
+    ['Kubus punya ... pasang sisi yang berhadapan', '3', ['2', '4', '6'], 'Enam sisi, berpasangan dua-dua.'],
+    ['Bentuk yang BUKAN jaring-jaring kubus adalah ...', G.jaring(['##..', '####']), [G.jaring(['#...', '####', '#...']), G.jaring(['.#..', '####', '.#..']), G.jaring(['#...', '####', '...#'])], 'Ada blok 2 × 2.'],
+    ['Kubus bercat dipotong menjadi 27 kubus kecil. Yang tidak bercat sama sekali ada ...', '1', ['6', '8', '0'], 'Hanya kubus yang tepat di tengah.'],
+    ['Bentuk yang merupakan jaring-jaring kubus adalah ...', G.jaring(['###..', '..###']), [G.jaring(['##..', '####']), G.jaring(['#..#', '####']), G.jaring(['#####', '..#..'])], 'Yang lain: blok 2 × 2, dua telinga di sisi yang sama, dan lima lurus.']] },
   ];
 })();

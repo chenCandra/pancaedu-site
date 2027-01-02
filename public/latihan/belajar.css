@@ -76,6 +76,8 @@ button.opsi-item:disabled { cursor: default; opacity: 1; }
 .opsi-kotak .opsi-item { align-items: center; }
 .opsi-kotak .opsi-teks { flex: 1; padding: 0; }
 .opsi-kotak svg { display: block; width: 100%; max-width: 5rem; margin: 0 auto; }
+.opsi-kotak:has(svg.jj) { grid-template-columns: 1fr; }
+.opsi-kotak svg.jj { max-width: 8rem; }
 .tb th, .tb td { overflow-wrap: normal; word-break: normal; }
 .isian label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
 .isian input { width: 100%; box-sizing: border-box; min-height: 3rem; padding: 0.6rem 0.9rem; margin-bottom: 0.8rem; border: 2px solid var(--garis); border-radius: var(--radius-sedang); background: #fff; color: var(--tinta); font: inherit; font-size: 1.15rem; font-weight: 700; }
