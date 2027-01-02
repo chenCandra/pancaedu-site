@@ -1,0 +1,50 @@
+Belajar.isi(73, {
+  versi: 1,
+  judul: 'Fungsi: mesin angka',
+  materi: [
+    { judul: 'Masuk, diolah, keluar', isi: [
+      '<div class="umpama"><b>Umpama:</b> mesin jus. Masukkan jeruk, keluar jus jeruk. Masukkan apel, keluar jus apel. Mesinnya sama, yang berbeda hanya yang masuk.</div>',
+      '<p class="rumus">f(x) = 2x + 3</p>',
+      '<p>Dibaca: "mesin f mengalikan dengan 2, lalu menambah 3". Jadi f(4) = 2 × 4 + 3 = <b>11</b>. Tanda f(4) <b>bukan</b> f dikali 4.</p>',
+    ] },
+    { judul: 'Dua mesin disambung', isi: [
+      '<p>f(g(5)) artinya 5 masuk ke <b>g</b> dulu, lalu hasilnya masuk ke <b>f</b>. Kerjakan dari yang <b>paling dalam</b>.</p>',
+      '<p>Urutannya penting. Kenakan kaus kaki lalu sepatu, atau sepatu lalu kaus kaki? Hasilnya berbeda.</p>',
+    ] },
+    { judul: 'Yang masuk boleh berupa kotak', isi: [
+      '<p>Kalau f(x) = 3x − 1, maka f(<b>kotak</b>) = 3 × <b>kotak</b> − 1. Kotaknya boleh berisi apa saja:</p>',
+      '<table class="tb"><tr><th>Masuk</th><th>Keluar</th></tr><tr><td>10</td><td>29</td></tr><tr><td>a</td><td>3a − 1</td></tr><tr><td>x + 2</td><td>3(x + 2) − 1 = 3x + 5</td></tr></table>',
+    ] },
+  ],
+  contoh: {
+    soal: 'f(x) = 2x + 3 dan g(x) = x².\nBerapakah f(g(3)), g(f(3)), dan nilai x yang membuat f(x) = 21?',
+    langkah: ['f(g(3)): g dulu, 3² = 9. Lalu f, 2 × 9 + 3 = <b>21</b>.', 'g(f(3)): f dulu, 2 × 3 + 3 = 9. Lalu g, 9² = <b>81</b>. Berbeda!', 'f(x) = 21 berarti <b>mundur</b> dari hasilnya: 21 − 3 = 18, lalu 18 : 2 = <b>9</b>.', 'Periksa: f(9) = 18 + 3 = 21. Cocok.'],
+  },
+  trik: {
+    judul: 'Mundur: balik urutan, balik tanda',
+    cepat: '<p>Mesin: <b>kali 3, lalu kurang 5</b>. Keluarannya 16. Berapa yang masuk?</p><ol><li>Mulai dari langkah terakhir: kurang 5 menjadi <b>tambah 5</b> → 21.</li><li>Lalu langkah pertama: kali 3 menjadi <b>bagi 3</b> → 7.</li></ol>',
+    kenapa: 'Yang terakhir dipasang harus dilepas lebih dulu. Sepatu dilepas sebelum kaus kaki.',
+    batas: 'Kalau x muncul <b>lebih dari satu kali</b>, misalnya x² + x, cara mundur tidak bisa dipakai. Coba pilihan jawabannya satu per satu.',
+  },
+  latihan: [
+    { t: 'f(x) = 3x − 5 dan f(a) = 16. Nilai a adalah ...', o: ['7', ['43', 'Ini f(16). Di sini 16 adalah yang keluar, bukan yang masuk.'], ['11', 'Ini 16 − 5. Mundurnya ditambah 5, lalu dibagi 3.'], ['9', 'Periksa: f(9) = 27 − 5 = 22.']],
+      biasa: '3a − 5 = 16, jadi 3a = 21 dan a = 7.', cepat: 'Mundur: 16 + 5 = 21, lalu 21 : 3 = 7.' },
+    { t: 'f(x) = x + 4 dan g(x) = 2x. Nilai f(g(5)) − g(f(5)) adalah ...', o: ['−4', ['0', 'Urutan mesinnya memengaruhi hasil. Hitung satu per satu.'], ['4', 'Terbalik pengurangannya.'], ['14', 'Ini baru f(g(5)).']],
+      biasa: 'f(g(5)) = 10 + 4 = 14. g(f(5)) = 2 × 9 = 18. 14 − 18 = −4.', cepat: 'Yang kedua ikut menggandakan angka 4, jadi lebih besar 4.' },
+    { t: 'Sebuah mesin berbentuk f(x) = ax + b. Diketahui f(2) = 7 dan f(5) = 16. Nilai f(10) adalah ...', o: ['31', ['35', 'Ini 7 × 5. Mesinnya juga menambahkan b, jadi tidak senilai.'], ['30', 'Nilai b-nya belum ditambahkan.'], ['32', 'Ini 16 × 2. Masukan dua kali lipat belum tentu keluarannya dua kali lipat.']],
+      biasa: 'Dari 2 ke 5 naik 3, hasilnya naik 9. Jadi a = 3 dan b = 7 − 6 = 1. f(10) = 31.', cepat: 'Setiap langkah naik 3. Dari 5 ke 10 ada 5 langkah: 16 + 15 = 31.' },
+    { t: 'f(2x + 1) = 6x − 1. Nilai f(7) adalah ...', o: ['17', ['41', 'Ini memasukkan 7 ke x. Padahal yang harus bernilai 7 adalah 2x + 1.'], ['20', 'Ini 3 × 7 − 1. Periksa rumusnya dengan x = 0.'], ['15', 'Nilai x-nya 3, lalu 6 × 3 − 1.']],
+      biasa: '2x + 1 = 7, jadi x = 3. Hasilnya 6 × 3 − 1 = 17.', cepat: 'Buat isi kotaknya menjadi 7 dulu, baru hitung sisi kanannya.' },
+    { t: 'Ongkos kirim paket: Rp9.000 untuk 1 kg pertama, lalu Rp6.000 untuk setiap kg berikutnya. Rumus ongkos untuk paket x kg (x bilangan bulat mulai dari 1) adalah ...', o: ['6.000x + 3.000', ['6.000x + 9.000', 'Untuk 1 kg hasilnya Rp15.000. Kilogram pertama terhitung dua kali.'], ['9.000x + 6.000', 'Kedua tarifnya tertukar.'], ['15.000x', 'Untuk 1 kg hasilnya Rp15.000, padahal seharusnya Rp9.000.']],
+      biasa: '9.000 + 6.000(x − 1) = 6.000x + 3.000.', cepat: 'Uji dengan x = 1: hasilnya harus 9.000. Hanya satu pilihan yang cocok.' },
+    { t: '"The shop was so crowded that we could hardly move."\nThe sentence implies that ...', o: ['it was difficult to walk in the shop', ['we had to move to another shop', 'Move di sini berarti bergerak, bukan pindah toko.'], ['we worked hard to help the shop', 'Hardly bukan berarti dengan keras.'], ['the shop did not have many goods', 'Crowded berarti penuh orang. Barangnya tidak disebut.']],
+      biasa: 'Could hardly move berarti hampir tidak bisa bergerak, karena tokonya sangat ramai.', cepat: 'Hardly = hampir tidak.' },
+    { t: 'Harga sebuah tas Rp50.000. Harganya dinaikkan 20%, lalu diberi diskon 20%. Harga akhirnya adalah ...', o: ['Rp48.000', ['Rp50.000', 'Diskonnya dihitung dari harga yang sudah naik, jadi tidak kembali.'], ['Rp52.000', 'Periksa: 20% dari 60.000 adalah 12.000, bukan 8.000.'], ['Rp40.000', 'Kenaikannya belum dihitung.']],
+      biasa: '50.000 × 1,2 = 60.000. 60.000 × 0,8 = 48.000.', cepat: '1,2 × 0,8 = 0,96. Turun 4% dari 50.000, yaitu 2.000.' },
+  ],
+  nyata: { stimulus: 'Sebuah resep dari luar negeri meminta oven dipanaskan sampai 392 °F. Oven di rumah Nisa memakai derajat Celsius. Rumus pengubahnya: F = 1,8 × C + 32.',
+    t: 'Nisa harus mengatur ovennya pada suhu ... °C',
+    o: ['200', ['186', 'Ini 392 : 1,8, lalu dikurangi 32. Urutan mundurnya terbalik.'], ['218', 'Angka 32 belum dikurangkan sebelum dibagi.'], ['360', 'Belum dibagi 1,8.']],
+    biasa: 'Mundur dari 392: kurangi 32 menjadi 360, lalu bagi 1,8 menjadi 200.', cepat: 'Langkah terakhir dilepas lebih dulu: −32, baru : 1,8.' },
+  ingat: ['Kerjakan dari yang paling dalam.', 'Mundur: balik urutan, balik tanda.', 'Ragu rumusnya? Uji dengan x = 1.'],
+});

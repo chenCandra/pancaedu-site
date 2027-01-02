@@ -145,6 +145,12 @@ window.DAFTAR_SESI = [
   { n: 69, ikon: '📦', judul: 'Volume dan perbesaran', ket: 'Panjang k, luas k², isi k³' },
   { n: 70, ikon: '🏹', judul: 'Silogisme tiga pernyataan', ket: 'Panah, titik berangkat, jalan',
     tryout: { judul: 'Try Out 14: SKD Paket 4', ket: 'Sebaiknya hari Minggu', url: '/tryout/skd-04' } },
+  { n: 71, ikon: '🗂️', judul: 'Membandingkan dua tabel', ket: 'Cari kolom penghubungnya dulu' },
+  { n: 72, ikon: '👣', judul: 'Inggris: yang tersirat', ket: 'Petunjuknya yang mana?' },
+  { n: 73, ikon: '⚙️', judul: 'Fungsi: mesin angka', ket: 'Mundur: balik urutan, balik tanda' },
+  { n: 74, ikon: '💻', judul: 'TKP: teknologi dan profesionalisme', ket: 'Tuntas, Aman, Jujur' },
+  { n: 75, ikon: '🧤', judul: 'Putaran dan cermin campuran', ket: 'Genap biasa, ganjil terbalik',
+    tryout: { judul: 'Try Out 15: PKN STAN TPA-TBI Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/stan-tpa-tbi-02' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -849,5 +855,55 @@ window.KARTU_INGAT = (function () {
     ['Semua P adalah Q. Sebagian Q adalah R. Hubungan P dan R ...', 'belum dapat dipastikan', ['sebagian P adalah R', 'semua P adalah R', 'tidak ada P yang R'], '"Sebagian" di tengah memutus rantai.'],
     ['Sebagian X adalah P. Semua P adalah Q. Tidak ada Q yang R. Jadi ...', 'sebagian X bukan R', ['semua X bukan R', 'sebagian X adalah R', 'belum ada yang pasti'], 'X → P → Q → bukan R.'],
     ['Tepat satu dari P, Q, atau R yang benar. Q salah. Jika P maka T. T tidak terjadi. Jadi ...', 'R benar', ['P benar', 'ketiganya salah', 'belum pasti'], 'P gugur, Q gugur.']] },
+  { id: 's71-hubung', sesi: 71, nama: 'Menghubungkan dua tabel', v: [
+    ['Tabel 1: banyak siswa per kelas. Tabel 2: persen yang ikut ekskul. Untuk mencari banyak anggota ekskul, keduanya ...', 'dikalikan', ['dijumlahkan', 'dikurangkan', 'dirata-ratakan'], 'Persen × banyaknya.'],
+    ['Peserta 2025: 200, lulus 30%. Peserta 2026: 240, lulus 25%. Banyak yang lulus ...', 'tetap', ['berkurang 5', 'bertambah 10', 'bertambah 40'], '60 dan 60.'],
+    ['Lebih besar mana: 45% × 80 atau 60% × 55?', '45% × 80', ['60% × 55', 'keduanya sama', 'tidak dapat dibandingkan'], '36 lawan 33.'],
+    ['Kolom yang dicari lebih dulu saat membaca dua tabel adalah kolom yang ...', 'ada di kedua tabel', ['angkanya paling besar', 'berada paling kanan', 'berisi persen'], 'Itu penghubungnya.']] },
+  { id: 's71-condong', sesi: 71, nama: 'Condong ke yang banyak', v: [
+    ['Putra 10 orang, rata-rata 60. Putri 30 orang, rata-rata 80. Rata-rata gabungannya ...', '75', ['70', '65', '72'], '(600 + 2.400) : 40.'],
+    ['Pak Edi menjual 30 kopi (untung Rp3.000) dan 50 teh (untung Rp2.000). Untung yang lebih besar berasal dari ...', 'teh', ['kopi', 'keduanya sama', 'belum diketahui'], 'Kopi 90.000, teh 100.000.'],
+    ['Dua kelompok di kelas P lebih unggul daripada di kelas Q. Rata-rata kelas P ...', 'belum tentu lebih tinggi', ['pasti lebih tinggi juga', 'pasti sama dengan kelas Q', 'pasti lebih rendah'], 'Tergantung banyak orang di setiap kelompok.'],
+    ['Lampu 10 watt menyala 12 jam, pompa 250 watt menyala setengah jam. Yang memakai energi lebih banyak ...', 'pompa', ['lampu', 'keduanya sama', 'belum diketahui'], '120 lawan 125 watt-jam.']] },
+  { id: 's72-kecil', sesi: 72, nama: 'Kata kecil bahasa Inggris', v: [
+    ['"She hardly eats breakfast." Artinya, ia ...', 'hampir tidak pernah sarapan', ['sarapan dengan banyak', 'selalu sarapan pagi-pagi', 'sulit menyiapkan sarapan'], 'Hardly = hampir tidak.'],
+    ['"Dina was the only one who came." Yang tersirat adalah ...', 'the others did not come', ['Dina came early', 'the others came late', 'Dina was lonely'], 'The only one → yang lain tidak.'],
+    ['"They no longer live here." Artinya ...', 'they lived here before', ['they have just arrived', 'they will live here', 'they have never lived here'], 'Dulu ya, sekarang tidak.'],
+    ['"Even the teacher could not answer it." Yang tersirat adalah soalnya ...', 'very difficult', ['very short', 'quite easy', 'not finished'], 'Even → di luar dugaan.']] },
+  { id: 's72-petunjuk', sesi: 72, nama: 'Petunjuknya yang mana?', v: [
+    ['"What can be inferred from the text?" Jawabannya ...', 'tidak tertulis, tetapi ada petunjuknya', ['tertulis lengkap di salah satu kalimat', 'berasal dari pengetahuanmu sendiri', 'selalu ada di kalimat terakhir'], 'Satu langkah dari petunjuk.'],
+    ['"Are you hungry?" "I have just had lunch." Maksudnya ...', 'no, I am not', ['yes, very much', 'let us have lunch', 'lunch is not ready'], 'Alasan yang berarti tidak.'],
+    ['The streets were wet, but the sky was clear. Simpulan yang paling aman adalah ...', 'it probably rained earlier', ['it will rain again tomorrow', 'it is raining heavily now', 'it never rains there'], 'Jalan basah, langit sudah cerah.'],
+    ['"According to the text, ..." Cara menjawabnya adalah ...', 'mencari kalimatnya di teks', ['menebak maksud penulis', 'memakai pengetahuan umum', 'membaca judulnya saja'], 'Jawabannya tertulis.']] },
+  { id: 's73-mesin', sesi: 73, nama: 'Mesin angka', v: [
+    ['f(x) = 5x − 2. Nilai f(3) adalah ...', '13', ['17', '6', '1'], '15 − 2.'],
+    ['f(x) = x + 1 dan g(x) = x². Nilai g(f(4)) adalah ...', '25', ['17', '16', '10'], 'f dulu: 5. Lalu 5².'],
+    ['f(x) = x² − 1. Nilai f(−3) adalah ...', '8', ['−10', '−7', '5'], '(−3)² = 9.'],
+    ['f(x) = 2x + 1. Rumus f(x + 3) adalah ...', '2x + 7', ['2x + 4', '2x + 3', '2x + 6'], '2(x + 3) + 1.']] },
+  { id: 's73-mundur', sesi: 73, nama: 'Mesin berjalan mundur', v: [
+    ['f(x) = 4x + 3 dan f(a) = 31. Nilai a adalah ...', '7', ['127', '8,5', '9'], '31 − 3 = 28, lalu : 4.'],
+    ['Sebuah bilangan dibagi 2, lalu ditambah 6, hasilnya 15. Bilangan itu ...', '18', ['42', '9', '13,5'], '15 − 6 = 9, lalu × 2.'],
+    ['f(x) = ax + b, f(1) = 5, f(4) = 17. Nilai a adalah ...', '4', ['12', '3', '5'], 'Naik 12 dalam 3 langkah.'],
+    ['f(x − 2) = 3x. Nilai f(4) adalah ...', '18', ['12', '6', '10'], 'x − 2 = 4, jadi x = 6.']] },
+  { id: 's74-taj', sesi: 74, nama: 'Tuntas, Aman, Jujur', v: [
+    ['Rekanmu lupa kata sandinya dan ingin meminjam akunmu sebentar. Sikap terbaik adalah ...', 'membantunya mengatur ulang kata sandinya', ['meminjamkan akunmu, lalu mengawasinya', 'menuliskan kata sandimu di kertas kecil', 'memintanya menunggu sampai ia ingat'], 'Aman dan tetap tuntas.'],
+    ['Kamu salah mengirim data ke bagian lain. Langkah pertama yang tepat adalah ...', 'memberi tahu penerima dan atasan', ['menghapus pesan di ponselmu', 'menunggu sampai ada yang sadar', 'mengirim data lain supaya tertutup'], 'Jujur dulu, lalu perbaiki.'],
+    ['Aplikasi baru membuat pekerjaanmu lebih cepat, tetapi kamu belum mahir. Sikap terbaik adalah ...', 'mempelajarinya sambil bertanya', ['kembali ke cara yang lama', 'menyerahkannya kepada rekan', 'menunggu pelatihan resmi'], 'Mau belajar hal baru.'],
+    ['Tugasmu hampir selesai ketika jam kerja habis. Batas akhirnya malam ini. Sikap terbaik adalah ...', 'menyelesaikannya hari ini', ['melanjutkannya besok pagi', 'mengirimnya apa adanya', 'meminta rekan melanjutkannya'], 'Tuntas.']] },
+  { id: 's74-data', sesi: 74, nama: 'Data adalah titipan', v: [
+    ['Pesan dari "bank" meminta kode OTP sekarang juga. Yang tepat adalah ...', 'tidak memberikannya kepada siapa pun', ['memberikannya kalau logonya benar', 'memberikan separuh kodenya', 'memberikannya lewat telepon saja'], 'Kode OTP hanya untukmu.'],
+    ['Teman meminta foto daftar nilai semua siswa dari komputer guru. Sikap terbaik adalah ...', 'menolak dan menjelaskan alasannya', ['mengirim sebagian nilainya saja', 'mengirimnya kalau ia berjanji diam', 'memintanya memotret sendiri'], 'Data orang lain bukan milikmu.'],
+    ['Hasil tulisan AI sebaiknya ... sebelum dipakai.', 'diperiksa', ['diperpanjang', 'dirahasiakan', 'diterjemahkan'], 'Yang bertanggung jawab adalah pemakainya.'],
+    ['Setelah memakai komputer bersama, yang harus dilakukan adalah ...', 'keluar dari akunmu', ['mematikan layarnya', 'menutup semua jendela', 'menghapus semua berkas'], 'Menutup jendela belum berarti keluar.']] },
+  { id: 's75-ganjil', sesi: 75, nama: 'Genap biasa, ganjil terbalik', v: [
+    ['Huruf F dicermin 6 kali dan diputar 3 kali. Hasilnya adalah huruf F yang ...', 'biasa, mungkin terputar', ['terbalik seperti di cermin', 'pasti tegak seperti semula', 'tidak bisa ditentukan jenisnya'], 'Cerminnya genap.'],
+    ['Gambar ini dicermin dengan cermin tegak. Hasilnya adalah ...', u(G.f(180, true)), [u(G.f(180)), u(G.f(0, true)), u(G.f(0))], 'Kaki tiang tetap di atas, garis pendeknya pindah sisi.', G.deret([G.f(180)], true).replace('viewBox="-1 0 62 64"', 'viewBox="-121 0 302 64"')],
+    ['Sarung tangan kanan dicermin sekali, lalu diputar. Bentuknya seperti sarung tangan ...', 'kiri', ['kanan', 'kanan yang terbalik', 'kanan atau kiri'], 'Satu cermin menukar tangan.'],
+    ['Dicermin dengan cermin tegak dua kali berturut-turut. Hasilnya ...', 'kembali seperti semula', ['terputar 180°', 'terbalik atas dan bawah', 'terputar 90°'], 'Kiri dan kanan bertukar dua kali.']] },
+  { id: 's75-jumlah', sesi: 75, nama: 'Jumlahkan putarannya', v: [
+    ['Diputar 270° ke kanan sama dengan diputar ...', '90° ke kiri', ['90° ke kanan', '180° ke kiri', '270° ke kiri'], '270 + 90 = 360.'],
+    ['Diputar 90° ke kanan sebanyak 7 kali sama dengan diputar ... ke kanan', '270°', ['90°', '180°', '0°'], '630 − 360 = 270.'],
+    ['Panah ke atas diputar 90° ke kanan, lalu dicermin dengan cermin tegak. Arahnya sekarang ke ...', 'kiri', ['kanan', 'atas', 'bawah'], 'Atas → kanan → kiri.'],
+    ['Panah ke atas dicermin dengan cermin tegak, lalu diputar 90° ke kanan. Arahnya sekarang ke ...', 'kanan', ['kiri', 'atas', 'bawah'], 'Cermin tegak tidak mengubah arah atas.']] },
   ];
 })();
