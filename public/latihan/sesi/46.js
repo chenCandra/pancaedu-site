@@ -1,0 +1,52 @@
+Belajar.isi(46, {
+  versi: 1,
+  judul: 'Cukupkah datanya?',
+  materi: [
+    { judul: 'Yang ditanya bukan hasilnya', isi: [
+      '<div class="umpama"><b>Umpama:</b> sebelum memasak, kamu memeriksa dapur. Kamu belum menyalakan kompor. Kamu hanya bertanya, "Apakah bahannya cukup untuk membuat nasi goreng?"</div>',
+      '<p>Soal kecukupan data juga begitu. Ada satu pertanyaan dan dua pernyataan. Tugasmu menentukan <b>apakah jawabannya bisa ditemukan</b>, bukan berapa jawabannya.</p>',
+    ] },
+    { judul: 'Lima kemungkinan', isi: [
+      '<table class="tb"><tr><th>(1) sendiri</th><th>(2) sendiri</th><th>Jawaban</th></tr><tr><td>cukup</td><td>tidak</td><td>(1) saja</td></tr><tr><td>tidak</td><td>cukup</td><td>(2) saja</td></tr><tr><td>cukup</td><td>cukup</td><td>masing-masing cukup</td></tr><tr><td>tidak</td><td>tidak</td><td>gabungkan dulu, lalu periksa lagi</td></tr></table>',
+      '<p>Setelah digabung, hasilnya dua: keduanya harus dipakai bersama, atau tetap belum cukup.</p>',
+    ] },
+    { judul: 'Arti kata "cukup"', isi: [
+      '<p><b>Cukup</b> berarti jawabannya <b>tepat satu</b>.</p>',
+      '<ul><li>x² = 25: jawabannya 5 atau −5. Dua jawaban, jadi <b>tidak cukup</b>.</li><li>"Apakah x genap?" dan ternyata pasti tidak: itu <b>cukup</b>. Jawaban "tidak" yang pasti tetap jawaban.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Berapa luas sebuah persegi panjang?\n(1) Kelilingnya 30 cm.\n(2) Panjangnya dua kali lebarnya.\n\nCukupkah datanya?',
+    langkah: ['Tutup (2). Keliling 30 bisa 10 × 5 atau 8 × 7. Luasnya berbeda, jadi (1) <b>tidak cukup</b>.', 'Tutup (1). Panjang dua kali lebar bisa 2 × 1 atau 20 × 10. (2) <b>tidak cukup</b>.', 'Gabungkan: panjang + lebar = 15, dan panjang dua kali lebar. Hanya ada satu: 10 dan 5.', 'Jadi <b>keduanya harus dipakai bersama</b>. Luasnya tidak perlu dihitung.'],
+  },
+  trik: {
+    judul: 'Tutup satu, uji satu',
+    cepat: '<ol><li><b>Tutup (2)</b> dengan jari. Coba cari dua keadaan berbeda yang cocok dengan (1). Ketemu? Tidak cukup.</li><li><b>Tutup (1)</b>, lakukan hal yang sama untuk (2). Lupakan dulu isi (1)!</li><li>Keduanya gagal? Baru <b>gabungkan</b>.</li></ol>',
+    kenapa: 'Kesalahan paling sering adalah membawa isi (1) saat menguji (2). Jari yang menutup mencegahnya.',
+    batas: 'Dua persamaan belum tentu dua keterangan. "2 buku Rp10.000" dan "4 buku Rp20.000" sebenarnya <b>keterangan yang sama</b>.',
+  },
+  latihan: [
+    { t: 'Berapa umur Rani?\n(1) Rani 3 tahun lebih tua daripada Doni.\n(2) Jumlah umur Rani dan Doni 27 tahun.', o: ['harus memakai keduanya', ['(1) saja sudah cukup', 'Umur Doni belum diketahui.'], ['(2) saja sudah cukup', 'Jumlah 27 bisa 20 dan 7, atau 15 dan 12.'], ['keduanya belum cukup', 'Jumlah dan selisih sudah menentukan dua bilangan.']],
+      biasa: 'Jumlahnya 27 dan selisihnya 3, jadi Rani 15 dan Doni 12. Hanya satu kemungkinan.', cepat: 'Jumlah + selisih → pasti ketemu.' },
+    { t: 'Apakah bilangan bulat x genap?\n(1) x + 3 adalah bilangan ganjil.\n(2) x habis dibagi 3.', o: ['(1) saja sudah cukup', ['(2) saja sudah cukup', 'Bilangan 3 ganjil dan 6 genap. Keduanya habis dibagi 3.'], ['harus memakai keduanya', 'Pernyataan (1) sendiri sudah menjawab.'], ['keduanya belum cukup', 'Ganjil dikurangi 3 selalu genap.']],
+      biasa: 'Ganjil dikurangi ganjil hasilnya genap, jadi (1) memastikan x genap. Dari (2), x bisa genap atau ganjil.', cepat: 'Coba angka: 3 dan 6 untuk menggugurkan (2).' },
+    { t: 'Berapa nilai x?\n(1) x² = 49\n(2) x < 0', o: ['harus memakai keduanya', ['(1) saja sudah cukup', 'x bisa 7 atau −7.'], ['(2) saja sudah cukup', 'Banyak sekali bilangan negatif.'], ['keduanya belum cukup', 'Kalau x negatif dan x² = 49, x pasti −7.']],
+      biasa: 'Dari (1), x = 7 atau −7. Pernyataan (2) memilih −7.', cepat: 'Ada kuadrat → ingat dua jawaban.' },
+    { t: 'Berapa harga sebuah buku?\n(1) Harga 2 buku dan 3 pulpen Rp21.000.\n(2) Harga 4 buku dan 6 pulpen Rp42.000.', o: ['keduanya belum cukup', ['harus memakai keduanya', 'Pernyataan (2) hanyalah (1) yang dikalikan dua.'], ['(1) saja sudah cukup', 'Harga pulpennya belum diketahui.'], ['(2) saja sudah cukup', 'Harga pulpennya belum diketahui.']],
+      biasa: 'Buku Rp6.000 dan pulpen Rp3.000 cocok. Buku Rp4.500 dan pulpen Rp4.000 juga cocok. Jawabannya tidak tunggal.', cepat: 'Semua angkanya dikali 2 → keterangan yang sama.' },
+    { t: 'Berapa rata-rata dari a, b, dan c?\n(1) a + b + c = 42\n(2) a + b = 30 dan c = 12', o: ['masing-masing sudah cukup', ['hanya (1) yang cukup', 'Dari (2), jumlahnya juga bisa dihitung: 30 + 12.'], ['hanya (2) yang cukup', 'Dari (1), tinggal dibagi 3.'], ['harus memakai keduanya', 'Salah satunya saja sudah cukup.']],
+      biasa: 'Rata-rata hanya memerlukan jumlahnya. Kedua pernyataan sama-sama memberi jumlah 42.', cepat: 'Tanya: apa yang dibutuhkan? Jumlah. Siapa yang memberikannya? Dua-duanya.' },
+    { t: 'Kotak berisi 5 bola merah dan 3 bola biru. Dua bola diambil sekaligus. Peluang keduanya merah adalah ...', o: ['5/14', ['25/64', 'Ini bila bola pertama dikembalikan dulu.'], ['5/8', 'Ini peluang untuk satu bola saja.'], ['3/28', 'Ini peluang keduanya biru.']],
+      biasa: 'Semua pasangan: 8 × 7 : 2 = 28. Pasangan merah: 5 × 4 : 2 = 10. 10/28 = 5/14.', cepat: '5/8 × 4/7 = 20/56 = 5/14.' },
+    { t: '___ it was raining heavily, the team kept practising.', o: ['Although', ['Because', 'Hujan bukan alasan mereka tetap berlatih.'], ['Therefore', 'Therefore membuka kesimpulan, bukan keadaan yang berlawanan.'], ['However', 'However tidak bisa menyambung dua bagian dalam satu kalimat seperti ini.']],
+      biasa: 'Although berarti walaupun. Hujan dan tetap berlatih adalah dua hal yang berlawanan.', cepat: 'Berlawanan dalam satu kalimat → although.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Dina bersepeda ke sekolah. Kamu ingin mengetahui berapa menit perjalanannya.',
+    t: 'Apakah setiap keterangan berikut sudah cukup? Pilih Benar bila cukup, Salah bila tidak.',
+    p: [['Kecepatannya tiga kali kecepatannya saat berjalan kaki.', false, 'Jarak dan kecepatan berjalannya tidak diketahui.'],
+      ['Jaraknya 6 km dan kecepatan rata-ratanya 12 km/jam.', true, '6 : 12 = setengah jam.'],
+      ['Ia berangkat pukul 06.20 dan tiba pukul 06.50.', true, 'Lamanya langsung terlihat. Jaraknya tidak diperlukan.']],
+    biasa: 'Waktu bisa ditemukan lewat dua jalan: jarak dan kecepatan, atau jam berangkat dan jam tiba.' },
+  ingat: ['Tutup (2), uji (1). Tutup (1), uji (2).', 'Cukup = jawabannya tepat satu.', 'Kuadrat punya dua jawaban.'],
+});

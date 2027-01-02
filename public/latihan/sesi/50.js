@@ -1,0 +1,50 @@
+Belajar.isi(50, {
+  versi: 1,
+  judul: 'Logika campuran',
+  materi: [
+    { judul: 'Pilih alatnya dulu', isi: [
+      '<div class="umpama"><b>Umpama:</b> tukang yang baik tidak langsung memukul. Ia melihat dulu: ini paku atau sekrup? Baru mengambil alatnya.</div>',
+      '<table class="tb"><tr><th>Ciri soal</th><th>Alatnya</th></tr><tr><td>jika, semua, hanya</td><td>panah (Sesi 9, 35)</td></tr><tr><td>urutan, duduk, jadwal</td><td>kotak kosong (Sesi 20, 40)</td></tr><tr><td>suka A, suka B, keduanya</td><td>dua lingkaran</td></tr><tr><td>siapa yang jujur?</td><td>andaikan satu per satu</td></tr></table>',
+    ] },
+    { judul: 'Dua lingkaran yang bertumpuk', isi: [
+      '<p>18 anak suka bakso, 15 suka soto, 8 suka keduanya. Berapa anak semuanya, kalau semua suka paling sedikit satu?</p>',
+      '<svg class="gb" viewBox="0 0 320 128" role="img" aria-label="Dua lingkaran bertumpuk: hanya bakso 10, keduanya 8, hanya soto 7"><circle cx="130" cy="70" r="50" fill="#a9ccff" fill-opacity=".7" stroke="#26243b" stroke-width="2"/><circle cx="190" cy="70" r="50" fill="#ffe08a" fill-opacity=".7" stroke="#26243b" stroke-width="2"/><g font-family="sans-serif" font-size="15" font-weight="bold" fill="#26243b" text-anchor="middle"><text x="107" y="75">10</text><text x="160" y="75">8</text><text x="213" y="75">7</text><text x="105" y="14" font-size="12">bakso 18</text><text x="215" y="14" font-size="12">soto 15</text></g></svg>',
+      '<p>18 + 15 = 33, tetapi 8 anak terhitung dua kali. Jadi 33 − 8 = <b>25</b>.</p>',
+    ] },
+    { judul: 'Andaikan, lalu cari yang bertabrakan', isi: [
+      '<p>Untuk soal jujur dan bohong, kamu tidak perlu menebak. <b>Andaikan</b> satu kemungkinan benar, lalu periksa semua kalimatnya.</p>',
+      '<p>Kalau ada yang bertabrakan dengan syaratnya, pengandaian itu salah. Lanjutkan ke kemungkinan berikutnya.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Salah satu dari Ani, Budi, dan Cici memecahkan vas. <b>Hanya satu</b> dari mereka yang berkata benar.\n• Ani: "Bukan aku."\n• Budi: "Ani pelakunya."\n• Cici: "Bukan aku."\n\nSiapa pelakunya?',
+    langkah: ['Andaikan Ani: kalimat Budi dan Cici benar. Dua yang benar, <b>bertabrakan</b>.', 'Andaikan Budi: kalimat Ani dan Cici benar. Dua lagi, <b>bertabrakan</b>.', 'Andaikan Cici: hanya kalimat Ani yang benar. <b>Cocok</b>.', 'Jadi pelakunya <b>Cici</b>.'],
+  },
+  trik: {
+    judul: 'Bayangkan keadaan terburuk',
+    cepat: '<p>Untuk kata <b>"pasti"</b> atau <b>"paling sedikit agar pasti"</b>, andaikan kamu sangat sial.</p><p>Laci berisi kaus kaki hitam dan putih. Berapa yang harus diambil agar <b>pasti</b> ada sepasang yang sewarna? Sial: satu hitam, satu putih. Yang ketiga pasti menyamai salah satunya. Jawabannya <b>3</b>.</p>',
+    kenapa: 'Kalau dalam keadaan paling sial pun syaratnya terpenuhi, dalam keadaan lain pasti juga.',
+    batas: 'Itu untuk kata "pasti". Kalau yang ditanya "<b>mungkin</b>", bayangkan keadaan paling beruntung: 2 kaus kaki saja sudah bisa sepasang.',
+  },
+  latihan: [
+    { t: 'Hadiah ada di salah satu dari tiga kotak. Hanya satu tulisan yang benar.\n• Merah: "Hadiah ada di sini."\n• Biru: "Hadiah tidak ada di sini."\n• Hijau: "Hadiah tidak ada di kotak merah."\nHadiah itu ada di kotak ...', o: ['biru', ['merah', 'Tulisan merah dan biru akan sama-sama benar.'], ['hijau', 'Tulisan biru dan hijau akan sama-sama benar.'], ['merah atau hijau', 'Keduanya sudah gugur.']],
+      biasa: 'Bila di biru: tulisan merah salah, biru salah, hijau benar. Tepat satu yang benar.', cepat: 'Merah dan hijau saling berlawanan, jadi salah satunya pasti benar. Maka tulisan biru salah: hadiahnya di biru.' },
+    { t: 'Dari 40 siswa, 25 suka basket, 20 suka voli, dan 5 tidak suka keduanya. Banyak siswa yang suka keduanya adalah ...', o: ['10', ['5', 'Siswa yang tidak suka keduanya belum dikeluarkan dulu.'], ['15', 'Ini siswa yang hanya suka basket.'], ['35', 'Ini siswa yang suka paling sedikit satu.']],
+      biasa: 'Yang suka paling sedikit satu: 40 − 5 = 35. 25 + 20 − 35 = 10.', cepat: '25 + 20 + 5 − 40.' },
+    { t: 'Sebuah laci berisi 6 kaus kaki hitam dan 4 kaus kaki putih. Dalam gelap, banyak kaus kaki paling sedikit yang harus diambil agar pasti mendapat kedua warna adalah ...', o: ['7', ['3', 'Ini agar pasti mendapat sepasang yang sewarna.'], ['5', 'Kelimanya bisa saja hitam semua.'], ['2', 'Ini bila beruntung. Yang ditanya agar pasti.']],
+      biasa: 'Keadaan paling sial: enam yang pertama hitam semua. Yang ketujuh pasti putih.', cepat: 'Habiskan dulu warna yang terbanyak, lalu tambah satu.' },
+    { t: 'Jika Ayu atau Bela ikut, Citra juga ikut.\nTernyata Citra tidak ikut.\nKesimpulan yang pasti adalah ...', o: ['Ayu dan Bela sama-sama tidak ikut', ['salah satu dari Ayu dan Bela ikut', 'Satu saja yang ikut sudah membuat Citra ikut.'], ['Ayu tidak ikut, Bela belum pasti', 'Bela yang ikut sendirian pun membuat Citra ikut.'], ['ikut tidaknya Ayu dan Bela belum pasti', 'Bisa dipastikan dengan berjalan mundur.']],
+      biasa: 'Ayu → Citra, dan Bela → Citra. Mundur membawa "tidak": Citra tidak → Ayu tidak, Bela tidak.', cepat: 'Lawan dari "atau" adalah "dua-duanya tidak".' },
+    { t: 'Ada 9 koin yang tampak sama, tetapi satu koin lebih ringan. Dengan timbangan dua lengan, koin itu pasti ditemukan dengan paling sedikit ... kali menimbang', o: ['2', ['3', 'Bisa lebih hemat. Bagi koinnya menjadi tiga kelompok, bukan dua.'], ['4', 'Ini bila koin ditimbang sepasang demi sepasang.'], ['1', 'Satu kali menimbang hanya membedakan tiga kelompok.']],
+      biasa: 'Timbang 3 lawan 3. Seimbang? Koinnya di 3 yang lain. Lalu dari 3 koin itu timbang 1 lawan 1.', cepat: 'Setiap menimbang, pilihannya menjadi sepertiga: 9 → 3 → 1.' },
+    { t: 'Sebuah aplikasi gim ingin menyimpan data pribadi pemain berumur 10 tahun. Menurut UU Pelindungan Data Pribadi, pengelolanya wajib mendapat persetujuan dari ...', o: ['orang tua atau wali anak itu', ['anak itu sendiri, cukup lisan', 'Data anak diproses secara khusus. Persetujuannya dari orang tua atau wali.'], ['kepala sekolah tempat ia belajar', 'Undang-undang menyebut orang tua atau wali.'], ['kantor polisi yang terdekat', 'Polisi tidak memberi persetujuan seperti itu.']],
+      biasa: 'Pasal 25 UU 27/2022: pemrosesan data pribadi anak wajib mendapat persetujuan orang tua dan/atau wali.', cepat: 'Anak → orang tua atau wali.' },
+    { t: 'The first results were surprising. ___, the committee decided to check them again.', o: ['Therefore', ['Although', 'Although tidak berdiri sendiri di depan koma seperti ini.'], ['For example', 'Kalimat kedua bukan contoh dari hasilnya.'], ['Because', 'Because menyambung alasan, sedangkan kalimat kedua adalah akibat.']],
+      biasa: 'Hasilnya mengejutkan, oleh karena itu panitia memeriksa lagi. Kalimat kedua adalah akibat.', cepat: 'Akibat di kalimat baru → therefore.' },
+  ],
+  nyata: { stimulus: 'Aturan sebuah kebun binatang: "Jika seseorang memakai tiket anak, umurnya harus di bawah 12 tahun." Petugas melihat empat pengunjung, tetapi hanya tahu satu hal tentang masing-masing:\n• Ari memakai tiket anak.\n• Beno memakai tiket dewasa.\n• Caca berumur 10 tahun.\n• Didi berumur 15 tahun.',
+    t: 'Siapa saja yang perlu diperiksa untuk memastikan aturan itu ditaati?',
+    o: ['Ari dan Didi', ['Ari dan Caca', 'Caca di bawah 12 tahun. Tiket apa pun yang dipakainya tidak melanggar aturan.'], ['Ari saja', 'Didi berumur 15 tahun. Kalau ia memakai tiket anak, aturannya dilanggar.'], ['Beno dan Didi', 'Aturannya tidak membatasi pemakai tiket dewasa.']],
+    biasa: 'Aturan hanya dilanggar oleh orang yang memakai tiket anak <b>dan</b> berumur 12 tahun atau lebih. Jadi periksa umur Ari dan tiket Didi.', cepat: 'Tiket anak → di bawah 12. Maju: Ari. Mundur membawa "tidak": Didi.' },
+  ingat: ['Pilih alatnya dulu: panah, kotak, lingkaran, atau andaikan.', '"Agar pasti" → bayangkan keadaan paling sial.', 'Terhitung dua kali → kurangi satu kali.'],
+});

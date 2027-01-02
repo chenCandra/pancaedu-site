@@ -115,6 +115,12 @@ window.DAFTAR_SESI = [
   { n: 44, ikon: '🎲', judul: 'Peluang dan mencacah', ket: 'Koin tidak punya ingatan' },
   { n: 45, ikon: '🎁', judul: 'Jaring-jaring kubus', ket: 'Lompat satu, atau ujung huruf Z',
     tryout: { judul: 'Try Out 9: TKA Bahasa Indonesia Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/tka-bahasa-indonesia-01' } },
+  { n: 46, ikon: '🧺', judul: 'Cukupkah datanya?', ket: 'Tutup satu, uji satu' },
+  { n: 47, ikon: '🔤', judul: 'Inggris: kosakata dari konteks', ket: 'Tutup katanya, isi sendiri' },
+  { n: 48, ikon: '📜', judul: 'Hukum terbaru dalam kasus', ket: 'Kapan, siapa, sengaja?' },
+  { n: 49, ikon: '📊', judul: 'Tabel dan grafik', ket: 'Batang yang menipu' },
+  { n: 50, ikon: '🧠', judul: 'Logika campuran', ket: 'Pilih alatnya dulu',
+    tryout: { judul: 'Try Out 10: Akademik Polri Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/polri-akademik-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -560,14 +566,64 @@ window.KARTU_INGAT = (function () {
     ['Dua koin dilempar. Peluang muncul tepat satu gambar ...', '1/2', ['3/4', '1/4', '1/3'], 'Angka-gambar dan gambar-angka: 2 dari 4.'],
     ['Kotak berisi 4 bola merah dan 6 bola biru. Agar peluang merah menjadi 1/2, ditambahkan bola merah sebanyak ...', '2', ['1', '4', '6'], 'Merah dan biru harus sama banyak: 6 dan 6.']] },
   { id: 's45-hadap', sesi: 45, nama: 'Berhadapan di kubus', v: [
-    ['Sisi yang berhadapan dengan B adalah ...', 'D', ['C', 'E', 'A'], 'Lurus, lompat satu.', G.jaring(['A...', 'BCDE', 'F...'], true)],
-    ['Sisi yang berhadapan dengan A adalah ...', 'E', ['C', 'D', 'F'], 'A, D, C, B, E membentuk huruf Z. Ujungnya berhadapan.', G.jaring(['...A', '.BCD', 'FE..'], true)],
+    ['Sisi yang berhadapan dengan L adalah ...', 'N', ['M', 'P', 'K'], 'Lurus, lompat satu.', G.jaring(['K...', 'LMNP', 'R...'], true)],
+    ['Sisi yang berhadapan dengan K adalah ...', 'P', ['M', 'N', 'R'], 'K, N, M, L, P membentuk huruf Z. Ujungnya berhadapan.', G.jaring(['...K', '.LMN', 'RP..'], true)],
     ['Dua sisi dadu yang berhadapan berjumlah 7. Di atas tampak 2. Mata di alasnya ...', '5', ['6', '4', '1'], '7 − 2 = 5.'],
-    ['Sisi yang berhadapan dengan B adalah ...', 'E', ['D', 'F', 'A'], 'Lompat satu: A dengan C, D dengan F. Sisanya B dan E.', G.jaring(['ABC..', '..DEF'], true)]] },
+    ['Sisi yang berhadapan dengan L adalah ...', 'P', ['N', 'R', 'K'], 'Lompat satu: K dengan M, N dengan R. Sisanya L dan P.', G.jaring(['KLM..', '..NPR'], true)]] },
   { id: 's45-gagal', sesi: 45, nama: 'Yang pasti gagal', v: [
     ['Kubus punya ... pasang sisi yang berhadapan', '3', ['2', '4', '6'], 'Enam sisi, berpasangan dua-dua.'],
     ['Bentuk yang BUKAN jaring-jaring kubus adalah ...', G.jaring(['##..', '####']), [G.jaring(['#...', '####', '#...']), G.jaring(['.#..', '####', '.#..']), G.jaring(['#...', '####', '...#'])], 'Ada blok 2 × 2.'],
     ['Kubus bercat dipotong menjadi 27 kubus kecil. Yang tidak bercat sama sekali ada ...', '1', ['6', '8', '0'], 'Hanya kubus yang tepat di tengah.'],
     ['Bentuk yang merupakan jaring-jaring kubus adalah ...', G.jaring(['###..', '..###']), [G.jaring(['##..', '####']), G.jaring(['#..#', '####']), G.jaring(['#####', '..#..'])], 'Yang lain: blok 2 × 2, dua telinga di sisi yang sama, dan lima lurus.']] },
+  { id: 's46-cukup', sesi: 46, nama: 'Tutup satu, uji satu', v: [
+    ['Berapa nilai x? (1) x + 4 = 9. (2) x > 2.', '(1) saja cukup', ['(2) saja cukup', 'harus keduanya', 'belum cukup'], 'Dari (1), x = 5. Pernyataan (2) memberi banyak kemungkinan.'],
+    ['Berapa keliling sebuah persegi? (1) Luasnya 36 cm². (2) Warnanya biru.', '(1) saja cukup', ['(2) saja cukup', 'harus keduanya', 'belum cukup'], 'Sisinya 6, jadi kelilingnya 24. Panjang sisi tidak mungkin negatif.'],
+    ['Berapa nilai y? (1) x + y = 10. (2) 2x + 2y = 20.', 'belum cukup', ['(1) saja cukup', '(2) saja cukup', 'harus keduanya'], 'Pernyataan (2) hanya (1) yang dikali dua.'],
+    ['Apakah a > b? (1) a − b = 3. (2) a = 7.', '(1) saja cukup', ['(2) saja cukup', 'harus keduanya', 'belum cukup'], 'Selisihnya positif, jadi a pasti lebih besar. Nilai a sendiri tidak memberi tahu b.']] },
+  { id: 's46-satu', sesi: 46, nama: 'Cukup berarti tepat satu', v: [
+    ['x² = 36. Banyak nilai x yang mungkin adalah ...', '2', ['1', '0', '6'], 'x = 6 atau x = −6.'],
+    ['Pertanyaan: "Apakah n habis dibagi 2?" Diketahui n ganjil. Datanya ...', 'cukup, jawabannya tidak', ['cukup, jawabannya ya', 'belum cukup sama sekali', 'cukup bila n positif'], 'Jawaban "tidak" yang pasti tetap jawaban.'],
+    ['Untuk menentukan umur dua orang, pasangan keterangan yang cukup adalah ...', 'jumlah dan selisihnya', ['jumlahnya saja', 'nama dan jumlahnya', 'jumlah dan jenis kelaminnya'], 'Dua yang belum diketahui perlu dua keterangan berbeda.'],
+    ['Untuk menghitung kecepatan rata-rata diperlukan jarak dan ...', 'lama perjalanan', ['jam berangkat', 'jenis kendaraan', 'arah perjalanan'], 'Kecepatan = jarak : waktu tempuh.']] },
+  { id: 's47-konteks', sesi: 47, nama: 'Detektif kata', v: [
+    ['Unlike his noisy friends, Bima is silent. Silent berarti ...', 'pendiam', ['berisik', 'ramah', 'terkenal'], 'Unlike → kebalikan dari noisy.'],
+    ['The box was so heavy that two men could barely lift it. Barely berarti ...', 'hampir tidak', ['dengan mudah', 'bersama-sama', 'setiap hari'], 'Begitu berat sehingga dua orang pun hampir tidak sanggup.'],
+    ['Please book a room for tonight. Book berarti ...', 'memesan', ['buku', 'membaca', 'menulis'], 'Di sini book adalah kata kerja.'],
+    ['Rice is a staple food, which means people eat it every day. Staple berarti ...', 'pokok', ['mahal', 'penutup', 'pedas'], 'Penjelasannya ada sesudah "which means".']] },
+  { id: 's47-bongkar', sesi: 47, nama: 'Bongkar katanya', v: [
+    ['Harmless berarti ...', 'tidak berbahaya', ['sangat berbahaya', 'agak berbahaya', 'menjadi berbahaya'], 'harm = bahaya, -less = tanpa.'],
+    ['Rebuild berarti ...', 'membangun lagi', ['merobohkan', 'tidak membangun', 'selesai dibangun'], 're- berarti lagi.'],
+    ['Unforgettable berarti ...', 'tidak dapat dilupakan', ['mudah sekali dilupakan', 'orang yang sering lupa', 'sudah lama dilupakan'], 'un- tidak, forget lupa, -able dapat di-.'],
+    ['Yang TIDAK memuat arti "tidak" adalah ...', 'return', ['unsafe', 'impossible', 'inactive'], 're- pada return berarti kembali.']] },
+  { id: 's48-siapa', sesi: 48, nama: 'Kapan, siapa, sengaja?', v: [
+    ['KUHP dan KUHAP yang baru mulai berlaku pada ...', '2 Januari 2026', ['2 Januari 2023', '17 Agustus 2025', '1 Juni 2026'], 'UU 1/2023 diberi jeda tiga tahun. KUHAP baru berlaku pada hari yang sama.'],
+    ['Anak tidak dapat dimintai pertanggungjawaban pidana bila umurnya belum ...', '12 tahun', ['10 tahun', '14 tahun', '18 tahun'], 'Pasal 40 KUHP.'],
+    ['Penjambret sudah menyerah dan terikat, lalu dipukuli warga. Perbuatan warga itu ...', 'bukan pembelaan terpaksa', ['termasuk pembelaan terpaksa', 'dibenarkan oleh KUHAP', 'termasuk hak setiap warga'], 'Serangannya sudah berhenti, jadi tidak ada lagi yang dibela.'],
+    ['Aturan pidana berubah sesudah perbuatan terjadi, dan aturan lama lebih menguntungkan pelaku. Yang dipakai adalah ...', 'aturan lama', ['aturan baru', 'keduanya', 'pilihan jaksa'], 'Pasal 3 KUHP: yang baru dipakai, kecuali yang lama lebih menguntungkan.']] },
+  { id: 's48-buku', sesi: 48, nama: 'KUHP, KUHAP, dan hakmu', v: [
+    ['Hukuman bagi pencuri diatur dalam ...', 'KUHP', ['KUHAP', 'KUH Perdata', 'UU Pemilu'], 'KUHP memuat perbuatan dan hukumannya.'],
+    ['Tata cara penahanan diatur dalam ...', 'KUHAP', ['KUHP', 'KUH Perdata', 'UU Pers'], 'Tata cara → acara.'],
+    ['Yang TIDAK termasuk pidana pokok dalam KUHP baru adalah pidana ...', 'kurungan', ['denda', 'penjara', 'kerja sosial'], 'Pidana pokoknya: penjara, tutupan, pengawasan, denda, dan kerja sosial.'],
+    ['Pasal penghinaan terhadap pemerintah dan lembaga negara dibatalkan oleh ...', 'Mahkamah Konstitusi', ['Mahkamah Agung', 'Komisi Yudisial', 'Kejaksaan Agung'], 'Undang-undang diuji terhadap UUD oleh MK, putusannya Agustus 2026.']] },
+  { id: 's49-pembagi', sesi: 49, nama: 'Dibagi dengan apa?', v: [
+    ['Dari 40 menjadi 50. Naiknya ...', '25%', ['20%', '10%', '50%'], '10 : 40.'],
+    ['Dari 50 menjadi 40. Turunnya ...', '20%', ['25%', '10%', '40%'], '10 : 50. Pembaginya nilai awal.'],
+    ['Kelas A lulus 18 dari 24 siswa, kelas B 21 dari 30 siswa. Tingkat kelulusan yang lebih tinggi ...', 'kelas A', ['kelas B', 'sama saja', 'belum diketahui'], 'A 75%, B 70%.'],
+    ['Harga naik dari Rp80 menjadi Rp100, lalu turun lagi menjadi Rp80. Persen naik dan turunnya adalah ...', '25% dan 20%', ['20% dan 20%', '25% dan 25%', '20% dan 25%'], 'Selisihnya sama, pembaginya 80 lalu 100.']] },
+  { id: 's49-grafik', sesi: 49, nama: 'Membaca grafik', v: [
+    ['Pada diagram lingkaran, 90° mewakili ...', '25%', ['90%', '9%', '30%'], '90 : 360.'],
+    ['Sumbu diagram batang mulai dari 80. Batang senilai 84 tampak dua kali batang senilai 82. Nilai sebenarnya ...', 'hampir sama', ['dua kali', 'empat kali', 'setengahnya'], 'Selisihnya hanya 2 dari 80-an.'],
+    ['Pada grafik jarak terhadap waktu, garis yang mendatar berarti ...', 'sedang berhenti', ['kecepatannya tetap', 'kembali pulang', 'makin cepat'], 'Waktunya berjalan, jaraknya tidak berubah.'],
+    ['Juring 72° pada diagram 500 siswa mewakili ... siswa', '100', ['72', '360', '139'], '72/360 = 1/5.']] },
+  { id: 's50-sial', sesi: 50, nama: 'Keadaan paling sial', v: [
+    ['Laci berisi banyak kaus kaki merah, putih, dan biru. Agar pasti ada sepasang sewarna, diambil paling sedikit ...', '4', ['3', '2', '6'], 'Sial: tiga warna berbeda. Yang keempat pasti menyamai.'],
+    ['Agar pasti ada dua orang yang lahir pada bulan yang sama, diperlukan paling sedikit ... orang', '13', ['12', '24', '2'], 'Sial: dua belas orang lahir di bulan yang berbeda.'],
+    ['Seikat berisi 5 kunci, satu yang cocok. Agar pasti tahu kunci yang cocok, paling banyak dicoba ... kali', '4', ['5', '1', '10'], 'Kalau empat kunci gagal, yang kelima pasti cocok.'],
+    ['Ada 3 koin, satu lebih ringan. Dengan timbangan dua lengan, cukup ditimbang ... kali', '1', ['2', '3', '4'], 'Timbang 1 lawan 1. Seimbang berarti yang ketiga.']] },
+  { id: 's50-dua', sesi: 50, nama: 'Dua lingkaran dan andaikan', v: [
+    ['12 anak suka teh, 9 suka kopi, 5 suka keduanya. Yang suka paling sedikit satu ada ...', '16', ['21', '26', '11'], '12 + 9 − 5.'],
+    ['Dari 30 siswa, 18 ikut musik, 15 ikut tari, dan semuanya ikut paling sedikit satu. Yang ikut keduanya ada ...', '3', ['33', '15', '12'], '18 + 15 − 30.'],
+    ['Lawan dari "Ani atau Budi hadir" adalah ...', 'keduanya tidak hadir', ['salah satunya tidak hadir', 'keduanya hadir', 'hanya Ani yang hadir'], 'Satu saja yang hadir sudah membuat "atau" benar.'],
+    ['P berkata, "Q bohong." Q berkata, "P bohong." Yang pasti adalah ...', 'tepat satu yang bohong', ['keduanya sama-sama bohong', 'keduanya sama-sama jujur', 'P yang bohong, Q jujur'], 'Kalau P jujur, Q bohong. Kalau P bohong, Q jujur. Siapa orangnya belum pasti.']] },
   ];
 })();

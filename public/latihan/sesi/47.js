@@ -1,0 +1,51 @@
+Belajar.isi(47, {
+  versi: 1,
+  judul: 'Inggris: kosakata dari konteks',
+  materi: [
+    { judul: 'Jadi detektif kata', isi: [
+      '<div class="umpama"><b>Umpama:</b> temanmu berkata, "Es krimnya <i>blorp</i>, jadi cepat dimakan sebelum menetes ke baju." Kamu belum pernah mendengar kata <i>blorp</i>, tetapi kamu tahu artinya: meleleh.</div>',
+      '<p>Kamu baru saja menebak arti kata dari <b>kata-kata di sekitarnya</b>. Dalam bahasa Inggris caranya sama.</p>',
+    ] },
+    { judul: 'Empat petunjuk', isi: [
+      '<table class="tb"><tr><th>Petunjuk</th><th>Artinya</th></tr><tr><td>but, unlike, although</td><td>kebalikan dari kata di seberangnya</td></tr><tr><td>so, because, so ... that</td><td>sebab atau akibatnya</td></tr><tr><td>such as, like, including</td><td>contohnya</td></tr><tr><td>or, which means, koma</td><td>penjelasannya</td></tr></table>',
+      '<p>Contoh: Unlike his <b>lazy</b> brother, Adi is <b>diligent</b>. Unlike berarti tidak seperti, jadi diligent adalah kebalikan dari malas: rajin.</p>',
+    ] },
+    { judul: 'Bongkar katanya', isi: [
+      '<table class="tb"><tr><th>Potongan</th><th>Arti</th><th>Contoh</th></tr><tr><td>un-, in-, im-</td><td>tidak</td><td>unsafe</td></tr><tr><td>re-</td><td>lagi</td><td>rewrite</td></tr><tr><td>-less</td><td>tanpa</td><td>harmless</td></tr><tr><td>-ful</td><td>penuh</td><td>useful</td></tr><tr><td>-able</td><td>dapat di-</td><td>washable</td></tr></table>',
+    ] },
+  ],
+  contoh: {
+    soal: 'The soldiers were given ample food, so nobody went hungry.\n\nThe word "ample" is closest in meaning to ... (enough / fresh / little / cold)',
+    langkah: ['Cari petunjuknya: <b>so</b>, berarti ada akibat.', 'Akibatnya: nobody went hungry, tidak ada yang kelaparan.', 'Jadi makanannya pasti <b>cukup</b>. Little justru membuat orang lapar.', 'Jawaban: <b>enough</b>. Fresh dan cold bisa saja benar untuk makanan, tetapi tidak menjelaskan akibatnya.'],
+  },
+  trik: {
+    judul: 'Tutup katanya, isi sendiri',
+    cepat: '<ol><li><b>Tutup</b> kata yang ditanya.</li><li>Isi dengan kata <b>bahasa Indonesia</b> yang menurutmu cocok.</li><li>Cari pilihan yang artinya paling dekat.</li><li><b>Masukkan</b> ke kalimat. Masih masuk akal? Selesai.</li></ol>',
+    kenapa: 'Kalau melihat pilihan lebih dulu, kamu mudah terpancing kata yang sudah kamu kenal, bukan kata yang cocok.',
+    batas: 'Kata yang kamu kenal pun bisa punya arti lain. <b>Book</b> a ticket berarti memesan tiket, bukan buku.',
+  },
+  latihan: [
+    { t: 'The old bridge is so fragile that only one person may cross it at a time.\n\nThe word "fragile" is closest in meaning to ...', o: ['easily broken', ['rarely visited', 'Sepinya pengunjung tidak membuat orang harus menyeberang satu per satu.'], ['newly painted', 'Jembatannya tua, dan cat tidak berkaitan dengan akibatnya.'], ['hard to find', 'Letaknya tidak berkaitan dengan jumlah penyeberang.']],
+      biasa: 'So ... that menunjukkan akibat: hanya satu orang boleh lewat. Jadi jembatannya rapuh.', cepat: 'Tutup, isi sendiri: "sangat ... sehingga hanya satu orang" → rapuh.' },
+    { t: 'Rina is talkative, but her brother is reserved. He hardly ever speaks at dinner.\n\nThe word "reserved" is closest in meaning to ...', o: ['quiet', ['noisy', 'Ini justru dekat dengan talkative. Ada kata but.'], ['booked', 'Itu arti lain dari reserved, untuk meja atau kursi.'], ['hungry', 'Makan malam hanya latarnya.']],
+      biasa: 'But menandai kebalikan dari talkative (suka bicara). Hardly ever berarti hampir tidak pernah.', cepat: 'But → cari kebalikannya.' },
+    { t: 'The school principal promised to address the problem of broken chairs next week.\n\nThe word "address" is closest in meaning to ...', o: ['deal with', ['live in', 'Address sebagai kata benda memang alamat, tetapi di sini ia kata kerja.'], ['write on', 'Masalah tidak ditulisi.'], ['pay for', 'Membayar mungkin salah satu caranya, tetapi bukan arti katanya.']],
+      biasa: 'To address a problem berarti menangani masalah.', cepat: 'Masukkan ke kalimat: "... the problem of broken chairs". Hanya deal with yang cocok.' },
+    { t: 'The rangers followed one elephant because its leg was wounded. They wanted to treat the wound before it got worse.\n\nThe word "it" refers to ...', o: ['the wound', ['the forest', 'Hutan tidak disebut di teks.'], ['the ranger', 'Ranger-nya banyak, dan disebut dengan they.'], ['the treatment', 'Yang bisa memburuk sebelum diobati adalah lukanya.']],
+      biasa: 'Artinya: mereka ingin mengobati lukanya sebelum luka itu makin parah.', cepat: 'Ganti "it" dengan setiap pilihan, lalu baca lagi kalimatnya.' },
+    { t: 'The heavy rain forced the committee to postpone the match until Friday.\n\nThe word "postpone" is closest in meaning to ...', o: ['delay', ['cancel', 'Kalau dibatalkan, tidak ada lagi "until Friday".'], ['begin', 'Hujan lebat tidak membuat pertandingan dimulai.'], ['watch', 'Panitia tidak dipaksa menonton oleh hujan.']],
+      biasa: 'Until Friday berarti sampai Jumat. Pertandingannya tetap ada, hanya ditunda.', cepat: '"Until Friday" mencoret cancel.' },
+    { t: 'Diagonal sebuah persegi panjang 26 cm dan lebarnya 10 cm. Luasnya adalah ... cm²', o: ['240', ['260', 'Ini diagonal dikali lebar.'], ['120', 'Ini luas separuhnya, yaitu satu segitiga.'], ['68', 'Ini kelilingnya.']],
+      biasa: 'Panjangnya √(676 − 100) = 24. Luasnya 24 × 10 = 240.', cepat: '10 dan 26 → keluarga 5-12-13 dikali dua.' },
+    { t: '1, 2, 6, 24, 120, ...\nBilangan berikutnya adalah ...', o: ['720', ['600', 'Ini dikali 5 lagi. Pengalinya terus bertambah.'], ['240', 'Ini dikali 2, pengali yang pertama.'], ['216', 'Selisih terakhirnya 96, tetapi pola ini dikali, bukan ditambah.']],
+      biasa: 'Dikali 2, 3, 4, 5, lalu 6. 120 × 6 = 720.', cepat: 'Melonjak → dikali. Lihat pengalinya.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'To reduce waste, our canteen no longer provides plastic straws. Students who need one may borrow a reusable metal straw, which must be returned after use. Since the rule began, the daily waste has dropped from 20 kilograms to 14 kilograms.',
+    t: 'Tentukan benar (true) atau salah (false) setiap pernyataan.',
+    p: [['A reusable straw can be used more than once.', true, 're- berarti lagi, -able berarti dapat. Jadi dapat dipakai lagi.'],
+      ['Students may keep the metal straws they borrow.', false, 'Must be returned berarti harus dikembalikan.'],
+      ['The daily waste has dropped by 30 percent.', true, 'Turun 6 kg dari 20 kg, yaitu 30%.']],
+    biasa: 'No longer berarti tidak lagi. Waste berarti sampah. Dropped from ... to ... berarti turun dari ... menjadi ....' },
+  ingat: ['Tutup katanya, isi sendiri, baru lihat pilihan.', 'But dan unlike → cari kebalikannya.', 'un- tidak, re- lagi, -less tanpa, -able dapat di-.'],
+});

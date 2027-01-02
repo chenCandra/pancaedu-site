@@ -30,8 +30,8 @@
       batas: 'Cara ini untuk bentuk yang memang jaring-jaring kubus. Kalau yang ditanya berhasil atau gagalnya, periksa dulu blok 2 × 2, lima kotak lurus, dan letak kedua telinganya.',
     },
     latihan: [
-      { t: 'Jika jaring-jaring ini dilipat menjadi kubus, sisi yang berhadapan dengan B adalah ...', gambar: J(['AB..', '.CDE', '...F'], true), o: ['F', ['D', 'B, C, dan D tidak lurus. Jalurnya berbelok di C.'], ['E', 'E berhadapan dengan C: lurus, lompat satu.'], ['A', 'A menempel pada B, jadi tidak mungkin berhadapan.']],
-        biasa: 'C berhadapan dengan E (lompat satu). A berhadapan dengan D (huruf Z lewat B dan C). Sisanya B dan F.', cepat: 'Temukan dua pasangan, pasangan ketiga adalah sisanya.' },
+      { t: 'Jika jaring-jaring ini dilipat menjadi kubus, sisi yang berhadapan dengan L adalah ...', gambar: J(['KL..', '.MNP', '...R'], true), o: ['R', ['N', 'L, M, dan N tidak lurus. Jalurnya berbelok di M.'], ['P', 'P berhadapan dengan M: lurus, lompat satu.'], ['K', 'K menempel pada L, jadi tidak mungkin berhadapan.']],
+        biasa: 'M berhadapan dengan P (lompat satu). K berhadapan dengan N (huruf Z lewat L dan M). Sisanya L dan R.', cepat: 'Temukan dua pasangan, pasangan ketiga adalah sisanya.' },
       { t: 'Bentuk yang BUKAN jaring-jaring kubus adalah ...', o: [J(['#..#', '####']), [J(['.#..', '####', '..#.']), 'Ini berhasil: empat lurus, dan kedua telinganya di sisi yang berbeda.'], [J(['##..', '.##.', '..##']), 'Ini berhasil: bentuk tangga.'], [J(['###..', '..###']), 'Ini berhasil: dua baris berisi tiga kotak.']],
         biasa: 'Empat kotak lurus menjadi dinding keliling. Telinganya menjadi tutup dan alas, jadi harus di sisi yang berbeda. Kalau keduanya di atas, kubusnya punya dua tutup dan tidak punya alas.', cepat: 'Empat lurus → periksa letak kedua telinganya.' },
       { t: 'Bentuk yang merupakan jaring-jaring kubus adalah ...', o: [J(['#...', '###.', '..##']), [J(['##.', '##.', '.##']), 'Ada blok 2 × 2.'], [J(['.#...', '#####']), 'Ada lima kotak lurus.'], [J(['###', '###']), 'Ada blok 2 × 2.']],

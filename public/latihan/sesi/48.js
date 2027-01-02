@@ -1,0 +1,51 @@
+Belajar.isi(48, {
+  versi: 1,
+  judul: 'Hukum terbaru dalam kasus',
+  materi: [
+    { judul: 'Dua buku baru', isi: [
+      '<div class="umpama"><b>Umpama:</b> dalam sepak bola ada aturan tentang <b>apa yang termasuk pelanggaran</b>, dan ada aturan tentang <b>cara wasit memeriksanya</b>, misalnya dengan tayangan ulang.</div>',
+      '<table class="tb"><tr><th>Buku</th><th>Isinya</th></tr><tr><td><b>KUHP</b><br>UU 1/2023</td><td>perbuatan yang dilarang dan hukumannya</td></tr><tr><td><b>KUHAP</b><br>UU 20/2025</td><td>cara menangkap, memeriksa, dan mengadili</td></tr></table>',
+      '<p>Keduanya berlaku sejak <b>2 Januari 2026</b>. KUHP baru menggantikan KUHP peninggalan Belanda.</p>',
+    ] },
+    { judul: 'Kapan seseorang dapat dipidana?', isi: [
+      '<ul><li><b>Aturannya sudah ada lebih dulu.</b> Ini disebut asas legalitas (Pasal 1 KUHP).</li><li><b>Ada kesalahan:</b> sengaja, atau lalai bila aturannya menyebut kelalaian (Pasal 36).</li><li><b>Umurnya cukup.</b> Anak di bawah 12 tahun diserahkan kembali kepada orang tua atau dibina (Pasal 40 dan 41).</li><li><b>Bukan pembelaan terpaksa</b> terhadap serangan yang sedang terjadi (Pasal 34).</li></ul>',
+    ] },
+    { judul: 'Hakmu sebagai warga', isi: [
+      '<ul><li><b>Mengkritik pemerintah.</b> Pada Agustus 2026, Mahkamah Konstitusi membatalkan pasal penghinaan terhadap pemerintah dan lembaga negara (Pasal 240 dan 241 KUHP).</li><li><b>Didampingi advokat</b> saat diperiksa, dan boleh menolak memberi keterangan (Pasal 142 KUHAP).</li><li><b>Data pribadi dilindungi</b> oleh UU 27/2022. Memproses data anak harus dengan persetujuan orang tua atau wali.</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Sebuah aturan pidana baru berlaku tanggal 1 Mei. Tono melakukan perbuatan itu tanggal 20 April, ketika belum ada aturan yang melarangnya. Dapatkah ia dipidana?',
+    langkah: ['Tanya dulu: <b>kapan</b> perbuatannya? 20 April.', 'Kapan aturannya mulai berlaku? 1 Mei, sesudah perbuatannya.', 'Aturan pidana tidak berjalan mundur. Orang harus bisa tahu lebih dulu apa yang dilarang.', 'Jadi Tono <b>tidak dapat dipidana</b> dengan aturan itu, walaupun perbuatannya mungkin tidak terpuji.'],
+  },
+  trik: {
+    judul: 'Kapan, siapa, sengaja?',
+    cepat: '<ol><li><b>Kapan?</b> Aturannya sudah ada sebelum perbuatan?</li><li><b>Siapa?</b> Umurnya sudah 12 tahun?</li><li><b>Sengaja?</b> Atau lalai, atau terpaksa membela diri?</li></ol><p>KUH<b>A</b>P ada huruf A: <b>A</b>cara, yaitu tata caranya.</p>',
+    kenapa: 'Hampir semua soal kasus mengubah salah satu dari tiga hal itu, lalu memancing kita menjawab dengan perasaan.',
+    batas: 'Anak berumur 12 tahun ke atas bisa dimintai tanggung jawab, tetapi lewat <b>peradilan anak</b> yang berbeda dari orang dewasa. Dan bebas mengkritik <b>bukan</b> berarti bebas memfitnah seseorang.',
+  },
+  latihan: [
+    { t: 'Aturan tentang cara penyidik memeriksa seorang tersangka terdapat dalam ...', o: ['KUHAP', ['KUHP', 'KUHP memuat perbuatan yang dilarang dan hukumannya.'], ['KUH Perdata', 'KUH Perdata mengatur hubungan antarorang, misalnya perjanjian.'], ['UU ITE', 'UU ITE mengatur informasi dan transaksi elektronik.']],
+      biasa: 'Cara memeriksa termasuk hukum acara. KUHAP yang baru adalah UU 20/2025.', cepat: 'Cara → Acara → KUHAP.' },
+    { t: 'Sebuah perbuatan baru dilarang mulai 1 Maret. Doni melakukannya pada 20 Februari. Menurut asas legalitas, Doni ...', o: ['tidak dapat dipidana, sebab aturannya belum berlaku', ['dapat dipidana, sebab perbuatannya merugikan orang', 'Merugikan saja belum cukup. Harus ada aturan yang berlaku lebih dulu.'], ['dapat dipidana, sebab aturannya sudah diberitakan', 'Yang menentukan saat aturannya berlaku, bukan saat diberitakan.'], ['tidak dapat dipidana, sebab ia tidak tahu aturannya', 'Hasilnya benar, tetapi alasannya keliru. Tidak tahu hukum bukan dasar asas legalitas.']],
+      biasa: 'Pasal 1 KUHP: tidak ada perbuatan yang dapat dipidana kecuali aturannya sudah ada sebelum perbuatan dilakukan.', cepat: 'Kapan? 20 Februari, sebelum 1 Maret.' },
+    { t: 'Seorang anak berumur 11 tahun mengambil HP milik orang lain. Menurut KUHP, tindakan yang tepat adalah ...', o: ['mengembalikannya kepada orang tua atau membinanya', ['menjatuhkan setengah hukuman orang dewasa kepadanya', 'Anak di bawah 12 tahun tidak dapat dimintai pertanggungjawaban pidana.'], ['membiarkannya tanpa mengambil keputusan apa pun', 'Tetap ada keputusan, misalnya program pembinaan.'], ['menunggu ia dewasa, lalu mengadilinya di pengadilan', 'Yang dilihat umurnya saat perbuatan dilakukan.']],
+      biasa: 'Pasal 40 dan 41 KUHP: anak di bawah 12 tahun diserahkan kembali kepada orang tua atau wali, atau mengikuti program pendidikan dan pembinaan.', cepat: 'Siapa? 11 tahun, di bawah 12.' },
+    { t: 'Seorang penjambret menarik tas Sari dan memukulnya. Sari mendorongnya sampai jatuh dan terluka. Dalam KUHP, perbuatan Sari termasuk ...', o: ['pembelaan terpaksa, sehingga tidak dipidana', ['penganiayaan, sebab penjambretnya terluka', 'Lukanya akibat pembelaan terhadap serangan yang sedang terjadi.'], ['kelalaian, sehingga hukumannya lebih ringan', 'Sari tidak lalai. Ia sengaja mendorong untuk membela diri.'], ['main hakim sendiri, yang harus diadili', 'Main hakim sendiri terjadi bila pelaku dihukum sesudah serangannya berhenti.']],
+      biasa: 'Pasal 34 KUHP: pembelaan terhadap serangan seketika yang melawan hukum tidak dipidana. Berbeda bila penjambretnya sudah menyerah lalu dipukuli.', cepat: 'Serangannya sedang terjadi → membela diri.' },
+    { t: 'Seorang mahasiswa menulis kritik tajam terhadap kinerja sebuah kementerian. Setelah putusan MK pada Agustus 2026, kritik itu ...', o: ['tidak dapat dijerat pasal penghinaan lembaga negara', ['dapat dijerat bila kementerian itu merasa terhina', 'Pasalnya sudah dibatalkan, jadi rasa terhina tidak lagi menjadi dasar.'], ['dapat dijerat bila sudah dibaca oleh banyak orang', 'Banyaknya pembaca tidak menghidupkan lagi pasal yang dibatalkan.'], ['tidak dapat dijerat karena penulisnya mahasiswa', 'Hak mengkritik milik semua warga, bukan hanya mahasiswa.']],
+      biasa: 'Putusan MK Nomor 282/PUU-XXIII/2025 menyatakan Pasal 240 dan 241 KUHP bertentangan dengan UUD 1945. Lembaga negara harus terbuka terhadap kritik.', cepat: 'Undang-undang terhadap UUD → MK. Dibatalkan berarti tidak berlaku lagi.' },
+    { t: 'Rata-rata lima bilangan bulat berurutan adalah 21. Bilangan terbesarnya adalah ...', o: ['23', ['25', 'Ini bila bilangannya berselisih 2, misalnya ganjil berurutan.'], ['22', 'Dari tengah ke ujung ada dua langkah, bukan satu.'], ['26', 'Bilangan pertama bukan 21. Yang 21 letaknya di tengah.']],
+      biasa: '19, 20, 21, 22, 23. Rata-rata bilangan berurutan adalah yang di tengah.', cepat: 'Tengah 21, lalu dua langkah.' },
+    { t: 'Berapa kecepatan rata-rata sebuah bus?\n(1) Bus itu menempuh jarak 90 km.\n(2) Bus itu berangkat pukul 07.00.', o: ['keduanya belum cukup', ['harus memakai keduanya', 'Jam tibanya tidak diketahui.'], ['(1) saja sudah cukup', 'Waktunya belum diketahui.'], ['(2) saja sudah cukup', 'Jarak dan lama perjalanannya belum diketahui.']],
+      biasa: 'Kecepatan memerlukan jarak dan lama perjalanan. Jam berangkat saja belum memberi lamanya.', cepat: 'Apa yang dibutuhkan? Jarak dan waktu. Waktunya tidak ada.' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'KUHAP baru mengatur keadilan restoratif: perkara tertentu dapat diselesaikan dengan memulihkan keadaan korban.\n• Bentuknya antara lain pemaafan dari korban, pengembalian barang, dan ganti rugi.\n• Tidak berlaku antara lain untuk korupsi, terorisme, kekerasan seksual, dan tindak pidana terhadap nyawa.',
+    t: 'Tentukan benar atau salah setiap pernyataan menurut teks.',
+    p: [['Mengembalikan barang milik korban termasuk pemulihan keadaan.', true, 'Disebut langsung di butir pertama.'],
+      ['Yang diutamakan adalah pulihnya keadaan korban.', true, '"Dengan memulihkan keadaan korban", bukan sekadar menghukum pelaku.'],
+      ['Seorang koruptor dapat memakai cara ini bila uangnya dikembalikan.', false, 'Korupsi termasuk perkara yang dikecualikan, walaupun uangnya dikembalikan.']],
+    biasa: 'Syarat dan pengecualiannya ada di Pasal 79 sampai 82 KUHAP. Saat membaca aturan, selalu cari bagian "tidak berlaku untuk".' },
+  ingat: ['KUHP: apa yang dilarang. KUHAP: tata caranya.', 'Kapan, siapa, sengaja?', 'Aturan pidana tidak berjalan mundur.'],
+});
