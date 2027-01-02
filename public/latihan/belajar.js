@@ -197,7 +197,7 @@
     var bergambar = opsi && /^<svg/.test(q.o[0]);
     rangka('<p class="label-soal">' + esc(label) + '</p>' + (q.stimulus ? '<div class="stimulus">' + esc(q.stimulus) + '</div>' : '') +
       (q.tabel ? '<div class="soal-tabel-wrap"><table class="soal-tabel">' + q.tabel.map(function (b, i) { return '<tr>' + b.map(function (x) { return i ? '<td>' + esc(x) + '</td>' : '<th>' + esc(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</table></div>' : '') +
-      (q.gambar || '') + '<p class="tanya">' + esc(q.t) + '</p>' +
+      (q.gambar || '') + '<p class="tanya">' + esc(q.t).replace(/\{([^{}]+)\}/g, '<u>$1</u>') + '</p>' +
       (bs ? '<div class="bs">' + q.p.map(function (p, i) { return '<div class="bs-baris" data-b="' + i + '"><span>' + esc(p[0]) + '</span><div><button type="button" data-v="1">Benar</button><button type="button" data-v="0">Salah</button></div></div>'; }).join('') + '</div><button type="button" class="tombol tombol-besar periksa" disabled>Periksa</button>'
         : isian ? bentukIsian(q)
         : '<div class="opsi-list' + (bergambar ? ' opsi-kotak' : '') + '">' + opsi.map(function (o, i) { return '<button type="button" class="opsi-item" data-i="' + o.i + '"><span class="opsi-huruf">' + 'ABCDE'[i] + '</span><span class="opsi-teks">' + (bergambar ? o.t : esc(o.t)) + '</span></button>'; }).join('') + '</div>') +

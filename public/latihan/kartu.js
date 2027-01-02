@@ -127,6 +127,12 @@ window.DAFTAR_SESI = [
   { n: 54, ikon: '🛶', judul: 'Kelompok dan giliran', ket: 'Yang tidak boleh bersama ditempatkan dulu' },
   { n: 55, ikon: '🚂', judul: 'Inggris: kalimat yang lengkap', ket: 'Menghitung lokomotif dan sambungan',
     tryout: { judul: 'Try Out 11: SKD Paket 3', ket: '110 soal, 100 menit, sebaiknya hari Minggu', url: '/tryout/skd-03' } },
+  { n: 56, ikon: '🏃', judul: 'Faktor, kelipatan, dan sisa', ket: 'Bertemu lagi, atau dibagi rata?' },
+  { n: 57, ikon: '🏭', judul: 'Analogi gambar: dua perubahan', ket: 'Tulis resepnya, lalu coret' },
+  { n: 58, ikon: '🏡', judul: 'Pilar negara dalam kasus', ket: 'Apa yang retak kalau dibiarkan?' },
+  { n: 59, ikon: '🧪', judul: 'Campuran dan larutan', ket: 'Hitung gulanya, bukan persennya' },
+  { n: 60, ikon: '🔧', judul: 'Inggris: mencari kesalahan', ket: 'Empat pos pemeriksaan',
+    tryout: { judul: 'Try Out 12: STAN TPA dan TBI Paket 1', ket: 'Sebaiknya hari Minggu', url: '/tryout/stan-tpa-tbi-01' } },
 ];
 window.KARTU_INGAT = (function () {
   var G = window.GAMBAR, u = G.ubin;
@@ -681,5 +687,55 @@ window.KARTU_INGAT = (function () {
     ['He was late ___ the traffic jam.', 'because of', ['because', 'although', 'while'], '"The traffic jam" hanya kata benda.'],
     ['The student ___ won the contest is from Jambi.', 'who', ['he', 'which', 'whose'], 'Dua lokomotif, perlu sambungan untuk orang.'],
     ['My bike, ___ I bought last year, is broken.', 'which', ['that', 'it', 'who'], 'Benda sesudah koma.']] },
+  { id: 's56-kpk', sesi: 56, nama: 'KPK atau FPB?', v: [
+    ['Dua lampu berkedip setiap 9 dan 12 detik. Keduanya berkedip bersama lagi setelah ... detik', '36', ['108', '21', '3'], 'Bertemu lagi → KPK. 9/12 = 3/4, 9 × 4 = 36.'],
+    ['30 apel dan 45 jeruk dibagi habis ke kantong yang isinya sama. Kantong paling banyak ...', '15', ['90', '5', '30'], 'Dibagi rata → FPB. 30/45 = 2/3, 30 : 2 = 15.'],
+    ['Dua bus berangkat bersama pukul 07.00, lalu setiap 20 dan 30 menit. Bersama lagi pukul ...', '08.00', ['07.50', '07.30', '09.00'], 'KPK 20 dan 30 adalah 60 menit.'],
+    ['Kain 24 m dan 36 m dipotong sama panjang tanpa sisa. Potongan terpanjang ... m', '12', ['72', '6', '18'], 'Dibagi rata → FPB.']] },
+  { id: 's56-sisa', sesi: 56, nama: 'Ambil sisanya', v: [
+    ['Hari ini Selasa. 50 hari lagi hari ...', 'Rabu', ['Kamis', 'Senin', 'Selasa'], '50 = 49 + 1.'],
+    ['Bilangan terkecil di atas 2 yang dibagi 6 dan 9 selalu bersisa 2 adalah ...', '20', ['18', '56', '38'], 'KPK 18 + sisa 2.'],
+    ['Angka satuan 2¹⁰ adalah ...', '4', ['2', '8', '6'], 'Putarannya 2, 4, 8, 6. 10 : 4 sisa 2.'],
+    ['Sekarang pukul 9 pagi. 100 jam lagi pukul ...', '13.00', ['11.00', '01.00', '09.00'], '100 = 4 hari + 4 jam.']] },
+  { id: 's57-resep', sesi: 57, nama: 'Tulis resepnya', v: [
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.bangun(6)), [u(G.bangun(6, true)), u(G.bangun(5)), u(G.bangun(4))], 'Resep: sisi +1, menjadi putih.', G.analogi(G.bangun(3, true), G.bangun(4), G.bangun(5, true))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.jarum(270, 3)), [u(G.jarum(270, 4)), u(G.jarum(90, 3)), u(G.jarum(180, 3))], 'Resep: berputar 180°, titik −1.', G.analogi(G.jarum(0, 3), G.jarum(180, 2), G.jarum(90, 4))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.petak(5, 6)), [u(G.petak(5, 8)), u(G.petak(8, 6)), u(G.petak(3, 6))], 'Biru turun satu, kuning ke kiri satu.', G.analogi(G.petak(0, 5), G.petak(3, 4), G.petak(2, 7))],
+    ['Gambar yang tepat untuk tanda tanya adalah ...', u(G.bangun(4, false, 5)), [u(G.bangun(5, false, 4)), u(G.bangun(4, false, 3)), u(G.bangun(3, false, 5))], 'Luar dan dalam bertukar.', G.analogi(G.bangun(3, false, 0), G.bangun(0, false, 3), G.bangun(5, false, 4))]] },
+  { id: 's57-arah', sesi: 57, nama: 'Dua perubahan, satu hasil', v: [
+    ['Menghadap utara, lalu hadap kanan, lalu balik kanan. Sekarang menghadap ...', 'barat', ['timur', 'selatan', 'utara'], 'Kanan: timur. Balik: barat.'],
+    ['Menghadap selatan, lalu hadap kiri dua kali. Sekarang menghadap ...', 'utara', ['timur', 'barat', 'selatan'], 'Dua kali hadap kiri sama dengan balik kanan.'],
+    ['Maju 5 langkah, balik kanan, maju 2 langkah. Jarak dari tempat semula ... langkah', '3', ['7', '5', '2'], 'Arah kebalikannya mengurangi.'],
+    ['Titik 3 menjadi 6. Dua bacaan yang mungkin adalah ...', 'ditambah 3 atau dikali 2', ['ditambah 2 atau dikali 3', 'ditambah 6 atau dikali 2', 'ditambah 3 atau dikali 3'], 'Catat keduanya, lalu lihat pilihannya.']] },
+  { id: 's58-retak', sesi: 58, nama: 'Apa yang retak?', v: [
+    ['Ajakan memisahkan sebuah pulau dari Indonesia paling langsung mengancam ...', 'NKRI', ['UUD 1945', 'Bhinneka Tunggal Ika', 'Garuda Pancasila'], 'Yang retak wilayahnya.'],
+    ['Mengejek logat teman dari daerah lain paling langsung merusak semangat ...', 'Bhinneka Tunggal Ika', ['otonomi daerah', 'pertahanan dan keamanan', 'pembagian kekuasaan'], 'Yang retak kerukunannya.'],
+    ['Menurut Mahkamah Konstitusi, kedudukan Pancasila adalah sebagai ...', 'dasar negara', ['pilar yang sejajar dengan NKRI', 'bagian dari semboyan negara', 'aturan di bawah UUD'], 'Fondasi, bukan salah satu tiang.'],
+    ['Disetujui suara terbanyak, tetapi merampas hak sebagian warga. Keputusan itu ...', 'tetap tidak dapat dibenarkan', ['sah karena sudah dimusyawarahkan', 'sah kalau pendukungnya di atas 75%', 'baru salah kalau ada yang protes'], 'Cara yang baik tidak menjamin isinya adil.']] },
+  { id: 's58-pasal', sesi: 58, nama: 'Barisan pasal', v: [
+    ['Pasal UUD 1945 tentang pendidikan adalah Pasal ...', '31', ['30', '33', '28'], '30 jaga, 31 sekolah, 32 budaya.'],
+    ['Pasal 33 UUD 1945 mengatur ...', 'perekonomian', ['kebudayaan', 'pendidikan', 'keagamaan'], '32 budaya, 33 ekonomi, 34 tolong.'],
+    ['Usul mengubah UUD 1945 memerlukan paling sedikit ... jumlah anggota MPR', '1/3', ['1/2', '2/3', '1/4'], 'Usul 1/3, hadir 2/3, setuju 50% + 1.'],
+    ['Yang tidak dapat diubah menurut Pasal 37 UUD 1945 adalah ...', 'bentuk negara kesatuan', ['masa jabatan presiden', 'jumlah lembaga negara', 'cara memilih presiden'], 'Hanya itu yang terkunci.']] },
+  { id: 's59-campur', sesi: 59, nama: 'Hitung zatnya', v: [
+    ['100 g larutan 20% dicampur 300 g larutan 40%. Kadarnya ...', '35%', ['30%', '25%', '60%'], '(20 + 120) : 400.'],
+    ['Campuran 10% dan 30% menjadi 25%. Perbandingan banyaknya ...', '1 : 3', ['3 : 1', '1 : 2', '2 : 1'], '(30 − 25) : (25 − 10) = 5 : 15.'],
+    ['Campuran larutan 15% dan 40% mungkin berkadar ...', '22%', ['12%', '45%', '55%'], 'Hasilnya selalu di antara keduanya.'],
+    ['Beras Rp10.000 dan Rp14.000 per kg dicampur sama berat. Harga per kg-nya ...', 'Rp12.000', ['Rp24.000', 'Rp11.000', 'Rp13.000'], 'Beratnya sama, jadi tepat di tengah.']] },
+  { id: 's59-tetap', sesi: 59, nama: 'Pegang yang tetap', v: [
+    ['200 g larutan gula 30% ditambah 100 g air. Kadarnya ...', '20%', ['15%', '10%', '30%'], 'Gulanya tetap 60 g, beratnya 300 g.'],
+    ['500 g larutan garam 6% diuapkan sampai 300 g. Kadarnya ...', '10%', ['3,6%', '8%', '12%'], 'Garamnya tetap 30 g.'],
+    ['Seperempat isi wadah sirup diganti air, dua kali. Sirup yang tersisa ... dari semula', '9/16', ['1/2', '3/4', '7/16'], '3/4 × 3/4.'],
+    ['Minuman A 8 g gula per 100 mL, isi 300 mL. Minuman B 10 g per 100 mL, isi 200 mL. Gula sebotol lebih banyak pada ...', 'A', ['B', 'sama banyak', 'belum pasti'], 'A 24 g, B 20 g.']] },
+  { id: 's60-pos', sesi: 60, nama: 'Empat pos pemeriksaan', v: [
+    ['Bagian yang salah adalah ...\n\nOne {of} my friends {live} {in} a small village {near} the lake.', 'live', ['of', 'in', 'near'], 'Pelakunya one, jadi lives.'],
+    ['Bagian yang salah adalah ...\n\nThey {have moved} to {this} city three years ago {with} {their} parents.', 'have moved', ['this', 'with', 'their'], 'Three years ago → moved.'],
+    ['Bagian yang salah adalah ...\n\nWe need {more} {informations} {about} the {new} schedule.', 'informations', ['more', 'about', 'new'], 'Information tidak bisa dihitung, jadi tanpa -s.'],
+    ['Bagian yang salah adalah ...\n\nHe enjoys {reading}, {cooking}, and {to play} chess {with} his sister.', 'to play', ['reading', 'cooking', 'with'], 'Harus sejajar: playing.']] },
+  { id: 's60-bentuk', sesi: 60, nama: 'Jumlah dan bentuk', v: [
+    ['She speaks English very ___.', 'well', ['good', 'goodly', 'nice'], 'Menerangkan speaks (kata kerja) → well.'],
+    ['There is not ___ time left.', 'much', ['many', 'few', 'a number of'], 'Waktu di sini tidak bisa dihitung.'],
+    ['Only a ___ students failed the test.', 'few', ['little', 'much', 'less'], 'Students bisa dihitung.'],
+    ['The driver stopped the car ___.', 'suddenly', ['sudden', 'suddenness', 'more sudden'], 'Menerangkan stopped → -ly.']] },
   ];
 })();
