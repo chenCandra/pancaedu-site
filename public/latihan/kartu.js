@@ -1,4 +1,29 @@
 // Daftar sesi dan kartu "Ingat lagi". Cara mengisi dijelaskan di belajar.js.
+// Pembuat gambar untuk soal deret gambar. Bidang setiap ubin 60 x 60.
+window.GAMBAR = (function () {
+  var T = '#26243b', B = '#1d6fe0';
+  function bingkai(isi, x) { return '<g transform="translate(' + x + ' 2)"><rect x="1" y="1" width="58" height="58" rx="7" fill="#fff" stroke="' + T + '" stroke-width="1.5"/>' + isi + '</g>'; }
+  function putar(d, isi) { return '<g transform="rotate(' + d + ' 30 30)">' + isi + '</g>'; }
+  return {
+    // panah ke atas = 0, searah jarum jam
+    panah: function (d) { return putar(d, '<path d="M30 50V16" stroke="' + B + '" stroke-width="5" fill="none"/><path d="M30 7L42 23H18Z" fill="' + B + '"/>'); },
+    // huruf F, dipakai karena bayangan cerminnya berbeda
+    f: function (d, cermin) { return putar(d, '<path d="M22 48V13H42M22 29H37" stroke="' + B + '" stroke-width="7" fill="none"' + (cermin ? ' transform="translate(60 0) scale(-1 1)"' : '') + '/>'); },
+    // petak 3 x 3, nomor 0-8 dari kiri atas
+    petak: function (p, q) {
+      var s = '';
+      for (var i = 0; i < 9; i++) s += '<rect x="' + (9 + i % 3 * 14) + '" y="' + (9 + Math.floor(i / 3) * 14) + '" width="14" height="14" stroke="' + T + '" fill="' + (i === p ? B : i === q ? '#f2a900' : '#fff') + '"/>';
+      return s;
+    },
+    titik: function (n) { var s = ''; for (var i = 0; i < n; i++) s += '<circle cx="' + (15 + i % 3 * 15) + '" cy="' + (15 + Math.floor(i / 3) * 15) + '" r="5" fill="' + B + '"/>'; return s; },
+    ubin: function (isi) { return '<svg viewBox="0 0 60 64" role="img" aria-label="pilihan gambar">' + bingkai(isi, 0) + '</svg>'; },
+    deret: function (a, tanpaTanya) {
+      var n = a.length + (tanpaTanya ? 0 : 1);
+      return '<svg class="gb" viewBox="-1 0 ' + (n * 64 - 2) + ' 64" role="img" aria-label="Deret ' + a.length + ' gambar">' + a.map(function (x, i) { return bingkai(x, i * 64); }).join('') +
+        (tanpaTanya ? '' : bingkai('<text x="30" y="40" font-size="28" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="' + T + '">?</text>', a.length * 64)) + '</svg>';
+    },
+  };
+})();
 window.DAFTAR_SESI = [
   { n: 1, ikon: '🏛️', judul: 'Pancasila dalam kasus', ket: 'Menentukan sila dari sebuah kejadian' },
   { n: 2, ikon: '🍕', judul: 'Perempatan dan perdelapanan', ket: '12,5%, 37,5%, 62,5%, dan teman-temannya' },
@@ -12,8 +37,16 @@ window.DAFTAR_SESI = [
   { n: 9, ikon: '➡️', judul: 'Jika-maka dan kebalikannya', ket: 'Maju apa adanya, mundur membawa "tidak"' },
   { n: 10, ikon: '🔢', judul: 'Deret angka: selisih dan kali', ket: 'Tiga pertanyaan untuk menemukan polanya',
     tryout: { judul: 'Try Out 2: Paskibra Paket 2', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-02' } },
+  { n: 11, ikon: '🌊', judul: 'Wawasan Nusantara dan laut', ket: '12 - 24 - 200: rumah, gerbang, kebun' },
+  { n: 12, ikon: '🧩', judul: 'Deret gambar: satu perubahan', ket: 'Mengubah gambar menjadi angka' },
+  { n: 13, ikon: '🔥', judul: 'Sejarah: sebab dan akibat', ket: 'Jerami kering dan korek api' },
+  { n: 14, ikon: '🔗', judul: 'Analogi kata', ket: 'Mencari hubungan yang kembar' },
+  { n: 15, ikon: '🕐', judul: 'Pertigaan, perenaman, perlimaan', ket: 'Menghitung pecahan dengan jam dinding',
+    tryout: { judul: 'Try Out 3: Paskibra Paket 3', ket: 'Sebaiknya hari Minggu', url: '/tryout/paskibra-simulasi-03' } },
 ];
-window.KARTU_INGAT = [
+window.KARTU_INGAT = (function () {
+  var G = window.GAMBAR, u = G.ubin;
+  return [
   { id: 's1-sila', sesi: 1, nama: 'Menentukan sila', v: [
     ['Musyawarah sebelum mengambil keputusan termasuk sila ...', 'keempat', ['kedua', 'ketiga', 'kelima'], 'Cara mengambil keputusan adalah urusan sila keempat.'],
     ['Warga menolak teman sekelas dipermalukan di depan umum. Sila yang dijaga adalah ...', 'kedua', ['pertama', 'ketiga', 'keempat'], 'Mempermalukan orang merendahkan martabat manusia.'],
@@ -114,4 +147,55 @@ window.KARTU_INGAT = [
     ['243, 81, 27, 9, ...', '3', ['0', '6', '1'], 'Selalu dibagi 3.'],
     ['2, 5, 11, 23, ...', '47', ['46', '35', '45'], '× 2 + 1. Selisihnya 3, 6, 12, lalu 24.'],
     ['Bakteri bertambah dua kali lipat setiap jam dan memenuhi cawan pada jam ke-10. Cawan terisi setengah pada jam ke- ...', '9', ['5', '8', '6'], 'Mundur satu jam berarti dibagi dua.']] },
-];
+  { id: 's11-jarak', sesi: 11, nama: 'Rumah, gerbang, kebun', v: [
+    ['Lebar laut teritorial Indonesia adalah ... mil laut', '12', ['3', '24', '200'], '12 rumah, 24 gerbang, 200 kebun.'],
+    ['Lokasi 90 mil laut dari garis pangkal termasuk ...', 'ZEE', ['laut teritorial', 'zona tambahan', 'laut lepas'], 'Lebih dari 24, tetapi belum 200.'],
+    ['Kapal dagang asing melintas di ZEE Indonesia tanpa mengambil apa pun. Tindakan itu ...', 'boleh, karena hanya lewat', ['dilarang, karena itu wilayah kita', 'dilarang, karena tanpa paspor', 'boleh, karena ZEE laut lepas'], 'Di ZEE yang menjadi hak kita adalah kekayaan alamnya, bukan jalannya.'],
+    ['Kapal asing mengebor minyak tanpa izin, 60 mil laut dari garis pangkal Indonesia. Tindakan itu ...', 'melanggar hak Indonesia di ZEE', ['sah, karena di luar 12 mil laut', 'sah, karena di luar zona tambahan', 'melanggar kedaulatan laut teritorial'], '60 mil ada di ZEE, dan kekayaan alamnya hak Indonesia.']] },
+  { id: 's11-satu', sesi: 11, nama: 'Wawasan Nusantara', v: [
+    ['Bagi negara kepulauan, laut dipandang sebagai ... pulau-pulau', 'penghubung', ['pemisah', 'pembatas', 'penghalang'], 'Laut menyatukan pulau-pulau kita.'],
+    ['Laut antarpulau dinyatakan sebagai wilayah Indonesia melalui ...', 'Deklarasi Djuanda', ['Perjanjian Renville', 'Dekrit Presiden', 'Sumpah Pemuda'], 'Deklarasi Djuanda, 13 Desember 1957.'],
+    ['Listrik dari satu provinsi dialirkan ke provinsi lain yang kekurangan. Ini mencerminkan kesatuan ...', 'ekonomi', ['politik', 'sosial budaya', 'pertahanan keamanan'], 'Kekayaan daerah dipakai untuk kemakmuran bersama.'],
+    ['Pulau kecil di perbatasan diserang. Warga pulau lain berkata, "Itu bukan urusan kami." Sikap ini mengabaikan kesatuan ...', 'pertahanan keamanan', ['sosial budaya', 'ekonomi', 'politik'], 'Ancaman di satu pulau adalah ancaman bagi semua.']] },
+  { id: 's12-putar', sesi: 12, nama: 'Panah dan putaran', v: [
+    ['Panah menunjuk ke atas, lalu diputar 90° searah jarum jam. Sekarang panah menunjuk ke ...', 'kanan', ['kiri', 'bawah', 'atas'], 'Seperti jarum jam dari angka 12 ke 3.'],
+    ['Gambar berikutnya adalah ...', u(G.panah(315)), [u(G.panah(0)), u(G.panah(270)), u(G.panah(135))], 'Berputar 45° setiap langkah: 135, 180, 225, 270, lalu 315.', G.deret([G.panah(135), G.panah(180), G.panah(225), G.panah(270)])],
+    ['Panah menunjuk ke atas dan diputar 45° searah jarum jam sebanyak enam kali. Sekarang panah menunjuk ke ...', 'kiri', ['kanan', 'bawah', 'atas'], '6 × 45° = 270°, seperti jarum jam di angka 9.'],
+    ['Gambar yang merupakan hasil memutar huruf di atas, bukan mencerminkannya, adalah ...', u(G.f(90)), [u(G.f(0, true)), u(G.f(90, true)), u(G.f(180, true))], 'Tiga yang lain adalah cermin. Diputar sejauh apa pun, bentuk cermin tidak tercapai.', G.deret([G.f(0)], true)]] },
+  { id: 's12-ikuti', sesi: 12, nama: 'Ikuti satu benda', v: [
+    ['Gambar berikutnya adalah ...', u(G.petak(7)), [u(G.petak(4)), u(G.petak(6)), u(G.petak(5))], 'Kotak berjalan di pinggir, satu petak setiap langkah.', G.deret([G.petak(1), G.petak(2), G.petak(5), G.petak(8)])],
+    ['Pola merah, putih, biru berulang terus. Gambar ke-20 berwarna ...', 'putih', ['merah', 'biru', 'merah atau biru'], '20 : 3 = 6 sisa 2. Warna kedua dalam pola adalah putih.'],
+    ['Gambar berikutnya adalah ...', u(G.petak(2)), [u(G.petak(3)), u(G.petak(0)), u(G.petak(8))], 'Langkahnya 1, 2, 3, lalu 4 petak mengelilingi pinggir.', G.deret([G.petak(0), G.petak(1), G.petak(5), G.petak(6)])],
+    ['Bola berjalan mengelilingi 8 petak, 3 petak setiap langkah. Setelah 8 langkah, bola berada di ...', 'petak semula', ['petak seberangnya', 'satu petak setelah awal', 'tiga petak setelah awal'], '8 × 3 = 24 petak, yaitu tepat 3 putaran penuh.']] },
+  { id: 's13-sebab', sesi: 13, nama: 'Jerami dan korek api', v: [
+    ['Kejadian yang langsung menyulut sebuah peristiwa disebut ...', 'pemicu', ['dampak', 'tujuan', 'latar belakang'], 'Korek api adalah pemicu, jerami kering adalah latar belakang.'],
+    ['Konstituante gagal menetapkan UUD baru. Akibatnya keluar ...', 'Dekrit Presiden', ['Perjanjian Renville', 'Sumpah Pemuda', 'Deklarasi Djuanda'], 'Dekrit Presiden 5 Juli 1959 memberlakukan kembali UUD 1945.'],
+    ['Wilayah Republik menyempit dan pasukan Siliwangi hijrah. Ini akibat dari ...', 'Perjanjian Renville', ['Konferensi Meja Bundar', 'Dekrit Presiden', 'Proklamasi Kemerdekaan'], 'Perjanjian Renville, Januari 1948.'],
+    ['"Ayam berkokok, lalu matahari terbit. Jadi kokok ayam menyebabkan matahari terbit." Kesalahannya adalah ...', 'menganggap urutan waktu sebagai sebab', ['membalik urutan kedua kejadian itu', 'menganggap pemicu sebagai latar belakang', 'memakai kata sebagian sebagai semua'], 'Terjadi lebih dulu belum tentu menjadi sebab.']] },
+  { id: 's13-urut', sesi: 13, nama: 'Organisasi, persatuan, merdeka', v: [
+    ['Budi Utomo berdiri pada tahun ...', '1908', ['1928', '1945', '1918'], '1908 organisasi, 1928 persatuan, 1945 merdeka.'],
+    ['Sumpah Pemuda penting bagi kemerdekaan terutama karena ...', 'menyatukan pemuda berbagai daerah', ['mengusir tentara Jepang dari Jakarta', 'menetapkan undang-undang dasar negara', 'mengakhiri perang dengan tentara Inggris'], 'Perjuangan tidak lagi terpisah menurut daerah.'],
+    ['UUD 1945 disahkan ...', 'sehari setelah Proklamasi', ['sehari sebelum Proklamasi', 'bersamaan dengan Proklamasi', 'setahun setelah Proklamasi'], 'PPKI mengesahkannya pada 18 Agustus 1945.'],
+    ['Peristiwa yang terjadi paling akhir adalah ...', 'Dekrit Presiden', ['Deklarasi Djuanda', 'Perjanjian Renville', 'Konferensi Meja Bundar'], 'Renville 1948, KMB 1949, Djuanda 1957, Dekrit 1959.']] },
+  { id: 's14-kalimat', sesi: 14, nama: 'Buat kalimatnya', v: [
+    ['Pisau : memotong = pena : ...', 'menulis', ['tinta', 'buku', 'penulis'], 'Pisau dipakai untuk memotong. Pena dipakai untuk menulis.'],
+    ['Kelalaian : kecelakaan = ... : ...', 'kerja keras : keberhasilan', ['keberhasilan : kerja keras', 'dokter : rumah sakit', 'perban : luka'], '"A dapat menyebabkan B."'],
+    ['Bab : buku = ... : ...', 'babak : pertandingan', ['buku : perpustakaan', 'penulis : novel', 'pertandingan : babak'], 'Bab adalah pembagian isi buku. Babak adalah pembagian waktu pertandingan.'],
+    ['Marah : murka = ... : ...', 'senang : gembira sekali', ['gembira sekali : senang', 'senang : sedih', 'tertawa : lucu'], 'Yang kedua searah, tetapi lebih kuat.']] },
+  { id: 's14-arah', sesi: 14, nama: 'Periksa arahnya', v: [
+    ['Dokter : rumah sakit = guru : ...', 'sekolah', ['murid', 'pelajaran', 'buku'], 'Orang dan tempat bekerjanya.'],
+    ['Kayu : kursi = ... : ...', 'kain : baju', ['baju : kain', 'kursi : meja', 'paku : palu'], 'Bahan lalu hasil. "Baju : kain" terbalik.'],
+    ['Kecebong : katak = ... : ...', 'ulat : kupu-kupu', ['kupu-kupu : ulat', 'katak : kolam', 'kucing : harimau'], '"A tumbuh menjadi B."'],
+    ['Haus : minum = lapar : ...', 'makan', ['nasi', 'kenyang', 'dapur'], 'Kata kedua adalah tindakan untuk mengatasi yang pertama.']] },
+  { id: 's15-tiga', sesi: 15, nama: 'Persen berekor ⅓ dan ⅔', v: [
+    ['16⅔% sama dengan ...', '1/6', ['1/5', '1/7', '1/8'], '100 : 6 = 16⅔.'],
+    ['33⅓% × 270 = ...', '90', ['81', '99', '89'], '33⅓% = 1/3.'],
+    ['Dari 240 pelamar, 83⅓% lulus. Yang tidak lulus adalah ...', '40', ['200', '48', '30'], 'Yang tidak lulus 1/6 × 240 = 40.'],
+    ['33% × 300 + 1/3 × 300 = ...', '199', ['200', '198', '201'], '33% × 300 = 99, sedangkan 1/3 × 300 = 100. Keduanya tidak sama.']] },
+  { id: 's15-jam', sesi: 15, nama: 'Satu utuh = 60 menit', v: [
+    ['Seperlima jam adalah ... menit', '12', ['10', '15', '20'], '60 : 5 = 12.'],
+    ['1/4 + 1/6 = ...', '5/12', ['1/5', '7/12', '1/12'], '15 + 10 = 25 menit. 25/60 = 5/12.'],
+    ['Ani mengerjakan 1/3 tugas dan Budi 2/5 tugas. Yang belum dikerjakan adalah ...', '4/15', ['11/15', '1/4', '5/8'], '20 + 24 = 44 menit. Sisanya 16/60 = 4/15.'],
+    ['Yang paling besar di antara 3/5, 2/3, 7/12, dan 13/20 adalah ...', '2/3', ['13/20', '3/5', '7/12'], 'Dalam menit: 36, 40, 35, dan 39.']] },
+  ];
+})();

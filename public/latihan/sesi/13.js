@@ -1,0 +1,53 @@
+Belajar.isi(13, {
+  versi: 1,
+  judul: 'Sejarah: sebab dan akibat',
+  materi: [
+    { judul: 'Jerami dan korek api', isi: [
+      '<p>Soal sejarah sekarang lebih sering bertanya <b>mengapa</b> daripada <b>kapan</b>. Setiap peristiwa biasanya punya dua macam sebab.</p>',
+      '<div class="umpama"><b>Umpama:</b> lumbung terbakar. Jeraminya kering sejak berbulan-bulan. Lalu seseorang menjatuhkan korek api. Jerami kering adalah <b>latar belakang</b>. Korek api adalah <b>pemicu</b>.</div>',
+      '<p>Contohnya <b>Pertempuran Surabaya</b>, 10 November 1945:</p>',
+      '<ul><li>Latar: rakyat bertekad mempertahankan kemerdekaan yang baru diproklamasikan.</li><li>Pemicu: Brigjen Mallaby tewas pada 30 Oktober, lalu tentara Inggris mengeluarkan ultimatum agar rakyat menyerahkan senjata. Rakyat menolak.</li></ul>',
+    ] },
+    { judul: 'Dari terpecah menjadi satu', isi: [
+      '<table class="tb"><tr><th>Tahun</th><th>Peristiwa</th><th>Yang berubah</th></tr><tr><td>1908</td><td>Budi Utomo berdiri</td><td>perjuangan mulai lewat organisasi, bukan hanya perang di tiap daerah</td></tr><tr><td>1928</td><td>Sumpah Pemuda</td><td>pemuda berbagai daerah mengaku satu tanah air, satu bangsa, dan menjunjung satu bahasa</td></tr><tr><td>1945</td><td>Proklamasi</td><td>bangsa yang sudah bersatu menjadi negara merdeka</td></tr></table>',
+      '<p>Lihat hubungannya: organisasi dulu, lalu persatuan, baru kemerdekaan. Dengan cerita seperti ini, urutannya sulit terlupa.</p>',
+    ] },
+    { judul: 'Rantai setelah merdeka', isi: [
+      '<table class="tb"><tr><th>Sebab</th><th>Akibat</th></tr><tr><td>Jepang menyerah pada Agustus 1945</td><td>ada kesempatan memproklamasikan kemerdekaan</td></tr><tr><td>Perjanjian Renville, Januari 1948</td><td>wilayah Republik menyempit, pasukan Siliwangi hijrah dari Jawa Barat</td></tr><tr><td>Konferensi Meja Bundar, 1949</td><td>Belanda mengakui kedaulatan Indonesia pada 27 Desember 1949</td></tr><tr><td>Konstituante gagal menetapkan UUD baru</td><td>Dekrit Presiden 5 Juli 1959, kembali ke UUD 1945</td></tr></table>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Pada 16 Agustus 1945, para pemuda membawa Soekarno dan Hatta ke Rengasdengklok. Apa tujuannya?',
+    langkah: ['Tanya: apa keadaannya? Jepang <b>baru saja menyerah</b>, tetapi tentaranya masih ada di Jakarta.', 'Apa yang dikhawatirkan pemuda? Kemerdekaan dianggap <b>pemberian Jepang</b>.', 'Periksa pengecohnya: "pemuda membenci Soekarno dan Hatta". Tidak cocok, karena justru keduanya yang mereka minta memproklamasikan kemerdekaan.', 'Jawaban: menjauhkan keduanya dari pengaruh Jepang dan mendesak agar kemerdekaan segera diproklamasikan.'],
+  },
+  trik: {
+    judul: 'Sambung dengan kata "akibatnya"',
+    cepat: '<p>Ucapkan: "<i>peristiwa 1</i>, <b>akibatnya</b> <i>peristiwa 2</i>". Kalau terdengar janggal, coret.</p><ul><li>"Konstituante gagal, akibatnya keluar Dekrit." Masuk akal.</li><li>"Dekrit keluar, akibatnya Konstituante gagal." Terbalik.</li></ul><p>Soal bertanya <b>pemicu</b>? Cari kejadian yang <b>paling dekat</b> waktunya. Soal bertanya <b>latar belakang</b>? Cari keadaan yang <b>sudah lama</b> berlangsung.</p>',
+    kenapa: 'Sebab selalu datang lebih dulu dan harus bisa menjelaskan akibatnya. Kata "akibatnya" memeriksa keduanya sekaligus.',
+    batas: 'Terjadi lebih dulu <b>belum tentu</b> menjadi sebab. Ayam berkokok sebelum matahari terbit, tetapi bukan kokoknya yang membuat matahari terbit.',
+  },
+  latihan: [
+    { t: 'Sebelum 1908, banyak perlawanan terhadap Belanda dapat dipatahkan. Penyebab utamanya, yang kemudian diperbaiki lewat organisasi dan persatuan, adalah ...', o: ['perlawanan berlangsung sendiri-sendiri di tiap daerah', ['rakyat di berbagai daerah tidak berani melawan Belanda', 'Perlawanannya banyak. Masalahnya bukan keberanian.'], ['para pemimpin daerah tidak memiliki pengikut setia', 'Banyak pemimpin justru diikuti rakyatnya.'], ['Belanda belum menguasai daerah mana pun saat itu', 'Kalau begitu, tidak ada yang perlu dilawan.']],
+      biasa: 'Perlawanan yang terpisah lebih mudah dikalahkan satu per satu.', cepat: 'Obatnya persatuan, jadi penyakitnya terpecah.' },
+    { t: 'Pemicu langsung Pertempuran Surabaya 10 November 1945 adalah ...', o: ['penolakan rakyat terhadap ultimatum Inggris', ['penjajahan Belanda selama ratusan tahun', 'Ini latar belakang yang sudah lama, bukan pemicunya.'], ['kegagalan Konstituante menyusun undang-undang', 'Ini terjadi pada tahun 1959.'], ['penandatanganan Perjanjian Renville', 'Ini terjadi pada tahun 1948, sesudahnya.']],
+      biasa: 'Ultimatum meminta rakyat menyerahkan senjata paling lambat pagi 10 November. Rakyat menolak, lalu pertempuran pecah.', cepat: 'Pemicu = kejadian yang paling dekat waktunya.' },
+    { t: 'Dekrit Presiden 5 Juli 1959 dikeluarkan terutama karena ...', o: ['Konstituante gagal menetapkan UUD baru', ['Belanda belum mengakui kedaulatan Indonesia', 'Belanda sudah mengakuinya pada 27 Desember 1949.'], ['UUD 1945 belum pernah disahkan sebelumnya', 'UUD 1945 disahkan pada 18 Agustus 1945.'], ['Jepang masih berkuasa di beberapa daerah', 'Jepang sudah menyerah pada tahun 1945.']],
+      biasa: 'Karena buntu, Presiden membubarkan Konstituante dan memberlakukan kembali UUD 1945.', cepat: '"Konstituante gagal, akibatnya keluar Dekrit." Masuk akal.' },
+    { t: 'Sejak sekolah memasang spanduk "Ayo Rajin!", nilai siswa naik. Kepala sekolah berkata, "Spanduk itulah penyebabnya." Penilaian yang tepat adalah ...', o: ['belum terbukti, mungkin ada penyebab lain', ['terbukti, karena spanduk dipasang lebih dulu', 'Terjadi lebih dulu belum tentu menjadi sebab.'], ['terbukti, karena nilai semua siswa dicatat', 'Catatan nilai tidak menunjukkan penyebabnya.'], ['mustahil, spanduk tidak pernah berpengaruh', 'Ini terlalu yakin ke arah sebaliknya.']],
+      biasa: 'Bisa saja ada pelajaran tambahan atau soal yang lebih mudah. Urutan waktu saja tidak cukup.', cepat: 'Ingat ayam dan matahari.' },
+    { t: 'Setelah Perjanjian Renville, pasukan Siliwangi berjalan kaki dari Jawa Barat ke wilayah Republik di Jawa Tengah. Hal itu terjadi karena ...', o: ['Jawa Barat menjadi wilayah yang dikuasai Belanda', ['Jawa Barat dilanda kekurangan pangan yang parah', 'Bukan itu alasannya. Mereka pindah karena isi perjanjian.'], ['pasukan itu ingin memisahkan diri dari Republik', 'Kebalikannya. Mereka pindah ke wilayah Republik.'], ['ibu kota Republik dipindahkan ke kota Bandung', 'Ibu kota Republik saat itu di Yogyakarta.']],
+      biasa: 'Perjanjian menetapkan garis batas baru. Pasukan Republik harus meninggalkan daerah di balik garis itu.', cepat: '"Garis batas berubah, akibatnya pasukan pindah."' },
+    { t: 'Sebelum 1957, laut di antara pulau-pulau Indonesia dapat dimasuki kapal asing dengan bebas. Keadaan itu mendorong lahirnya ...', o: ['Deklarasi Djuanda', ['Sumpah Pemuda', 'Sumpah Pemuda terjadi pada tahun 1928 dan tidak membahas laut.'], ['Perjanjian Renville', 'Perjanjian itu antara Indonesia dan Belanda tahun 1948.'], ['Dekrit Presiden', 'Dekrit tahun 1959 mengatur UUD, bukan laut.']],
+      biasa: 'Deklarasi Djuanda menyatakan laut antarpulau sebagai bagian dari wilayah Indonesia.', cepat: 'Masalahnya laut, jadi jawabannya tentang laut.' },
+    { t: 'Jika perjanjian disepakati, pasukan ditarik mundur. Sampai sekarang pasukan tidak ditarik mundur. Kesimpulan yang pasti adalah ...', o: ['perjanjian tidak disepakati', ['perjanjian sudah disepakati', 'Kalau disepakati, pasukan pasti ditarik.'], ['perjanjian belum tentu disepakati', 'Jalan mundur membawa "tidak" memberi kepastian.'], ['perjanjian dilanggar kedua pihak', 'Ini menambah cerita sendiri.']],
+      biasa: 'Bagian belakangnya tidak terjadi, jadi bagian depannya juga tidak terjadi.', cepat: 'Mundur membawa "tidak".' },
+  ],
+  nyata: { tipe: 'bs',
+    stimulus: 'Catatan bulan Agustus 1945:\n• 6 Agustus: bom atom jatuh di Hiroshima\n• 9 Agustus: bom atom jatuh di Nagasaki\n• 15 Agustus: Jepang mengumumkan menyerah\n• 16 Agustus: pemuda membawa Soekarno dan Hatta ke Rengasdengklok\n• 17 Agustus: Proklamasi Kemerdekaan\n\nSeorang siswa menulis: "Indonesia merdeka semata-mata karena bom atom."',
+    t: 'Tentukan benar atau salah setiap pernyataan.',
+    p: [['Menyerahnya Jepang membuka kesempatan untuk memproklamasikan kemerdekaan.', true, 'Saat itu kekuasaan Jepang runtuh dan Sekutu belum datang.'],
+      ['Tulisan siswa itu tepat karena bom jatuh sebelum Proklamasi.', false, 'Kata "semata-mata" mengabaikan perjuangan dan persatuan yang sudah dibangun puluhan tahun.'],
+      ['Jarak antara bom Hiroshima dan Proklamasi adalah 11 hari.', true, '17 − 6 = 11.']],
+    biasa: 'Hati-hati dengan kata "semata-mata", "satu-satunya", dan "pasti". Peristiwa besar hampir selalu punya lebih dari satu sebab.' },
+  ingat: ['Jerami kering adalah latar belakang, korek api adalah pemicu.', 'Uji dengan kata "akibatnya".', 'Terjadi lebih dulu belum tentu menjadi sebab.'],
+});

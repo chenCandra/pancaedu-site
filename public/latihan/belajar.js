@@ -11,6 +11,8 @@
 // Soal: { t, o: [benar, [salah, kenapa], ...], biasa, cepat, stimulus, tabel, gambar }
 //   tipe "bs": { t, p: [[pernyataan, true/false, kenapa], ...], biasa, cepat }
 // Kartu: /latihan/kartu.js, { id, sesi, nama, v: [[tanya, benar, [salah...], sebab], ...] }
+//   unsur kelima varian kartu boleh berisi gambar soal (svg).
+// Pilihan yang diawali "<svg" ditampilkan sebagai gambar; pembuatnya window.GAMBAR di kartu.js.
 //   v diurutkan dari polos sampai jebakan; tingkat naik setiap kali benar.
 (function () {
   'use strict';
@@ -148,7 +150,7 @@
     if (l.j === 'pembuka') return rangka('<div class="besar">🧠</div><h2>Ingat lagi, ' + S.kartu.length + ' pertanyaan</h2><p>Ini dari sesi sebelumnya. Jawab dulu dari ingatan, tanpa membuka catatan. Lupa itu biasa. Yang lupa akan muncul lagi di sesi berikutnya.</p>', 'Siap');
     if (l.j === 'kartu') {
       var c = S.kartu[l.i], k = cariKartu(c.id), v = k.v[c.v];
-      return soal({ t: v[0], o: [v[1]].concat(v[2].map(function (x) { return [x, '']; })), biasa: v[3] }, l, k.nama);
+      return soal({ t: v[0], o: [v[1]].concat(v[2].map(function (x) { return [x, '']; })), biasa: v[3], gambar: v[4] }, l, k.nama);
     }
     if (l.j === 'materi') { var m = d.materi[l.i]; return rangka('<h2>' + m.judul + '</h2>' + m.isi.join(''), 'Lanjut'); }
     if (l.j === 'contoh') return contoh(d.contoh);
@@ -169,11 +171,12 @@
 
   function soal(q, l, label) {
     var bs = q.tipe === 'bs', pilih = {}, opsi = bs ? null : U.kocokArray(q.o.map(function (x, i) { return { i: i, t: i ? x[0] : x, k: i ? x[1] : '' }; }));
+    var bergambar = !bs && /^<svg/.test(q.o[0]);
     rangka('<p class="label-soal">' + esc(label) + '</p>' + (q.stimulus ? '<div class="stimulus">' + esc(q.stimulus) + '</div>' : '') +
       (q.tabel ? '<div class="soal-tabel-wrap"><table class="soal-tabel">' + q.tabel.map(function (b, i) { return '<tr>' + b.map(function (x) { return i ? '<td>' + esc(x) + '</td>' : '<th>' + esc(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</table></div>' : '') +
       (q.gambar || '') + '<p class="tanya">' + esc(q.t) + '</p>' +
       (bs ? '<div class="bs">' + q.p.map(function (p, i) { return '<div class="bs-baris" data-b="' + i + '"><span>' + esc(p[0]) + '</span><div><button type="button" data-v="1">Benar</button><button type="button" data-v="0">Salah</button></div></div>'; }).join('') + '</div><button type="button" class="tombol tombol-besar periksa" disabled>Periksa</button>'
-        : '<div class="opsi-list">' + opsi.map(function (o, i) { return '<button type="button" class="opsi-item" data-i="' + o.i + '"><span class="opsi-huruf">' + 'ABCDE'[i] + '</span><span class="opsi-teks">' + esc(o.t) + '</span></button>'; }).join('') + '</div>') +
+        : '<div class="opsi-list' + (bergambar ? ' opsi-kotak' : '') + '">' + opsi.map(function (o, i) { return '<button type="button" class="opsi-item" data-i="' + o.i + '"><span class="opsi-huruf">' + 'ABCDE'[i] + '</span><span class="opsi-teks">' + (bergambar ? o.t : esc(o.t)) + '</span></button>'; }).join('') + '</div>') +
       '<div class="umpan" role="status"></div>');
     function nilai(benar, catatan) {
       if (S.hasil[l.kunci] === undefined) S.hasil[l.kunci] = benar;

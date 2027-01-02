@@ -1,0 +1,51 @@
+Belajar.isi(15, {
+  versi: 1,
+  judul: 'Pertigaan, perenaman, perlimaan',
+  materi: [
+    { judul: 'Lihat jam dinding', isi: [
+      '<p>Satu jam ada 60 menit. Angka 60 istimewa karena bisa dibagi 2, 3, 4, 5, dan 6 tanpa sisa.</p>',
+      '<svg class="gb" viewBox="0 0 300 138" role="img" aria-label="Dua jam dinding: sepertiga sama dengan 20 menit, seperenam sama dengan 10 menit"><g stroke="#26243b" stroke-width="2"><circle cx="75" cy="58" r="50" fill="#fff"/><path d="M75 58V8A50 50 0 0 1 118.3 83Z" fill="#fff3cf"/><circle cx="225" cy="58" r="50" fill="#fff"/><path d="M225 58V8A50 50 0 0 1 268.3 33Z" fill="#d8f5e3"/></g><g font-family="sans-serif" font-size="14" text-anchor="middle" fill="#26243b"><text x="75" y="130">1/3 = 20 menit</text><text x="225" y="130">1/6 = 10 menit</text></g></svg>',
+      '<table class="tb"><tr><th>Pecahan</th><th>Menit</th></tr><tr><td>1/2</td><td>30</td></tr><tr><td>1/3</td><td>20</td></tr><tr><td>1/4</td><td>15</td></tr><tr><td>1/5</td><td>12</td></tr><tr><td>1/6</td><td>10</td></tr></table>',
+    ] },
+    { judul: 'Kenali penyamarannya', isi: [
+      '<table class="tb"><tr><th>Pecahan</th><th>Persen tepat</th><th>Desimal</th></tr><tr><td>1/6</td><td>16⅔%</td><td>0,1666...</td></tr><tr><td>1/5</td><td>20%</td><td>0,2</td></tr><tr><td>1/3</td><td>33⅓%</td><td>0,3333...</td></tr><tr><td>2/3</td><td>66⅔%</td><td>0,6666...</td></tr><tr><td>5/6</td><td>83⅓%</td><td>0,8333...</td></tr></table>',
+      '<p>Soal yang menulis "83⅓% dari 180" tampak menakutkan. Begitu kamu melihat 5/6, hitungannya tinggal 180 : 6 × 5 = 150.</p>',
+    ] },
+    { judul: 'Menjumlahkan lewat menit', isi: [
+      '<p>1/3 + 1/4 berapa? Ubah ke menit: 20 + 15 = 35 menit. Jadi 35/60 = <b>7/12</b>.</p>',
+      '<p>Ini sebenarnya menyamakan penyebut menjadi 60. Hanya saja, kamu sudah hafal menitnya sejak kecil.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Uang saku Dika: 1/3 untuk makan, 1/5 untuk transportasi, dan 1/6 ditabung. Sisanya Rp90.000. Berapa uang sakunya?',
+    langkah: ['Ubah ke menit: 20 + 12 + 10 = 42 menit.', 'Sisanya 60 − 42 = 18 menit, yaitu 18/60 = 3/10.', '3/10 bagian = 90.000, jadi 1/10 bagian = 30.000.', 'Uang sakunya <b>Rp300.000</b>. Periksa: 100.000 + 60.000 + 50.000 + 90.000 = 300.000.'],
+  },
+  trik: {
+    judul: 'Satu utuh = 60 menit',
+    cepat: '<p>Pecahan berpenyebut 2, 3, 4, 5, 6, 10, 12: ubah ke <b>menit</b>, lalu tambah, kurang, atau bandingkan.</p><p>Persen dengan ekor ⅓ atau ⅔: ubah ke <b>pertigaan atau perenaman</b>.</p><ul><li>16⅔% → 1/6</li><li>33⅓% → 1/3</li><li>66⅔% → 2/3</li><li>83⅓% → 5/6</li></ul>',
+    kenapa: '60 adalah bilangan terkecil yang habis dibagi 2, 3, 4, 5, dan 6. Semua pecahan itu menjadi menit yang bulat.',
+    batas: '<b>33%</b> bukan 1/3, dan <b>0,66</b> bukan 2/3. Nilainya hanya dekat. Kalau pilihan jawabannya berdekatan, bedanya menentukan. Perdelapanan juga tidak cocok dengan menit, karena 60 : 8 tidak bulat.',
+  },
+  latihan: [
+    { t: '66⅔% × 90 + 1/6 × 90 = ...', o: ['75', ['60', 'Ini baru bagian pertama, 2/3 × 90.'], ['72', 'Ini 4/5 dari 90. Jumlah pecahannya 5/6.'], ['90', '2/3 + 1/6 = 5/6, belum utuh.']],
+      biasa: '2/3 × 90 = 60 dan 1/6 × 90 = 15. Jumlahnya 75.', cepat: '40 + 10 = 50 menit, yaitu 5/6. Lima per enam dari 90 adalah 75.' },
+    { t: 'Sepatu seharga Rp420.000 didiskon 16⅔%. Harga yang dibayar adalah ...', o: ['Rp350.000', ['Rp70.000', 'Ini besar potongannya, bukan yang dibayar.'], ['Rp336.000', 'Ini diskon 20%.'], ['Rp357.000', 'Ini diskon 15%.']],
+      biasa: 'Diskon 1/6 × 420.000 = 70.000. Dibayar 350.000.', cepat: 'Lihat yang tersisa: 5/6 × 420.000 = 350.000.' },
+    { t: 'Sebuah bak diisi tiga kali: 1/3 bagian, lalu 1/4 bagian, lalu 1/6 bagian. Bak itu sekarang terisi ...', o: ['3/4', ['3/13', 'Penyebut tidak boleh dijumlahkan.'], ['7/12', 'Ini baru 1/3 + 1/4.'], ['5/6', 'Jumlahnya 45 menit, sedangkan 5/6 adalah 50 menit.']],
+      biasa: '4/12 + 3/12 + 2/12 = 9/12 = 3/4.', cepat: '20 + 15 + 10 = 45 menit, yaitu tiga perempat jam.' },
+    { t: 'Dari 180 siswa, 83⅓% hadir dalam upacara. Banyak siswa yang tidak hadir adalah ...', o: ['30', ['150', 'Ini yang hadir.'], ['36', 'Ini 1/5 dari 180. Yang tidak hadir 1/6.'], ['60', 'Ini 1/3 dari 180.']],
+      biasa: 'Hadir 5/6 × 180 = 150. Tidak hadir 30.', cepat: 'Yang tidak hadir langsung 1/6 × 180 = 30.' },
+    { t: 'Bilangan yang paling besar adalah ...', o: ['2/3', ['0,66', '2/3 = 0,6666..., sedikit lebih besar dari 0,66.'], ['66%', '66% = 0,66, masih di bawah 0,6666...'], ['3/5', '3/5 = 0,6.']],
+      biasa: 'Ubah semuanya ke desimal: 0,6666..., 0,66, 0,66, dan 0,6.', cepat: '0,66 dan 66% nilainya sama, jadi keduanya tidak mungkin "paling besar". Coret keduanya.' },
+    { t: 'Nakhoda : kapal = ... : ...', o: ['sopir : bus', ['bus : sopir', 'Urutannya terbalik.'], ['montir : mobil', 'Montir memperbaiki mobil, bukan mengemudikannya.'], ['penumpang : kapal', 'Penumpang tidak mengemudikan kapal.']],
+      biasa: 'Nakhoda mengemudikan kapal. Sopir mengemudikan bus.', cepat: '"A mengemudikan B."' },
+    { t: 'Belanda mengakui kedaulatan Indonesia pada 27 Desember 1949. Peristiwa itu merupakan akibat langsung dari ...', o: ['Konferensi Meja Bundar', ['Perjanjian Renville', 'Perjanjian tahun 1948 itu justru membuat wilayah Republik menyempit.'], ['Dekrit Presiden', 'Dekrit terjadi pada tahun 1959, sesudahnya.'], ['Sumpah Pemuda', 'Terlalu jauh waktunya, yaitu tahun 1928.']],
+      biasa: 'Konferensi Meja Bundar di Den Haag menghasilkan kesepakatan tentang pengakuan kedaulatan.', cepat: 'Akibat langsung → cari peristiwa terdekat sebelumnya.' },
+  ],
+  nyata: { stimulus: 'Empat kelas mengikuti uji lari. Kelas dengan persentase kelulusan tertinggi mendapat penghargaan.',
+    tabel: [['Kelas', 'Peserta', 'Lulus'], ['X-1', '40', '25'], ['X-2', '30', '20'], ['X-3', '24', '18'], ['X-4', '36', '24']],
+    t: 'Kelas mana yang mendapat penghargaan?',
+    o: ['X-3', ['X-1', 'Jumlah lulusnya paling banyak, tetapi pesertanya juga paling banyak. 25/40 = 5/8 = 62,5%.'], ['X-2', '20/30 = 2/3, sekitar 66,7%.'], ['X-4', '24/36 = 2/3, sekitar 66,7%.']],
+    biasa: 'X-1: 62,5%. X-2: 66,7%. X-3: 18/24 = 3/4 = 75%. X-4: 66,7%.', cepat: 'Sederhanakan: 5/8, 2/3, 3/4, 2/3. Yang terbesar 3/4.' },
+  ingat: ['Satu utuh = 60 menit: 1/3 = 20, 1/4 = 15, 1/5 = 12, 1/6 = 10.', '16⅔% = 1/6 dan 83⅓% = 5/6.', '33% bukan 1/3, dan 0,66 bukan 2/3.'],
+});

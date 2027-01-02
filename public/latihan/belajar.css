@@ -72,3 +72,8 @@ button.opsi-item:disabled { cursor: default; opacity: 1; }
 :is(.daftar-sesi button, .daftar-sesi a, .keluar, .opsi-item, .bs-baris button, .tombol):focus-visible { outline: 3px solid var(--biru); outline-offset: 2px; }
 /* Tabel soal: kata tidak dipecah di layar sempit */
 .sedang-belajar .soal-tabel th, .sedang-belajar .soal-tabel td { word-break: normal; overflow-wrap: normal; padding: .5rem .45rem; font-size: .9rem; }
+.opsi-kotak { display: grid; grid-template-columns: 1fr 1fr; }
+.opsi-kotak .opsi-item { align-items: center; }
+.opsi-kotak .opsi-teks { flex: 1; padding: 0; }
+.opsi-kotak svg { display: block; width: 100%; max-width: 5rem; margin: 0 auto; }
+.tb th, .tb td { overflow-wrap: normal; word-break: normal; }
