@@ -11,6 +11,12 @@ window.DAFTAR_SESI = [
   { n: 9, ikon: '🧹', judul: 'Pusat massa', ket: 'Titik seimbang dan massa negatif' },
   { n: 10, ikon: '🚪', judul: 'Keseimbangan benda tegar', ket: 'Taruh poros di tempat yang tidak diketahui',
     tryout: { judul: 'Simulasi 1: Sesi 1 sampai 10', ket: '20 soal isian, 2 jam, sebaiknya hari Sabtu', url: '/latihan/osn/simulasi-1' } },
+  { n: 11, ikon: '🔨', judul: 'Rotasi dan momen inersia', ket: 'Makin jauh, makin malas berputar' },
+  { n: 12, ikon: '⛸️', judul: 'Menggelinding dan momentum sudut', ket: 'Massa terasa (1 + k) kali' },
+  { n: 13, ikon: '🪐', judul: 'Gravitasi', ket: 'Ganti GM dengan gR²' },
+  { n: 14, ikon: '🎐', judul: 'Osilasi', ket: 'Selalu ingin pulang' },
+  { n: 15, ikon: '💧', judul: 'Fluida', ket: 'Bandingkan dengan air' },
+  { n: 16, ikon: '🎸', judul: 'Gelombang', ket: 'Hitung potongannya' },
 ];
 window.KARTU_INGAT = (function () {
   function q(t, jawab, satuan, biasa) { return { tipe: 'isi', t: t, jawab: jawab, satuan: satuan, biasa: biasa }; }
@@ -95,5 +101,53 @@ window.KARTU_INGAT = (function () {
       q('Papan seragam 200 N bertumpu di kedua ujungnya. Berapa gaya setiap tumpuan?', 100, 'N', 'Beban di tengah terbagi sama.'),
       q('Papan seragam 200 N sepanjang 3 m bertumpu di kedua ujungnya. Beban 300 N diletakkan 1 m dari ujung kiri. Berapa gaya tumpuan kanan?', 200, 'N', 'Poros di kiri: (300 × 1 + 200 × 1,5) : 3 = 200.'),
       q('Kotak seragam 400 N dengan lebar 0,5 m didorong mendatar di ketinggian 1 m. Kotak tidak tergeser. Berapa gaya saat mulai terguling?', 100, 'N', '400 × 0,25 = F × 1.')] },
+    { id: 'o11-inersia', sesi: 11, nama: 'Momen inersia', v: [
+      q('Beban kecil 2 kg berputar pada jarak 3 m dari poros. Berapa momen inersianya?', 18, 'kg m²', '2 × 3² = 18.'),
+      q('Cakram pejal 4 kg berjari-jari 0,5 m berputar pada pusatnya. Berapa momen inersianya?', 0.5, 'kg m²', '½ × 4 × 0,25 = 0,5.'),
+      q('Batang seragam 3 kg sepanjang 2 m berputar pada salah satu ujungnya. Berapa momen inersianya?', 4, 'kg m²', '1/3 × 3 × 4 = 4.')] },
+    { id: 'o11-katrol', sesi: 11, nama: 'Katrol bermassa', v: [
+      q('Momen gaya 6 N m bekerja pada roda dengan momen inersia 2 kg m². Berapa percepatan sudutnya?', 3, 'rad/s²', '6 : 2 = 3.'),
+      q('Beban 4 kg digantung pada tali yang dililitkan di katrol cakram pejal 8 kg. Berapa percepatan beban? (g = 10 m/s²)', 5, 'm/s²', 'Katrol terasa 4 kg: 40 : 8 = 5.'),
+      q('Beban 4 kg digantung pada tali yang dililitkan di katrol cakram pejal 8 kg. Berapa tegangan talinya? (g = 10 m/s²)', 20, 'N', 'a = 5, jadi T = 4 × (10 − 5) = 20.')] },
+    { id: 'o12-gelinding', sesi: 12, nama: 'Menggelinding', v: [
+      q('Roda menggelinding tanpa selip dengan kelajuan pusat 5 m/s. Berapa kelajuan titik puncaknya?', 10, 'm/s', 'Puncak bergerak 2v.'),
+      q('Cincin tipis 2 kg menggelinding tanpa selip 3 m/s. Berapa energi gerak totalnya?', 18, 'J', '½ × 2 × 9 × 2 = 18.'),
+      q('Silinder pejal menggelinding tanpa selip dari diam dan turun 1,2 m. Berapa kelajuannya? (g = 10 m/s²)', 4, 'm/s', '2 × 10 × 1,2 : 1,5 = 16.')] },
+    { id: 'o12-sudut', sesi: 12, nama: 'Momentum sudut', v: [
+      q('Roda dengan momen inersia 3 kg m² berputar 4 rad/s. Berapa momentum sudutnya?', 12, 'kg m²/s', '3 × 4 = 12.'),
+      q('Penari berputar 3 rad/s. Momen inersianya mengecil menjadi 1/4 kali. Berapa laju sudutnya sekarang?', 12, 'rad/s', 'I × ω tetap, jadi ω 4 kali.'),
+      q('Penari berputar dengan energi gerak 20 J. Momen inersianya mengecil menjadi 1/4 kali. Berapa energi geraknya sekarang?', 80, 'J', 'ω 4 kali, I 1/4 kali: 16 × 1/4 = 4 kali. Energinya dari tenaga tangannya.')] },
+    { id: 'o13-jarak', sesi: 13, nama: 'Jarak dari pusat', v: [
+      q('Berat benda di permukaan Bumi 90 N. Berapa beratnya pada jarak 3R dari pusat Bumi?', 10, 'N', '90 : 9 = 10.'),
+      q('Berat benda di permukaan Bumi 80 N. Berapa beratnya pada ketinggian R di atas permukaan?', 20, 'N', 'Jaraknya 2R dari pusat: 80 : 4.'),
+      q('Massa planet 1/10 massa Bumi dan jari-jarinya 1/2 jari-jari Bumi. Berapa percepatan gravitasinya? (g Bumi = 10 m/s²)', 4, 'm/s²', '10 × 0,1 : 0,25 = 4.')] },
+    { id: 'o13-orbit', sesi: 13, nama: 'Orbit', v: [
+      q('Satelit A mengorbit dengan kelajuan 6 km/s. Satelit B berjarak 4 kali lebih jauh dari pusat Bumi. Berapa kelajuan B?', 3, 'km/s', 'v sebanding 1 : √r.'),
+      q('Periode satelit A 2 jam. Satelit B mengorbit pada jarak 9 kali lebih jauh dari pusat Bumi. Berapa periodenya?', 54, 'jam', '9 × √9 = 27 kali.'),
+      q('Periode planet B 64 kali periode planet A yang mengitari bintang yang sama. Jarak orbit B berapa kali jarak orbit A?', 16, 'kali', 'r³ = 64² = 4.096, jadi r = 16.')] },
+    { id: 'o14-omega', sesi: 14, nama: 'Mencari ω', v: [
+      q('Balok 2 kg dipasang pada pegas dengan k = 50 N/m. Berapa laju sudut getarannya?', 5, 'rad/s', '√(50 : 2) = 5.'),
+      q('Periode bandul 1,5 s. Talinya diganti menjadi 4 kali lebih panjang. Berapa periodenya?', 3, 's', 'Periode sebanding akar panjang.'),
+      q('Dua pegas dengan k = 75 N/m dipasang sejajar pada balok 1,5 kg. Berapa laju sudut getarannya?', 10, 'rad/s', 'k = 150. √(150 : 1,5) = 10.')] },
+    { id: 'o14-tengah', sesi: 14, nama: 'Di tengah dan di ujung', v: [
+      q('Amplitudo 0,1 m dan laju sudut 8 rad/s. Berapa kelajuan maksimumnya?', 0.8, 'm/s', 'A ω = 0,8, terjadi di titik tengah.'),
+      q('Amplitudo 5 cm dan laju sudut 10 rad/s. Berapa kelajuannya pada simpangan 3 cm?', 40, 'cm/s', '10 × √(25 − 9) = 40.'),
+      q('Energi total getaran 16 J. Berapa energi geraknya saat simpangannya setengah amplitudo?', 12, 'J', 'Energi potensialnya 1/4, jadi sisanya 3/4.')] },
+    { id: 'o15-apung', sesi: 15, nama: 'Gaya apung', v: [
+      q('Kayu dengan massa jenis 700 kg/m³ terapung di air. Berapa persen volumenya yang tercelup?', 70, '%', '700 : 1.000.'),
+      q('Logam beratnya 80 N di udara dan 70 N di dalam air. Berapa massa jenisnya? (ρ air = 1.000 kg/m³)', 8000, 'kg/m³', '80 : 10 × 1.000.'),
+      q('Balok terapung dengan 3/4 volumenya tercelup di air. Di cairan bermassa jenis 1.250 kg/m³, berapa persen volumenya yang tercelup?', 60, '%', 'ρ balok 750. 750 : 1.250 = 60%.')] },
+    { id: 'o15-alir', sesi: 15, nama: 'Air mengalir', v: [
+      q('Air keluar dari lubang kecil 1,8 m di bawah permukaan tangki besar terbuka. Berapa kelajuannya? (g = 10 m/s²)', 6, 'm/s', '√(2 × 10 × 1,8) = 6.'),
+      q('Diameter selang menyempit menjadi setengahnya. Kelajuan air semula 3 m/s. Berapa kelajuannya sekarang?', 12, 'm/s', 'Luasnya 1/4, jadi kelajuannya 4 kali.'),
+      q('Di pipa mendatar, kelajuan air naik dari 1 m/s menjadi 3 m/s. Berapa kPa tekanannya turun? (ρ air = 1.000 kg/m³)', 4, 'kPa', '½ × 1.000 × (9 − 1) = 4.000 Pa.')] },
+    { id: 'o16-pola', sesi: 16, nama: 'Gelombang terperangkap', v: [
+      q('Senar sepanjang 0,8 m dengan kelajuan gelombang 320 m/s. Berapa nada dasarnya?', 200, 'Hz', 'λ = 1,6 m. 320 : 1,6 = 200.'),
+      q('Nada dasar pipa tertutup di satu ujung 150 Hz. Berapa nada atas pertamanya?', 450, 'Hz', 'Hanya kelipatan ganjil: 3 × 150.'),
+      q('Dua nada berurutan pada pipa tertutup di satu ujung adalah 350 Hz dan 450 Hz. Berapa nada dasarnya?', 50, 'Hz', 'Selisih dua nada berurutan 2f = 100.')] },
+    { id: 'o16-doppler', sesi: 16, nama: 'Pelayangan dan Doppler', v: [
+      q('Dua garpu tala 256 Hz dan 260 Hz dibunyikan bersama. Berapa pelayangan terdengar setiap detik?', 4, 'kali', 'Selisih frekuensinya.'),
+      q('Pendengar mendekati sirene diam 680 Hz dengan kelajuan 20 m/s. Kelajuan bunyi 340 m/s. Berapa frekuensi yang didengarnya?', 720, 'Hz', '680 × 360 : 340 = 720.'),
+      q('Kereta menjauhi pendengar yang diam dengan kelajuan 20 m/s sambil membunyikan peluit 720 Hz. Kelajuan bunyi 340 m/s. Berapa frekuensi yang didengarnya?', 680, 'Hz', '720 × 340 : 360 = 680.')] },
   ];
 })();
