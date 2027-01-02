@@ -1,0 +1,50 @@
+Belajar.isi(4, {
+  versi: 1,
+  judul: 'Semua, sebagian, tidak ada',
+  materi: [
+    { judul: 'Gambar lingkarannya', isi: [
+      '<p>Soal silogisme memberi dua pernyataan, lalu meminta kesimpulan yang <b>pasti</b>. Jangan pakai perasaan. Gambar saja.</p>',
+      '<svg class="gb" viewBox="0 0 334 142" role="img" aria-label="Tiga gambar: lingkaran di dalam lingkaran, lingkaran berpotongan, dan lingkaran terpisah"><g fill="none" stroke="#26243b" stroke-width="2"><circle cx="55" cy="55" r="45" fill="#d9e9ff"/><circle cx="55" cy="65" r="22" fill="#fff3cf"/><circle cx="145" cy="55" r="30" fill="#d9e9ff" fill-opacity=".7"/><circle cx="180" cy="55" r="30" fill="#fff3cf" fill-opacity=".7"/><circle cx="252" cy="55" r="24" fill="#d9e9ff"/><circle cx="306" cy="55" r="24" fill="#fff3cf"/></g><g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#26243b"><text x="55" y="70">A</text><text x="55" y="32">B</text><text x="133" y="60">A</text><text x="192" y="60">B</text><text x="252" y="60">A</text><text x="306" y="60">B</text><text x="55" y="118">Semua A<tspan x="55" dy="17">adalah B</tspan></text><text x="162" y="118">Sebagian A<tspan x="162" dy="17">adalah B</tspan></text><text x="278" y="118">Tidak ada A<tspan x="278" dy="17">yang B</tspan></text></g></svg>',
+      '<div class="umpama"><b>Umpama:</b> semua orang Muaro Jambi adalah orang Provinsi Jambi. Lingkaran Muaro Jambi ada <b>di dalam</b> lingkaran Provinsi Jambi.</div>',
+    ] },
+    { judul: 'Jangan dibalik', isi: [
+      '<p>"Semua kucing adalah hewan" itu benar. Kalau dibalik menjadi "semua hewan adalah kucing", langsung salah.</p>',
+      '<ul><li>"<b>Semua</b> A adalah B" tidak boleh dibalik.</li><li>"<b>Sebagian</b> A adalah B" boleh dibalik: sebagian B adalah A.</li><li>"<b>Tidak ada</b> A yang B" boleh dibalik: tidak ada B yang A.</li></ul>',
+    ] },
+    { judul: 'Kata "sebagian" dalam logika', isi: [
+      '<p>"Sebagian siswa suka kopi" artinya <b>paling sedikit ada satu</b>. Kalimat itu tidak memastikan bahwa ada siswa yang tidak suka kopi.</p>',
+      '<p>Kalau kedua pernyataan memakai "sebagian", biasanya <b>tidak ada kesimpulan yang pasti</b>, karena kedua kelompok itu belum tentu bertemu.</p>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Semua anggota Paskibraka disiplin.\nSebagian siswa kelas X adalah anggota Paskibraka.\nKesimpulan yang pasti?',
+    langkah: ['Gambar lingkaran besar <b>disiplin</b>. Di dalamnya, lingkaran <b>Paskibraka</b>.', 'Kelas X berpotongan dengan Paskibraka. Ada siswa kelas X di dalam lingkaran Paskibraka.', 'Siswa itu otomatis berada di dalam lingkaran disiplin.', 'Jadi: <b>sebagian siswa kelas X disiplin</b>. Kita tidak tahu apa-apa tentang siswa kelas X yang lain.'],
+  },
+  trik: {
+    judul: 'Coret kata yang sama',
+    cepat: '<p>Cari kata yang muncul di kedua pernyataan, lalu coret. Yang tersisa menjadi kesimpulan.</p><p>Semua <s>Paskibraka</s> disiplin.<br>Sebagian kelas X <s>Paskibraka</s>.<br>→ <b>Sebagian kelas X disiplin.</b></p><p>Ikuti yang lemah: kalau ada "sebagian", kesimpulannya "sebagian". Kalau ada "tidak", kesimpulannya "tidak".</p>',
+    kenapa: 'Kata yang sama adalah jembatan antara dua kelompok. Setelah dilewati, jembatannya tidak perlu disebut lagi.',
+    batas: 'Jembatannya harus kokoh: paling sedikit satu pernyataan berbunyi "semua" atau "tidak ada" tentang <b>kata yang dicoret</b>. Contoh gagal: "Semua dokter pintar. Semua guru pintar." Kata "pintar" tidak boleh dicoret, karena dokter dan guru bisa saja terpisah.',
+  },
+  latihan: [
+    { t: 'Semua perwira lulus tes kesehatan.\nPak Hadi seorang perwira.\nKesimpulan yang pasti adalah ...', o: ['Pak Hadi lulus tes kesehatan', ['Semua yang lulus tes kesehatan perwira', 'Kata "semua" tidak boleh dibalik.'], ['Pak Hadi belum tentu lulus tes kesehatan', 'Semua perwira lulus, termasuk Pak Hadi.'], ['Hanya perwira yang lulus tes kesehatan', 'Orang lain bisa saja lulus juga.']],
+      biasa: 'Pak Hadi berada di lingkaran perwira, dan lingkaran itu di dalam lingkaran lulus.', cepat: 'Coret "perwira": Pak Hadi lulus tes kesehatan.' },
+    { t: 'Semua atlet berlatih setiap hari.\nSebagian mahasiswa adalah atlet.\nKesimpulan yang pasti adalah ...', o: ['Sebagian mahasiswa berlatih setiap hari', ['Semua mahasiswa berlatih setiap hari', 'Hanya mahasiswa yang atlet yang pasti berlatih.'], ['Semua yang berlatih setiap hari atlet', 'Ini membalik kata "semua".'], ['Sebagian mahasiswa tidak berlatih setiap hari', 'Mungkin saja, tetapi tidak pasti. Kita tidak tahu tentang mahasiswa lain.']],
+      biasa: 'Mahasiswa yang atlet pasti berlatih setiap hari.', cepat: 'Coret "atlet", ikuti yang lemah: sebagian.' },
+    { t: 'Tidak ada petugas jaga yang tidur.\nSebagian siswa adalah petugas jaga.\nKesimpulan yang pasti adalah ...', o: ['Sebagian siswa tidak tidur', ['Semua siswa tidak tidur', 'Hanya siswa yang menjadi petugas jaga yang pasti tidak tidur.'], ['Sebagian siswa tidur', 'Mungkin, tetapi tidak pasti.'], ['Semua yang tidak tidur petugas jaga', 'Orang lain juga bisa tidak tidur.']],
+      biasa: 'Siswa yang menjadi petugas jaga pasti tidak tidur.', cepat: 'Ada "sebagian" dan ada "tidak" → sebagian ... tidak ...' },
+    { t: 'Semua bintara berseragam.\nSemua pramugari berseragam.\nKesimpulan yang pasti adalah ...', o: ['Tidak ada kesimpulan yang pasti', ['Semua bintara adalah pramugari', 'Sama-sama berseragam belum tentu sama kelompoknya.'], ['Sebagian bintara adalah pramugari', 'Kedua lingkaran itu bisa saja terpisah.'], ['Tidak ada bintara yang menjadi pramugari', 'Pernyataannya juga tidak memastikan keduanya terpisah.']],
+      biasa: 'Dua lingkaran di dalam lingkaran "berseragam" bisa bertemu, bisa juga terpisah.', cepat: 'Kata yang sama ada di belakang dua kalimat "semua". Jembatannya tidak kokoh.' },
+    { t: 'Jika benar bahwa "semua peserta membawa kartu", pernyataan yang pasti SALAH adalah ...', o: ['Ada peserta yang tidak membawa kartu', ['Ada orang bukan peserta yang membawa kartu', 'Ini mungkin benar. Kartu tidak dilarang bagi orang lain.'], ['Peserta bernama Rudi membawa kartu', 'Ini pasti benar.'], ['Yang tidak membawa kartu bukan peserta', 'Ini pasti benar, karena semua peserta membawa kartu.']],
+      biasa: 'Satu saja peserta tanpa kartu sudah menggugurkan kata "semua".', cepat: 'Lawan "semua" adalah "ada yang tidak", bukan "tidak ada".' },
+    { t: 'Di sebuah regu berisi 40 orang, semua yang lulus tes renang juga lulus tes lari. Yang lulus renang 37,5% dari regu, dan yang lulus lari 62,5%. Berapa orang yang lulus lari tetapi tidak lulus renang?', o: ['10', ['15', 'Ini banyaknya yang lulus renang.'], ['25', 'Ini seluruh yang lulus lari.'], ['40', 'Ini seluruh regu.']],
+      biasa: 'Renang 3/8 × 40 = 15. Lari 5/8 × 40 = 25. Lingkaran renang ada di dalam lari, jadi 25 − 15 = 10.', cepat: '5/8 − 3/8 = 2/8 = 1/4. Seperempat dari 40 adalah 10.' },
+    { t: 'Semua pengujian undang-undang terhadap UUD 1945 dilakukan Mahkamah Konstitusi. Perkara X ditangani Mahkamah Agung. Kesimpulan yang pasti adalah ...', o: ['Perkara X bukan pengujian undang-undang terhadap UUD 1945', ['Perkara X adalah pengujian peraturan daerah', 'Mungkin, tetapi MA juga menangani perkara lain.'], ['Perkara X juga akan ditangani Mahkamah Konstitusi', 'Tidak ada keterangan yang memastikan ini.'], ['Semua perkara Mahkamah Konstitusi adalah pengujian undang-undang', 'Ini membalik kata "semua".']],
+      biasa: 'Jika perkara X pengujian undang-undang, pasti ditangani MK. Kenyataannya MA, jadi perkara X bukan itu.', cepat: 'Di luar lingkaran besar berarti pasti di luar lingkaran kecilnya.' },
+  ],
+  nyata: { stimulus: 'Pengumuman di sebuah apotek:\n"Semua obat berlabel lingkaran merah harus dibeli dengan resep dokter."\n\nSinta melihat obat batuk tanpa lingkaran merah. Ia berkata, "Berarti obat ini pasti boleh dibeli tanpa resep."',
+    t: 'Penilaian yang tepat terhadap ucapan Sinta adalah ...',
+    o: ['Belum pasti, karena yang diatur hanya lingkaran merah', ['Tepat, karena yang tidak berlingkaran merah pasti bebas', 'Pengumuman tidak berkata "hanya". Obat lain mungkin punya aturan sendiri.'], ['Keliru, karena semua obat batuk harus memakai resep dokter', 'Pengumuman tidak menyebut obat batuk sama sekali.'], ['Tepat, karena obat batuk tidak berbahaya bagi pembeli', 'Ini pendapat, bukan kesimpulan dari pengumuman.']],
+    biasa: '"Semua yang merah harus memakai resep" tidak berkata apa-apa tentang yang tidak merah.', cepat: 'Jangan membalik atau menambah kata "hanya".' },
+  ingat: ['Gambar lingkarannya, jangan pakai perasaan.', '"Semua A adalah B" tidak boleh dibalik.', 'Lawan "semua" adalah "ada yang tidak".'],
+});

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan Malam — Latihan Kenzie</title>
+<meta name="description" content="Belajar sedikit setiap malam: satu gagasan, satu trik, dan beberapa soal dengan pembahasan.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tryout/gaya.css">
+<link rel="stylesheet" href="/latihan/belajar.css">
+</head>
+<body>
+  <div class="bentuk-dekor" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <main class="kontainer">
+    <header class="hero hanya-beranda">
+      <p class="hero-eyebrow">🌙 Latihan Kenzie</p>
+      <h1>Latihan Malam</h1>
+      <p class="hero-lead">Satu gagasan, satu trik, dan beberapa soal setiap malam. Yang sudah dipelajari akan muncul lagi sampai melekat.</p>
+    </header>
+
+    <div id="belajar"><p class="pesan-kosong">Memuat sesi...</p></div>
+
+    <section class="panel-nama kartu hanya-beranda" style="margin-top:1.5rem">
+      <label for="input-nama-beranda">👤 Nama kamu</label>
+      <input type="text" id="input-nama-beranda" placeholder="Tulis namamu di sini" maxlength="60" autocomplete="name">
+      <div class="panel-kode" id="kode-riwayat"></div>
+    </section>
+
+    <footer class="footer-beranda hanya-beranda">
+      <p>Kemajuan tersimpan di perangkat ini. Isi kode yang sama dengan Try Out supaya bisa dilanjutkan di HP atau laptop lain.</p>
+      <a href="/tryout/" style="text-decoration:underline">🎯 Buka laman Try Out</a>
+    </footer>
+  </main>
+
+  <script src="/tryout/mesin.js"></script>
+  <script src="/latihan/belajar.js"></script>
+  <script src="/latihan/kartu.js"></script>
+  <script>
+    Belajar.mulai(window.DAFTAR_SESI, window.KARTU_INGAT);
+    LatihanKenzie.mulaiBeranda();
+  </script>
+</body>
+</html>

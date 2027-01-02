@@ -1,0 +1,51 @@
+Belajar.isi(2, {
+  versi: 1,
+  judul: 'Perempatan dan perdelapanan',
+  materi: [
+    { judul: 'Orang yang sama, baju yang berbeda', isi: [
+      '<p>0,75, 75%, dan 3/4 adalah bilangan yang <b>sama persis</b>. Yang berbeda hanya cara menulisnya.</p>',
+      '<div class="umpama"><b>Umpama:</b> temanmu memakai seragam di sekolah dan kaus di rumah. Orangnya tetap sama. Kalau sudah kenal wajahnya, kamu tidak tertipu bajunya.</div>',
+      '<p>Soal yang menjebak sering memakai baju yang rumit, misalnya 37,5%. Begitu kamu tahu itu 3/8, hitungannya jadi pendek.</p>',
+    ] },
+    { judul: 'Potong terus menjadi dua', isi: [
+      '<svg class="gb" viewBox="0 0 320 130" role="img" aria-label="Batang 100% dibagi dua, empat, dan delapan"><g font-family="sans-serif" font-size="13" text-anchor="middle" stroke="#26243b" stroke-width="1.5"><rect x="5" y="5" width="155" height="34" fill="#d9e9ff"/><rect x="160" y="5" width="155" height="34" fill="#fff"/><g fill="#fff"><rect x="5" y="48" width="77.5" height="34" fill="#d8f5e3"/><rect x="82.5" y="48" width="77.5" height="34"/><rect x="160" y="48" width="77.5" height="34"/><rect x="237.5" y="48" width="77.5" height="34"/></g><g fill="#fff"><rect x="5" y="91" width="38.75" height="34" fill="#fff3cf"/><rect x="43.75" y="91" width="38.75" height="34"/><rect x="82.5" y="91" width="38.75" height="34"/><rect x="121.25" y="91" width="38.75" height="34"/><rect x="160" y="91" width="38.75" height="34"/><rect x="198.75" y="91" width="38.75" height="34"/><rect x="237.5" y="91" width="38.75" height="34"/><rect x="276.25" y="91" width="38.75" height="34"/></g><g stroke="none" fill="#26243b"><text x="82" y="27">1/2 = 50%</text><text x="44" y="70">1/4 = 25%</text><text x="24" y="112" font-size="11">12,5%</text></g></g></svg>',
+      '<p>Setengah dari 100% adalah 50%. Setengahnya lagi 25%. Setengahnya lagi <b>12,5%</b>. Itulah 1/8.</p>',
+      '<table class="tb"><tr><th>Pecahan</th><th>Persen</th><th>Desimal</th></tr><tr><td>1/8</td><td>12,5%</td><td>0,125</td></tr><tr><td>1/4 = 2/8</td><td>25%</td><td>0,25</td></tr><tr><td>3/8</td><td>37,5%</td><td>0,375</td></tr><tr><td>1/2 = 4/8</td><td>50%</td><td>0,5</td></tr><tr><td>5/8</td><td>62,5%</td><td>0,625</td></tr><tr><td>3/4 = 6/8</td><td>75%</td><td>0,75</td></tr><tr><td>7/8</td><td>87,5%</td><td>0,875</td></tr></table>',
+    ] },
+    { judul: 'Tidak perlu menghafal semuanya', isi: [
+      '<p>Hafalkan dua saja: <b>1/8 = 12,5%</b> dan <b>1/4 = 25%</b>. Sisanya bisa dibangun.</p>',
+      '<ul><li>3/8 = 25% + 12,5% = 37,5%</li><li>5/8 = 50% + 12,5% = 62,5%</li><li>7/8 = 100% − 12,5% = 87,5%</li></ul>',
+    ] },
+  ],
+  contoh: {
+    soal: 'Hitung 37,5% dari 640.',
+    langkah: ['Kenali wajahnya: 37,5% = 3/8.', 'Cari satu bagian dulu: 640 : 8 = 80.', 'Ambil tiga bagian: 3 × 80 = <b>240</b>.', 'Periksa dengan taksiran: 37,5% sedikit di bawah setengah, dan 240 memang sedikit di bawah 320. Masuk akal.'],
+  },
+  trik: {
+    judul: 'Ubah ke pecahan, bagi dulu, baru kali',
+    cepat: '<p>Lihat .../8 atau .../4 di balik persennya.</p><p><b>62,5% × 480</b><br>= 5/8 × 480<br>= 480 : 8 × 5<br>= 60 × 5 = <b>300</b></p><p>Membagi lebih dulu membuat angkanya kecil.</p>',
+    kenapa: '62,5% berarti 62,5 dari 100. Kalikan atas dan bawah dengan 2 menjadi 125/200, lalu sederhanakan menjadi 5/8. Nilainya tidak berubah, hanya ditulis lebih sederhana.',
+    batas: 'Jangan memaksa angka yang hanya mirip. 37% <b>bukan</b> 3/8, dan 12% bukan 1/8. Trik ini boleh dipakai untuk menaksir angka mirip, asalkan pilihan jawabannya berjauhan.',
+  },
+  latihan: [
+    { t: '12,5% dari 240 adalah ...', o: ['30', ['20', 'Ini 240 : 12. Yang dipakai seharusnya 240 : 8.'], ['24', 'Ini 10% dari 240.'], ['60', 'Ini 25% dari 240. Masih harus dibagi dua lagi.']],
+      biasa: '0,125 × 240 = 30.', cepat: '12,5% = 1/8. 240 : 8 = 30.' },
+    { t: '0,875 × 56 = ...', o: ['49', ['42', 'Ini 6/8 dari 56. Yang diminta 7/8.'], ['48', 'Dekat, tetapi 56 : 8 = 7, jadi hasilnya kelipatan 7.'], ['64', 'Hasilnya harus lebih kecil dari 56 karena 0,875 kurang dari 1.']],
+      biasa: '0,875 × 56 = 49.', cepat: '0,875 = 7/8, kurang 1/8 dari utuh. 56 − 7 = 49.' },
+    { t: 'Manakah yang nilainya paling besar?', o: ['5/8', ['60%', '60% = 0,6. Lebih kecil dari 0,625.'], ['0,6', '0,6 sama dengan 60%.'], ['1/2', 'Setengah adalah 0,5, yang terkecil di sini.']],
+      biasa: '5/8 = 0,625. Yang lain 0,6, 0,6, dan 0,5.', cepat: 'Samakan bajunya: 62,5%, 60%, 60%, 50%.' },
+    { t: 'Dari 640 pendaftar, 37,5% gugur di tahap pertama. Banyak pendaftar yang tersisa adalah ...', o: ['400', ['240', 'Ini yang gugur. Soal meminta yang tersisa.'], ['320', 'Ini setengahnya, padahal yang gugur kurang dari setengah.'], ['440', 'Yang gugur 240, bukan 200.']],
+      biasa: 'Gugur 3/8 × 640 = 240. Tersisa 640 − 240 = 400.', cepat: 'Gugur 3/8 berarti tersisa 5/8. 80 × 5 = 400.' },
+    { t: '0,75 × 48 + 25% × 48 = ...', o: ['48', ['36', 'Ini baru bagian pertama.'], ['60', 'Ini 36 + 24. Padahal 25% dari 48 adalah 12.'], ['96', 'Ini 48 + 48. Jumlah kedua bagiannya hanya satu utuh.']],
+      biasa: '36 + 12 = 48.', cepat: '3/4 + 1/4 = 1 utuh. Jadi 1 × 48 = 48, tanpa menghitung.' },
+    { t: 'Sebanyak 62,5% dari suatu bilangan adalah 50. Bilangan itu adalah ...', o: ['80', ['31,25', 'Ini 62,5% dari 50. Arahnya terbalik.'], ['75', 'Lima bagian bernilai 50, jadi satu bagian 10. Delapan bagian bukan 75.'], ['90', 'Periksa: 5/8 dari 90 bukan 50.']],
+      biasa: '5/8 × n = 50, maka n = 50 × 8/5 = 80.', cepat: '5 bagian = 50, jadi 1 bagian = 10 dan 8 bagian = 80.' },
+    { t: 'Dalam rapat kelas, 3/4 siswa setuju lomba diadakan hari Sabtu. Ketua tetap meminta yang tidak setuju menyampaikan alasannya sebelum memutuskan. Dari 36 siswa, berapa yang tidak setuju, dan sila mana yang paling tampak?', o: ['9 siswa, sila keempat', ['27 siswa, sila keempat', '27 adalah yang setuju.'], ['9 siswa, sila kedua', 'Hitungannya tepat. Tetapi ceritanya tentang cara mengambil keputusan.'], ['12 siswa, sila keempat', '12 adalah 1/3 dari 36. Yang tidak setuju 1/4.']],
+      biasa: 'Tidak setuju 1/4 × 36 = 9. Mendengar pendapat sebelum memutuskan adalah sila keempat.', cepat: 'Setuju 3/4 berarti tidak setuju 1/4. Pendapat dan keputusan → sila 4.' },
+  ],
+  nyata: { stimulus: 'Sebuah toko mengumumkan: "Semua sepatu dipotong 25%. Pemegang kartu anggota mendapat potongan lagi 12,5% dari harga setelah diskon." Rani anggota toko itu. Ia ingin membeli sepatu Rp320.000 dan membawa uang Rp200.000. Rani berkata, "Potongannya 37,5%, jadi aku cukup membayar Rp200.000."',
+    t: 'Penilaian yang tepat terhadap ucapan Rani adalah ...',
+    o: ['Uangnya kurang Rp10.000', ['Uangnya pas', 'Kedua potongan tidak boleh dijumlahkan, karena yang kedua dihitung dari harga yang sudah turun.'], ['Uangnya sisa Rp10.000', 'Arahnya terbalik. Potongan sebenarnya lebih kecil daripada 37,5%.'], ['Uangnya kurang Rp40.000', 'Ini bila hanya diskon 25% yang dihitung, yaitu Rp240.000.']],
+    biasa: 'Setelah diskon 25%: Rp240.000. Potongan 1/8 dari Rp240.000 = Rp30.000. Bayar Rp210.000.', cepat: 'Sisa 3/4, lalu sisa 7/8. 320.000 × 3/4 × 7/8 = 210.000.' },
+  ingat: ['1/8 = 12,5%. Yang lain bisa dibangun dari sini.', 'Bagi dulu, baru kali.', 'Diskon bertingkat tidak boleh dijumlahkan.'],
+});

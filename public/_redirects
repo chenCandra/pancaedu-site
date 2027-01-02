@@ -3,7 +3,17 @@
 /TryOut/* /tryout/:splat 302
 /Tryout /tryout/ 302
 /Tryout/* /tryout/:splat 302
-# Alamat lama (sampai Januari 2027). Sengaja 302, bukan 301: /latihan akan
-# dipakai lagi untuk laman belajar. Hapus dua baris ini ketika laman itu ada.
-/latihan /tryout/ 302
-/latihan/* /tryout/:splat 302
+/Latihan /latihan/ 302
+# Sampai Januari 2027 semua tes ada di /latihan/. Sekarang /latihan/ adalah
+# laman belajar, jadi hanya tautan ke tes yang dialihkan.
+/latihan/skd-* /tryout/skd-:splat 302
+/latihan/stan-* /tryout/stan-:splat 302
+/latihan/polri-* /tryout/polri-:splat 302
+/latihan/paskibra-* /tryout/paskibra-:splat 302
+/latihan/psikotes-* /tryout/psikotes-:splat 302
+/latihan/tka-* /tryout/tka-:splat 302
+/latihan/osn-* /tryout/osn-:splat 302
+/latihan/tni-* /tryout/tni-:splat 302
+/latihan/toefl-* /tryout/toefl-:splat 302
+/latihan/utbk-* /tryout/utbk-:splat 302
+/latihan/unhan-* /tryout/unhan-:splat 302

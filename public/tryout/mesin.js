@@ -160,6 +160,8 @@
       semua.sort(function (a, b) { return Date.parse(b.tanggal) - Date.parse(a.tanggal); });
       simpanLS(KUNCI_RIWAYAT, semua.slice(0, MAKS_RIWAYAT));
       simpanLS(KUNCI_KODE, d.kode);
+      // laman /latihan menggambar ulang kemajuannya setelah riwayat berubah
+      window.dispatchEvent(new Event('latihan:riwayat'));
       return d.kode;
     });
   }
@@ -1417,9 +1419,14 @@
       });
     }
 
+    // Sesi laman /latihan memakai riwayat yang sama, tetapi bukan nilai try out.
+    function riwayatTes() {
+      return riwayatTersimpan().filter(function (r) { return !/^latihan-sesi-/.test(r.id); });
+    }
+
     function renderRiwayat() {
       if (!elRiwayat) return;
-      var riwayat = riwayatTersimpan();
+      var riwayat = riwayatTes();
       if (riwayat.length === 0) {
         elRiwayat.innerHTML = '';
         if (elRiwayatKosong) elRiwayatKosong.hidden = false;
@@ -1459,7 +1466,7 @@
     function renderTopik() {
       if (!elTopik) return;
       var sudah = {}, topik = {};
-      riwayatTersimpan().forEach(function (r) {
+      riwayatTes().forEach(function (r) {
         if (sudah[r.id]) return;
         sudah[r.id] = true;
         var persen = {};
@@ -1577,6 +1584,7 @@
       namaTersimpan: namaTersimpan,
       simpanNama: simpanNama,
       tambahRiwayat: tambahRiwayat,
+      riwayatTersimpan: riwayatTersimpan,
       kocokArray: kocokArray,
     },
   };
